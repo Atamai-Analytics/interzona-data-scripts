@@ -161,3 +161,8 @@ catchments/*
 !gold_schema/nsw_mapping/
 !gold_schema/nsw_mapping/*.csv
 !gold_schema/nsw_mapping/*.xlsx
+
+# lab catalogue method/limit extraction (scripts only)
+!lab_catalogues/
+lab_catalogues/*
+!lab_catalogues/*.py
