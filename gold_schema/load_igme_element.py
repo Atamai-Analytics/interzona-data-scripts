@@ -68,6 +68,19 @@ for camp, cnt in ev.items():
     PK[camp] = (code, mcode, "T" if (tipo or "").lower().startswith("total") or camp == 18 else "P", prio, tech, tipo, dlv, unit)
 log("packages", PK)
 
+# Censoring floor (2026-12-03): IGME reports many non-detects AT a floor value (e.g. Sn national map 18,941 of 36,003 at exactly 1 ppm = the DL;
+# Abenojar 2,564 of 2,568 at 20 ppm although the stated DL is 10). If a campaign's lowest value holds >= 30 % of its rows, that value is a reporting
+# floor: values <= max(DL, floor) are flagged '<' and the floor is stored as the detection limit. Without such a spike only values < DL are flagged.
+FLOOR = {}
+_vals = collections.defaultdict(collections.Counter)
+for r in rows:
+    if r["concentracion"] is not None: _vals[r["codCampana"]][r["concentracion"]] += 1
+for camp, cnt in _vals.items():
+    lo = min(cnt); share = cnt[lo] / sum(cnt.values())
+    if camp in PK and share >= 0.30:
+        FLOOR[camp] = max(lo, PK[camp][6] or 0)
+        log("campaign", camp, f"reporting floor {FLOOR[camp]} ({cnt[lo]} of {sum(cnt.values())} rows at {lo}; stated DL {PK[camp][6]})")
+
 camp_name = {}
 samples, results, stats = {}, [], collections.Counter()
 for r in rows:
@@ -86,9 +99,12 @@ for r in rows:
                                                   f"MAGNA 1:50k sheet {r['hoja']}" if r.get("hoja") else "",
                                                   f"UTM zone {r['huso']} {r['x']} E {r['y']} N" if r.get("x") else "",
                                                   f"lithology {r['litologia']}" if r.get("litologia") and r["litologia"] != "Desconocida" else ""] if x)]
-    below = dlv is not None and r["concentracion"] < dlv
+    fl = FLOOR.get(camp)
+    below = (fl is not None and r["concentracion"] <= fl) or (dlv is not None and r["concentracion"] < dlv)
+    ldl = fl if fl is not None else dlv
     stats["below DL"] += below; stats["values"] += 1
-    results.append([r["id"], code, EL, unit, "<" if below else N, r["concentracion"], dlv, N, f"IGME technique {tech} ({tipo}), detection limit {dlv} {unit}"])
+    note = f"IGME technique {tech} ({tipo}), detection limit {dlv} {unit}" + (f"; values at or below {fl} {unit} are IGME non-detects (reporting floor)" if fl is not None else "")
+    results.append([r["id"], code, EL, unit, "<" if below else N, r["concentracion"], ldl, N, note])
 log("samples", len(samples), "| stats", dict(stats))
 
 g = psycopg2.connect(host=ENV["LITHODAT_DB_HOST"], port=ENV["LITHODAT_DB_PORT"], dbname="interzona_cm", user=ENV["LITHODAT_DB_USER"], password=ENV["LITHODAT_DB_PASSWORD"])
