@@ -38,8 +38,13 @@ def tokens(page):
     return merged
 
 
+NOT_ANALYTES = {"HNO3", "HClO4", "H2SO4", "H2O2", "HF", "HCl", "NaOH", "KOH", "Na2O2", "IO"}
+
+
 def is_analyte(t):
     t = t.rstrip("*").rstrip("†")
+    if t in NOT_ANALYTES:
+        return False
     return t in ELEMENTS or t in EXTRA_ANALYTES or bool(OXIDE_RE.match(t) and t not in ELEMENTS)
 
 
@@ -124,14 +129,15 @@ def digestion_of(text):
 
 def technique_of(text):
     t = text.lower().replace("icp-aes", "icp-es")
-    if "icp-es/ms" in t or ("icp-es" in t and "icp-ms" in t):
+    if "icp-es/ms" in t or ("icp-es" in t and "icp-ms" in t) or re.search(r"icp-oes\s*\+\s*ms", t):
         return "ICP-OES/ICP-MS"
     for k, v in [("laser ablation", "LA-ICP-MS"), ("icp-ms", "ICP-MS"), ("icp-es", "ICP-OES"), ("icp-oes", "ICP-OES"),
                  ("icp finish", "ICP-OES"), ("aa finish", "AAS"), ("aas finish", "AAS"), ("ion chromatography", "Ion chromatography"),
                  ("ion selective electrode", "Ion-selective electrode"), ("induction furnace", "Combustion (IR)"),
                  ("ir combustion", "Combustion (IR)"), ("coulomet", "Coulometry"), ("irms", "IRMS"), ("ftir", "FTIR"),
                  ("calculat", "Calculation"), ("thermogravimetric", "Gravimetric (TGA)"), ("loss on ignition", "Gravimetric (TGA)"),
-                 ("fire assay / aas", "AAS"), ("cvaa", "CV-AAS"),
+                 ("fire assay / aas", "AAS"), ("cvaa", "CV-AAS"), ("icp-oes + ms", "ICP-OES/ICP-MS"), ("icp-oes+ms", "ICP-OES/ICP-MS"),
+                 ("inaa", "INAA"), ("– aa", "AAS"), ("- aa", "AAS"), ("/aas", "AAS"), ("aas", "AAS"), ("titration", "Titration"),
                  ("gravimetric", "Gravimetric"), ("aas", "AAS"), ("xrf", "XRF"), ("leco", "Combustion (LECO)"),
                  ("combustion", "Combustion (LECO)"), ("titration", "Titration"), ("cold vapour", "CV-AAS"),
                  ("photonassay", "PhotonAssay")]:
@@ -155,10 +161,29 @@ CODE_TECH_BV = [(r"^XF", "XRF"), (r"^LA", "LA-ICP-MS"), (r"^TC", "Combustion (IR
                 (r"^(?:AQ|MA)3", "ICP-OES"), (r"^(?:AQ|MA|AR)4", "AAS")]
 
 
+CODE_DIG_SGS = [(r"_(?:ICP|IMS|HAS)2\dB|_ICP21|_IMS21", ("Aqua Regia", "Partial")), (r"_(?:ICP|IMS)4\dQ", ("Four-Acid Digest", "Near-total")),
+                (r"_(?:ICP|IMS)9[0-2][AQ]|_IMS91Q", ("Sodium Peroxide Fusion", "Total")), (r"_(?:ICP|IMS)95A", ("Lithium Borate Fusion", "Total")),
+                (r"_XRF7[26]", ("Lithium Borate Fusion", "Total")), (r"_FA[AIMPG]|_FAS|_FAI", ("Fire Assay (Lead Collection)", "Total"))]
+CODE_TECH_SGS = [(r"_IMS|_MMI", "ICP-MS"), (r"_ICP", "ICP-OES"), (r"_FAI", "ICP-OES"), (r"_FAM", "ICP-MS"), (r"_FAA|_AAS|_HAS", "AAS"),
+                 (r"_FAG|_BUL", "Gravimetric"), (r"_XRF|XRF", "XRF"), (r"_CSA|_CSB", "Combustion (IR)"), (r"_CON|_CLA", "Titration"),
+                 (r"_ISE", "Ion-selective electrode"), (r"_CVA", "CV-AAS"), (r"PAAU|_PA", "PhotonAssay")]
+# Actlabs lithogeochemistry packages: fusion and technique printed above each matrix column (pages 14-15)
+CODE_DIG_ACT = [(r"^4(?:B|C|A|E| Litho)", ("Lithium Borate Fusion", "Total")), (r"^1[ABC]", ("Fire Assay (Lead Collection)", "Total"))]
+CODE_TECH_ACT = [(r"^4B2", "ICP-MS"), (r"^4B$", "ICP-OES"), (r"^4 Litho", "ICP-OES/ICP-MS"), (r"^4C$", "XRF"),
+                 (r"^4A", "INAA"), (r"^4E", "INAA + ICP-OES/ICP-MS")]
+CODE_DIG_MSA = [(r"^(?:IMS|ICP|ICA)-1", ("Aqua Regia", "Partial")), (r"^(?:IMS|ICP|ICF)-2", ("Four-Acid Digest", "Near-total")),
+                (r"^PER-|^MET-5", ("Sodium Peroxide Fusion", "Total")), (r"^WR[AX]-", ("Lithium Borate Fusion", "Total")),
+                (r"^FAS-|^CON-|^AuAg|^MET-FA", ("Fire Assay (Lead Collection)", "Total")), (r"^AU-CN", ("Cyanide Leach", "Partial"))]
+CODE_TECH_MSA = [(r"^IMS-", "ICP-MS"), (r"^(?:ICP|ICA|ICF|PER|WRA)-", "ICP-OES"), (r"^WRX-", "XRF"), (r"^STI-", "Titration"),
+                 (r"^CPA-", "PhotonAssay"), (r"^NAA-", "INAA")]
+
+
 def from_code(lab, code):
     """(digestion, category, technique) implied by the lab's code convention, or Nones."""
     dig = cat = tech = None
-    tbl_d, tbl_t = (CODE_DIG_ALS, CODE_TECH_ALS) if lab == "ALS" else (CODE_BV, CODE_TECH_BV)
+    tbl_d, tbl_t = {"ALS": (CODE_DIG_ALS, CODE_TECH_ALS), "Bureau Veritas": (CODE_BV, CODE_TECH_BV),
+                    "SGS": (CODE_DIG_SGS, CODE_TECH_SGS), "MSALABS": (CODE_DIG_MSA, CODE_TECH_MSA),
+                    "Actlabs": (CODE_DIG_ACT, CODE_TECH_ACT)}.get(lab, ([], []))
     for pat, v in tbl_d:
         if re.search(pat, code):
             dig, cat = v; break

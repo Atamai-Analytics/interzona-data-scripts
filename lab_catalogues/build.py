@@ -6,13 +6,23 @@ import re, sys, collections
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment
 from openpyxl.utils import get_column_letter
-import common as C, bv, als
+from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
+import common as C, bv, als, sgs, actlabs, msa
 
 SOURCES = {
     "Bureau Veritas": ("Bureau Veritas Minerals - Geochemistry Schedule of Services & Fees 2025 (USD, North America), dated 28 Feb 2025",
                        "BVNA - Geochemistry_USD_Fee Schedule 2025_2.28.25.pdf"),
     "ALS": ("ALS Geochemistry - Schedule of Services & Fees 2025 (CAD)", "ALS Geochemistry Fee Schedule CAD 2025.pdf"),
+    "SGS": ("SGS Geochemistry Guide 2025", "SGS Geochemistry Guide 2025.pdf"),
+    "Actlabs": ("Actlabs - Geochemistry Schedule of Services & Fees 2026 (EUR), dated 24 Feb 2026",
+                "Actlabs_Geochemistry_Schedule_of_Services_2026-02-24_EUR.pdf"),
+    "MSALABS": ("MSALABS - Schedule of Services 2025 (Capability Schedule, March 2025)", "MSALABS_CapabilitySchedule_MARCH-2025.pdf"),
 }
+# code fixes where the PDF text breaks a code
+CODE_FIX = {("SGS", "GE_FAM50V10FAM50"): ["GE_FAM50V10", "GE_FAM50V5"], ("SGS", "GE_V5"): [],
+            ("SGS", "GO_XRF"): ["GO_XRF71UTH"], ("SGS", "GO_EDX"): ["GO_EDX71UTH"]}
+# packages defined as another code plus an add-on list (catalogue lists only the extra elements)
+UNION = {("Actlabs", "UT2"): "UT2-M", ("Actlabs", "UT6"): "UT6-M"}
 # package codes whose descriptions name elements in passing; they have no element table of their own
 PACKAGE_ONLY = {"MS91-PKG", "UEXP-PKG01", "Li-BrPKG", "Cu-PKG06LI"}
 REE = {"La", "Ce", "Pr", "Nd", "Sm", "Eu", "Gd", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu", "Y"}
@@ -101,6 +111,22 @@ def build():
             for x in base[code[:-4]]:
                 if x["analyte"] not in have:
                     analytes.append({**x, "code": code, "note": f"from base method {code[:-4]}"})
+    # ---------------- SGS, Actlabs, MSALABS (parsers return limits already split) ----------------
+    for mod in (sgs, actlabs, msa):
+        mm, aa_ = mod.run()
+        for m in mm:
+            for c in CODE_FIX.get((m["lab"], m["code"]), [m["code"]]):
+                methods.append({**m, "code": c})
+        for a in aa_:
+            for c in CODE_FIX.get((a["lab"], a["code"]), [a["code"]]):
+                lu = "g/t" if (a["lo_unit"] or "").lower() == "g/t" else a["lo_unit"]
+                hu = "g/t" if (a["hi_unit"] or "").lower() == "g/t" else a["hi_unit"]
+                analytes.append({**a, "code": c, "lo_unit": lu, "hi_unit": hu, "unit_hint": lu or hu})
+    for (lab, code), base_code in UNION.items():
+        have = {a["analyte"] for a in analytes if a["lab"] == lab and a["code"] == code}
+        for a in [a for a in analytes if a["lab"] == lab and a["code"] == base_code]:
+            if a["analyte"] not in have:
+                analytes.append({**a, "code": code, "note": f"from base method {base_code}"})
     # ---------------- ALS ----------------
     for m in am:
         methods.append(dict(m))
@@ -172,7 +198,7 @@ def finalise(methods, analytes):
         flags = []
         if a["lo"] is None:
             flags.append("no lower limit read")
-        if a["lo_unit"] not in (None, "ppm", "ppb", "%", "g/t") or (a["lab"] == "ALS" and a.get("unit_hint") not in ("ppm", "ppb", "%")):
+        if a["lo_unit"] not in (None, "ppm", "ppb", "%", "g/t") or (a["lab"] == "ALS" and a.get("unit_hint") not in ("ppm", "ppb", "%"))                 or (a["lo"] is not None and a["lo_unit"] is None):
             flags.append(f"unit {a.get('unit_hint')} (solution/water method)")
         if a["lo"] is not None and a["hi"] is not None and norm_value(a["lo"], a["lo_unit"], el) and norm_value(a["hi"], a["hi_unit"], el) \
                 and norm_value(a["lo"], a["lo_unit"], el) >= norm_value(a["hi"], a["hi_unit"], el):
@@ -198,7 +224,7 @@ def write(path, rows_m, rows_a):
             c.font, c.fill = hdr_font, hdr_fill
             c.alignment = Alignment(wrap_text=True, vertical="top")
         for r in rows:
-            ws.append([r.get(c[1]) for c in cols])
+            ws.append([ILLEGAL_CHARACTERS_RE.sub("", v) if isinstance(v, str) else v for v in (r.get(c[1]) for c in cols)])
         for i, c in enumerate(cols, 1):
             ws.column_dimensions[get_column_letter(i)].width = c[2]
         ws.freeze_panes = "C2"
@@ -208,14 +234,17 @@ def write(path, rows_m, rows_a):
     counts = collections.Counter(r["lab"] for r in rows_m)
     acounts = collections.Counter(r["lab"] for r in rows_a)
     notes = [
-        ["Lab method catalogue pilot: Bureau Veritas + ALS"],
+        ["Lab method catalogue tables: Bureau Veritas, ALS, SGS, Actlabs, MSALABS"],
         [],
         ["Purpose", "Sample of laboratory method metadata tabulated from lab catalogues, laid out as the proposed Lithosurfer "
                     "'Lab Method' and 'Lab Method Analyte' tables."],
         ["Sources"] + [f"{lab}: {SOURCES[lab][0]}" for lab in SOURCES],
-        ["Coverage", f"Bureau Veritas: {counts['Bureau Veritas']} method codes, {acounts['Bureau Veritas']} method-analyte rows. "
-                     f"ALS: {counts['ALS']} method codes, {acounts['ALS']} method-analyte rows. Geochemistry methods with "
-                     "published limits; sample preparation codes and prices are not included."],
+        ["Coverage", "; ".join(f"{lab}: {counts[lab]} method codes, {acounts[lab]} method-analyte rows" for lab in SOURCES)
+                     + ". Geochemistry methods with published limits; sample preparation codes and prices are not included."],
+        ["Lab notes", "SGS: limits marked '>=' in the guide have a lower limit only. Actlabs: lithogeochemistry packages (4B, 4 Litho, "
+                      "4E ...) list detection limits only; values shown in brackets in the catalogue are available only through an "
+                      "optional add-on (marked in Note). Actlabs Code 8 sub-methods are named '8-<commodity> / <analyte> <method>'. "
+                      "A few rows whose ranges wrap over two lines were transcribed by hand (marked in Note)."],
         ["Limits", "Lower/upper limits are given as printed (value + unit) and converted to the Lithosurfer storage units: "
                    "ppm for elements, wt% for oxides and LOI. Catalogue limits are nominal; labs note they can vary by site."],
         ["Current only", "These are the 2025 catalogues. Limits for historical certificates may differ; a method version "
