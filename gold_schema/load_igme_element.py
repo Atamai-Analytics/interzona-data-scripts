@@ -96,6 +96,11 @@ for camp, cnt in _vals.items():
         FLOOR[camp] = max(lo, PK[camp][6] or 0)
         log("campaign", camp, f"reporting floor {FLOOR[camp]} ({cnt[lo]} of {sum(cnt.values())} rows at {lo}; stated DL {PK[camp][6]})")
 
+# Over-range caps (2026-12-04): explicit (element, campaign) -> reported ceiling, from inspection. Values equal to the ceiling are stored as '>'
+# (upper_detection_limit = ceiling, ABOVE_UDL, not used in statistics/wide). Pb national map: max is exactly 5000 ppm (4 samples, all at Pb mining
+# districts) while Zn there reaches 22,200; Pb Abenojar: 3 adjacent samples at 9999 (over-range code).
+CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999}
+
 camp_name = {}
 samples, results, stats = {}, [], collections.Counter()
 for r in rows:
@@ -117,9 +122,10 @@ for r in rows:
     fl = FLOOR.get(camp)
     below = (fl is not None and r["concentracion"] <= fl) or (dlv is not None and r["concentracion"] < dlv)
     ldl = fl if fl is not None else dlv
-    stats["below DL"] += below; stats["values"] += 1
-    note = f"IGME technique {tech} ({tipo}), detection limit {dlv} {unit}" + (f"; values at or below {fl} {unit} are IGME non-detects (reporting floor)" if fl is not None else "")
-    results.append([r["id"], code, EL, unit, "<" if below else N, r["concentracion"], ldl, N, note])
+    cap = CEILING.get((EL, camp)); above = cap is not None and r["concentracion"] >= cap
+    stats["below DL"] += below; stats["above cap"] += above; stats["values"] += 1
+    note = f"IGME technique {tech} ({tipo}), detection limit {dlv} {unit}" + (f"; values at or below {fl} {unit} are IGME non-detects (reporting floor)" if fl is not None else "")         + (f"; {cap} {unit} is the IGME over-range value (true value higher)" if above else "")
+    results.append([r["id"], code, EL, unit, ">" if above else ("<" if below else N), r["concentracion"], ldl, cap if above else N, N, note])
 log("samples", len(samples), "| stats", dict(stats))
 
 g = psycopg2.connect(host=ENV["LITHODAT_DB_HOST"], port=ENV["LITHODAT_DB_PORT"], dbname="interzona_cm", user=ENV["LITHODAT_DB_USER"], password=ENV["LITHODAT_DB_PASSWORD"])
@@ -136,7 +142,7 @@ def copy(table, cols_sql, data):
 
 
 copy("st_sample", "skey text, stype text, stype_local text, lon double precision, lat double precision, comments text", samples.values())
-copy("st_result", "skey text, pkg text, analyte text, unit text, qual text, val numeric, ldl numeric, fraction text, comment text", results)
+copy("st_result", "skey text, pkg text, analyte text, unit text, qual text, val numeric, ldl numeric, udl numeric, fraction text, comment text", results)
 c.execute("""INSERT INTO geochem.analytical_methods (method_code, method_name, digest_code, digest_name, digest_completeness, digest_description,
              instrument_code, instrument_name, application, notes, is_active, created_by, created_date)
              SELECT 'TD-DCP', 'Total Digestion / Direct Current Plasma Emission', 'TD', 'Total digestion (acids not stated)', 'Total (as reported)',
@@ -182,7 +188,7 @@ INSERT INTO geochem.analytical_results (sample_id, occurrence_id, source_system,
   value, lower_detection_limit, upper_detection_limit, report_number, date_analysed, reviewed, is_active, created_by, created_date,
   source_result_id, fraction, result_comment)
 SELECT m.sample_id, NULL, '{SRC}', p.package_id, a.analyte_id, a.analyte_name, a.element_symbol, u.unit_id, u.unit_code, q.qualifier_id, q.qualifier_code,
-  NULL, meth.method_code, p.package_name, meth.digest_name, r.val, r.ldl, NULL, NULL, NULL, false, true, '{TAG}', now(), NULL, r.fraction, r.comment
+  NULL, meth.method_code, p.package_name, meth.digest_name, r.val, r.ldl, r.udl, NULL, NULL, false, true, '{TAG}', now(), NULL, r.fraction, r.comment
 FROM st_result r JOIN st_map m ON m.skey = r.skey JOIN geochem.analytes a ON a.analyte_code = r.analyte JOIN geochem.units u ON u.unit_code = r.unit
 JOIN geochem.analytical_packages p ON p.package_code = r.pkg LEFT JOIN geochem.analytical_methods meth ON meth.method_id = p.method_id
 LEFT JOIN geochem.qualifiers q ON q.qualifier_code = r.qual""")
@@ -192,7 +198,7 @@ log("results inserted", nins, "of", len(results)); assert nins == len(results)
 c.execute(f"""
 INSERT INTO geochem.result_classifications (result_id, source_system, result_status, dl_value, dl_source, use_in_statistics)
 SELECT r.result_id, r.source_system,
-  CASE WHEN r.qualifier_code = '<' THEN 'BELOW_DL_QUALIFIED' WHEN r.value IS NULL THEN 'NULL_RESULT' ELSE 'DETECTED' END,
+  CASE WHEN r.qualifier_code = '<' THEN 'BELOW_DL_QUALIFIED' WHEN r.qualifier_code = '>' THEN 'ABOVE_UDL' WHEN r.value IS NULL THEN 'NULL_RESULT' ELSE 'DETECTED' END,
   CASE WHEN r.qualifier_code = '<' THEN r.lower_detection_limit END, CASE WHEN r.qualifier_code = '<' THEN 'QUALIFIER_LDL' END,
   r.qualifier_code IS NULL AND r.value IS NOT NULL
 FROM geochem.analytical_results_{PART} r WHERE r.created_by = '{TAG}'""")
