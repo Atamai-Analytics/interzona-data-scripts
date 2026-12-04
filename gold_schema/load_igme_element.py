@@ -99,7 +99,9 @@ for camp, cnt in _vals.items():
 # Over-range caps (2026-12-04): explicit (element, campaign) -> reported ceiling, from inspection. Values equal to the ceiling are stored as '>'
 # (upper_detection_limit = ceiling, ABOVE_UDL, not used in statistics/wide). Pb national map: max is exactly 5000 ppm (4 samples, all at Pb mining
 # districts) while Zn there reaches 22,200; Pb Abenojar: 3 adjacent samples at 9999 (over-range code).
-CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999}
+CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999, ("Mn", 16): 9999}  # Mn Hinojosa: single 9999, next highest 5,967 (DCP over-range code)
+# Single values that contradict their own site (2026-12-04): stored but classified SUSPECT (not in statistics / wide). IGME sample id -> reason.
+SUSPECT = {("Mo", "51911492C13"): "Mo 2280 ppm in C-horizon soil while the topsoil at the same site and all national-map samples within 5 km are 1-2 ppm"}
 
 camp_name = {}
 samples, results, stats = {}, [], collections.Counter()
@@ -202,6 +204,15 @@ SELECT r.result_id, r.source_system,
   CASE WHEN r.qualifier_code = '<' THEN r.lower_detection_limit END, CASE WHEN r.qualifier_code = '<' THEN 'QUALIFIER_LDL' END,
   r.qualifier_code IS NULL AND r.value IS NOT NULL
 FROM geochem.analytical_results_{PART} r WHERE r.created_by = '{TAG}'""")
+for (sel, sid), why in SUSPECT.items():
+    if sel != EL: continue
+    c.execute(f"""UPDATE geochem.result_classifications_{PART} k SET result_status = 'SUSPECT', use_in_statistics = false
+                  FROM geochem.analytical_results_{PART} r JOIN geochem.samples s ON s.sample_id = r.sample_id
+                  WHERE k.result_id = r.result_id AND r.created_by = %s AND r.analyte_symbol = %s AND s.sample_number = %s""", (TAG, EL, sid))
+    assert c.rowcount == 1, ("suspect not found", sid)
+    c.execute(f"""UPDATE geochem.analytical_results_{PART} r SET result_comment = r.result_comment || '; SUSPECT: ' || %s
+                  FROM geochem.samples s WHERE s.sample_id = r.sample_id AND r.created_by = %s AND r.analyte_symbol = %s AND s.sample_number = %s""", (why, TAG, EL, sid))
+    log("suspect", sid, why)
 c.execute("""UPDATE core.data_sources SET dataset_name = 'IGME Geoquímica (info.igme.es/Geoquimica) - loaded one element at a time, retrieved 2026-11-08',
              caveats = replace(caveats, 'Lithium only so far (other elements not loaded yet).', 'Loaded one element at a time; not all IGME elements yet (see the analytes present).')
              WHERE source_system = %s""", (SRC,))
