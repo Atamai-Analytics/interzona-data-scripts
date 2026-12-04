@@ -42,6 +42,7 @@ STYPE = {"Sedimento": "SED_STREAM", "Suelo C": "SOIL_C", "Suelo": "SOIL_SAMPLE",
 def method_for(label, camp):
     if camp == 18: return "WATER-ICPMS", 1
     if label in TECH: return TECH[label]
+    if label.upper().startswith("MAX "): return "UNKNOWN-UNKNOWN", 5       # higher of two techniques per sample (see above)
     if label.upper().startswith("MULT"):                                   # IGME's combined value from several techniques
         parts = [p.strip() for p in label[4:].split("/")]
         if parts and all(p in ("TD-ICP", "TD-ICP-MS", "TD-MS") for p in parts): return "4A-ICPMS", 1   # all total-digestion ICP(-MS)
@@ -57,12 +58,26 @@ for d in det:
     m = [e for e in d["detail"] if e["concentracion"] is not None and d["table_value"] is not None and abs(e["concentracion"] - d["table_value"]) < 1e-9]
     key = (m[0]["tecnica"], m[0]["tipo"], m[0]["limiteDeteccion"], m[0]["unidades"], m[0]["restringido"]) if m else ("NO MATCH",)
     ev[camp_of[d["id"]]][key] += 1
+# 2026-12-03 (REE): in the national map IGME measured some elements by BOTH TD-MS and INAA and publishes the HIGHER of the two per sample
+# (Ce 24/24 checked). If a campaign's samples split between two techniques and every checked table value equals the maximum of the sample's
+# detail values, treat it as one combined method 'MAX <A>/<B>' (unknown method code, lowest DL of the two).
+for camp in list(ev):
+    cnt = ev[camp]
+    if len(cnt) > 1 and cnt.most_common(1)[0][1] / sum(cnt.values()) < 0.9:
+        ds = [d for d in det if camp_of[d["id"]] == camp]
+        techs = sorted({e["tecnica"] for d in ds for e in d["detail"]} - {None})
+        if len(techs) == 2 and all(d["table_value"] is not None and abs(d["table_value"] - max(e["concentracion"] for e in d["detail"] if e["concentracion"] is not None)) < 1e-9 for d in ds):
+            e0 = ds[0]["detail"][0]
+            dl = min(e["limiteDeteccion"] for d in ds for e in d["detail"] if e["limiteDeteccion"] is not None)
+            log("campaign", camp, f"table value = higher of {techs} in {len(ds)}/{len(ds)} checked samples -> combined method, DL {dl}")
+            ev[camp] = collections.Counter({(f"MAX {techs[0]}/{techs[1]}", e0["tipo"], dl, e0["unidades"], False): len(ds)})
 PK = {}
 for camp, cnt in ev.items():
     (key, n), tot = cnt.most_common(1)[0], sum(cnt.values())
     log("campaign", camp, "evidence", dict(cnt))
     if key[0] == "NO MATCH" or n / tot < 0.9 or key[4]: raise SystemExit(f"campaign {camp}: method evidence not consistent / restricted - review: {dict(cnt)}")
     tech, tipo, dlv, unit, _ = key
+    if tech is None and camp == 18: tech = "ICP-MS"                          # FOREGS water: IGME leaves the technique blank for some elements (La)
     mcode, prio = method_for(tech, camp)
     code = LI_PKG.get((camp, tech)) or "IGME-C%d-%s" % (camp, re.sub(r"[^A-Z0-9]+", "", tech.upper()))
     PK[camp] = (code, mcode, "T" if (tipo or "").lower().startswith("total") or camp == 18 else "P", prio, tech, tipo, dlv, unit)

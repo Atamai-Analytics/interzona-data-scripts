@@ -96,7 +96,7 @@ with open(f"{OUT}/igme_test_{EL}_detail.jsonl", "w", encoding="utf-8") as f:
 summary = collections.defaultdict(lambda: collections.Counter())
 for d in det:
     s = summary[d["campaign"]]
-    s["checked"] += 1; s[f"techniques={'+'.join(sorted(e['tecnica'] for e in d['detail']))}"] += 1
+    s["checked"] += 1; s[f"techniques={'+'.join(sorted(str(e['tecnica']) for e in d['detail']))}"] += 1
     s[f"dl={','.join(str(e['limiteDeteccion']) for e in d['detail'])}"] += 1
     s["restricted_el"] += any(e["restringido"] for e in d["detail"])
     s["table_matches_a_detail_value"] += any(abs((e["concentracion"] or -1) - (d["table_value"] or -2)) < 1e-9 for e in d["detail"])
