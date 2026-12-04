@@ -52,7 +52,15 @@ def method_for(label, camp):
 
 rows = [json.loads(l) for l in open(f"{DL}/igme_test_{EL}_rows.jsonl", encoding="utf-8")]
 det = [json.loads(l) for l in open(f"{DL}/igme_test_{EL}_detail.jsonl", encoding="utf-8")]
+# Campaigns whose values for an element are not usable (2026-12-04): Herrera del Duque 'Sc' = 70,222-151,959 with unit AND technique
+# 'Desconocido' in IGME's own detail records - not scandium concentrations (probably another major element). Left out entirely.
+EXCLUDE = {("Sc", 11): "IGME unit and technique 'Desconocido'; values 7-15 % impossible for Sc"}
+for (xe, xc), why in EXCLUDE.items():
+    if xe == EL:
+        n0 = len(rows); rows = [r for r in rows if r["codCampana"] != xc]
+        log("campaign", xc, f"EXCLUDED ({n0 - len(rows)} rows): {why}")
 camp_of = {r["id"]: r["codCampana"] for r in rows}
+det = [d for d in det if d["id"] in camp_of]
 ev = collections.defaultdict(collections.Counter)
 for d in det:
     m = [e for e in d["detail"] if e["concentracion"] is not None and d["table_value"] is not None and abs(e["concentracion"] - d["table_value"]) < 1e-9]
@@ -99,7 +107,7 @@ for camp, cnt in _vals.items():
 # Over-range caps (2026-12-04): explicit (element, campaign) -> reported ceiling, from inspection. Values equal to the ceiling are stored as '>'
 # (upper_detection_limit = ceiling, ABOVE_UDL, not used in statistics/wide). Pb national map: max is exactly 5000 ppm (4 samples, all at Pb mining
 # districts) while Zn there reaches 22,200; Pb Abenojar: 3 adjacent samples at 9999 (over-range code).
-CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999, ("Mn", 16): 9999}  # Mn Hinojosa: single 9999, next highest 5,967 (DCP over-range code)
+CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999, ("Mn", 16): 9999, ("Sr", 19): 1000}  # Mn Hinojosa: single 9999, next highest 5,967 (DCP over-range code); Sr national map: 11 at exactly 1000, none higher
 # Single values that contradict their own site (2026-12-04): stored but classified SUSPECT (not in statistics / wide). IGME sample id -> reason.
 SUSPECT = {("Mo", "51911492C13"): "Mo 2280 ppm in C-horizon soil while the topsoil at the same site and all national-map samples within 5 km are 1-2 ppm"}
 
