@@ -6,8 +6,8 @@ igme_test_<EL>_rows.jsonl is fetched with fichaDetalle; if it has the element, a
 (value from the detail entry whose technique matches the campaign's dominant technique in the detail check; else the only entry).
 Paced: PAUSE s between requests. Progress printed every 200. Usage: python igme_fill_gaps.py <EL> <campaign code> [<campaign code> ...]
 """
-import json, os, sys, time, collections, urllib.request
-import psycopg2
+import json, os, sys, time, collections
+import psycopg2, requests
 
 EL, CAMPS = sys.argv[1], [int(x) for x in sys.argv[2:]]
 B = "https://info.igme.es/APIs/Geoquimica/Geoquimica/"
@@ -47,12 +47,17 @@ print("missing samples to fetch:", collections.Counter(v[0] for v in known.value
 
 out = open(f"{D}/igme_test_{EL}_rows.jsonl", "a", encoding="utf-8")
 stats = collections.Counter(); t0 = time.time()
+S = requests.Session()                             # one kept-alive TLS connection: IGME stalls repeated new handshakes (seen 4 Dec 2026)
+S.headers["User-Agent"] = "Mozilla/5.0 (research data download)"
 for n, (sid, (camp, lon, lat, stl, com)) in enumerate(known.items(), 1):
+    if n % 50 == 0: print(f"{n}/{len(known)} {dict(stats)} {round(time.time() - t0)} s", flush=True)   # top of loop, so samples without the element still report
     for k in range(3):
         try:
-            d = json.loads(urllib.request.urlopen(B + f"fichaDetalle/{sid}", timeout=120).read().decode())[0]; break
+            d = S.get(B + f"fichaDetalle/{sid}", timeout=(20, 60)).json()[0]; break
         except Exception as e:
-            stats["retries"] += 1; time.sleep(5 * (k + 1)); d = None
+            stats["retries"] += 1; d = None
+            if stats["retries"] <= 5: print("retry", sid, repr(e)[:200], flush=True)
+            time.sleep(5 * (k + 1))
     time.sleep(PAUSE)
     if not d: stats["failed"] += 1; continue
     ents = [e for e in d["sp_reportGeoquimicaDetalleResult"] if e["sustancia"].strip() == EL and not e["restringido"]]
@@ -67,6 +72,5 @@ for n, (sid, (camp, lon, lat, stl, com)) in enumerate(known.items(), 1):
                           "from_detail": True}, ensure_ascii=False) + "\n")
     out.flush()                                    # every row on disk at once, so a stop or shutdown loses nothing (resume skips these ids)
     stats["added"] += 1
-    if n % 200 == 0: print(f"{n}/{len(known)} {dict(stats)} {round(time.time() - t0)} s", flush=True)
 out.close()
 print("DONE", dict(stats), round(time.time() - t0), "s", flush=True)

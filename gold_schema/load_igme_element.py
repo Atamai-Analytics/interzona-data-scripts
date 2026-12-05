@@ -32,7 +32,8 @@ def log(*a):
 
 # IGME technique label -> (method code, priority in the wide table: ICP-MS 1, ICP-OES 2, XRF/INAA 3, mixed/unknown 5)
 TECH = {"TD-MS": ("4A-ICPMS", 1), "TD-ICP-MS": ("4A-ICPMS", 1), "ICP-MS": ("4A-ICPMS", 1), "TD-ICP": ("4A-ICPOES", 2), "ICP": ("4A-ICPOES", 2),
-        "INAA": ("NONE-INAA", 3), "XRF": ("NONE-XRF", 3), "DCP": ("TD-DCP", 2)}
+        "INAA": ("NONE-INAA", 3), "XRF": ("NONE-XRF", 3), "DCP": ("TD-DCP", 2),
+        "otros": ("UNKNOWN-UNKNOWN", 5)}   # 'otros' = IGME's 'other' (Badajoz Sur Cd/Bi): technique not stated
 LI_PKG = {(19, "TD-MS"): "IGME-MGE-TDMS", (2, "ICP"): "IGME-BADAJOZ-ICP", (1, "ICP-MS"): "IGME-FOREGS-SED-ICPMS", (18, "ICP-MS"): "IGME-FOREGS-WAT-ICPMS"}
 UNIT = {"ppm": "ppm", "ppb": "ppb", "%": "%", "µg/l": "µg/L", "mg/l": "mg/L"}
 STYPE = {"Sedimento": "SED_STREAM", "Suelo C": "SOIL_C", "Suelo": "SOIL_SAMPLE", "Roca": "ROCK_SAMPLE", "No se sabe": "SAMPLE_UNKNOWN",
@@ -135,7 +136,8 @@ for r in rows:
     cap = CEILING.get((EL, camp)); above = cap is not None and r["concentracion"] >= cap
     stats["below DL"] += below; stats["above cap"] += above; stats["values"] += 1
     note = f"IGME technique {tech} ({tipo}), detection limit {dlv} {unit}" + (f"; values at or below {fl} {unit} are IGME non-detects (reporting floor)" if fl is not None else "")         + (f"; {cap} {unit} is the IGME over-range value (true value higher)" if above else "")
-    results.append([r["id"], code, EL, unit, ">" if above else ("<" if below else N), r["concentracion"], ldl, cap if above else N, N, note])
+    results.append([r["id"], code, EL, unit, ">" if above else ("<" if below else N), round(r["concentracion"], 10), ldl,   # round: drops float noise (3.8000000000000003)
+                    cap if above else N, N, note])
 log("samples", len(samples), "| stats", dict(stats))
 
 g = psycopg2.connect(host=ENV["LITHODAT_DB_HOST"], port=ENV["LITHODAT_DB_PORT"], dbname="interzona_cm", user=ENV["LITHODAT_DB_USER"], password=ENV["LITHODAT_DB_PASSWORD"])
