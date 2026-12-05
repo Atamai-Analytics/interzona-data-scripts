@@ -110,7 +110,9 @@ for camp, cnt in _vals.items():
 # districts) while Zn there reaches 22,200; Pb Abenojar: 3 adjacent samples at 9999 (over-range code).
 CEILING = {("Pb", 19): 5000, ("Pb", 13): 9999, ("Mn", 16): 9999, ("Sr", 19): 1000}  # Mn Hinojosa: single 9999, next highest 5,967 (DCP over-range code); Sr national map: 11 at exactly 1000, none higher
 # Single values that contradict their own site (2026-12-04): stored but classified SUSPECT (not in statistics / wide). IGME sample id -> reason.
-SUSPECT = {("Mo", "51911492C13"): "Mo 2280 ppm in C-horizon soil while the topsoil at the same site and all national-map samples within 5 km are 1-2 ppm"}
+SUSPECT = {("Mo", "51911492C13"): "Mo 2280 ppm in C-horizon soil while the topsoil at the same site and all national-map samples within 5 km are 1-2 ppm",
+           ("Lu", "51941010T6"): "Lu 31.5 ppm with Yb 0.5 ppm in the same sample: Lu is normally about 0.15 x Yb (national-map median 0.16), so the Lu value is impossible",
+           ("Lu", "2299870"): "Lu 3.4 ppm above Yb 2.3 ppm in the same sample (Badajoz Sur median Lu/Yb 0.15)"}
 
 camp_name = {}
 samples, results, stats = {}, [], collections.Counter()
