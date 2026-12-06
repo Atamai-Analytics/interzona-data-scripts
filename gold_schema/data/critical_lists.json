@@ -1,0 +1,1394 @@
+[
+ {
+  "jurisdiction": "United States",
+  "list": "USGS/Department of the Interior Final 2025 List of Critical Minerals",
+  "year": 2025,
+  "document_id": 141,
+  "page": 18,
+  "complete": true,
+  "derivation": "Stated in full in doc 141 (CRS R47982), sentence 'The 2025 CML of 60 critical minerals includes ...' in chunk 11 (p.18) and repeated in chunk 0 (summary, p.1); parsed to exactly 60 items. Cross-checked: the 2022 list of 50 (doc 141 chunks 12-13, doc 612 chunk 0) plus the 10 additions named in doc 616 chunk 0 (boron, copper, lead, metallurgical coal, phosphate, potash, rhenium, silicon, silver, uranium) gives the same 60; no removals (arsenic and tellurium were proposed for removal in the 2025 draft per doc 141 but remain on the final list).",
+  "members": [
+   {
+    "as_published": "aluminum",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "arsenic",
+    "key": "arsenic"
+   },
+   {
+    "as_published": "barite",
+    "key": "barite"
+   },
+   {
+    "as_published": "beryllium",
+    "key": "beryllium"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "boron",
+    "key": "boron"
+   },
+   {
+    "as_published": "cerium",
+    "key": "rare_earths",
+    "element": "Ce"
+   },
+   {
+    "as_published": "cesium",
+    "key": "caesium"
+   },
+   {
+    "as_published": "chromium",
+    "key": "chromium"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "copper",
+    "key": "copper"
+   },
+   {
+    "as_published": "dysprosium",
+    "key": "rare_earths",
+    "element": "Dy"
+   },
+   {
+    "as_published": "erbium",
+    "key": "rare_earths",
+    "element": "Er"
+   },
+   {
+    "as_published": "europium",
+    "key": "rare_earths",
+    "element": "Eu"
+   },
+   {
+    "as_published": "fluorspar",
+    "key": "fluorspar"
+   },
+   {
+    "as_published": "gadolinium",
+    "key": "rare_earths",
+    "element": "Gd"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "hafnium",
+    "key": "hafnium"
+   },
+   {
+    "as_published": "holmium",
+    "key": "rare_earths",
+    "element": "Ho"
+   },
+   {
+    "as_published": "indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "iridium",
+    "key": "iridium"
+   },
+   {
+    "as_published": "lanthanum",
+    "key": "rare_earths",
+    "element": "La"
+   },
+   {
+    "as_published": "lead",
+    "key": "lead"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "lutetium",
+    "key": "rare_earths",
+    "element": "Lu"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "metallurgical coal",
+    "key": "coking_coal"
+   },
+   {
+    "as_published": "neodymium",
+    "key": "rare_earths",
+    "element": "Nd"
+   },
+   {
+    "as_published": "nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "palladium",
+    "key": "palladium"
+   },
+   {
+    "as_published": "phosphate",
+    "key": "phosphate"
+   },
+   {
+    "as_published": "platinum",
+    "key": "platinum"
+   },
+   {
+    "as_published": "potash",
+    "key": "potash"
+   },
+   {
+    "as_published": "praseodymium",
+    "key": "rare_earths",
+    "element": "Pr"
+   },
+   {
+    "as_published": "rhenium",
+    "key": "rhenium"
+   },
+   {
+    "as_published": "rhodium",
+    "key": "rhodium"
+   },
+   {
+    "as_published": "rubidium",
+    "key": "rubidium"
+   },
+   {
+    "as_published": "ruthenium",
+    "key": "ruthenium"
+   },
+   {
+    "as_published": "samarium",
+    "key": "rare_earths",
+    "element": "Sm"
+   },
+   {
+    "as_published": "scandium",
+    "key": "scandium"
+   },
+   {
+    "as_published": "silicon",
+    "key": "silicon"
+   },
+   {
+    "as_published": "silver",
+    "key": "silver"
+   },
+   {
+    "as_published": "tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "terbium",
+    "key": "rare_earths",
+    "element": "Tb"
+   },
+   {
+    "as_published": "thulium",
+    "key": "rare_earths",
+    "element": "Tm"
+   },
+   {
+    "as_published": "tin",
+    "key": "tin"
+   },
+   {
+    "as_published": "titanium",
+    "key": "titanium"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "uranium",
+    "key": "uranium"
+   },
+   {
+    "as_published": "vanadium",
+    "key": "vanadium"
+   },
+   {
+    "as_published": "ytterbium",
+    "key": "rare_earths",
+    "element": "Yb"
+   },
+   {
+    "as_published": "yttrium",
+    "key": "rare_earths",
+    "element": "Y"
+   },
+   {
+    "as_published": "zinc",
+    "key": "zinc"
+   },
+   {
+    "as_published": "zirconium",
+    "key": "zirconium"
+   }
+  ],
+  "notes": "Rare earth elements listed individually (14 lanthanides + yttrium; scandium listed separately, keyed scandium). PGMs listed individually (iridium, palladium, platinum, rhodium, ruthenium). 'Metallurgical coal' keyed coking_coal. Published 7 Nov 2025 (Federal Register).",
+  "member_count": 60
+ },
+ {
+  "jurisdiction": "United States",
+  "list": "USGS/Department of the Interior 2022 Final List of Critical Minerals (superseded by the 2025 list)",
+  "year": 2022,
+  "document_id": 141,
+  "page": 21,
+  "complete": true,
+  "derivation": "Quoted in full ('following 50 minerals') in doc 141 chunks 12-13 (p.19/21) and in doc 612 (DOE notice, 88 FR 51792) chunk 0 p.1; parsed to exactly 50 items.",
+  "members": [
+   {
+    "as_published": "Aluminum",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "arsenic",
+    "key": "arsenic"
+   },
+   {
+    "as_published": "barite",
+    "key": "barite"
+   },
+   {
+    "as_published": "beryllium",
+    "key": "beryllium"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "cerium",
+    "key": "rare_earths",
+    "element": "Ce"
+   },
+   {
+    "as_published": "cesium",
+    "key": "caesium"
+   },
+   {
+    "as_published": "chromium",
+    "key": "chromium"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "dysprosium",
+    "key": "rare_earths",
+    "element": "Dy"
+   },
+   {
+    "as_published": "erbium",
+    "key": "rare_earths",
+    "element": "Er"
+   },
+   {
+    "as_published": "europium",
+    "key": "rare_earths",
+    "element": "Eu"
+   },
+   {
+    "as_published": "fluorspar",
+    "key": "fluorspar"
+   },
+   {
+    "as_published": "gadolinium",
+    "key": "rare_earths",
+    "element": "Gd"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "hafnium",
+    "key": "hafnium"
+   },
+   {
+    "as_published": "holmium",
+    "key": "rare_earths",
+    "element": "Ho"
+   },
+   {
+    "as_published": "indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "iridium",
+    "key": "iridium"
+   },
+   {
+    "as_published": "lanthanum",
+    "key": "rare_earths",
+    "element": "La"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "lutetium",
+    "key": "rare_earths",
+    "element": "Lu"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "neodymium",
+    "key": "rare_earths",
+    "element": "Nd"
+   },
+   {
+    "as_published": "nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "palladium",
+    "key": "palladium"
+   },
+   {
+    "as_published": "platinum",
+    "key": "platinum"
+   },
+   {
+    "as_published": "praseodymium",
+    "key": "rare_earths",
+    "element": "Pr"
+   },
+   {
+    "as_published": "rhodium",
+    "key": "rhodium"
+   },
+   {
+    "as_published": "rubidium",
+    "key": "rubidium"
+   },
+   {
+    "as_published": "ruthenium",
+    "key": "ruthenium"
+   },
+   {
+    "as_published": "samarium",
+    "key": "rare_earths",
+    "element": "Sm"
+   },
+   {
+    "as_published": "scandium",
+    "key": "scandium"
+   },
+   {
+    "as_published": "tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "terbium",
+    "key": "rare_earths",
+    "element": "Tb"
+   },
+   {
+    "as_published": "thulium",
+    "key": "rare_earths",
+    "element": "Tm"
+   },
+   {
+    "as_published": "tin",
+    "key": "tin"
+   },
+   {
+    "as_published": "titanium",
+    "key": "titanium"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "vanadium",
+    "key": "vanadium"
+   },
+   {
+    "as_published": "ytterbium",
+    "key": "rare_earths",
+    "element": "Yb"
+   },
+   {
+    "as_published": "yttrium",
+    "key": "rare_earths",
+    "element": "Y"
+   },
+   {
+    "as_published": "zinc",
+    "key": "zinc"
+   },
+   {
+    "as_published": "zirconium",
+    "key": "zirconium"
+   }
+  ],
+  "notes": "REEs and PGMs listed individually; scandium keyed scandium. Superseded Nov 2025.",
+  "member_count": 50
+ },
+ {
+  "jurisdiction": "United States",
+  "list": "DOE 2023 Critical Materials List - critical materials for energy",
+  "year": 2023,
+  "document_id": 612,
+  "page": 1,
+  "complete": true,
+  "derivation": "Doc 612 (Federal Register 88 FR 51792, 4 Aug 2023) chunk 0, p.1: 'Critical materials for energy: aluminum, cobalt, copper*, ... silicon*, and silicon carbide*.' 18 items.",
+  "members": [
+   {
+    "as_published": "aluminum",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "copper*",
+    "key": "copper"
+   },
+   {
+    "as_published": "dysprosium",
+    "key": "rare_earths",
+    "element": "Dy"
+   },
+   {
+    "as_published": "electrical steel* (grain-oriented electrical steel, non-grain-oriented electrical steel, and amorphous steel)",
+    "key": "electrical_steel"
+   },
+   {
+    "as_published": "fluorine",
+    "key": "fluorine"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "iridium",
+    "key": "iridium"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "natural graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "neodymium",
+    "key": "rare_earths",
+    "element": "Nd"
+   },
+   {
+    "as_published": "nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "platinum",
+    "key": "platinum"
+   },
+   {
+    "as_published": "praseodymium",
+    "key": "rare_earths",
+    "element": "Pr"
+   },
+   {
+    "as_published": "terbium",
+    "key": "rare_earths",
+    "element": "Tb"
+   },
+   {
+    "as_published": "silicon*",
+    "key": "silicon"
+   },
+   {
+    "as_published": "silicon carbide*",
+    "key": "silicon_carbide"
+   }
+  ],
+  "notes": "* = 'materials not designated as critical minerals by the Secretary of [the Interior]' (copper, electrical steel, silicon, silicon carbide). The full DOE Critical Materials List = these 18 critical materials for energy + all 50 minerals on the USGS 2022 list (separate object above). A separate 'near-critical' list is NOT stated in the notice text; doc 141 only mentions some materials being 'near critical (yellow) in the medium term' in a figure caption. Uranium met the threshold but was excluded as a fuel mineral.",
+  "member_count": 18
+ },
+ {
+  "jurisdiction": "EU",
+  "list": "Strategic raw materials (CRMA Annex I, Section 1)",
+  "year": 2024,
+  "document_id": 481,
+  "page": 55,
+  "complete": true,
+  "derivation": "Doc 481 (Regulation (EU) 2024/1252) chunk 44: 'ANNEX I Strategic raw materials Section 1 List of strategic raw materials ... (a) ... (q) tungsten.' 17 items (a-q). Chunk 44 starts on p.53; OJ footer '55/67' follows the list.",
+  "members": [
+   {
+    "as_published": "bauxite/alumina/aluminium",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "boron — metallurgy grade",
+    "key": "boron"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "copper",
+    "key": "copper"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "lithium — battery grade",
+    "key": "lithium"
+   },
+   {
+    "as_published": "magnesium metal",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "manganese — battery grade",
+    "key": "manganese"
+   },
+   {
+    "as_published": "graphite — battery grade",
+    "key": "graphite"
+   },
+   {
+    "as_published": "nickel — battery grade",
+    "key": "nickel"
+   },
+   {
+    "as_published": "platinum group metals",
+    "key": "pgm"
+   },
+   {
+    "as_published": "rare earth elements for permanent magnets (Nd, Pr, Tb, Dy, Gd, Sm, and Ce)",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "silicon metal",
+    "key": "silicon"
+   },
+   {
+    "as_published": "titanium metal",
+    "key": "titanium"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   }
+  ],
+  "notes": "REEs as one entry restricted to magnet REEs (Nd, Pr, Tb, Dy, Gd, Sm, Ce); PGMs as a group. Grade qualifiers (battery/metallurgy grade, metal) are part of the published entries. Art. 3: Commission to assess whether synthetic graphite should remain at first update (review by 24 May 2027).",
+  "member_count": 17
+ },
+ {
+  "jurisdiction": "EU",
+  "list": "Critical raw materials (CRMA Annex II, Section 1)",
+  "year": 2024,
+  "document_id": 481,
+  "page": 57,
+  "complete": true,
+  "derivation": "Doc 481 chunk 44: 'ANNEX II Critical raw materials Section 1 List of critical raw materials ... (a) antimony ... (ah) vanadium.' 34 items (a-z, aa-ah); list spans OJ pp.56-57.",
+  "members": [
+   {
+    "as_published": "antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "arsenic",
+    "key": "arsenic"
+   },
+   {
+    "as_published": "bauxite/alumina/aluminium",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "baryte",
+    "key": "barite"
+   },
+   {
+    "as_published": "beryllium",
+    "key": "beryllium"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "boron",
+    "key": "boron"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "coking coal",
+    "key": "coking_coal"
+   },
+   {
+    "as_published": "copper",
+    "key": "copper"
+   },
+   {
+    "as_published": "feldspar",
+    "key": "feldspar"
+   },
+   {
+    "as_published": "fluorspar",
+    "key": "fluorspar"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "hafnium",
+    "key": "hafnium"
+   },
+   {
+    "as_published": "helium",
+    "key": "helium"
+   },
+   {
+    "as_published": "heavy rare earth elements",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "light rare earth elements",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "nickel — battery grade",
+    "key": "nickel"
+   },
+   {
+    "as_published": "niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "phosphate rock",
+    "key": "phosphate"
+   },
+   {
+    "as_published": "phosphorus",
+    "key": "phosphorus"
+   },
+   {
+    "as_published": "platinum group metals",
+    "key": "pgm"
+   },
+   {
+    "as_published": "scandium",
+    "key": "scandium"
+   },
+   {
+    "as_published": "silicon metal",
+    "key": "silicon"
+   },
+   {
+    "as_published": "strontium",
+    "key": "strontium"
+   },
+   {
+    "as_published": "tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "titanium metal",
+    "key": "titanium"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "vanadium",
+    "key": "vanadium"
+   }
+  ],
+  "notes": "Heavy and light REEs are two separate entries (both keyed rare_earths); scandium separate. PGMs as a group. Phosphate rock and phosphorus are separate entries. Includes all 17 strategic raw materials (Art. 4(2)).",
+  "member_count": 34
+ },
+ {
+  "jurisdiction": "United Kingdom",
+  "list": "UK critical minerals list (BGS/CMIC UK 2024 Criticality Assessment; the critical list used by Vision 2035)",
+  "year": 2024,
+  "document_id": 623,
+  "page": null,
+  "complete": true,
+  "derivation": "Doc 623 (Interzona own-words summary of BGS OR/24/047) chunk 0: 'THE 2024 LIST: 34 critical minerals', 17 retained from 2021 + 17 new, all named; palladium dropped. Doc 125 (Vision 2035, Jan 2026) refers to 'the critical minerals identified in the 2024 Criticality Assessment' (chunk 14) and its support section (chunk 15, p.36) names 33 of these 34 as 'critical and growth' or 'critical only' minerals; platinum is not named there (PGMs given as 'iridium, rhodium and ruthenium (excluding palladium and osmium)').",
+  "members": [
+   {
+    "as_published": "antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "natural graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "platinum",
+    "key": "platinum"
+   },
+   {
+    "as_published": "REEs",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "silicon",
+    "key": "silicon"
+   },
+   {
+    "as_published": "tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "tin",
+    "key": "tin"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "vanadium",
+    "key": "vanadium"
+   },
+   {
+    "as_published": "aluminium",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "borates",
+    "key": "boron"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "hafnium",
+    "key": "hafnium"
+   },
+   {
+    "as_published": "helium",
+    "key": "helium"
+   },
+   {
+    "as_published": "iridium",
+    "key": "iridium"
+   },
+   {
+    "as_published": "iron",
+    "key": "iron"
+   },
+   {
+    "as_published": "magnesite",
+    "key": "magnesite"
+   },
+   {
+    "as_published": "manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "phosphorus",
+    "key": "phosphorus"
+   },
+   {
+    "as_published": "rhenium",
+    "key": "rhenium"
+   },
+   {
+    "as_published": "rhodium",
+    "key": "rhodium"
+   },
+   {
+    "as_published": "ruthenium",
+    "key": "ruthenium"
+   },
+   {
+    "as_published": "sodium compounds",
+    "key": "sodium_compounds"
+   },
+   {
+    "as_published": "titanium",
+    "key": "titanium"
+   },
+   {
+    "as_published": "zinc",
+    "key": "zinc"
+   }
+  ],
+  "notes": "Source is an own-words summary, not the official text. REEs as one group (lanthanoids + Sc + Y). Borates keyed boron; magnesite and sodium compounds (mostly soda ash) are UK-specific. Vision 2035 also adds a 'growth minerals' list (growth-only: beryllium, chromium, copper, uranium, graphite natural and synthetic) - not a criticality list, not recorded here. Doubt: Vision 2035 support lists omit platinum.",
+  "member_count": 34
+ },
+ {
+  "jurisdiction": "United Kingdom",
+  "list": "UK critical minerals (BGS 2021 criticality assessment, in the 2022 Critical Minerals Strategy; superseded)",
+  "year": 2022,
+  "document_id": 613,
+  "page": 11,
+  "complete": true,
+  "derivation": "Doc 613 chunk 5 p.11: BGS 'defined a cohort of minerals with high criticality for the UK: Antimony ... Vanadium' (18 items); also referred to as 'the 18 critical minerals'.",
+  "members": [
+   {
+    "as_published": "Antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "Bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "Cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "Gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "Graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "Indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "Lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "Magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "Niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "Palladium",
+    "key": "palladium"
+   },
+   {
+    "as_published": "Platinum",
+    "key": "platinum"
+   },
+   {
+    "as_published": "Rare Earth Elements",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "Silicon",
+    "key": "silicon"
+   },
+   {
+    "as_published": "Tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "Tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "Tin",
+    "key": "tin"
+   },
+   {
+    "as_published": "Tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "Vanadium",
+    "key": "vanadium"
+   }
+  ],
+  "notes": "Strategy withdrawn Nov 2025, superseded by Vision 2035 / 2024 list. First watchlist (not part of the list): iridium, manganese, nickel, phosphates, ruthenium.",
+  "member_count": 18
+ },
+ {
+  "jurisdiction": "Australia",
+  "list": "Critical Minerals List",
+  "year": 2024,
+  "document_id": 621,
+  "page": null,
+  "complete": true,
+  "derivation": "Doc 621 (Interzona own-words summary of DISR web page updated 20 Feb 2024) chunk 0: 'The 31 entries are high-purity alumina, ... and zirconium.' Doc 438 (2026 Update) checked: it describes both lists but does not itemise them and cites the list 'as of 20 February 2024'; no changes stated. Doc 571 notes a review opened 27 Oct 2026 with the CML still at 31.",
+  "members": [
+   {
+    "as_published": "high-purity alumina",
+    "key": "high_purity_alumina"
+   },
+   {
+    "as_published": "antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "arsenic",
+    "key": "arsenic"
+   },
+   {
+    "as_published": "beryllium",
+    "key": "beryllium"
+   },
+   {
+    "as_published": "bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "chromium",
+    "key": "chromium"
+   },
+   {
+    "as_published": "cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "fluorine",
+    "key": "fluorine"
+   },
+   {
+    "as_published": "gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "hafnium",
+    "key": "hafnium"
+   },
+   {
+    "as_published": "indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "lithium",
+    "key": "lithium"
+   },
+   {
+    "as_published": "magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "molybdenum",
+    "key": "molybdenum"
+   },
+   {
+    "as_published": "nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "platinum-group elements",
+    "key": "pgm"
+   },
+   {
+    "as_published": "rare-earth elements (yttrium plus the 15 lanthanides)",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "rhenium",
+    "key": "rhenium"
+   },
+   {
+    "as_published": "scandium",
+    "key": "scandium"
+   },
+   {
+    "as_published": "selenium",
+    "key": "selenium"
+   },
+   {
+    "as_published": "silicon",
+    "key": "silicon"
+   },
+   {
+    "as_published": "tantalum",
+    "key": "tantalum"
+   },
+   {
+    "as_published": "tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "titanium",
+    "key": "titanium"
+   },
+   {
+    "as_published": "tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "vanadium",
+    "key": "vanadium"
+   },
+   {
+    "as_published": "zirconium",
+    "key": "zirconium"
+   }
+  ],
+  "notes": "Source is an own-words summary. REEs as a group (Y + 15 lanthanides); scandium separate; PGEs as a group. Nickel moved from the strategic to the critical list Feb 2024. A 2026 review (opened 27 Oct 2026) may change the list.",
+  "member_count": 31
+ },
+ {
+  "jurisdiction": "Australia",
+  "list": "Strategic Materials List",
+  "year": 2024,
+  "document_id": 621,
+  "page": null,
+  "complete": true,
+  "derivation": "Doc 621 chunk 0: 'STRATEGIC MATERIALS LIST: Aluminium, copper, phosphorus, tin and zinc.' Doc 438 does not itemise it.",
+  "members": [
+   {
+    "as_published": "Aluminium",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "copper",
+    "key": "copper"
+   },
+   {
+    "as_published": "phosphorus",
+    "key": "phosphorus"
+   },
+   {
+    "as_published": "tin",
+    "key": "tin"
+   },
+   {
+    "as_published": "zinc",
+    "key": "zinc"
+   }
+  ],
+  "notes": "Source is an own-words summary. Document states no count; 5 items.",
+  "member_count": 5
+ },
+ {
+  "jurisdiction": "New Zealand",
+  "list": "Critical Minerals List",
+  "year": 2025,
+  "document_id": 627,
+  "page": 1,
+  "complete": true,
+  "derivation": "Doc 627 (MBIE, Jan 2025) chunk 0 p.1: numbered list 1-37 'in alphabetical order'.",
+  "members": [
+   {
+    "as_published": "Aggregate & Sand",
+    "key": "aggregate_and_sand"
+   },
+   {
+    "as_published": "Aluminium",
+    "key": "aluminium"
+   },
+   {
+    "as_published": "Antimony",
+    "key": "antimony"
+   },
+   {
+    "as_published": "Arsenic",
+    "key": "arsenic"
+   },
+   {
+    "as_published": "Beryllium",
+    "key": "beryllium"
+   },
+   {
+    "as_published": "Bismuth",
+    "key": "bismuth"
+   },
+   {
+    "as_published": "Boron",
+    "key": "boron"
+   },
+   {
+    "as_published": "Cesium",
+    "key": "caesium"
+   },
+   {
+    "as_published": "Chromium",
+    "key": "chromium"
+   },
+   {
+    "as_published": "Cobalt",
+    "key": "cobalt"
+   },
+   {
+    "as_published": "Copper",
+    "key": "copper"
+   },
+   {
+    "as_published": "Fluorspar",
+    "key": "fluorspar"
+   },
+   {
+    "as_published": "Gallium",
+    "key": "gallium"
+   },
+   {
+    "as_published": "Germanium",
+    "key": "germanium"
+   },
+   {
+    "as_published": "Gold",
+    "key": "gold"
+   },
+   {
+    "as_published": "Graphite",
+    "key": "graphite"
+   },
+   {
+    "as_published": "Indium",
+    "key": "indium"
+   },
+   {
+    "as_published": "Magnesium",
+    "key": "magnesium"
+   },
+   {
+    "as_published": "Manganese",
+    "key": "manganese"
+   },
+   {
+    "as_published": "Metallurgical coal",
+    "key": "coking_coal"
+   },
+   {
+    "as_published": "Molybdenum",
+    "key": "molybdenum"
+   },
+   {
+    "as_published": "Nickel",
+    "key": "nickel"
+   },
+   {
+    "as_published": "Niobium",
+    "key": "niobium"
+   },
+   {
+    "as_published": "Phosphate",
+    "key": "phosphate"
+   },
+   {
+    "as_published": "Platinum Group Metals",
+    "key": "pgm"
+   },
+   {
+    "as_published": "Potassium (Potash)",
+    "key": "potash"
+   },
+   {
+    "as_published": "Rare Earth Elements",
+    "key": "rare_earths"
+   },
+   {
+    "as_published": "Rubidium",
+    "key": "rubidium"
+   },
+   {
+    "as_published": "Selenium",
+    "key": "selenium"
+   },
+   {
+    "as_published": "Silicon",
+    "key": "silicon"
+   },
+   {
+    "as_published": "Strontium",
+    "key": "strontium"
+   },
+   {
+    "as_published": "Tellurium",
+    "key": "tellurium"
+   },
+   {
+    "as_published": "Titanium",
+    "key": "titanium"
+   },
+   {
+    "as_published": "Tungsten",
+    "key": "tungsten"
+   },
+   {
+    "as_published": "Vanadium",
+    "key": "vanadium"
+   },
+   {
+    "as_published": "Zinc",
+    "key": "zinc"
+   },
+   {
+    "as_published": "Zirconium",
+    "key": "zirconium"
+   }
+  ],
+  "notes": "REEs and PGMs as groups. Gold and metallurgical coal added by Cabinet decision (not from the Wood Mackenzie analysis). Includes aggregate & sand.",
+  "member_count": 37
+ },
+ {
+  "jurisdiction": "Canada",
+  "list": "Critical Minerals List (2021, 31 minerals)",
+  "year": 2021,
+  "document_id": 558,
+  "page": null,
+  "complete": false,
+  "derivation": "Not stated in full anywhere in the library. Doc 161 has no text chunks; doc 558 (own-words summary) says 'Canada's list (2021) has 31 minerals' and that the list graphic is unreadable in the extracted text; doc 234 also gives only the count. No 2024 update text found.",
+  "members": [],
+  "notes": "Members deliberately left empty. Doc 558 names six minerals prioritised for federal investment (lithium, graphite, nickel, cobalt, copper, rare earth elements) and a second group, but does not state the full list. Japan, India, South Korea and China lists are likewise not stated in full in the library (India: only 'the 30 critical minerals' count, doc 561) and are not recorded.",
+  "member_count": 0
+ }
+]
