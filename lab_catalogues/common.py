@@ -94,12 +94,16 @@ def lines_of(words, tol=3.0):
     return lines
 
 
+TYPO_FIX = {"AI2O3": "Al2O3", "AI": "Al", "CI": "Cl"}  # catalogues sometimes print capital I for l
+
+
 def join_analyte(ws):
     """Concatenate element-column tokens (Al 2 O 3 -> Al2O3) and return a clean analyte or None."""
     if not ws:
         return None
     t = "".join(w["t"] for w in sorted(ws, key=lambda w: w["x0"])).replace("†", "")
     t = t.rstrip("*")
+    t = TYPO_FIX.get(t, t)
     return t if is_analyte(t) else None
 
 

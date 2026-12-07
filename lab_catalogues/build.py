@@ -141,6 +141,33 @@ def build():
     return methods, analytes
 
 
+FINISH = {"aas": "AAS", "gravimetric": "Gravimetric", "icp-oes": "ICP-OES", "icp-es": "ICP-OES", "icp-ms": "ICP-MS"}
+
+
+def post_fix(lab, code, desc, wt, tech):
+    """Fixes for rows where one catalogue line serves several codes or several finishes."""
+    # '30/50 g' shared by e.g. GE_FAA30V5 / GE_FAA50V5: take the weight named in the code
+    m = re.search(r"(\d+)/(\d+)\s?g\b", desc or "")
+    if m:
+        a, b = m.group(1), m.group(2)
+        in_code = lambda n: re.search(rf"(?<!\d){n}(?!\d)", code.split("_", 1)[-1])
+        wt = float(b) if in_code(b) else float(a) if in_code(a) else wt
+    # merged description cell listing several sample sizes ('30g sample 50g sample'): keep this code's
+    sizes = re.findall(r"(\d+(?:\.\d+)?)\s?g sample", desc or "")
+    if len(sizes) > 1 and wt is not None:
+        desc = re.sub(r"\s*\d+(?:\.\d+)?\s?g sample", "", desc).strip()
+        desc = f"{desc} {wt:g}g sample".strip()
+    # one finish per analyte, e.g. 'AAS finish (Au), gravimetric finish (Ag)'
+    per = re.findall(r"(AAS|gravimetric|ICP-OES|ICP-ES|ICP-MS)\s+finish\s*\(([A-Z][a-z]?(?:,\s*[A-Z][a-z]?)*)\)", desc or "", re.I)
+    if len(per) > 1:
+        tech = "; ".join(f"{FINISH[f.lower()]} ({e})" for f, e in per)
+    if re.search(r"_ICP.*&.*_IMS", code):
+        tech = "ICP-OES/ICP-MS"
+    if re.search(r"AAS/ICP-ES", desc or ""):
+        tech = "AAS/ICP-OES"
+    return desc, wt, tech
+
+
 def finalise(methods, analytes):
     # one method row per (lab, code): keep the catalogue page where it has most analytes
     n = collections.Counter((a["lab"], a["code"], a["page"]) for a in analytes)
@@ -179,6 +206,7 @@ def finalise(methods, analytes):
             flags.append("package of other methods (no own element list)")
         if m.get("variant"):
             flags.append("variant of the method above in the catalogue (see footnote)")
+        desc, wt, tech = post_fix(lab, code, desc, wt, tech)
         rows_m.append({"lab": lab, "code": code, "description": desc or None, "section": m.get("section"),
                        "digestion": dig, "digestion_category": cat, "technique": tech,
                        "quantitation_level": quant_level(code, " ".join(t for t in texts[:4] if t)),
@@ -196,6 +224,8 @@ def finalise(methods, analytes):
         el = a["analyte"]
         unit = a["lo_unit"] or a["hi_unit"]
         flags = []
+        if a["lab"] == "Bureau Veritas" and a["code"].startswith("+XRF") and el in ("Al2O3", "Cl"):
+            a = {**a, "note": "catalogue prints " + ("AI2O3" if el == "Al2O3" else "CI")}
         if a["lo"] is None:
             flags.append("no lower limit read")
         if a["lo_unit"] not in (None, "ppm", "ppb", "%", "g/t") or (a["lab"] == "ALS" and a.get("unit_hint") not in ("ppm", "ppb", "%"))                 or (a["lo"] is not None and a["lo_unit"] is None):

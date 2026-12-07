@@ -173,7 +173,7 @@ def parse_half(lines, pno, debug=False):
             targets = rc or last_row_codes
             if not targets:
                 continue
-            if not rc and desc:  # wrapped description continues
+            if not rc and desc and not ctext.strip():  # wrapped description continues (page paragraphs start in the code column)
                 for m_ in methods[::-1]:
                     if m_["code"] in targets:
                         m_["description"] = (m_["description"] + " " + desc).strip()
