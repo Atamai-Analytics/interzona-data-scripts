@@ -60,7 +60,7 @@ def page_texts(path, m):
         data = json.load(open(os.path.join(OCR_CACHE, f"ocr_{m['ocr']}.json"), encoding="utf-8"))
         return [(int(k), data[k]) for k in sorted(data, key=int)]
     doc = pymupdf.open(path)
-    return [(i + 1, doc[i].get_text()) for i in range(len(doc))]
+    return [(i + 1, doc[i].get_text().replace(chr(0), "")) for i in range(len(doc))]   # some PDFs carry NUL bytes, which Postgres text rejects
 
 
 def build_chunks(path, m):
