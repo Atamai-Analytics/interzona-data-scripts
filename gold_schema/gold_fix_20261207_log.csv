@@ -1,0 +1,41 @@
+action,occurrence_id,name,into_id,into_name,links,links_moved,refs,commodities_added,why
+new,1407298,Ovacik Gold Mine,,,0,0,0,2,missing producing mine
+new,1407299,Cukuralan Gold Mine,,,0,0,0,2,missing producing mine
+new,1407300,El Valle-Boinas-Carles Gold Mine,,,0,0,0,3,missing producing mine
+status,1244828,PAST_PRODUCER,,,0,0,0,0,"Ada Tepe: final blast mid-April 2026, processing ended 15 July 2026; closure and rehabilitation (DPM Metals)"
+status,1244817,PAST_PRODUCER,,,0,0,0,0,Ada Tepe: mining ended 2026 (DPM Metals)
+status,1276156,PRODUCER,,,0,0,0,0,"Oksut: producing (Centerra Gold), 2026 forecast about 134,000 oz (Europe + Turkiye top-15 gold mines infographic (Dec 2026, library doc 657))"
+status,1276092,PRODUCER,,,0,0,0,0,"Efemcukuru: producing (Eldorado Gold), 2026 forecast about 72,000 oz (Europe + Turkiye top-15 gold mines infographic (Dec 2026, library doc 657))"
+status,1275730,PRODUCER,,,0,0,0,0,"Kittila (Suurikuusikko): producing (Agnico Eagle), 2026 forecast about 230,000 oz (Europe + Turkiye top-15 gold mines infographic (Dec 2026, library doc 657))"
+commodity,578921,Skouries + Au,,,0,0,0,1,copper-gold porphyry
+merge,508714,Sattapora/Kittila,1275730,Kittila,0,0,1,0,Kittila duplicate placed at Kittila town; ICMM point is the Suurikuusikko mine
+merge,1245604,Mine in Kittila,1275730,Kittila,0,0,3,0,Kittila duplicate placed at Kittila town; ICMM point is the Suurikuusikko mine
+merge,426204,Chelopech,1276076,Chelopech,0,0,4,3,Chelopech duplicate about 20 km south of the mine
+merge,381872,Aitik,635494,Aitik,132,132,1,0,Aitik duplicate (MRDS)
+merge,426020,Aitik,635494,Aitik,297,297,1,1,Aitik duplicate (MRDS)
+merge,1247243,Aitik Mine,635494,Aitik,0,0,2,0,Aitik duplicate (USGS yearbook)
+merge,570071,Olympias Gold Project,549565,Olympias,0,0,1,0,Olympias duplicate placed near Athens (company office)
+merge,447085,Olympias Mines,549565,Olympias,1,1,2,1,Olympias duplicate (MRDS)
+merge,508785,Bjorkdal,635885,Björkdal,20,20,1,0,Bjorkdal duplicate (MRDS)
+merge,1244817,Ada Tepe Mine,1244828,Ada Tepe Mine,0,0,2,1,"Ada Tepe duplicate (same point, gold-only copy)"
+merge,381874,Stekenjokk,635016,Stekenjokk,9,0,1,2,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,382379,Enasen Mine,635567,Enåsen,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,382380,Aitik Mine,635494,Aitik,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); sample links were artefacts of that point"
+merge,382381,Viscaria Mine,637053,Viscaria,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,382387,Kristineberg Mine,636519,Kristineberg,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,382388,Langdal Mine,636527,Långdal,9,0,1,1,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,382389,Renstrom Mine,636542,Renström,9,0,1,1,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,403134,Laisvall Mine,635167,Laisvall,9,0,1,1,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+merge,403135,Langsele Mine,636528,Långsele,9,0,1,2,"MRDS placeholder point (62.7886, 16.7428); SGU record of the same name has the real location; sample links were artefacts of that point"
+review,382377,Hebbersfors Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382382,Dannemora Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382383,Grangesberg Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382384,Svappavaara Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382385,Yxsjoberg Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382386,Horntrask Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382390,Udden Mine,,"[(635886, 'Udden'), (641933, 'Udden')]",0,0,0,0,"placeholder row, no single SGU match"
+review,382391,Garpenberg North Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382392,Garpenberg Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,382393,Saxberget Mine,,"[(637438, 'Saxberget'), (652718, 'Saxberget 1'), (652719, 'Saxberget 2')]",0,0,0,0,"placeholder row, no single SGU match"
+review,403133,Falun Mine,,[],0,0,0,0,"placeholder row, no single SGU match"
+review,403136,Nygruvan-Knallagruvan Mine,,[],0,0,0,0,"placeholder row, no single SGU match"

@@ -1,0 +1,13 @@
+action,occurrence_id,name,into_id,into_name,links,links_moved,refs,commodities_added,why
+merge,382382,Dannemora Mine,637059,Dannemorafältet,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Dannemorafältet is the Dannemora iron field; sample links were artefacts of that point"
+merge,382383,Grangesberg Mine,646276,Grängesberg mining district,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Grängesberg mining district; sample links were artefacts of that point"
+merge,382384,Svappavaara Mine,528928,Svappavaara,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); MRDS Svappavaara record at the mine; sample links were artefacts of that point"
+merge,382385,Yxsjoberg Mine,637061,Yxsjöbergsfältet,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Yxsjöbergsfältet (W-Cu); sample links were artefacts of that point"
+merge,382386,Horntrask Mine,635637,Hornträskviken mellerst,9,0,1,2,"MRDS placeholder point (62.7886, 16.7428); SGU Hornträskviken mellersta, the mined Hornträsk deposit; sample links were artefacts of that point"
+merge,382390,Udden Mine,635886,Udden,9,0,1,3,"MRDS placeholder point (62.7886, 16.7428); SGU Udden, Skellefte district (Cu-Zn); sample links were artefacts of that point"
+merge,382391,Garpenberg North Mine,640069,Garpenberg norra,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Garpenberg norra; sample links were artefacts of that point"
+merge,382392,Garpenberg Mine,640056,Garpenbergsgruvan,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Garpenbergsgruvan; sample links were artefacts of that point"
+merge,382393,Saxberget Mine,637438,Saxberget,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Saxberget (Cu-Pb-Zn-Ag); sample links were artefacts of that point"
+merge,403133,Falun Mine,638187,Falu gruva,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Falu gruva; sample links were artefacts of that point"
+merge,403136,Nygruvan-Knallagruvan Mine,640901,Knallagruvan,9,0,1,0,"MRDS placeholder point (62.7886, 16.7428); SGU Knallagruvan, Zinkgruvan area (Pb-Zn-Ag); sample links were artefacts of that point"
+deactivate,382377,Hebbersfors Mine,,,9,0,0,0,"Deactivated on 2026-12-07: MRDS placeholder point (62.7886, 16.7428), real location unknown; no matching gold record (SGU Häbbersfors, Västerbotten, is a limestone/quartz quarry); sample links were artefacts of that point"
