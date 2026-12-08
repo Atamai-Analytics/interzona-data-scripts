@@ -75,6 +75,9 @@ def entries(text):
         flat = re.sub(r"\s+", " ", text)
         flat = re.sub(r"^\s*References\s*", "", flat)
         parts = re.split(r"(?<=\[\d\])\.?\s+|(?<=\[\d\d\])\.?\s+|(?<=\[\d\d\d\])\.?\s+", flat)
+    elif sum(bool(re.match(r"\d{1,3}\.\s+[A-Z]", l)) for l in lines) > 5:   # numbered list (MDPI/Vancouver): "12. Surname, I.; ... Title. Journal"
+        parts = re.split(r"\n\s*\d{1,3}\.\s+(?=[A-Z])", "\n" + text)
+        parts = ["#NUM# " + re.sub(r"\s+", " ", p) for p in parts]
     elif numbered > 5 and numbered > len(re.findall(YEAR, text)) / 2:   # numbered endnotes: a bare number line starts each note
         parts = re.split(r"\n\s*\d{1,3}\s*\n", "\n" + text)
         parts = [re.sub(r"\s+", " ", p) for p in parts]
@@ -98,6 +101,15 @@ def entries(text):
 
 
 def parse(e):
+    if e.startswith("#NUM# "):   # numbered list: author block "Surname, I.J.; Surname, I." then the title up to the next ". "
+        e = e[6:]
+        a = re.match(r"((?:[^;.]{2,60}?,\s*(?:[A-Z]\.\s*-?)+;?\s*(?:and\s+)?)+(?:et al\.\s*)?)", e)
+        rest = e[a.end():] if a else e
+        y = re.search(r"\b((?:19|20)\d\d)\b", rest)
+        doi = re.search(r"10\.\d{4,9}/[^\s\]\[]+", e); urls = re.findall(r"https?://[^\s\]\[]+", e)
+        return {"authors": a.group(0).strip(" ;,") if a else "", "year": y.group(1) if y else "",
+                "title": re.split(r"(?<=[a-z0-9)?])[.;] ", rest.strip())[0].strip(" ,.")[:300],
+                "doi": doi.group(0).rstrip(".,)") if doi else "", "url": urls[0].rstrip(".,)") if urls else "", "raw": e[:600]}
     year = re.search(YEAR, e) or re.search(r"\b((?:19|20)\d\d)\b", e)
     yr = re.search(r"(?:19|20)\d\d", year.group(0)).group(0) if year else ""
     title = re.search(r"[“\"‘']([^”\"’]{8,300})[”\"’]", e)
