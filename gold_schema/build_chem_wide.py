@@ -61,7 +61,8 @@ part = {"FINLAND_GTK_ROCK": ("analytical_results_finland_gtk_rock", "result_clas
         "ALASKA_AGDB3": ("analytical_results_alaska_agdb3", "result_classifications_alaska_agdb3"),
         "AUSTRALIA_SA_SARIG": ("analytical_results_australia_sa_sarig", "result_classifications_australia_sa_sarig"),
         "AUSTRALIA_NSW_GSNSW": ("analytical_results_australia_nsw_gsnsw", "result_classifications_australia_nsw_gsnsw"),
-        "SAUDI_SGS_NGD": ("analytical_results_saudi_sgs_ngd", "result_classifications_saudi_sgs_ngd")}[SRC]
+        "SAUDI_SGS_NGD": ("analytical_results_saudi_sgs_ngd", "result_classifications_saudi_sgs_ngd"),
+        "ONTARIO_OMI_ASSAY": ("analytical_results_ontario_omi_assay", "result_classifications_ontario_omi_assay")}[SRC]
 
 # ---- package rules (basis + priority) for every package
 c.execute("""
