@@ -1,0 +1,3792 @@
+{
+ "companies": {
+  "rainbow": [
+   "Rainbow Rare Earths Ltd",
+   "RBW",
+   "LSE"
+  ],
+  "arr": [
+   "American Rare Earths Ltd",
+   "ARR",
+   "ASX"
+  ],
+  "viridis": [
+   "Viridis Mining and Minerals Ltd",
+   "VMM",
+   "ASX"
+  ],
+  "meteoric": [
+   "Meteoric Resources NL",
+   "MEI",
+   "ASX"
+  ],
+  "crml": [
+   "Critical Metals Corp",
+   "CRML",
+   "NASDAQ"
+  ],
+  "lindian": [
+   "Lindian Resources Ltd",
+   "LIN",
+   "ASX"
+  ],
+  "ionic": [
+   "Ionic Rare Earths Ltd",
+   "IXR",
+   "ASX"
+  ],
+  "stgeorge": [
+   "St George Mining Ltd",
+   "SGQ",
+   "ASX"
+  ]
+ },
+ "occurrences": {
+  "halleck": [
+   "Halleck Creek / Cowboy State Mine (American Rare Earths)",
+   41.65,
+   -105.72,
+   "REGIONAL",
+   "ADDED 2026-12-11 from the American Rare Earths Halleck Creek PFS (ASX 19 Nov 2026). Allanite-bearing granite REE deposit (Cowboy State Mine, Red Mountain, Trail Creek), Laramie Range, Albany County, Wyoming. POSITION IS APPROXIMATE (REGIONAL): Albany County, the report gives no coordinates."
+  ],
+  "makuutu": [
+   "Makuutu Rare Earths Project (Ionic Rare Earths)",
+   0.53,
+   33.65,
+   "REGIONAL",
+   "ADDED 2026-12-11 from the Ionic Rare Earths Makuutu Stage 1 DFS (ASX Mar 2023). Ionic-adsorption clay REE deposit about 120 km east of Kampala, eastern Uganda; owner Rwenzori Rare Metals (IonicRE 51%%). POSITION IS APPROXIMATE (REGIONAL): the report gives no coordinates."
+  ]
+ },
+ "docs": [
+  {
+   "file": "HalleckCreek_PFS_20261119.pdf",
+   "project": "Halleck Creek - Cowboy State Mine",
+   "company": "American Rare Earths Limited (ASX: ARR)",
+   "title": "American Rare Earths - Cowboy State Mine Prefeasibility Study Delivers NPV Uplift and Maiden Ore Reserve (PFS, JORC 2012 / S-K 1300, 19 November 2026)",
+   "dtype": "PFS announcement (JORC) with appended PFS Technica",
+   "pdate": "2026-11-19",
+   "pages": [
+    [
+     1,
+     12
+    ],
+    [
+     62,
+     65
+    ],
+    [
+     274,
+     277
+    ],
+    [
+     388,
+     403
+    ],
+    [
+     429,
+     429
+    ]
+   ],
+   "occ": "NEW:halleck",
+   "prj": "NEW",
+   "comp": "NEW:arr",
+   "pname": "Halleck Creek / Cowboy State Mine (American Rare Earths)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 391.378955,
+     "tu": "Mt",
+     "grade": 3295,
+     "gu": "ppm TREO",
+     "cont": 1290,
+     "cu": "kt TREO",
+     "note": "Cowboy State Mine: Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 156.091388,
+     "tu": "Mt",
+     "grade": 3468,
+     "gu": "ppm TREO",
+     "cont": 541,
+     "cu": "kt TREO",
+     "note": "Cowboy State Mine: Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 372.632038,
+     "tu": "Mt",
+     "grade": 3044,
+     "gu": "ppm TREO",
+     "cont": 1134,
+     "cu": "kt TREO",
+     "note": "RM Fed (Red Mountain federal claims): Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 291.316452,
+     "tu": "Mt",
+     "grade": 3161,
+     "gu": "ppm TREO",
+     "cont": 921,
+     "cu": "kt TREO",
+     "note": "RM Fed (Red Mountain federal claims): Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 3.105163,
+     "tu": "Mt",
+     "grade": 3354,
+     "gu": "ppm TREO",
+     "cont": 10,
+     "cu": "kt TREO",
+     "note": "Trail Creek: Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": null,
+     "t": 34.062736,
+     "tu": "Mt",
+     "grade": 2909,
+     "gu": "ppm TREO",
+     "cont": 99,
+     "cu": "kt TREO",
+     "note": "Trail Creek: Red Mountain area, Nov 2025 MRE by Odessa Resources; reported in the S-K 1300 TRS (announcement calls it JORC); contained TREO as stated; effective November 2025 (no day given) (p276)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-11-18",
+     "t": 116.4,
+     "tu": "Mt",
+     "grade": 1257,
+     "gu": "ppm PREO",
+     "cont": 146300,
+     "cu": "t PREO",
+     "note": "Cowboy State Mine: Maiden Ore Reserve; PREO = payable REO (NdPr, SEG, Tb4O7, Dy2O3); NdPr oxide 958 ppm, SEG 230, Tb4O7 12, Dy2O3 57 ppm; no Proved; also in TRS Table 22-8 (p429) (p3)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1309.8,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8% real, base case Adamas Intelligence prices, constant Q1 2026 US$, 100% basis (p64, p398); headline rounds to ~US$1.3B (p1). Upside/downside/floor price cases give US$2,081.1M / US$713.3M / US$294.8M (p395)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 965.6,
+     "unit": "US$M",
+     "text": "After-tax NPV at 10% real, base case (p398); announcement rounds to US$966M (p4)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1579.5,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 8% real, base case prices (p64, p398); pre-tax NPV10 is US$1,178.7M."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 23.94,
+     "unit": "%",
+     "text": "After-tax IRR, base case (p64, p398); 24% in the announcement (p1). Floor price case IRR 12.20% (p395)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 25.93,
+     "unit": "%",
+     "text": "Pre-tax IRR, base case (p64, p398)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 6.38,
+     "unit": "years",
+     "text": "After-tax payback measured from first capital expenditure in 2028, not from first production (p398); pre-tax 6.19 years; discounted after-tax payback 7.48 years (p403)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 840.0,
+     "unit": "US$M",
+     "text": "Pre-production capital 2028-2030 including 15% contingency, real Q1 2026 US$ (p8, p63, p398)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 873.1,
+     "unit": "US$M",
+     "text": "Life-of-Project capital: US$840.0M initial plus US$33.0M expansion capital for refinery waste disposal in 2034 and 2044 (p63, p398). No sustaining capital estimated for the plant/refinery; mining fleet sustaining is in the mining unit rate."
+    },
+    {
+     "type": "fs_peak_funding",
+     "value": 840.0,
+     "unit": "US$M",
+     "text": "Peak funding requirement equals construction capital, reached end-2030 (p403)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 26,
+     "unit": "years",
+     "text": "4.5 Mtpa ROM over 26 years of production (2031-2056) entirely from Probable Ore Reserves (p1, p64)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 163.0,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Base case Adamas Intelligence 2031-2040 average Western CIF forecast, real 2026, held flat (p9, p395); Tb4O7 US$2,010/kg, Dy2O3 US$552.50/kg, SEG US$34.58/kg. Scenario NdPr prices: floor 110, downside 131.80, upside 193.50 (p395)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 40.62,
+     "unit": "US$/t ROM",
+     "text": "Life-of-Project operating cost US$4,726.4M undiscounted incl. closure, per tonne ROM processed; excludes royalties and levies (p8, p63, p388). Equals US$64.72/kg payable oxide (p403)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 5.47,
+     "unit": "US$/t mined",
+     "text": "All-in owner-operated mining cost per tonne of total material mined incl. fleet rebuild/replacement (p7, p63)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 63.62,
+     "unit": "US$/kg NdPr oxide",
+     "text": "NdPr oxide cost net of SEG/Tb/Dy by-product credits, including operating costs plus royalties and levies, excluding capital and income tax (p403); not a strict C1 definition."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2496,
+     "unit": "t NdPr oxide per year",
+     "text": "LOM average NdPr oxide production at 58.2% recovery (p390); ~2,500 t in the announcement (p1). Total payable oxide averages 2,809 t/yr (p403)."
+    }
+   ],
+   "flags": [
+    "Capital split differs: announcement says US$840M = US$730M direct + US$110M contingency (p8), but its comparison table gives contingency US$114M (p4); the TRS gives direct US$759.2M + US$113.9M contingency = US$873.1M total incl. expansion (p63, p389).",
+    "Announcement is JORC 2012; the appended report is an S-K 1300 Technical Report Summary (p62) and says the study follows both SK-1300 and JORC (p66). The reserve is reported as JORC Ore Reserve (p3) and as S-K 1300 Mineral Reserve (p429).",
+    "Accuracy stated as +/-25% (p2, p63) but the TRS introduction says +/-20% (p66).",
+    "TRS p274 calls the 547.5 Mt @ 3,344 ppm Cowboy State Mine figure 'measured and indicated', but Tables 14-5/14-6 show it is Indicated + Inferred; no Measured resource exists at CSM (p390).",
+    "The 2,627 Mt @ 3,292 ppm project total (p63) includes Overton Mountain, which has no resource table in the document; only Red Mountain rows (1,249 Mt) are tabulated.",
+    "Payback is measured from first capital expenditure (2028), not from first production.",
+    "Downstream recoveries rely on Competent Person experience rather than completed testwork (p2); no plant/refinery sustaining capital estimated."
+   ]
+  },
+  {
+   "file": "Goschen_DFS_20260921.pdf",
+   "project": "Goschen Rare Earths and Mineral Sands Project",
+   "company": "VHM Limited (ASX: VHM)",
+   "title": "VHM Limited - DFS Refresh Confirms Strong Returns & Construction Readiness (DFS refresh, JORC 2012, 21 September 2026)",
+   "dtype": "DFS refresh announcement (JORC)",
+   "pdate": "2026-09-21",
+   "pages": [
+    [
+     1,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     8,
+     11
+    ]
+   ],
+   "occ": 1095170,
+   "prj": 735,
+   "comp": 312,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 972,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 25,
+     "tu": "Mt",
+     "grade": 3.6,
+     "gu": "% THM",
+     "cont": 0.9,
+     "cu": "Mt THM",
+     "note": "Area 1: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.7% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 69,
+     "tu": "Mt",
+     "grade": 2.5,
+     "gu": "% THM",
+     "cont": 1.7,
+     "cu": "Mt THM",
+     "note": "Area 1: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.9% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 200,
+     "tu": "Mt",
+     "grade": 3.4,
+     "gu": "% THM",
+     "cont": 6.9,
+     "cu": "Mt THM",
+     "note": "Area 3: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.2% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 290,
+     "tu": "Mt",
+     "grade": 2.3,
+     "gu": "% THM",
+     "cont": 6.7,
+     "cu": "Mt THM",
+     "note": "Area 3: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.1% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 76,
+     "tu": "Mt",
+     "grade": 3.2,
+     "gu": "% THM",
+     "cont": 2.4,
+     "cu": "Mt THM",
+     "note": "Area 2: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.5% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.7,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% THM",
+     "cont": 0.18,
+     "cu": "Mt THM",
+     "note": "Area 2: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 2.6% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 18,
+     "tu": "Mt",
+     "grade": 4.6,
+     "gu": "% THM",
+     "cont": 0.8,
+     "cu": "Mt THM",
+     "note": "Area 4: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 1.9% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 190,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% THM",
+     "cont": 5.9,
+     "cu": "Mt THM",
+     "note": "Cannie: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 3.0% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 16,
+     "tu": "Mt",
+     "grade": 3.8,
+     "gu": "% THM",
+     "cont": 0.63,
+     "cu": "Mt THM",
+     "note": "Nowie: Mineral sands resource; grade is total heavy mineral in ore; TREO+Y2O3 = 1.8% of THM (p9), not of ore (p8)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured+Indicated+Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 890,
+     "tu": "Mt",
+     "grade": 0.071,
+     "gu": "% TREO+Y2O3",
+     "cont": 630000,
+     "cu": "t TREO+Y2O3",
+     "note": "Company-wide resource total (M 25 Mt, I 360 Mt, Inf 500 Mt); in-situ grade stated as THM 2.9% x TREO 2.4% of THM; contained as stated Project-total REE content (in situ TREO+Y2O3); the area rows are heavy-mineral (THM) grades. (p9)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 16,
+     "tu": "Mt",
+     "grade": 4.1,
+     "gu": "% THM",
+     "cont": 0.7,
+     "cu": "Mt THM",
+     "note": "Area 1: Global company Ore Reserve (Appendix 4); TREO = 2.1% of THM (incl. Y2O3), not of ore; DFS mine plan uses a 93 Mt subset (12 Mt Proved + 81 Mt Probable, p11); cut-off not stated (p10)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 31,
+     "tu": "Mt",
+     "grade": 2.9,
+     "gu": "% THM",
+     "cont": 0.9,
+     "cu": "Mt THM",
+     "note": "Area 1: Global company Ore Reserve (Appendix 4); TREO = 2.5% of THM (incl. Y2O3), not of ore; DFS mine plan uses a 93 Mt subset (12 Mt Proved + 81 Mt Probable, p11); cut-off not stated (p10)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 160,
+     "tu": "Mt",
+     "grade": 3.5,
+     "gu": "% THM",
+     "cont": 5.6,
+     "cu": "Mt THM",
+     "note": "Area 3: Global company Ore Reserve (Appendix 4); TREO = 2.3% of THM (incl. Y2O3), not of ore; DFS mine plan uses a 93 Mt subset (12 Mt Proved + 81 Mt Probable, p11); cut-off not stated (p10)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12,
+     "tu": "Mt",
+     "grade": 5.6,
+     "gu": "% THM",
+     "cont": 0.6,
+     "cu": "Mt THM",
+     "note": "Area 4: Global company Ore Reserve (Appendix 4); TREO = 1.9% of THM (incl. Y2O3), not of ore; DFS mine plan uses a 93 Mt subset (12 Mt Proved + 81 Mt Probable, p11); cut-off not stated (p10)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 807,
+     "unit": "A$M",
+     "text": "Pre-tax, pre-corporate-cost NPV at 8%, DFS refresh base case using Iluka offtake pricing/payability and Adamas Western forecasts; A$ nominal per note 1, valuation date 1 Jan 2027 (p1-3, p6). No post-tax NPV is given."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 33,
+     "unit": "%",
+     "text": "Pre-tax, pre-corporate IRR (p1-2)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3,
+     "unit": "years",
+     "text": "Payback from commencement of commercial production (p1-2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 283,
+     "unit": "A$M",
+     "text": "Project execution capital incl. A$23.5M contingency; excludes pre-production mining/processing (A$55M) and other funding items (p2-3, p6)."
+    },
+    {
+     "type": "fs_peak_funding",
+     "value": 482,
+     "unit": "A$M",
+     "text": "Total funding required: execution capital + A$55M pre-production mining/processing + A$144M corporate, start-up working capital and environmental bond (p2, p6)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 18,
+     "unit": "years",
+     "text": "Initial 18-year, 5 Mtpa mine plan processing ~93 Mt (p1-2, p4)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 145,
+     "unit": "US$/kg NdPr oxide",
+     "text": "LOM average Adamas Q2 2026 base Western forecast, real 2026; Tb US$1,980/kg and Dy US$533/kg (p6). REC revenue applies Iluka offtake payability."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 58,
+     "unit": "US$/kg REO basket",
+     "text": "REO full basket value, real 2026, LOM average (p2)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 21,
+     "unit": "US$/kg REO",
+     "text": "Unit operating cost (real 2026) including cash production costs, royalties and sustaining capital (p2-3, note 8), before heavy mineral concentrate credits."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 7,
+     "unit": "US$/kg REO",
+     "text": "Same unit operating cost net of zircon-titania HMC by-product credits, real 2026 (p1-2)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 990,
+     "unit": "t NdPr oxide per year",
+     "text": "LOM average Nd-Pr contained in rare earth concentrate (8,300 tpa REC); also ~115 tpa Dy+Tb (p1-2)."
+    }
+   ],
+   "flags": [
+    "Note 1 says all dollar amounts are nominal A$, but prices and unit costs are stated in real 2026 US$; basis of the NPV (nominal vs real) is therefore ambiguous.",
+    "Only pre-tax, pre-corporate-cost NPV/IRR are reported; no post-tax figures.",
+    "Resource/reserve tables are headed 'as at 30 June 2026' but the compliance statement says the figures were first reported 15 and 24 October 2025 (p5, p8, p10).",
+    "Rare earth grades in resource and reserve tables are % of in-situ THM, not % of ore; only the 890 Mt total has an in-situ TREO grade (0.071%).",
+    "Assemblage columns for Cannie, Nowie and the Grand Total Inferred row look shifted (e.g. Cannie ilmenite 24%, monazite 2.1%, xenotime 4.1%) - possible table/extraction misalignment (p8).",
+    "Standard is not named explicitly (Competent Person compliance statement only); JORC 2012 assumed for ASX.",
+    "Resource and reserve rows are company-wide (all areas), not just the DFS mine plan (93 Mt subset on p11)."
+   ]
+  },
+  {
+   "file": "Colossus_DFS_20260820.pdf",
+   "project": "Colossus Rare Earth Project",
+   "company": "Viridis Mining and Minerals Limited (ASX: VMM)",
+   "title": "Viridis Mining and Minerals - Colossus DFS Confirms Project Bankability and Execution Readiness (DFS, JORC 2012, 20 August 2026)",
+   "dtype": "DFS announcement (JORC)",
+   "pdate": "2026-08-20",
+   "pages": [
+    [
+     1,
+     16
+    ],
+    [
+     31,
+     47
+    ]
+   ],
+   "occ": 3814,
+   "prj": "NEW",
+   "comp": "NEW:viridis",
+   "pname": "Colossus Rare Earths Project (Viridis Mining and Minerals)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 31,
+     "tu": "Mt",
+     "grade": 2858,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Northern Concessions: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 758 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 110,
+     "tu": "Mt",
+     "grade": 2371,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Northern Concessions: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 566 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 157,
+     "tu": "Mt",
+     "grade": 2947,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Southern Complex: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 708 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 2,
+     "tu": "Mt",
+     "grade": 2481,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao da Onca: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 592 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 5,
+     "tu": "Mt",
+     "grade": 2625,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Tamoyo: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 580 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 60,
+     "tu": "Mt",
+     "grade": 1892,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Northern Concessions: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 455 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 77,
+     "tu": "Mt",
+     "grade": 2122,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Southern Complex: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 424 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 5,
+     "tu": "Mt",
+     "grade": 2393,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao da Onca: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 517 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 7,
+     "tu": "Mt",
+     "grade": 2400,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Tamoyo: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 592 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 19,
+     "tu": "Mt",
+     "grade": 2544,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Ribeirao: July 2026 MRE (ASX 9 July 2026); M&I regolith only; NC/Tamoyo exclude leached clays and material below 257 ppm MREO (regolith) / 283 ppm MREO (transitional); inclusive of Ore Reserves; MREO 642 ppm (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 27.39,
+     "tu": "Mt",
+     "grade": 2867,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Northern Concessions: Ore Reserve August 2026; MREO 762 ppm; 95% mining recovery; total 200.10 Mt @ 2,894 ppm TREO; cut-off not stated in summary (p14)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 59.11,
+     "tu": "Mt",
+     "grade": 2457,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Northern Concessions: Ore Reserve August 2026; MREO 596 ppm; 95% mining recovery; total 200.10 Mt @ 2,894 ppm TREO; cut-off not stated in summary (p14)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 113.6,
+     "tu": "Mt",
+     "grade": 3129,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Southern Complex: Ore Reserve August 2026; MREO 766 ppm; 95% mining recovery; total 200.10 Mt @ 2,894 ppm TREO; cut-off not stated in summary (p14)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1866,
+     "unit": "US$M",
+     "text": "Pre-tax NPV8, Current Spot case (headline/base: US$129/kg NdPr, AMM FOB 23 July 2026, flat, unindexed), 25-year production target, 100% basis (p1-2, p9); Western Floor case US$1,856M."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1196,
+     "unit": "US$M",
+     "text": "After-tax NPV8, Current Spot case (p1-2, p9); Western Floor case US$1,190M. Brazilian 34% corporate tax applied (p37)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 47.0,
+     "unit": "%",
+     "text": "Pre-tax IRR, Spot case (p2, p9); Western Floor 46.9%."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 36.4,
+     "unit": "%",
+     "text": "After-tax IRR, Spot case (p1-2); Western Floor 36.3%."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.7,
+     "unit": "years",
+     "text": "After-tax payback, both price cases (p1, p9)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 449,
+     "unit": "US$M",
+     "text": "Total pre-production capex including US$44M contingency; US$405M excluding contingency is the headline figure (p1, p3, p35)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 6.9,
+     "unit": "US$M per year",
+     "text": "Sustaining capital ~2% of direct capex per year; plus US$65M expansion capital in Years 3-5 for the Southern Complex hub (p37)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "25-year production target used for economics; the 200.1 Mt reserve supports ~41 years at 5 Mtpa (p3, p14)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 129,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Spot case NdPr (Nd 129, Pr 130), Dy 251, Tb 1,128 US$/kg; Western Floor case NdPr 110, Dy 575, Tb 2,050; prices flat, 75% payability (p3, p40)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 102.4,
+     "unit": "US$/kg REO basket",
+     "text": "Refined MREC basket value before payability, Spot case; Western Floor 102.07 (p40-41)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 9.84,
+     "unit": "US$/kg REO",
+     "text": "25-year average C1 on total REO crude-MREC basis incl. lanthanum (p2, p36); US$15.30/kg NdPr net of Dy/Tb credits and US$28.46/kg NdPr gross."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 26.7,
+     "unit": "US$/kg NdPr oxide",
+     "text": "AISC per kg NdPr net of Dy/Tb credits, Spot case, incl. royalties, sustaining and expansion capital (p9, p36)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2841,
+     "unit": "t NdPr oxide per year",
+     "text": "25-year average NdPr; MREO (Nd, Pr, Dy, Tb) 2,967 t/yr and refined REO 4,446 t/yr (p9, p37)."
+    }
+   ],
+   "flags": [
+    "Base case not named explicitly; Spot case taken as base because the headline is 'Economic Highlights at Spot Price' (p1). Western Floor results are nearly identical.",
+    "Same 168/4,189 US$M cashflow figures are labelled 'Operating Cashflow' in Table 2 (p9) and 'Post-Tax Cashflow' in Table 14 (p41).",
+    "Table 2 lists 'Mineral Resource Considered 200 Mt' (p9) while Table 14 gives ore mined 124.4 Mt over the 25-year target (p41).",
+    "MRE effective date not stated as a day (July 2026 MRE, released 9 July 2026); Southern Complex, Ribeirao and Capao da Onca unchanged from the 22 January 2025 MRE (p13).",
+    "Headline capex US$405M excludes contingency; US$449M includes it."
+   ]
+  },
+  {
+   "file": "Caldeira_DFS_20260731.pdf",
+   "project": "Caldeira Rare Earth Ionic Clay Project",
+   "company": "Meteoric Resources Limited (ASX: MEI)",
+   "title": "Meteoric Resources - Caldeira DFS Confirms Confidence in Project Fundamentals to Support Offtake and Financing (DFS, JORC 2012, 31 July 2026)",
+   "dtype": "DFS announcement (JORC) with DFS Executive Summary",
+   "pdate": "2026-07-31",
+   "pages": [
+    [
+     1,
+     18
+    ],
+    [
+     108,
+     117
+    ]
+   ],
+   "occ": 3813,
+   "prj": "NEW",
+   "comp": "NEW:meteoric",
+   "pname": "Caldeira Rare Earths Project (Meteoric Resources)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 66,
+     "tu": "Mt",
+     "grade": 2819,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao do Mel: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 567 ppm (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 26,
+     "tu": "Mt",
+     "grade": 2607,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Cupim Vermelho Norte: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 663 ppm (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 30,
+     "tu": "Mt",
+     "grade": 2982,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Figueira: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 628 ppm (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 6,
+     "tu": "Mt",
+     "grade": 2849,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Soberbo: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 738 ppm (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 84,
+     "tu": "Mt",
+     "grade": 2629,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Soberbo: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 639 ppm (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 49,
+     "tu": "Mt",
+     "grade": 2332,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao do Mel: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 512 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 111,
+     "tu": "Mt",
+     "grade": 2776,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Figueira: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 562 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 111,
+     "tu": "Mt",
+     "grade": 2253,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 1: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 531 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 53,
+     "tu": "Mt",
+     "grade": 2303,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 2: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 548 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 90,
+     "tu": "Mt",
+     "grade": 2658,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Cupim Vermelho Norte: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 683 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 77,
+     "tu": "Mt",
+     "grade": 2917,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Barra do Pacu: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 545 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 117,
+     "tu": "Mt",
+     "grade": 2720,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Soberbo: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 683 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 44,
+     "tu": "Mt",
+     "grade": 1619,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao do Mel: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 282 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 8,
+     "tu": "Mt",
+     "grade": 2580,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Figueira: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 476 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 49,
+     "tu": "Mt",
+     "grade": 2225,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 1: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 534 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 29,
+     "tu": "Mt",
+     "grade": 2324,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 2: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 552 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 78,
+     "tu": "Mt",
+     "grade": 2237,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Cupim Vermelho Norte: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 530 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 190,
+     "tu": "Mt",
+     "grade": 2153,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Barra do Pacu: 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 429 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 102,
+     "tu": "Mt",
+     "grade": 2234,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Soberbo (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 575 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 35,
+     "tu": "Mt",
+     "grade": 1498,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Capao do Mel (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 273 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 23,
+     "tu": "Mt",
+     "grade": 2022,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Figueira (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 419 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 42,
+     "tu": "Mt",
+     "grade": 1703,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 1 (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 390 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 21,
+     "tu": "Mt",
+     "grade": 1615,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Dona Maria 2 (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 355 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 67,
+     "tu": "Mt",
+     "grade": 1665,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Cupim Vermelho Norte (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 393 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-07-09",
+     "t": 122,
+     "tu": "Mt",
+     "grade": 1837,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Barra do Pacu (transition): 9 July 2026 global MRE (Table 3); clay unless noted; inclusive of Ore Reserves; MREO 365 ppm (p11)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 75.6,
+     "tu": "Mt",
+     "grade": 3674,
+     "gu": "ppm TREO",
+     "cont": 278,
+     "cu": "kt TREO",
+     "note": "Capao do Mel and Barra do Pacu: DFS updated Ore Reserve (Table 4), supersedes the 16 July 2026 146 Mt reserve; MREO 838 ppm; project total 151.1 Mt @ 3,524 ppm, 532 kt TREO, 129 kt MREO; all Probable (p12)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 33.9,
+     "tu": "Mt",
+     "grade": 3612,
+     "gu": "ppm TREO",
+     "cont": 122,
+     "cu": "kt TREO",
+     "note": "Figueira: DFS updated Ore Reserve (Table 4), supersedes the 16 July 2026 146 Mt reserve; MREO 915 ppm; project total 151.1 Mt @ 3,524 ppm, 532 kt TREO, 129 kt MREO; all Probable (p12)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 41.5,
+     "tu": "Mt",
+     "grade": 3180,
+     "gu": "ppm TREO",
+     "cont": 132,
+     "cu": "kt TREO",
+     "note": "Soberbo: DFS updated Ore Reserve (Table 4), supersedes the 16 July 2026 146 Mt reserve; MREO 844 ppm; project total 151.1 Mt @ 3,524 ppm, 532 kt TREO, 129 kt MREO; all Probable (p12)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 847,
+     "unit": "US$M",
+     "text": "Post-tax NPV8 at Spot prices (SMM FOB China, NdPr US$129/kg), 100% basis (p1, p5, p110); Forecast case (Adamas/Argus average, NdPr LOM US$159/kg) US$2,721M. Exec summary text says US$848M (p109)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1416,
+     "unit": "US$M",
+     "text": "Pre-tax NPV8, Spot case (p1, p5); Forecast case US$4,249M."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 24,
+     "unit": "%",
+     "text": "Post-tax IRR, Spot case (p1, p5); Forecast 47%."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 32,
+     "unit": "%",
+     "text": "Pre-tax IRR, Spot case (p1, p5); Forecast 61%."
+    },
+    {
+     "type": "fs_payback",
+     "value": 4,
+     "unit": "years",
+     "text": "Payback, Spot case (p1, p5); 4.1 years in exec summary Table 1-18 (p110). Forecast case 2 years (2.2 on p110)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 498.4,
+     "unit": "US$M",
+     "text": "Initial capex incl. 10% contingency (US$45.3M), Q1 2026 US$, AACE Class 3 (p16, p116); shown as US$498M on p1."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 23,
+     "unit": "years",
+     "text": "Life of mine 23 years at 6.0 Mtpa (p109); described as '>20 years' in the announcement (p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 129,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Spot NdPr price (SMM FOB China, 18 June 2026 per p109; 'July 2026' per p1); Forecast case LOM average US$159/kg (p5, p109). 70% payability applied to the basket."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 47,
+     "unit": "US$/kg TREO basket",
+     "text": "LOM TREO basket price, Spot case; Forecast US$86/kg (p5)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 11.68,
+     "unit": "US$/kg TREO",
+     "text": "LOM C1 cash cost (US$11.03/kg in Years 1-5) (p5, p14); NdPr operating cost ~US$27/kg net of DyTb credits."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 16.74,
+     "unit": "US$/kg TREO",
+     "text": "LOM AISC per kg TREO, Spot case; Forecast case 19.17 (p5, p110)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 22.22,
+     "unit": "US$/t ROM",
+     "text": "LOM C1 operating cost per dry tonne ROM, US$145.98M per year (p14)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 6.04,
+     "unit": "US$/t ROM",
+     "text": "Mining operating cost per dry tonne ROM (p14)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3862,
+     "unit": "t NdPr oxide per year",
+     "text": "Average annual NdPr production (88,829 t total); DyTb 127 t/yr; TREO ~12,500 t/yr in MREC (p1, p4)."
+    }
+   ],
+   "flags": [
+    "Base case is not named; Spot case taken as main (cashflow, payback and the NPV waterfall 'Post-tax NPV contribution ($847M)' on p111 use spot). Forecast case figures given in text.",
+    "Post-tax NPV US$847M (p1, p5, p110) vs US$848M (p109); LOM spot EBITDA US$5,053M (p5, p110) vs US$5,503M (p109); payback 4 vs 4.1 years; after-tax cash incl. construction US$2,747M (p16) vs US$2,669M (p115).",
+    "Spot price date given as July 2026 (p1) and 18 June 2026 (p109).",
+    "DFS reserve (151.1 Mt @ 3,524 ppm, 532 kt TREO) supersedes the 16 July 2026 release (145.9 Mt @ 3,546 ppm); reserve rows from both files are included - load only one set.",
+    "Reserve Table 4 'Total' rows show contained TREO/MREO as 0 for each deposit (typo); Probable rows used (p12). Dy column mislabelled 'Dy6O3'.",
+    "Text says DFS-deposit M+I grew to 423 Mt at 2,617 ppm TREO (p10), but 2,617 ppm is the global M+I grade; the 16 July release gives 422 Mt @ 2,743 ppm for the DFS deposits.",
+    "LOM AISC per kg TREO (16.74 spot) is lower than Years 1-5 (17.41); unusual but as stated. Table units 'US$M/kg' on p110 are a typo for US$/kg."
+   ]
+  },
+  {
+   "file": "Caldeira_OreReserve_2026.pdf",
+   "project": "Caldeira Rare Earth Ionic Clay Project",
+   "company": "Meteoric Resources Limited (ASX: MEI)",
+   "title": "Meteoric Resources - Caldeira Rare Earth Project Ore Reserve Grows 42% to 146Mt (Ore Reserve update, JORC 2012, 16 July 2026)",
+   "dtype": "Ore Reserve announcement (JORC)",
+   "pdate": "2026-07-16",
+   "pages": [
+    [
+     1,
+     9
+    ]
+   ],
+   "occ": 3813,
+   "prj": "SAME:Caldeira_DFS_20260731.pdf",
+   "comp": "NEW:meteoric",
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "This is the 16 July 2026 Ore Reserve release (pre-DFS), not a DFS document. Its 145.9 Mt reserve was superseded two weeks later by the DFS reserve of 151.1 Mt @ 3,524 ppm (Caldeira_DFS_20260731.pdf p11-12).",
+    "Soberbo reserve row is labelled 'Proven' twice in Table 2 although note 4 says all reserves are Probable (p3).",
+    "Resource rows are only the M+I subset for the four DFS deposits (422 Mt); the full 1.63 Bt global MRE is tabulated in the DFS file - do not double-load.",
+    "Footnote 1 says oxide references are 'based on the contained level of those Oxides within the MREC product', which is odd for in-situ grades (p1)."
+   ]
+  },
+  {
+   "file": "Yangibana_DFS_revised_20260713.pdf",
+   "project": "Yangibana Rare Earths Project (Stage 1)",
+   "company": "Hastings Technology Metals Ltd (ASX: HAS)",
+   "title": "Hastings Technology Metals - Updated DFS Confirms De-Risked Pathway to Yangibana Stage 1 Production (DFS update, JORC 2012, 13 July 2026)",
+   "dtype": "DFS update announcement (JORC) with DFS Executive ",
+   "pdate": "2026-07-13",
+   "pages": [
+    [
+     1,
+     11
+    ],
+    [
+     32,
+     33
+    ],
+    [
+     37,
+     38
+    ],
+    [
+     59,
+     63
+    ]
+   ],
+   "occ": 783484,
+   "prj": 739,
+   "comp": 452,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 3.55,
+     "tu": "Mt",
+     "grade": 0.82,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Bald Hill: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 5.23,
+     "tu": "Mt",
+     "grade": 0.75,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Bald Hill: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.17,
+     "tu": "Mt",
+     "grade": 0.67,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Bald Hill: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 3.14,
+     "tu": "Mt",
+     "grade": 0.52,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Simon's Find: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.05,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Simon's Find: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.75,
+     "tu": "Mt",
+     "grade": 1.25,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Frasers: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.47,
+     "tu": "Mt",
+     "grade": 0.75,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Frasers: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.01,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Frasers: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 3.54,
+     "tu": "Mt",
+     "grade": 0.93,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Auer: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.1,
+     "tu": "Mt",
+     "grade": 0.76,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Auer: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.99,
+     "tu": "Mt",
+     "grade": 0.71,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Yangibana: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.33,
+     "tu": "Mt",
+     "grade": 0.64,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Yangibana: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.66,
+     "tu": "Mt",
+     "grade": 1.39,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Yangibana NW: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 4.15,
+     "tu": "Mt",
+     "grade": 1.41,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Yangibana NW: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.97,
+     "tu": "Mt",
+     "grade": 1.43,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Yangibana NW: October 2022 MRE (no day given), project deposits Table 1.4 (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.25,
+     "tu": "Mt",
+     "grade": 1.43,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Gossan: October 2022 MRE, other deposits (Table 1.5), not in DFS schedule (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.71,
+     "tu": "Mt",
+     "grade": 1.54,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Lion's Ear: October 2022 MRE, other deposits (Table 1.5), not in DFS schedule (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.29,
+     "tu": "Mt",
+     "grade": 1.52,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Hook: October 2022 MRE, other deposits (Table 1.5), not in DFS schedule (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.57,
+     "tu": "Mt",
+     "grade": 1.04,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Kane's Gossan: October 2022 MRE, other deposits (Table 1.5), not in DFS schedule (p33)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 4.89,
+     "tu": "Mt",
+     "grade": 0.95,
+     "gu": "% TREO",
+     "cont": 46700,
+     "cu": "t TREO",
+     "note": "Project-total Ore Reserve (2023 estimate deemed still valid for the 2026 DFS update, p37); Nd2O3+Pr6O11 0.37%; contained as stated (p6)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 16.03,
+     "tu": "Mt",
+     "grade": 0.88,
+     "gu": "% TREO",
+     "cont": 141435,
+     "cu": "t TREO",
+     "note": "Project-total Ore Reserve (2023 estimate deemed still valid, p37); Nd2O3+Pr6O11 0.32%; total 20.93 Mt @ 0.90%, 188,135 t TREO (p6)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 649,
+     "unit": "A$M",
+     "text": "Pre-tax, ungeared NPV8, real 1Q26 A$, 100% project basis (Hastings 40%), NdPr US$110/kg, AUD:USD 0.70 (p1, p3, p6). No post-tax NPV reported."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 34,
+     "unit": "%",
+     "text": "Pre-tax ungeared IRR (p1, p3)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.4,
+     "unit": "years",
+     "text": "Pre-tax payback from first production (p1, p4); exec summary says 'from first salt sales' (p62)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 333.4,
+     "unit": "A$M",
+     "text": "Stage 1 capital cost to complete incl. A$32.4M growth and contingency, base date 1Q26; mining fleet leased and excluded; prior spend sunk (p1, p8-9, p59)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 1.72,
+     "unit": "A$M per year",
+     "text": "LOM average sustaining capital A$1,716,360 per year (A$1.57/t ROM) in the AISC build-up (p61)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 19,
+     "unit": "years",
+     "text": "16 years of mining plus 3 years of low-grade stockpile reclaim, fully from Ore Reserves (p1, p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 110,
+     "unit": "US$/kg NdPr oxide",
+     "text": "NdPr price equal to the US Government NdPr floor; Dy2O3 US$400/kg, Tb4O7 US$1,500/kg; concentrate sold at 60% payability; AUD:USD 0.70 (p3, p9-10)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 20.75,
+     "unit": "A$/kg TREO",
+     "text": "LOM C1 cash operating cost per kg TREO in concentrate, real 1Q26 (p1, p3, p9)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 162.21,
+     "unit": "A$/t ROM",
+     "text": "LOM C1 cash operating cost per tonne ROM ore (p1, p9, p61)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 24.57,
+     "unit": "A$/kg TREO",
+     "text": "LOM AISC (FOB Fremantle) incl. transport, sustaining capital and royalties; A$192.07/t ROM (p3, p9, p60). Front page states A$25.57/kg (p1)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 68.22,
+     "unit": "A$/t ROM",
+     "text": "LOM average mining cost per tonne ROM, owner-operator (p61)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3090,
+     "unit": "t NdPr oxide per year",
+     "text": "Average NdPr in concentrate; TREO 8,524 tpa in ~31,570 tpa concentrate at 27% TREO (p3, p63)."
+    }
+   ],
+   "flags": [
+    "AISC stated as A$25.57/kg TREO on the front page (p1) but A$24.57/kg in Table 1 and the text (p3, p9, p60).",
+    "AISC per year given as ~A$209.5M (p9, p60) while Table 1.10 totals A$208.58M (p61).",
+    "Announcement Table 5 (labelled 'by deposit' but actually by category) gives M 4.97 / I 19.51 / Inf 5.45 / total 29.93 Mt (p7), slightly different from exec summary Table 1.4 (M 4.96, I 19.52) because Table 5 includes the other deposits' Inferred; deposit rows taken from Table 1.4/1.5.",
+    "Ore Reserve is the 2023 estimate re-validated, not re-estimated; no reserve effective date given. Mining inventory used is 20.54 Mt @ 0.91% (p37).",
+    "Pre-tax ungeared economics only; project is a 60/40 Wyloo/Hastings JV and figures are 100% basis.",
+    "File name says 'revised'; the document itself is the 13 July 2026 announcement with no revision marking in the text checked."
+   ]
+  },
+  {
+   "file": "ElkCreek_FS_NI43101_2026.pdf",
+   "project": "Elk Creek Critical Minerals Project",
+   "company": "NioCorp Developments Ltd. (NASDAQ: NB)",
+   "title": "NioCorp Developments - NI 43-101 Technical Report, Feasibility Study, Elk Creek Project, Nebraska (FS, NI 43-101, 10 August 2026)",
+   "dtype": "NI 43-101 Technical Report (FS)",
+   "pdate": "2026-08-10",
+   "pages": [
+    [
+     32,
+     47
+    ],
+    [
+     204,
+     205
+    ],
+    [
+     509,
+     524
+    ]
+   ],
+   "occ": 3826,
+   "prj": 35,
+   "comp": 23,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-01-09",
+     "t": 21.7,
+     "tu": "M short tons",
+     "grade": 0.35,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Polymetallic Nb-Ti-Sc-REE carbonatite; also 0.61% Nb2O5, 2.46% TiO2, 69.1 g/t Sc. Tonnage header says Mtons (short tons, report uses imperial units) but note 6 on p190 says metric tonnes - unit ambiguous, value recorded as stated. Inclusive of reserves (reserves are a subset). Tonnage in millions of SHORT tons (report note 6 says metric, but p192 gives Measured 19.7 Mtonnes = 21.7 Mtons and the cut-off is per short ton). (p37)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-01-09",
+     "t": 187.4,
+     "tu": "M short tons",
+     "grade": 0.36,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Also 0.50% Nb2O5, 2.36% TiO2, 59.85 g/t Sc. Short vs metric tons ambiguous (see Measured row). Inclusive of reserves. Tonnage in millions of SHORT tons (report note 6 says metric, but p192 gives Measured 19.7 Mtonnes = 21.7 Mtons and the cut-off is per short ton). (p37)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-01-09",
+     "t": 169.2,
+     "tu": "M short tons",
+     "grade": 0.39,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Also 0.38% Nb2O5, 2.14% TiO2, 51.02 g/t Sc. Short vs metric tons ambiguous. Tonnage in millions of SHORT tons (report note 6 says metric, but p192 gives Measured 19.7 Mtonnes = 21.7 Mtons and the cut-off is per short ton). (p37)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-04-02",
+     "t": 7.57,
+     "tu": "M short tons",
+     "grade": 0.32,
+     "gu": "% TREO",
+     "cont": 22509,
+     "cu": "t TREO (payable)",
+     "note": "Proven reserve, 7,570,098 SHORT tons (not converted to metric). Also 0.760% Nb2O5, 2.70% TiO2, 71.5 ppm Sc; TREO grade column in second table 3,232 ppm. Contained figure is payable TREO stated in Table 15-5 (after ~92% recovery), not in-situ. Tonnage in millions of SHORT tons (report note 6 says metric, but p192 gives Measured 19.7 Mtonnes = 21.7 Mtons and the cut-off is per short ton). (p205)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-04-02",
+     "t": 38.36,
+     "tu": "M short tons",
+     "grade": 0.35,
+     "gu": "% TREO",
+     "cont": 123115,
+     "cu": "t TREO (payable)",
+     "note": "38,359,365 SHORT tons (not converted). Also 0.759% Nb2O5, 2.67% TiO2, 68.8 ppm Sc; TREO 3,489 ppm. Contained is payable TREO as stated. Tonnage in millions of SHORT tons (report note 6 says metric, but p192 gives Measured 19.7 Mtonnes = 21.7 Mtons and the cut-off is per short ton). (p205)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 3441,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8% of US$3,441M, 100% equity and 100% ownership basis, constant (real) Q1 2027 US dollars, single base price case (p46, p516). The narrative text on the same pages gives US$3,414M instead."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 4111,
+     "unit": "US$M",
+     "text": "Pre-tax NPV8 of US$4,111M in the summary and economic results tables (p32, p46, p516). The narrative text on p46 and p516 gives US$4,079M instead."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 22.8,
+     "unit": "%",
+     "text": "After-tax IRR of 22.8% on the base case (p32, p46, p516)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 24.0,
+     "unit": "%",
+     "text": "Pre-tax IRR of 24.0% in the tables (p32, p46, p516). The text gives 23.9% (p46) and 22.8% (p516)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.93,
+     "unit": "years",
+     "text": "After-tax payback of 2.93 years, counted from the start of production (p46, p510, p517)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 1849,
+     "unit": "US$M",
+     "text": "Initial capital of US$1,849M including contingency of US$233M, described as 14% on p32 and p44 but as 18% in Table 22-9 (p44-45, p516)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 2170,
+     "unit": "US$M",
+     "text": "Sustaining capital of US$2,170M LOM, including US$96M of closure and reclamation, in Table 1-2 (p44-45). Table 22-8 gives US$2,074M without closure (p516)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 4019,
+     "unit": "US$M",
+     "text": "Total capital of US$4,019M including sustaining and closure costs (p32, p45). Excluding closure, it is US$3,923M (p515-516)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 40,
+     "unit": "years",
+     "text": "40 years of operation; the reserve supports a 43-year LOM including 3 years of development (p38, p46)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 268.78,
+     "unit": "US$/short ton processed",
+     "text": "LOM operating cost of US$268.78 per short ton processed, in Q2 2026 US$ (p45). Section 22 gives US$265.36 and US$265.94/t (p515), and the results table shows US$255/ton (p47, p517)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 71.34,
+     "unit": "US$/short ton ore",
+     "text": "LOM mining cost of US$71.34 per short ton of ore processed (p45). Table 22-7 gives US$70.95/t (p515), and the reserve cut-off inputs use US$46.14/t mined (p205)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 62.79,
+     "unit": "US$/lb NdPr oxide",
+     "text": "NdPr oxide is priced at a constant US$62.79/lb in Table 22-6 (p513); the text on p514 says US$62.78/lb. Tb2O3 is US$1,858.04/lb in the table but US$2,048.21/lb in the text, and Dy2O3 is US$537.26/lb vs US$592.25/lb (p513-515)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 8282,
+     "unit": "short tons ferroniobium per ye",
+     "text": "Steady-state ferroniobium production of about 8,282 t/y in full production years (p38, p204). Over the LOM the project produces 25,923 st NdPr oxide, 690 st Tb oxide and 2,649 st Dy oxide in total, but no annual REE figure is stated (p32, p512)."
+    }
+   ],
+   "flags": [
+    "Not a rare-earth-primary project: Elk Creek is a Nb-Sc-Ti-REE carbonatite. By value, niobium and scandium lead (LOM revenue: Nb US$9,781M, Sc US$14,331M, REE US$9,378M) (p46).",
+    "NPV/IRR differ between text and tables. The tables give pre-tax NPV8 US$4,111M / IRR 24.0% and after-tax NPV8 US$3,441M / IRR 22.8%. The text gives US$4,079M / 23.9% (p46), and US$4,079M with a pre-tax IRR of 22.8% (p516). I used the table values.",
+    "Rare earths LOM revenue is US$9,378M on p46 but US$9,781M on p517. The components sum to 9,378, so the p517 figure looks like the niobium figure copied in by mistake.",
+    "Contingency on initial capex is stated as 14% (p32, p44) and as 18% (Table 22-9, p516). US$233M / US$1,616M is about 14%.",
+    "Opex is given as US$268.78/st (p45), US$265.36/st and US$265.94/st (p515), and US$255/ton (p47, p517). The cost basis is Q2 2026 US$ (p45) vs Q1 2027 constant US$ (p510).",
+    "Units: the report uses short tons. The resource table header says 'Mtons' and US$218/ton, but its note 6 says metric tonnes and the text and sensitivity use a US$240/tonne cut-off (p189-190). The 240 cut-off sensitivity row (189.8 Mt) does not match the 209.1 Mt M+I. Reserve tonnages are short tons and are recorded as stated, not converted.",
+    "Reserve TREO: payable TREO is 145,625 t in Table 15-5 (p205), 'contained TREO' 53,309 st in Table 22-2 (p512, equal to the sum of REE product tons) and payable TREO 44,354 st in Table 22-4 (p513). These are not on the same basis.",
+    "Ore mined/processed is described as 'Probable Mineral Reserves' on p511-512, although the reserve includes 7.57 Mst Proven.",
+    "Rare-earth price assumptions differ between Table 22-6 and the text (Tb, Dy, SEG, heavies) (p513-515).",
+    "PDF metadata creation date is 10 Aug 2026 and modification date 9 Oct 2026. The report effective and issue dates are both 10 Aug 2026."
+   ]
+  },
+  {
+   "file": "Koppamurra_PFS_20260625.pdf",
+   "project": "Koppamurra Rare Earths Project",
+   "company": "Australian Rare Earths Limited (ASX: AR3)",
+   "title": "Australian Rare Earths - Pre-Feasibility Study and maiden Ore Reserve confirm Koppamurra as a compelling project (PFS, JORC 2012, 25 June 2026)",
+   "dtype": "PFS announcement (JORC) with appended PFS Executiv",
+   "pdate": "2026-06-25",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     16
+    ]
+   ],
+   "occ": 3808,
+   "prj": 736,
+   "comp": 313,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.9,
+     "tu": "Mt",
+     "grade": 773,
+     "gu": "ppm TREO",
+     "cont": 0.7,
+     "cu": "kt TREO",
+     "note": "Ionic adsorption clay. TREO-CeO2 is 502 ppm and MREO is 25.1% of TREO. Contained TREO is computed as tonnes x grade (0.9 Mt x 773 ppm) and is not stated in the document. The 2026 MRE has no effective date. (p8)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 113,
+     "tu": "Mt",
+     "grade": 766,
+     "gu": "ppm TREO",
+     "cont": 86.6,
+     "cu": "kt TREO",
+     "note": "TREO-CeO2 502 ppm; MREO 25.3% of TREO. Contained computed (113 Mt x 766 ppm), not stated. (p8)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 130,
+     "tu": "Mt",
+     "grade": 737,
+     "gu": "ppm TREO",
+     "cont": 95.8,
+     "cu": "kt TREO",
+     "note": "TREO-CeO2 486 ppm; MREO 25.3% of TREO. Contained computed (130 Mt x 737 ppm), not stated. (p8)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-25",
+     "t": 26,
+     "tu": "Mt",
+     "grade": 920,
+     "gu": "ppm TREO",
+     "cont": 23.9,
+     "cu": "kt TREO",
+     "note": "Koppamurra: Maiden Ore Reserve, all Probable, converted from Measured and Indicated only. TREO-CeO2 602 ppm. Contained computed (26 Mt x 920 ppm), not stated. The reserve text gives no cut-off; the reserve was defined by pit optimisation with 95% mining recovery (p32 of PDF). (p8)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 858,
+     "unit": "A$M",
+     "text": "Base Case (average of Adamas and Argus Q2 2026 long-term Western forecasts) post-tax NPV8 of A$858M, valued at FID, 100% owned (p1, p3, p15). The Western Spot case gives A$2,481M and the Price Floor case A$665M (p15)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1196,
+     "unit": "A$M",
+     "text": "Base Case pre-tax NPV8 of A$1,196M. The Western Spot case gives A$3,443M and the Price Floor case A$929M (p3, p15)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 99,
+     "unit": "%",
+     "text": "Base Case post-tax IRR of 99%. The Western Spot case gives 270% and the Price Floor case 83% (p3, p15)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 113,
+     "unit": "%",
+     "text": "Base Case pre-tax IRR of 113%. The Western Spot case gives 291% and the Price Floor case 96% (p3, p15)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 0.9,
+     "unit": "years",
+     "text": "Base Case post-tax payback of 0.9 years from first production. The Western Spot case gives 0.4 years and the Price Floor case 1.1 years (p3, p15)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 178,
+     "unit": "A$M",
+     "text": "Class 4 initial capex of A$178M including about 25% contingency (A$35M). It excludes the mining fleet because mining is contracted (p13)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 45,
+     "unit": "A$M",
+     "text": "LOM sustaining capital of A$45M, about A$3M per year, in the PFS report (p58)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 12,
+     "unit": "years",
+     "text": "Initial PFS mine life of 12 years at 3 Mtpa (p1, p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 139,
+     "unit": "US$/kg TREO basket",
+     "text": "Base Case TREO basket price of US$139/kg with NdPr at US$160/kg and 75% payability. The Western Spot case uses US$288/kg basket (NdPr US$121/kg) and the Price Floor case US$121/kg basket (NdPr US$110/kg floor) (p15)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 20.8,
+     "unit": "US$/dry t ore",
+     "text": "Operating cost excluding royalties of US$20.80 per dry tonne ore (A$96M per year at 3 Mt and USD:AUD 0.65) (p13)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 9.32,
+     "unit": "US$/dry t ore",
+     "text": "Contract mining cost of US$9.32 per dry tonne ore (A$43M per year). Unit rates are A$4.2/t for waste and A$5.4/t for ore (p13)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 38.32,
+     "unit": "US$/kg TREO",
+     "text": "Base Case AISC of US$38.32/kg TREO. The Western Spot case gives US$41.83/kg and the Price Floor case US$37.86/kg. Operating cost excluding royalties is US$34.14/kg TREO (p3, p15)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1860,
+     "unit": "t TREO per year",
+     "text": "Average annual production of 1,860 t TREO in MREO, including 435 t NdPr, 57 t Dy+Tb and 238 t Y. The annual average excludes the final partial year (p3, p14)."
+    }
+   ],
+   "flags": [
+    "The opex table divides by annual TREO production of 1,860 t in the announcement (p13), but the same table in the PFS report (p58) is headed 1,830 t. Both give US$34.14/kg TREO.",
+    "Processing is 51% of opex in the announcement table (p13) and 52% in the report table (p58).",
+    "Ore Reserve grade is 920 ppm TREO, while the feed grade in Table 1 is 924 ppm (LOM) and 927 ppm (annual average). The LOM ore mined of 34.9 Mt includes 'production target material beyond the current Ore Reserve': about 29% of the production target is Inferred (p1, p14).",
+    "No effective date is given for the 2026 MRE. Resource and reserve tables are cited from the companion ASX release of 25 June 2026, 'Maiden Ore Reserve positions Koppamurra for development'.",
+    "Three price cases are given; the Base Case is the company's stated case. A typo on p2 reads 'non-Cina sources'.",
+    "The deposit straddles South Australia and Victoria: royalties include SA and Victorian government royalties plus a 0.5% vendor royalty (p14)."
+   ]
+  },
+  {
+   "file": "Ashram_PEA_202606.pdf",
+   "project": "Ashram Rare Earths and Fluorspar Project",
+   "company": "Mont Royal Resources Ltd (ASX: MRZ; TSXV: MRZL)",
+   "title": "Mont Royal Resources - Updated Preliminary Economic Analysis Confirms Ashram as a Major Long-Life North American Rare Earths Development Project (PEA, NI 43-101 / JORC 2012, 9 June 2026)",
+   "dtype": "PEA announcement (NI 43-101 study; JORC 2012 resou",
+   "pdate": "2026-06-09",
+   "pages": [
+    [
+     1,
+     5
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     22,
+     27
+    ]
+   ],
+   "occ": 595563,
+   "prj": 3296,
+   "comp": 481,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 73.2,
+     "tu": "Mt",
+     "grade": 1.89,
+     "gu": "% TREO",
+     "cont": 1383,
+     "cu": "kt TREO",
+     "note": "Ashram (A-Zone, B-Zone, Breccia Classic): TREO includes Y2O3. NdPr is 21.2% of TREO and DyTb 0.7%; CaF2 is 6.6%. Contained TREO is computed (73.2 Mt x 1.89%) and is not stated. This is the 2025 MRE released 1 Oct 2025, with CIM categories reconciled to JORC; no effective date is given. The BD-Zone is excluded. (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 131.1,
+     "tu": "Mt",
+     "grade": 1.91,
+     "gu": "% TREO",
+     "cont": 2504,
+     "cu": "kt TREO",
+     "note": "Ashram (A-Zone, B-Zone, Breccia Classic): TREO includes Y2O3. NdPr is 21.4% of TREO and DyTb 0.5%; CaF2 is 4.0%. Contained computed (131.1 Mt x 1.91%), not stated. (p10)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 2026,
+     "unit": "C$M",
+     "text": "Post-tax NPV8 (real) of CAD$2,026M (rounded to CAD$2.03B in the highlights), using Adamas Q2 2026 long-term price forecasts. It includes CAD$342M of refundable CTM ITC credits and treats the access road as an opex tariff (p2, p4, p27). Sensitivity: CAD$3,363M at 5% and CAD$1,448M at 10% discount (p27)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 3440,
+     "unit": "C$M",
+     "text": "Pre-tax NPV8 (real) of CAD$3,440M (p4, p27)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 22.0,
+     "unit": "%",
+     "text": "Post-tax IRR (real) of 22.0% (p2, p4, p27)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 25.6,
+     "unit": "%",
+     "text": "Pre-tax IRR (real) of 25.6% (p4, p27)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.9,
+     "unit": "years",
+     "text": "Post-tax payback of 3.9 years from the start of production (p2, p27)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 1231,
+     "unit": "C$M",
+     "text": "Initial capex of CAD$1,231M including 30% contingency (CAD$284M), covering the Ashram mine and concentrator plus the Saguenay hydromet refinery. It excludes the access road (about CAD$684M standalone), which is charged as an opex tariff. The estimate is AACE Class 5, ±50% (p23-24)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 299,
+     "unit": "C$M",
+     "text": "LOM sustaining capital of CAD$299M including contingency (p23)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 1605,
+     "unit": "C$M",
+     "text": "Total LOM capital of CAD$1,605M including initial, sustaining, closure and post-closure costs with contingency (p23-24)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 30,
+     "unit": "years",
+     "text": "30-year PEA mine life at about 1.8 Mtpa. 53 Mt of mill feed is about 93% Indicated and 7% Inferred (p1, p11, p27)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 44.4,
+     "unit": "C$/kg saleable REO basket",
+     "text": "Real basket price of CAD$44.40/kg saleable REO from Adamas forecasts for 2026-2040, held flat after 2040. NdPr oxide is about US$125/kg for 2026-2030 and US$172-174/kg for 2031-2035. La and Ce are not payable (p22, p25)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 173.13,
+     "unit": "C$/t ore processed",
+     "text": "Average operating cost of CAD$173.13/t ore processed, CAD$306M per year (p24)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 12.29,
+     "unit": "C$/t ore processed",
+     "text": "Mining cost of CAD$12.29/t ore processed, CAD$22M per year (p24)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 17.99,
+     "unit": "C$/kg saleable REO",
+     "text": "LOM average C1 cash cost of CAD$17.99/kg saleable REO (p2, p5, p27). The opex table total is CAD$18.00/kg REO (p24)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 18.58,
+     "unit": "C$/kg saleable REO",
+     "text": "LOM average AISC of CAD$18.58/kg saleable REO (p2, p5, p27)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 17466,
+     "unit": "t saleable REO per year",
+     "text": "Average of about 17,466 t/y saleable REO, including 4,035 t/y NdPr, about 100 t DyTb and about 230 t Y2O3. The average excludes ramp-up. The product is mixed rare earth carbonate (MREC) at about 55% TREO (p2, p17, p27)."
+    }
+   ],
+   "flags": [
+    "The resource is reported as JORC 2012, but the categories were reconciled from CIM. The PEA itself is an NI 43-101 study. No MRE effective date is given; the resource was first reported in a prospectus dated 30 Sep 2025 and released 1 Oct 2025 (p7, p29).",
+    "Three cut-offs appear: CAD$287/t NMR for resource reporting, a calculated NMR cut-off of CAD$88/t, and CAD$217/t selected for the PEA mine plan (p9-11).",
+    "The access road capital (about CAD$684M) is excluded from capex and converted to an opex usage charge. No infrastructure agreement exists, so the economics depend on this assumption (p24).",
+    "Overall TREO recovery including ramp-up is only 51.3% (concentrator 63% times hydromet 72-91%) (p17, p27).",
+    "The file name says 'PEA_202606'; the announcement is dated 9 June 2026. All dollar values are CAD unless stated, and REO prices are in US$/kg (p22, p31)."
+   ]
+  },
+  {
+   "file": "Nolans_FID_20260521.pdf",
+   "project": "Nolans Rare Earths Project",
+   "company": "Arafura Rare Earths Limited (ASX: ARU)",
+   "title": "Arafura Rare Earths - Final Investment Decision to deliver Australia's first fully integrated ore-to-oxide project (FID announcement, JORC, 21 May 2026)",
+   "dtype": "FID announcement (JORC production target reference",
+   "pdate": "2026-05-21",
+   "pages": [
+    [
+     1,
+     5
+    ]
+   ],
+   "occ": 3799,
+   "prj": 34,
+   "comp": 14,
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "The combined Nolans facts are on the Nolans_Clarification_20260617.pdf object. The FID announcement gives no NPV, IRR or capex. It only refers to forecast financial information from the 28 Oct 2025 release (p5). The 17 June 2026 clarification sets out that information in full and supersedes it.",
+    "The FID announcement itself states planned production of 4,440 t/y NdPr oxide (p3, from the 11 Nov 2022 Project Update) and a 38-year initial life of mine (p4). Both match the clarification.",
+    "FID is conditional: financing, including debt and equity and shareholder approval at a July 2026 EGM, is still to be finalised. Construction is targeted from September 2026 (p1 footnote).",
+    "Offtake: 3,320 t/y is binding or supported (Hyundai/Kia 1,500, Siemens Gamesa 520, Traxys Europe 300, Traxys North America 500, and a non-binding EFA CMSR Letter of Support for 500). That is 93% of the target of 3,570 t/y (80% of production) (p3).",
+    "The A$25.2B Gross Territory Product benefit is an economic-impact figure from ACIL Allen (2024), not a project NPV (p4).",
+    "The FID release says the forecast financial information comes from the 'Quarterly Report dated 28 October 2025' (p5). The clarification calls the 28 Oct 2025 source an 'Investor Presentation' announcement (p1)."
+   ]
+  },
+  {
+   "file": "Nolans_Clarification_20260617.pdf",
+   "project": "Nolans Rare Earths Project",
+   "company": "Arafura Rare Earths Limited (ASX: ARU)",
+   "title": "Arafura Rare Earths - Clarification - Project Economics (updated FFI vs 2022 Nolans Project Update, JORC production target, 17 June 2026)",
+   "dtype": "Clarification announcement - project economics (JO",
+   "pdate": "2026-06-17",
+   "pages": [
+    [
+     1,
+     17
+    ]
+   ],
+   "occ": 3799,
+   "prj": 34,
+   "comp": 14,
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1859,
+     "unit": "US$M",
+     "text": "Base case post-tax NPV8 of US$1,859M, real, ungeared and 100% equity, over a 38-year operating period (p2, p13-14). The Incentive case gives US$2,327M; the 2022 Project Update gave US$1,693M."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 18.1,
+     "unit": "%",
+     "text": "Base case post-tax IRR of 18.1%. The Incentive case gives 20.1%; the 2022 Project Update gave 19.3% (p2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 998,
+     "unit": "US$M",
+     "text": "Pre-production capital of US$998M in the base and incentive cases, about A$1,723M excluding escalation. It excludes other pre-production costs and escalation (US$106M) and contingency (US$87M) (p1-2, p5)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 1191,
+     "unit": "US$M",
+     "text": "Total capital of US$1,191M: pre-production capital US$998M, other pre-production costs and escalation US$106M, and contingency US$87M. The 2022 Project Update gave US$1,135M (p2)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 38,
+     "unit": "years",
+     "text": "38-year life based on Ore Reserves plus Inferred Resources, or 33 years on reserves only. This includes a two-year ramp-up and five years treating low-grade stockpiles (p1, p12, p14)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4440,
+     "unit": "t NdPr oxide per year",
+     "text": "Average NdPr oxide production of 4,440 t/y after the two-year ramp-up and excluding the final low-grade stockpile years. There is also 573 t/y SEG/HRE oxide and 144,393 t/y of 54% P2O5 phosphoric acid (p1, p15)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 136,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Base case LOM NdPr oxide price of US$136/kg, real, from a blend of CRU and Adamas forecasts. The price is US$117/kg during the 7-year offtake period. Incentive case prices are US$154/kg (LOM) and US$130/kg (offtake) (p1, p3)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 46.4,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Mine-gate operating cost of US$46.4/kg NdPr, or US$31.9/kg net of the phosphoric acid credit. This is steady-state, base and incentive cases (p2, p7)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 49.2,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Total C1 cost including product transport of US$49.2/kg NdPr, which is US$218.6M per year at steady state (p7)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 21.7,
+     "unit": "US$/t ore mined",
+     "text": "Contract mining cost of US$21.7/t ore mined, US$26.4M per year (p10)."
+    }
+   ],
+   "flags": [
+    "This document supersedes the FID release for economics. It restates the forecast financial information shown in the 22 May 2026 Investor Presentation, which is the same as the 28 Oct 2025 table, and reconciles it to the 2022 Project Update. All Nolans fs_ facts are recorded here and the FID object carries none.",
+    "Two price cases are given: Base (the company reference) and Incentive. The fs_ facts use Base, and Incentive values are noted in the text. No pre-tax NPV is given.",
+    "The text layer shows the SEG/HRE oxide figure as '5733' because footnote marker 3 is attached to 573 t/y (p1-2). The 2022 figure of 474 t/y excluded 99 t/y of HRE.",
+    "The fs_opex_per_t fact is in US$/kg NdPr, not per tonne ore. The US$46.4/kg (mine gate) and US$49.2/kg (C1 incl. product transport) figures are both from Table 1 (p7).",
+    "Pre-production capital in AUD (A$1,723M excluding escalation) has a different scope from the 2022 A$1,590M estimate (p5).",
+    "No Mineral Resource or Ore Reserve tonnages are stated in either Nolans file. Only the class proportions are given: resources 9% Measured, 54% Indicated and 37% Inferred, and the production target 12% Proved, 62% Probable and 26% Inferred (p18).",
+    "Table 7 on p12 is mistitled 'Project Contractor Summary'; it actually shows product transport costs."
+   ]
+  },
+  {
+   "file": "Donald_Ph1_BFS_20260331.pdf",
+   "project": "Donald Rare Earth and Mineral Sands Project (Phase 1, MIN5532)",
+   "company": "Astron Limited (ASX: ATR); 51% Astron / Energy Fuels earning 49% in JV Donald Project Pty Ltd",
+   "title": "Astron - Bankable Feasibility Study - Donald Project Phase 1 (BFS, JORC 2012, 31 March 2026)",
+   "dtype": "BFS announcement (JORC) with appended BFS Summary ",
+   "pdate": "2026-03-31",
+   "pages": [
+    [
+     1,
+     10
+    ],
+    [
+     17,
+     23
+    ],
+    [
+     35,
+     36
+    ],
+    [
+     40,
+     40
+    ]
+   ],
+   "occ": 1094911,
+   "prj": 136,
+   "comp": 309,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 972,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 400,
+     "tu": "Mt",
+     "grade": 4.2,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald MIN5532: Mineral sands. Grade is total heavy mineral (HM, +20/-250 um) as % of ore, not REO. TREO is 1.4% of HM, and NdPr oxides are about 0.255% of HM. Monazite is 1.6% and xenotime 0.66% of HM. This is the 2025 MRE (updated 27 Feb 2026); no effective date is stated. Inclusive of reserves. (p35)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 110,
+     "tu": "Mt",
+     "grade": 3.5,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald MIN5532: Grade is % HM of ore. TREO is 1.3% of HM. Monazite is 1.6% and xenotime 0.60% of HM. (p35)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 20,
+     "tu": "Mt",
+     "grade": 2.3,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald MIN5532: Grade is % HM of ore. TREO is 1.1% of HM. Monazite is 1.2% and xenotime 0.51% of HM. (p35)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 185,
+     "tu": "Mt",
+     "grade": 5.5,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald RL2002 (excl. MIN5532): AMC 2016 MRE, reported to ASX 7 Apr 2016. Grade is % HM. Monazite is 2% of HM; no TREO grade is given. This is the Phase 2 area. (p36)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 454,
+     "tu": "Mt",
+     "grade": 4.2,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald RL2002 (excl. MIN5532): AMC 2016 MRE. Grade is % HM. Monazite is 2% of HM; no TREO grade is given. (p36)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 647,
+     "tu": "Mt",
+     "grade": 4.9,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald RL2002 (excl. MIN5532): AMC 2016 MRE. Grade is % HM. Monazite is 2% of HM; no TREO grade is given. (p36)"
+    },
+    {
+     "commodity_id": 972,
+     "class": "Proven+Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 810,
+     "tu": "Mt",
+     "grade": 4.5,
+     "gu": "% HM",
+     "cont": null,
+     "cu": null,
+     "note": "Donald Project area total Ore Reserves of 810 Mt at 4.5% HM, presumably MIN5532 plus RL2002. No class split or table is given in this document. Grade is % HM. Project reserve 810 Mt incl. 293 Mt on MIN5532 (Phase 1); not split Proven/Probable. (p2)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 758.7,
+     "unit": "A$M",
+     "text": "Base (BFS) case pre-tax real NPV8 of A$758.7M, valued at FID, unlevered, on a 100% project basis (p2, p4, p18). Other pre-tax NPV8 cases: China spot A$376.7M, Western spot A$1,395.9M, Argus incentive A$1,837.9M (p8)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 461.8,
+     "unit": "A$M",
+     "text": "Post-tax real NPV8 of A$461.8M (A$462M in the announcement), valued at FID and unlevered (p2, p18)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 19.3,
+     "unit": "%",
+     "text": "Pre-tax IRR of 19.3%, unlevered (p2, p18)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 15.6,
+     "unit": "%",
+     "text": "Post-tax IRR of 15.6%, unlevered (p2, p18)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 6.0,
+     "unit": "years",
+     "text": "Payback of 6.0 years from the start of operations (p4, p18)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 450.4,
+     "unit": "A$M",
+     "text": "Execution capex of A$450.4M, real Q4 2025, AACE Class 2 (-5%/+15%), including A$39.2M contingency (p1, p19-20)."
+    },
+    {
+     "type": "fs_peak_funding",
+     "value": 546.2,
+     "unit": "A$M",
+     "text": "Total pre-production funding requirement of A$546.2M (nominal), including capex, working capital, DSRA and finance costs during construction. Target gearing is 55% with a A$300M senior debt facility (p9, p18)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 5.1,
+     "unit": "A$M per year",
+     "text": "Sustaining capital of about A$5.1M per year (A$5,098,442, or A$0.68/t ore) (p22). The LOM average is A$5.0M/yr and the first five years average A$7.1M/yr (p4)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 39.5,
+     "unit": "years",
+     "text": "Phase 1 life of mine is 39.5 years at 7.5 Mtpa. The approved Work Plan covers about the first 19 years (Phase 1A) (p4, p27-28)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 7131,
+     "unit": "t REEC (dry) per year",
+     "text": "Average production of 7,131 dry t/y rare earth element concentrate and 192,101 t/y heavy mineral concentrate over the LOM. The first five years average about 9,000 t/y REEC and 218,000 t/y HMC (p3, p21). REEC is a monazite/xenotime concentrate, not separated oxide."
+    }
+   ],
+   "flags": [
+    "Mineral sands project: all resource and reserve grades are % heavy mineral (HM) of ore, not REO. TREO is reported only as a percentage of the HM (1.1-1.4% of HM for MIN5532). Rare earth output is a concentrate (REEC), and revenue is shared with HMC (zircon and titanium).",
+    "The price basis for REEC differs. The announcement says CIF China using Argus H2 2025 forecasts (p6). The appended report says DAP U.S. using Argus Q4 2025 forecasts (p19).",
+    "Dollar bases differ: real March 2026 (p1, p4), real November 2025 for capex (p1), real Q4 2025 for capex and pricing (p19), and Q1 2026 / Q1 2025 for opex (p21). The opex table is headed 'real terms Q1 2025'.",
+    "Execute capex is A$450.4M in the study but '~465' in the funding uses table (p9).",
+    "Cumulative free cash flow is A$3,299M in Table 1 (p4) and A$2,848M including construction capex in Table 2-1 (p18). The announcement also cites 'A$3.3 billion of free cash flows' (p2).",
+    "Ore Reserve: MIN5532 is 293 Mt at 4.5% HM (p40) and the project-area total is 810 Mt at 4.5% HM (p2). Neither has a Proved/Probable split in this document; the reserve table is in the 27 Feb 2026 release.",
+    "The MIN5532 MRE has no effective date. RL2002 and Jackson resources are from the 2016 AMC estimate. Jackson (RL2003, 823 Mt at 4.8% HM) is a separate Astron project and is excluded from the resource rows.",
+    "Pre-tax NPV is the headline figure in the company highlights; post-tax is also given. The fs_ facts use the BFS (base) price case, and other rare earth price scenarios are pre-tax only (p8)."
+   ]
+  },
+  {
+   "file": "BrownsRange_DFS_20250915.pdf",
+   "project": "Browns Range Heavy Rare Earths Project (Wolverine deposit)",
+   "company": "Northern Minerals Limited (ASX: NTU)",
+   "title": "Northern Minerals - Browns Range Heavy Rare Earths Project Definitive Feasibility Study (DFS, JORC 2012, 15 Sep 2025)",
+   "dtype": "DFS announcement (JORC)",
+   "pdate": "2025-09-15",
+   "pages": [
+    [
+     1,
+     31
+    ]
+   ],
+   "occ": 813055,
+   "prj": 732,
+   "comp": 308,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-01-15",
+     "t": 0.1,
+     "tu": "Mt",
+     "grade": 0.91,
+     "gu": "% TREO",
+     "cont": 1000,
+     "cu": "t TREO",
+     "note": "Wolverine: TREO includes Y2O3; Dy2O3 0.84 kg/t, Tb4O7 0.12 kg/t (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-15",
+     "t": 4.9,
+     "tu": "Mt",
+     "grade": 1.13,
+     "gu": "% TREO",
+     "cont": 54400,
+     "cu": "t TREO",
+     "note": "Wolverine: TREO includes Y2O3; Dy2O3 1.00 kg/t, Tb4O7 0.15 kg/t (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-15",
+     "t": 2.4,
+     "tu": "Mt",
+     "grade": 0.63,
+     "gu": "% TREO",
+     "cont": 15100,
+     "cu": "t TREO",
+     "note": "Wolverine: TREO includes Y2O3 (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-15",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 0.95,
+     "gu": "% TREO",
+     "cont": 1500,
+     "cu": "t TREO",
+     "note": "Browns Range Pilot Plant stockpiles: Stockpile MRE originally reported Sep 2018; Measured is nil (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-15",
+     "t": 0.03,
+     "tu": "Mt",
+     "grade": 0.26,
+     "gu": "% TREO",
+     "cont": 90,
+     "cu": "t TREO",
+     "note": "Browns Range Pilot Plant stockpiles:  (p13)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.8,
+     "tu": "Mt",
+     "grade": 0.72,
+     "gu": "% TREO",
+     "cont": 5800,
+     "cu": "t TREO",
+     "note": "Wolverine (open pit): Ore Reserve, Table 7 (p15)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 4.19,
+     "tu": "Mt",
+     "grade": 0.92,
+     "gu": "% TREO",
+     "cont": 38500,
+     "cu": "t TREO",
+     "note": "Wolverine (underground): Ore Reserve, Table 7 (p15)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 0.77,
+     "gu": "% TREO",
+     "cont": 1500,
+     "cu": "t TREO",
+     "note": "BRPP stockpile: Includes ~16% Inferred material carried at zero grade (p15)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 187,
+     "unit": "A$M",
+     "text": "Base case (CRU base price forecast) pre-tax NPV8 real is A$187M; the CRU Divergence case gives A$705M (p3, p9)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 74,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV8 real is A$74M, rising to A$443M under the CRU Divergence price case (p9)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 12,
+     "unit": "%",
+     "text": "Base case pre-tax IRR about 12%; Divergence case 21% (p3, p9)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 10,
+     "unit": "%",
+     "text": "Base case post-tax IRR 10%; Divergence case 18% (p9)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 7.0,
+     "unit": "years",
+     "text": "Post-tax payback from first production is 7.0 years in the base case and 5.6 years in the Divergence case (p9, p26)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 592,
+     "unit": "A$M",
+     "text": "Pre-production capital of A$592M (A$591.96M by WBS) including A$77.5M contingency, AACE Class 2, covering about 12 months of pre-production mining (p3, p26)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 196.1,
+     "unit": "A$M",
+     "text": "Life-of-mine sustaining capital of A$196.1M over 11 operating years (TSF lifts, mine development, pumping), modelled as an operating cost item; from the DFS executive summary in Appendix 1 (p106)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11,
+     "unit": "years",
+     "text": "About 11-year life of mine (first to last concentrate) from 12 years of mining, based on the Production Target mine plan (p2, p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 107,
+     "unit": "US$/kg TREO basket",
+     "text": "Base case LOM average TREO basket price US$107/kg from CRU base case (Dy oxide US$636/kg, Tb oxide US$2,761/kg); the Divergence case uses US$138/kg; the implied current spot basket was US$50.90/kg (p3, p8)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 31.25,
+     "unit": "A$/kg TREO",
+     "text": "C1 operating cost A$31.25/kg TREO excluding corporate costs, the same in both price cases; about A$129M per year (p3, p8, p25)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 44.7,
+     "unit": "A$/kg TREO",
+     "text": "AISC A$44.70/kg TREO in the base case and A$46.90/kg in the Divergence case (p8)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 230.8,
+     "unit": "A$/t crusher feed",
+     "text": "LOM average C1 operating cost A$230.80 per tonne of crusher feed (mining, processing, G&A) (p25)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 118.75,
+     "unit": "A$/t production target materia",
+     "text": "Underground mining unit cost A$118.75/t of production target material; open pit is A$8.25/t total material or A$112.40/t of production target material; these include pre-production costs and exclude sustaining capital (p104)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4350,
+     "unit": "t TREO per year",
+     "text": "About 17,500 tpa xenotime concentrate at about 25% TREO, containing about 4,350 tpa TREO (p3, p8)."
+    }
+   ],
+   "flags": [
+    "Two price cases (CRU Base and CRU Divergence); Base case taken as the main case. Both are well above the stated spot basket of US$50.90/kg TREO.",
+    "The Production Target is about 85% Probable Reserve and 15% Inferred (p3), while the cautionary statement on p5 gives Measured ~2% / Indicated ~84% / Inferred ~14%.",
+    "Reserve cut-off is defined as net profit per tonne (NPR) and not as a grade.",
+    "Sustaining capital (A$196.1M) is from the Appendix 1 executive summary at PDF page 106, which is outside the main page range.",
+    "Economics assume the Iluka supply agreement stays in place; some of its conditions precedent have passed their dates (p5)."
+   ]
+  },
+  {
+   "file": "Dubbo_Scoping_20250711.pdf",
+   "project": "Dubbo Project (Toongi deposit) - Heap Leach Option",
+   "company": "Australian Strategic Materials Ltd (ASX: ASM)",
+   "title": "Australian Strategic Materials - Dubbo Project Heap Leach Scoping Study (Scoping Study, JORC 2012, 11 Jul 2025)",
+   "dtype": "Scoping Study announcement (JORC)",
+   "pdate": "2025-07-11",
+   "pages": [
+    [
+     1,
+     7
+    ],
+    [
+     13,
+     18
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     42,
+     47
+    ],
+    [
+     50,
+     55
+    ]
+   ],
+   "occ": 3809,
+   "prj": 733,
+   "comp": 310,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 42.81,
+     "tu": "Mt",
+     "grade": 7400,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Toongi: 2017 MRE (Mining One), not updated. TREO excludes Y2O3 (Y2O3 1,400 ppm reported separately); MREO 1,660 ppm; ZrO2 1.89%, Nb2O5 0.45%. Cut-off not stated in the pages read. (p26)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 32.37,
+     "tu": "Mt",
+     "grade": 7400,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Toongi: 2017 MRE; TREO excludes Y2O3; MREO 1,670 ppm (p26)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 967,
+     "unit": "A$M",
+     "text": "Base case (blended Project Blue/Adamas prices) pre-tax NPV8 A$967M, real; the Adamas price case gives A$1,468M (p2, p5, p52)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 570,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV8 A$570M; Adamas case A$921M (p5, p52)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 18.3,
+     "unit": "%",
+     "text": "Base case pre-tax IRR 18.3%; Adamas case 22.9% (p5)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 14.8,
+     "unit": "%",
+     "text": "Base case post-tax IRR 14.8%; Adamas case 18.4% (p5)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 5.8,
+     "unit": "years",
+     "text": "Payback 5.8 years in the base case and 4.3 years in the Adamas case (p5, p52)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 740,
+     "unit": "A$M",
+     "text": "Capital cost A$740M real including A$103M (18%) contingency, AACE Class 5 (±50%); excludes off-site roads, HV powerline and construction camp (p4, p43-44)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 311,
+     "unit": "A$M",
+     "text": "Sustaining capital assumed at A$7M per year, totalling A$311M real over the 42-year operation (p43)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 42,
+     "unit": "years",
+     "text": "42-year mine life at 1 Mtpa using only the 42.81 Mt Measured resource (p3, p5)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 130,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Base case blended Project Blue and Adamas forecast: NdPr US$130/kg, Tb US$1,410/kg, Dy US$410/kg; Adamas case NdPr US$154/kg, Tb US$1,539/kg, Dy US$500/kg; spot at release NdPr US$64.15/kg (p5)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 39,
+     "unit": "US$/kg NdPr oxide",
+     "text": "C1 operating cost allocated to NdPr on a revenue basis is US$39/kg over years 3-15 and US$47/kg over the LOM, after the CMPTI tax incentive; opex is about A$93M a year (p2, p5, p52)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1157,
+     "unit": "t NdPr oxide per year",
+     "text": "Average NdPr oxide output 1,157 tpa in years 3-15 (1,037 tpa LOM), plus Tb oxide 13 tpa and Dy oxide 72 tpa (p2, p5)."
+    }
+   ],
+   "flags": [
+    "The 2021 OFS capital cost is given as A$1,678M on p2 and as A$1,687M on p44.",
+    "Opex is given as A$93M per annum (p4-6, p51), but the table on p5 shows an average of A$88-91M per annum after the CMPTI benefit.",
+    "In the resource table, TREO excludes Y2O3 (footnote p26).",
+    "The 2017 MRE effective date and cut-off grade were not found in the pages read.",
+    "Pre-tax NPV in Table 14 (p52) has no discount rate in its label; p5 states 8%."
+   ]
+  },
+  {
+   "file": "Nechalacho_Scoping_20250728.pdf",
+   "project": "Tardiff deposit (Nechalacho Upper Zone)",
+   "company": "Vital Metals Limited (ASX: VML)",
+   "title": "Vital Metals - Tardiff Scoping Study (Scoping Study, JORC 2012, 28 Jul 2025)",
+   "dtype": "Scoping Study announcement (JORC)",
+   "pdate": "2025-07-28",
+   "pages": [
+    [
+     1,
+     15
+    ],
+    [
+     17,
+     17
+    ],
+    [
+     21,
+     28
+    ]
+   ],
+   "occ": 3816,
+   "prj": 3540,
+   "comp": 620,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2024-12-18",
+     "t": 7.6,
+     "tu": "Mt",
+     "grade": 1.48,
+     "gu": "% TREO",
+     "cont": 112,
+     "cu": "kt TREO",
+     "note": "Tardiff: TREO includes Y2O3; NdPr contained 27 kt; Nb2O5 0.24% (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-18",
+     "t": 41.0,
+     "tu": "Mt",
+     "grade": 1.29,
+     "gu": "% TREO",
+     "cont": 528,
+     "cu": "kt TREO",
+     "note": "Tardiff: NdPr contained 131 kt; Nb2O5 0.25% (p10)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-18",
+     "t": 144.1,
+     "tu": "Mt",
+     "grade": 1.31,
+     "gu": "% TREO",
+     "cont": 1883,
+     "cu": "kt TREO",
+     "note": "Tardiff: NdPr contained 477 kt; Nb2O5 0.32% (p10)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 776,
+     "unit": "US$M",
+     "text": "Base case pre-tax NPV8 (ungeared) US$776M; at June 2025 SMM spot prices it is US$383M (p1, p4, p6, p27)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 445,
+     "unit": "US$M",
+     "text": "Base case post-tax NPV8 US$445M; at spot prices US$176M (p1, p4, p27)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 32,
+     "unit": "%",
+     "text": "Base case pre-tax IRR 32%; 22% at spot prices (p4, p6)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 25.5,
+     "unit": "%",
+     "text": "Base case post-tax IRR 25.5%; 15.8% at spot prices (p4, p27)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.25,
+     "unit": "years",
+     "text": "Payback 39 months from first production in Table 1 (p4); the text on p27 says payback occurs in Year 4. (39 months)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 291,
+     "unit": "US$M",
+     "text": "Pre-production capital US$291M (A$455M) including 35% contingency (US$68M) and 15% owner's costs, AACE Class 5 (±40%) (p1, p21-22)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 0.25,
+     "unit": "US$M per year",
+     "text": "Sustaining capital US$0.25M a year for 11 years plus US$5M in year 6 for replacement parts (p22)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11,
+     "unit": "years",
+     "text": "Initial 11-year life of mine from a starter open pit that takes about 15% of the MRE (p1, p13)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 90,
+     "unit": "US$/kg NdPr",
+     "text": "Base case Nd and Pr US$90/kg each, Tb US$1,322/kg (US$1,321 on p23 and p26), Dy US$338/kg (US$337 on p23 and p26); 50% REE payability and 0% Nb payability; spot case NdPr US$60/kg (p1, p26-27)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 24,
+     "unit": "US$/t",
+     "text": "Operating cost US$24 per dry tonne including 20% contingency, about US$10M per month over a 7-month season; p1 says per tonne mined, p23 says per DMT feed (p1, p22-23)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 3.5,
+     "unit": "US$/t feed",
+     "text": "Mining cost US$3.5 per dry tonne of feed (p23)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 56,
+     "unit": "kt concentrate per year",
+     "text": "About 56 kt per year of mixed concentrate at 26.4% TREO and 3.3% Nb2O5, at 45.1% global TREO recovery (p1, p14)."
+    }
+   ],
+   "flags": [
+    "The file name says Nechalacho, but the document is the Tardiff Scoping Study. Tardiff is the Upper Zone of the Nechalacho project.",
+    "Payback is 39 months in Table 1 (p4) but 'occurs in Year 4' in the text (p27).",
+    "Base Tb/Dy prices are US$1,322/US$338 per kg on p1, p6 and p27, but US$1,321/US$337 on p23 and p26.",
+    "SMM spot Tb is US$770/kg in Table 11 (p26) and US$881/kg in the sensitivity text (p6, p27).",
+    "Opex US$24/t is described as per tonne mined on p1 and per DMT feed on p23.",
+    "Post-tax IRR is shown as 26% in the sensitivity table on p4 and as 25.5% elsewhere.",
+    "The production target includes about 32% Inferred material."
+   ]
+  },
+  {
+   "file": "Tanbreez_PEA_20250331.pdf",
+   "project": "Tanbreez Rare Earth Project (Fjord and Hill deposits)",
+   "company": "Critical Metals Corp. (Nasdaq: CRML) with European Lithium Ltd (ASX: EUR)",
+   "title": "Critical Metals Corp. - Tanbreez Rare Earth Project Preliminary Economic Assessment (PEA/Scoping Study, JORC 2012, 31 Mar 2025)",
+   "dtype": "Preliminary Economic Assessment / Scoping Study by",
+   "pdate": "2025-03-31",
+   "pages": [
+    [
+     3,
+     6
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     39,
+     39
+    ],
+    [
+     43,
+     45
+    ],
+    [
+     64,
+     72
+    ]
+   ],
+   "occ": 3744,
+   "prj": "NEW",
+   "comp": "NEW:crml",
+   "pname": "Tanbreez Rare Earth Project (Critical Metals Corp)",
+   "pstat": "EXPLORATION",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 8.76,
+     "tu": "Mt",
+     "grade": 0.44,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Fjord: ZrO2 1.63%, Nb2O5 0.17%. MRE by Al Maynard & Associates (2016, revised 30 Aug 2016), released to ASX 13 Mar 2025 as the maiden MRE (p43)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 13.8,
+     "tu": "Mt",
+     "grade": 0.42,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Fjord: ZrO2 1.55%, Nb2O5 0.16% (p43)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 16.66,
+     "tu": "Mt",
+     "grade": 0.33,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Hill: ZrO2 1.22%, Nb2O5 0.12% (p43)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 5.65,
+     "tu": "Mt",
+     "grade": 0.3,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Hill: ZrO2 1.11%, Nb2O5 0.11%. Project total 44.9 Mt @ 0.38% TREO (Ind 25.4 Mt @ 0.37%, Inf 19.5 Mt @ 0.39%) (p4, p12) (p43)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax",
+     "value": 2760,
+     "unit": "US$M",
+     "text": "Pre-tax NPV is given as a range: US$2,760M at a 15% discount rate (low) to US$3,570M at 12.5% (high), with no base case named; p6 gives US$2.7-3.4B instead (p14, p70)."
+    },
+    {
+     "type": "fs_npv_posttax",
+     "value": 2070,
+     "unit": "US$M",
+     "text": "After-tax NPV US$2,070M at 15% to US$2,680M at 12.5%, stated at a 25% tax rate on p70 but '5% of EBITDA' on p71 (p14, p70-71)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 180,
+     "unit": "%",
+     "text": "Pre-tax IRR about 180% (p6, p14, p70)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 160,
+     "unit": "%",
+     "text": "After-tax IRR about 160% (p70-71)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3,
+     "unit": "years",
+     "text": "Payback about 3 years (less than 3 years on p14) (p70-71)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 150,
+     "unit": "US$M",
+     "text": "Start-up capital US$150M (mine and process US$120M plus port US$30M); later phases add US$76M and US$69M for US$295M in total; total funding need about US$200M including US$50M for early operations (p4, p66, p69)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 295,
+     "unit": "US$M",
+     "text": "Total LOM capital US$295M (start-up 150 + 76 + 69); the summary table on p14 shows US$300M (p69)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 137,
+     "unit": "US$M",
+     "text": "Sustaining capital (3%) US$137M over the LOM; p14 shows US$100M (p69-70)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "25-year mine life, ramping from 0.25 Mtpa to 10 Mtpa, with 37.5 Mt of eudialyte ore extracted (p6, p70)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 690,
+     "unit": "US$/t eudialyte concentrate ba",
+     "text": "Rounded eudialyte concentrate basket price US$690 (Fjord) and US$510 (Hill); the unit is assumed to be US$ per tonne of concentrate (TREO component US$221.64 and US$167.64); feldspar US$110 and arfvedsonite US$50 (p64)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 50,
+     "unit": "US$/t",
+     "text": "Total operating cost US$50/t (mining 8, crushing and magnetic separation 14, G&A 12, port 8, contingency 8) in the cost summary; the financial summary on p14 implies US$233.58/t ROM (p66, p14)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 8,
+     "unit": "US$/t",
+     "text": "Mining (excavation and haulage) cost US$8/t (p66)."
+    }
+   ],
+   "flags": [
+    "Pre-tax NPV is US$2.7-3.4B on p6 but US$2.8-3.6B on p14 and p70-71; the discount rates are 12.5% and 15%, and there is no stated base case. The sensitivity chart on p72 shows NPV of about US$6,000M at 8% and uses a 9% rate for single-parameter sensitivities.",
+    "Tax is stated as 25% (p14, p70) and as '5% of EBITDA' (p71).",
+    "Capex is US$300M and sustaining US$100M in the p14 summary, against US$295M and US$137M in the detailed tables (p69-70). EBITDA is US$18,200M on p14 and US$18,458M on p70.",
+    "Opex is US$50/t in the cost summary (p66), while the p14 financial summary implies US$233.58/t ROM.",
+    "The resource table caption says '2016 MRE', but the text calls it the maiden MRE released 13 Mar 2025. The effective date is unclear and no cut-off is stated (JORC Table 1 mentions compilation at zero cut-off, p83).",
+    "The 'Notional Mining Reserve' (37.47 Mt, built from 90% of Indicated and 75% of Inferred) is not a JORC Ore Reserve and was not recorded as a reserve.",
+    "Hill deposit Indicated share of production is given as 88% (p3) and as 78% (p43, p45).",
+    "Price units on p64 are not labelled; US$/t of concentrate is assumed.",
+    "Ownership is described as 42% with the right to earn 92.5% (p5). The Nasdaq ticker CRML is not stated in the document."
+   ]
+  },
+  {
+   "file": "Kangankunde_FS_20240630.pdf",
+   "project": "Kangankunde Rare Earths Project Stage 1",
+   "company": "Lindian Resources Limited (ASX: LIN)",
+   "title": "Lindian Resources - Kangankunde Project Stage 1 Feasibility Study Results (FS, JORC 2012, 1 Jul 2024)",
+   "dtype": "FS announcement (JORC) with Feasibility Study Exec",
+   "pdate": "2024-07-01",
+   "pages": [
+    [
+     1,
+     6
+    ],
+    [
+     13,
+     14
+    ],
+    [
+     24,
+     26
+    ],
+    [
+     42,
+     46
+    ],
+    [
+     52,
+     61
+    ]
+   ],
+   "occ": 3804,
+   "prj": "NEW",
+   "comp": "NEW:lindian",
+   "pname": "Kangankunde Rare Earths Project (Lindian Resources)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 61,
+     "tu": "Mt",
+     "grade": 2.43,
+     "gu": "% TREO",
+     "cont": 298,
+     "cu": "kt NdPr",
+     "note": "Kangankunde: MRE announced 2 May 2024; NdPr 20.1% of TREO; contained is NdPr oxide, not TREO (p6)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 200,
+     "tu": "Mt",
+     "grade": 2.05,
+     "gu": "% TREO",
+     "cont": 834,
+     "cu": "kt NdPr",
+     "note": "Kangankunde: NdPr 20.4% of TREO (p6)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 23.7,
+     "tu": "Mt",
+     "grade": 2.9,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Kangankunde: Maiden Ore Reserve (June 2024), all Probable, from Indicated only. The source shows 676 kt 'contained NdPr', which matches contained TREO, not NdPr (see flags). NdPr is 19.7% of TREO. (p5)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 555,
+     "unit": "US$M",
+     "text": "Stage 1 post-tax NPV8 real US$555M (A$831M) at Project Blue 2024 forecast prices, Ore Reserves only (p1, p3, p55)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 794,
+     "unit": "US$M",
+     "text": "Pre-tax NPV8 real US$794M (A$1,189M) (p3, p55)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 80,
+     "unit": "%",
+     "text": "Post-tax IRR 80% (p1, p3)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 99,
+     "unit": "%",
+     "text": "Pre-tax IRR 99% (p3)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.5,
+     "unit": "years",
+     "text": "Post-tax payback 1.5 years from first production (1.25 years pre-tax) (p3, p56)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 40,
+     "unit": "US$M",
+     "text": "Pre-production capital US$40M (A$60M) including US$4.5M (12.5%) contingency (p1, p59)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 33.8,
+     "unit": "US$M",
+     "text": "LOM sustaining capital US$33.8M (p60)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 45,
+     "unit": "years",
+     "text": "Stage 1 life of mine 45 years on the 23.7 Mt Ore Reserve (p1, p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 109,
+     "unit": "US$/kg NdPr oxide",
+     "text": "LOM average NdPr price US$109/kg from the Project Blue forecast (US$82/kg in years 1-5; spot about US$50/kg); concentrate payability averages 64.8% (p4, p58)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 2.92,
+     "unit": "US$/kg TREO",
+     "text": "Average annual FOB operating cost US$2.92/kg TREO (about US$25M a year, excluding royalties), rounded to 2.9 in Table 1 (p1, p3-4)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 3.7,
+     "unit": "US$/kg TREO",
+     "text": "LOM AISC US$3.7/kg TREO (FOB and CIF), or US$20.0/kg NdPr oxide CIF (p3, p56)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 68,
+     "unit": "US$/t plant throughput",
+     "text": "Average annual operating cost US$30.6M including royalties, equal to US$68/t milled or US$3.71/kg TREO (p46)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 12,
+     "unit": "US$/t plant throughput",
+     "text": "Mining costs US$5.5M a year, about US$12/t of plant throughput (p46)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 15300,
+     "unit": "t concentrate per year",
+     "text": "About 15,300 tpa of 55% TREO monazite concentrate, containing about 8,400 tpa REO and about 1,640 tpa NdPr (p1)."
+    }
+   ],
+   "flags": [
+    "The file name date is 20240630, but the announcement is dated 1 July 2024. The appendix FS executive summary is dated June 2024.",
+    "In the Ore Reserve table (p5), the column 'Tonnes contained NdPr (kt)' shows 676, but 23.7 Mt x 2.9% gives about 687 kt TREO, so 676 is most likely contained TREO. NdPr would be about 135 kt.",
+    "Average annual EBITDA is US$84M on p1 and US$83.1M on p3.",
+    "Lindian is described as holding 66% of Rift Valley Resource Developments (p7), while the headline calls the project its own; economics appear to be on a 100% basis.",
+    "MRE effective date not stated (MRE announced 2 May 2024)."
+   ]
+  },
+  {
+   "file": "Makuutu_DFS_20230319.pdf",
+   "project": "Makuutu Rare Earths Project Stage 1 (RL 1693)",
+   "company": "Ionic Rare Earths Limited (ASX: IXR)",
+   "title": "Ionic Rare Earths - Makuutu Stage 1 Definitive Feasibility Study and Maiden Ore Reserve (DFS, JORC 2012, 20 Mar 2023)",
+   "dtype": "DFS announcement (JORC)",
+   "pdate": "2023-03-20",
+   "pages": [
+    [
+     1,
+     12
+    ],
+    [
+     19,
+     22
+    ],
+    [
+     29,
+     30
+    ]
+   ],
+   "occ": "NEW:makuutu",
+   "prj": "NEW",
+   "comp": "NEW:ionic",
+   "pname": "Makuutu Rare Earths Project (Ionic Rare Earths / Rwenzori Rare Metals)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 404,
+     "tu": "Mt",
+     "grade": 670,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Whole Makuutu MRE (ASX 3 May 2022); TREO-CeO2 450 ppm, Sc2O3 30 ppm; inclusive of Ore Reserves (p9)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 127,
+     "tu": "Mt",
+     "grade": 540,
+     "gu": "ppm TREO",
+     "cont": null,
+     "cu": null,
+     "note": "TREO-CeO2 360 ppm (p9)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 172.9,
+     "tu": "Mt",
+     "grade": 848,
+     "gu": "ppm TREO",
+     "cont": 146654,
+     "cu": "t TREO",
+     "note": "RL 1693 (Stage 1): Maiden Ore Reserve; TREO-CeO2 584 ppm, Sc2O3 30 ppm; contained TREO from p2 (p11)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 406,
+     "unit": "US$M",
+     "text": "Stage 1 pre-tax NPV8 (at 1 Jul 2023) US$406M (A$580M), with scandium by-product, 100% project basis, Adamas base case prices (p1, p5)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 278,
+     "unit": "US$M",
+     "text": "Post-tax NPV8 US$278M (A$397M) (p1, p5)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 32.7,
+     "unit": "%",
+     "text": "IRR 32.7%, labelled post-tax on p2 but given without pre/post label in Table 1 and on p1 and p4 (p2, p5)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3,
+     "unit": "years",
+     "text": "Post-tax payback about 3 years from first MREC production (p2, p5)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 120.8,
+     "unit": "US$M",
+     "text": "Pre-production capex US$120.8M including 10% contingency and the mining fleet, AACE Class 3 (±15%) (p2, p20-21)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 19.28,
+     "unit": "US$M",
+     "text": "Sustaining capex US$19.28M over the Stage 1 operation (p5, p21)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 35,
+     "unit": "years",
+     "text": "35-year Stage 1 life on RL 1693 at 5 Mtpa ROM (p1, p5)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 120.81,
+     "unit": "US$/kg TREO basket",
+     "text": "Long-term basket price US$120.81/kg excluding Sc2O3 (JORC Table 1, p47); the Adamas base-case basket rises from US$106.83/kg (2024) to US$138.53/kg (2035); Sc2O3 US$775/kg; 70% MREC payability; realised revenue about US$92/kg REO (p2, p20, p47)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 12.4,
+     "unit": "US$/t ore (dry)",
+     "text": "Opex (mining, processing, G&A) US$12.40 per dry tonne ore, or US$52.99/kg REO (US$46.13/kg after the Sc2O3 credit); p2 labels these figures AISC (p2, p5, p21)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 1.8,
+     "unit": "US$/t (wet) mined",
+     "text": "Mining cost estimated at US$1.80 per wet tonne mined for pit optimisation (p12)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1156,
+     "unit": "t REO per year (MREC)",
+     "text": "Average 1,156 tpa REO-equivalent in MREC over 35 years (about 1,300 tpa in the first 10 years) plus about 15 tpa Sc2O3 (p1, p5-6)."
+    }
+   ],
+   "flags": [
+    "Total REO production is 40,090 t on p1, 40.1 kt in Table 1 and 40,448 t on p6.",
+    "The 32.7% IRR is not clearly labelled pre- or post-tax (post-tax on p2, no label elsewhere).",
+    "US$12.40/t and US$53/kg are called AISC on p2 but OPEX in Table 1 (p5) and on p21.",
+    "The long-term basket price of US$120.81/kg (p47) is numerically identical to the US$120.81M capex. It may be a transcription error in the source.",
+    "The file name date is 20230319, but the announcement is dated 20 March 2023.",
+    "Table 4 area rows A, B, D and E have only one class value, and the extracted text does not show which column it is in, so they were not recorded. RL 1693 Indicated is stated as 259 Mt @ 740 ppm TREO (p9).",
+    "The text cites 'ASX: 3 May 2002' on p9; this is likely a typo for 2022.",
+    "IonicRE owns 51% of RRM (moving to 60%); economics are on a 100% basis."
+   ]
+  },
+  {
+   "file": "Araxa_MRE_20260810.pdf",
+   "project": "Araxá Project",
+   "company": "St George Mining Limited (ASX: SGQ)",
+   "title": "St George Mining - Araxá Project Updated Mineral Resource Estimate (MRE, JORC 2012, 11 Aug 2026)",
+   "dtype": "Mineral Resource Estimate announcement (JORC)",
+   "pdate": "2026-08-11",
+   "pages": [
+    [
+     1,
+     8
+    ],
+    [
+     26,
+     32
+    ]
+   ],
+   "occ": 3812,
+   "prj": "NEW",
+   "comp": "NEW:stgeorge",
+   "pname": "Araxa Rare Earths-Niobium Project (St George Mining)",
+   "pstat": "EXPLORATION",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-08-11",
+     "t": 33.2,
+     "tu": "Mt",
+     "grade": 3.81,
+     "gu": "% TREO",
+     "cont": 1265,
+     "cu": "kt TREO",
+     "note": "Araxá (primary TREO resource): NdPr 0.72%, Nb2O5 0.63%. Contained computed as tonnes x grade, not stated. (p2)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-08-11",
+     "t": 42.0,
+     "tu": "Mt",
+     "grade": 3.5,
+     "gu": "% TREO",
+     "cont": 1470,
+     "cu": "kt TREO",
+     "note": "Araxá (primary TREO resource): NdPr 0.67%, Nb2O5 0.54%. Contained computed as tonnes x grade. (p2)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-08-11",
+     "t": 36.0,
+     "tu": "Mt",
+     "grade": 3.43,
+     "gu": "% TREO",
+     "cont": 1235,
+     "cu": "kt TREO",
+     "note": "Araxá (primary TREO resource): NdPr 0.66%, Nb2O5 0.53%. Contained computed as tonnes x grade. (p2)"
+    }
+   ],
+   "facts": [],
+   "flags": [
+    "This is a resource-only document: it has no study economics and no Ore Reserve.",
+    "Contained TREO per class was computed as tonnes x grade (only the 3.98 Mt total is stated).",
+    "Measured+Indicated contained Nb2O5 is 435,000 t on p1 and about 440,000 t on p3.",
+    "The resource is described as within 120 m of surface in Table 1 note 3 (p2) but within 100 m in the appendix table notes (p26-27).",
+    "The previous (March 2026) MRE table header says MREO (p28), but the comparison table and text call the same grades NdPr.",
+    "The file name date is 20260810, but the release and MRE effective date are 11 August 2026."
+   ]
+  },
+  {
+   "file": "Phalaborwa_PFS_RNS_20261208.html",
+   "project": "Phalaborwa Rare Earths Project (phosphogypsum stacks A and B)",
+   "company": "Rainbow Rare Earths Limited (LSE: RBW)",
+   "title": "Rainbow Rare Earths - Phalaborwa Project Pre-Feasibility Study (PFS, S-K 1300, 8 Dec 2026)",
+   "dtype": "PFS announcement (RNS; S-K 1300 qualified persons)",
+   "pdate": "2026-12-08",
+   "pages": "all",
+   "occ": 3820,
+   "prj": "NEW",
+   "comp": "NEW:rainbow",
+   "pname": "Phalaborwa Rare Earths Project (Rainbow Rare Earths)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 16.0,
+     "tu": "Mt",
+     "grade": 0.45,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Phosphogypsum stacks A and B (+ rubble), Phalaborwa; resource table image in the RNS (Table 5)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 15.2,
+     "tu": "Mt",
+     "grade": 0.43,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Phosphogypsum stacks A and B (+ rubble), Phalaborwa; resource table image in the RNS (Table 5)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 3.8,
+     "tu": "Mt",
+     "grade": 0.41,
+     "gu": "% TREO",
+     "cont": null,
+     "cu": null,
+     "note": "Phosphogypsum stacks A and B (+ rubble), Phalaborwa; resource table image in the RNS (Table 5)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 15.76,
+     "tu": "Mt",
+     "grade": 0.446,
+     "gu": "% TREO",
+     "cont": 70.23,
+     "cu": "kt TREO",
+     "note": "Maiden reserve, stacks A and B; total 30.23 Mt at 0.435% TREO, 38.2 kt NdPr; reserve table image in the RNS (Table 6)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 14.47,
+     "tu": "Mt",
+     "grade": 0.424,
+     "gu": "% TREO",
+     "cont": 61.374,
+     "cu": "kt TREO",
+     "note": "Maiden reserve, stacks A and B; total 30.23 Mt at 0.435% TREO, 38.2 kt NdPr; reserve table image in the RNS (Table 6)"
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 858.2,
+     "unit": "US$M",
+     "text": "Base case post-tax NPV8 US$858.2M (NdPr US$116.56/kg); the upside case (NdPr US$150/kg) gives US$1,323.2M and the downside (US floor prices, NdPr US$110/kg) US$471.0M (Tables 2 and 12, p all)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 39.0,
+     "unit": "%",
+     "text": "Base case post-tax IRR 39.0%; upside 52.0%, downside 26.8% (Tables 2 and 12)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.2,
+     "unit": "years",
+     "text": "Payback 2.2 years from first production in the base case (1.8 years upside, 3.1 years downside) (Table 2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 381.3,
+     "unit": "US$M",
+     "text": "Up-front capital US$381.3M including 14.5% contingency (US$48.3M), up 17% since the December 2024 PEA (Table 11)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 14.1,
+     "unit": "years",
+     "text": "14.1-year production life on the 30.2 Mt Reserve; processing the Inferred material would add about 1.5 years (Table 1 and text)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 116.56,
+     "unit": "US$/kg NdPr oxide",
+     "text": "Base case LOM average NdPr oxide US$116.56/kg and SEG+ basket US$169.54/kg (Dy oxide US$1,282.69/kg and Tb oxide US$3,350.10/kg at 70% payability), from Benchmark Q3 2026 with Rainbow adjustments for ex-China supply (Tables 2-3)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 41.33,
+     "unit": "US$/t gypsum treated",
+     "text": "Cash operating cost US$41.33 per tonne of gypsum treated (US$88.6M a year net of gypsum by-product credit) (Tables 2 and 10)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 34.94,
+     "unit": "US$/kg NdPr equivalent",
+     "text": "Base case C1 cash cost net of by-products US$34.94/kg NdPr-equivalent (US$35.12 upside, US$42.92 downside) (Tables 2, 10 and 12)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1629,
+     "unit": "t NdPr oxide per year",
+     "text": "Average 1,629 tpa separated NdPr oxide plus 624 tpa SEG+ carbonate (2,537 tpa NdPr-equivalent) (Table 1)."
+    }
+   ],
+   "flags": [
+    "The HTML file has no page numbers, so facts cite tables.",
+    "The Mineral Resource (Table 5) and Maiden Reserve (Table 6) are linked as remote images. They could not be read offline (no web access), so the resource and reserve class breakdown is missing.",
+    "The highlights say Inferred material could extend life to about 16 years, while the text says 1.5 years would be added to 14.1 (about 15.6 years).",
+    "No pre-tax NPV/IRR is given; the company's own technical report (TRS under S-K 1300) is not yet filed."
+   ]
+  }
+ ]
+}
