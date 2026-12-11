@@ -1,0 +1,71 @@
+{
+ "companies": {
+  "rer": [
+   "Rare Element Resources Ltd",
+   "REEMF",
+   "OTCQB"
+  ]
+ },
+ "occurrences": {},
+ "docs": [
+  {
+   "file": "BearLodge_SK1300_TRS_20240229_exec_summary.txt",
+   "project": "Bear Lodge REE Project",
+   "company": "Rare Element Resources Ltd (OTCQB: REEMF)",
+   "title": "Ore Reserves Engineering (A.C. Noble, M. Barrero Bouza, J.T. Pickarts) for Rare Element Resources - Technical Report Summary on the Bear Lodge REE Project, Crook County, Wyoming (S-K 1300, 29 Feb 2024; resource only): Section 1 Executive Summary",
+   "dtype": "S-K 1300 Technical Report Summary (resource)",
+   "pdate": "2024-02-29",
+   "pages": "all",
+   "occ": 3801,
+   "prj": "NEW",
+   "comp": "NEW:rer",
+   "pname": "Bear Lodge REE Project (Rare Element Resources)",
+   "pstat": "EXPLORATION",
+   "rows": [
+    {
+     "commodity_id": 1123,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2023-12-31",
+     "t": 2.04,
+     "tu": "Mt",
+     "grade": 4.53,
+     "gu": "% TREO",
+     "cont": 92.4,
+     "cu": "kt TREO",
+     "note": "Bull Hill deposit, total oxide (Ox + OxCa) within a preliminary open-pit design, cut-off 2.18% TREO; 2.25 M short tons; recovered NdPr 18.4 kt; Noble & Barrero (Table 1-2). No economic study in this TRS; resource-level prices Nd US$77.25/kg, Pr US$76.48/kg (Table 1-3)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2023-12-31",
+     "t": 3.98,
+     "tu": "Mt",
+     "grade": 3.85,
+     "gu": "% TREO",
+     "cont": 153.1,
+     "cu": "kt TREO",
+     "note": "Bull Hill deposit, total oxide (Ox + OxCa) within a preliminary open-pit design, cut-off 2.18% TREO; 4.38 M short tons; recovered NdPr 31.3 kt; Noble & Barrero (Table 1-2). No economic study in this TRS; resource-level prices Nd US$77.25/kg, Pr US$76.48/kg (Table 1-3)"
+    },
+    {
+     "commodity_id": 1123,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2023-12-31",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 3.61,
+     "gu": "% TREO",
+     "cont": 68.5,
+     "cu": "kt TREO",
+     "note": "Bull Hill deposit, total oxide (Ox + OxCa) within a preliminary open-pit design, cut-off 2.18% TREO; 2.09 M short tons; recovered NdPr 14.4 kt; Noble & Barrero (Table 1-2). No economic study in this TRS; resource-level prices Nd US$77.25/kg, Pr US$76.48/kg (Table 1-3)"
+    }
+   ],
+   "facts": [],
+   "flags": [
+    "Latest TRS on EDGAR (8-K 0001104659-24-030555, Ex 96.1); no newer EX-96 through Dec 2026"
+   ]
+  }
+ ]
+}
