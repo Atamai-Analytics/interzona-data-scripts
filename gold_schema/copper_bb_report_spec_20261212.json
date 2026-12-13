@@ -1,0 +1,287 @@
+{
+ "companies": {
+  "sfra": [
+   "Sandfire Resources America Inc. (majority-owned by Sandfire Resources Ltd)",
+   "SFR",
+   "TSXV"
+  ]
+ },
+ "docs": [
+  {
+   "file": "BlackButte_PFS_NI43101_20260728.pdf",
+   "project": "Black Butte Copper Project (Johnny Lee and Lowry deposits)",
+   "company": "Sandfire Resources America Inc. (TSXV: SFR)",
+   "title": "Sandfire Resources America - Black Butte Copper Project Preliminary Feasibility Study Update (Johnny Lee and Lowry Deposits) Technical Report (PFS, NI 43-101, effective 8 Jul 2026)",
+   "dtype": "NI 43-101 Technical Report (PFS)",
+   "pdate": "2026-07-28",
+   "pages": [
+    [
+     35,
+     59
+    ],
+    [
+     336,
+     338
+    ],
+    [
+     351,
+     352
+    ],
+    [
+     582,
+     582
+    ],
+    [
+     594,
+     595
+    ],
+    [
+     597,
+     605
+    ]
+   ],
+   "occ": 578208,
+   "prj": "NEW",
+   "comp": "NEW:sfra",
+   "pname": "Black Butte Copper Project - Johnny Lee and Lowry (Sandfire Resources America)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1106,
+   "rows": [
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-11-05",
+     "t": 2.8,
+     "tu": "Mt",
+     "grade": 2.8,
+     "gu": "% Cu",
+     "cont": 80,
+     "cu": "kt Cu",
+     "note": "Johnny Lee; sulphide; cut-off NSR US$45.00/t: Johnny Lee deposit total (JL UCZ + JL LCZ combined). Table 1.1 / Table 14.21; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only reported; inclusive of reserves (reserves are a subset). Metric tonnes. Zones: JL UCZ 2.3 Mt @ 2.0%, JL LCZ 0.5 Mt @ 6.5%. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-11-05",
+     "t": 16.1,
+     "tu": "Mt",
+     "grade": 2.4,
+     "gu": "% Cu",
+     "cont": 382,
+     "cu": "kt Cu",
+     "note": "Johnny Lee; sulphide; cut-off NSR US$45.00/t: Johnny Lee deposit total (JL UCZ + JL LCZ combined). Table 1.1 / Table 14.21; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only reported; inclusive of reserves (reserves are a subset). Metric tonnes. Zones: JL UCZ 13.8 Mt @ 1.9%, JL LCZ 2.3 Mt @ 5.1%. M+I total 18.9 Mt @ 2.4% Cu, 462 kt. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-11-05",
+     "t": 3.4,
+     "tu": "Mt",
+     "grade": 1.9,
+     "gu": "% Cu",
+     "cont": 64,
+     "cu": "kt Cu",
+     "note": "Johnny Lee; sulphide; cut-off NSR US$45.00/t: Johnny Lee deposit total (JL UCZ + JL LCZ combined). Table 1.1 / Table 14.21; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only reported; inclusive of reserves (reserves are a subset). Metric tonnes. Zones: JL UCZ 2.6 Mt @ 1.5%, JL LCZ 0.8 Mt @ 3.2%. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-17",
+     "t": 2.5,
+     "tu": "Mt",
+     "grade": 1.7,
+     "gu": "% Cu",
+     "cont": 43,
+     "cu": "kt Cu",
+     "note": "Lowry; sulphide; cut-off NSR US$45.00/t: Lowry deposit total (Lowry MCZ + LCZ for M&I; UCZ + MCZ + LCZ for Inferred). Table 1.2 / Table 14.22; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only; inclusive of reserves. Metric tonnes. Lowry block model unchanged since Feb 2023 except updated cut-off. Zones: MCZ 2.2 Mt @ 1.8%, LCZ 0.3 Mt @ 1.1%. (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-17",
+     "t": 15.3,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Cu",
+     "cont": 206,
+     "cu": "kt Cu",
+     "note": "Lowry; sulphide; cut-off NSR US$45.00/t: Lowry deposit total (Lowry MCZ + LCZ for M&I; UCZ + MCZ + LCZ for Inferred). Table 1.2 / Table 14.22; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only; inclusive of reserves. Metric tonnes. Lowry block model unchanged since Feb 2023 except updated cut-off. Zones: MCZ 9.0 Mt @ 1.5%, LCZ 6.4 Mt @ 1.2%. M&I total 17.9 Mt @ 1.4% Cu, 248 kt. (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-17",
+     "t": 13.7,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% Cu",
+     "cont": 151,
+     "cu": "kt Cu",
+     "note": "Lowry; sulphide; cut-off NSR US$45.00/t: Lowry deposit total (Lowry MCZ + LCZ for M&I; UCZ + MCZ + LCZ for Inferred). Table 1.2 / Table 14.22; NSR cut-off US$45/t (~0.52% recoverable Cu) at US$4.70/lb Cu; Cu only; inclusive of reserves. Metric tonnes. Lowry block model unchanged since Feb 2023 except updated cut-off. Zones: UCZ 3.5 Mt @ 1.1%, MCZ 3.0 Mt @ 1.5%, LCZ 7.2 Mt @ 0.9%. (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-11-14",
+     "t": 9.5,
+     "tu": "Mt",
+     "grade": 2.9,
+     "gu": "% Cu",
+     "cont": 270,
+     "cu": "kt Cu",
+     "note": "Johnny Lee; sulphide; cut-off NSR US$110/t (stoping) and US$45/t (incremental): Mineral Reserve (Table 1.3 / Table 15.4, p351); no Proven reserves. By zone (Table 15.5, p352): JL UCZ 6.7 Mt @ 2.2% Cu 140 kt; JL LCZ 2.8 Mt @ 4.6% 130 kt. US$4.70/lb Cu; diluted, delivered to crusher. 'All units are metric.' (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 4.7,
+     "tu": "Mt",
+     "grade": 2.1,
+     "gu": "% Cu",
+     "cont": 100,
+     "cu": "kt Cu",
+     "note": "Lowry; sulphide; cut-off NSR US$110/t (stoping) and US$45/t (incremental): Maiden Lowry Mineral Reserve (Table 1.3 / Table 15.4, p351); no Proven. By zone (Table 15.5, p352): L MCZ 4.2 Mt @ 2.1% 90 kt; L LCZ 0.6 Mt @ 2.0% 10 kt. Project reserve total 14.3 Mt @ 2.6% Cu, 370 kt. 'All units are metric.' (p45)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 125.7,
+     "unit": "US$M",
+     "text": "Integrated Johnny Lee + Lowry PFS Case (the only economic case in this report), US$4.70/lb Cu, real terms, 100% equity basis: post-tax NPV at 8% of US$125.7M (rounded to US$126M in the summary, p55). -10%/+10% Cu price gives -US$29M / US$267M post-tax (p605). (p604, p603)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 212.5,
+     "unit": "US$M",
+     "text": "Integrated Johnny Lee + Lowry PFS Case (the only economic case in this report), US$4.70/lb Cu, real terms, 100% equity basis: pre-tax NPV at 8% of US$212.5M (US$213M in summary p55). (p604)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 13.3,
+     "unit": "%",
+     "text": "Integrated Johnny Lee + Lowry PFS Case (the only economic case in this report), US$4.70/lb Cu, real terms, 100% equity basis: post-tax IRR 13.3%. (p604, p55)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 15.6,
+     "unit": "%",
+     "text": "Integrated Johnny Lee + Lowry PFS Case (the only economic case in this report), US$4.70/lb Cu, real terms, 100% equity basis: pre-tax IRR 15.6%. (p604, p55)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 4,
+     "unit": "years",
+     "text": "Construction capital paid back in approximately four years from process plant commissioning, integrated PFS Case. (p604)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 474,
+     "unit": "US$M",
+     "text": "Pre-production capital US$474M incl. contingency (mining 155, process & infrastructure 293, owner 26), +/-25%, unchanged from the January 2026 PFS; all Lowry development is sustaining capital. (p53, p600)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 180,
+     "unit": "US$M",
+     "text": "LOM sustaining capital US$180M in the PFS Case cash flow (mining sustaining US$159M split JL 69.6 / Lowry 89.7, p594; process/G&A 21.0, p595). (p603)"
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 689,
+     "unit": "US$M",
+     "text": "Total LOM capital US$689M = development 474 + sustaining 180 + closure 35, integrated PFS Case. (p603)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 12,
+     "unit": "years",
+     "text": "Reserves of 14.3 Mt scheduled over a LOM of approximately twelve years through the 1.2 Mt/a plant, plus ~2 years construction and 4 years closure. (p598, p53)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 4.7,
+     "unit": "US$/lb Cu",
+     "text": "Long-term real copper price US$4.70/lb (consensus of nine institutions, Nov 2025); used for resources, reserves and base-case economics; no by-product credits. TC US$50/dmt, RC US$0.05/lb. (p600, p54)"
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.2,
+     "unit": "Mtpa",
+     "text": "Process plant design rate 1.2 Mt/a (150 dry t/h). (p598, p425)"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 116,
+     "unit": "kt Cu concentrate per year",
+     "text": "Design concentrate output of 116 kt/a of copper sulphide concentrate (23-28% Cu); no average annual payable Cu is stated - LOM totals are 325 kt Cu recovered and 314 kt payable (p602). (p425)"
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 100.4,
+     "unit": "US$/t ore",
+     "text": "Combined mining, processing and G&A cost US$100.4/t ore (US$119M per annum) in full production years, excluding concentrate transport (US$193.6/wmt). (p600, p582)"
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 64,
+     "unit": "US$/t ore",
+     "text": "Average underground mining cost US$64/t ore mined (US$70M/a) in the summary; Table 21.8 gives US$63.51/t and US$75.5M/a. Processing ~US$29/t milled. (p54, p582)"
+    }
+   ],
+   "flags": [
+    "DATES: page 2 and all five QP certificates state effective date July 8, 2026 and report/issue date July 28, 2026; the cover places 'Report Date July 8, 2026' and 'Effective Date ... July 28, 2026' in a layout that reads the other way round. JSON follows page 2/certificates (effective 2026-07-08, pdate 2026-07-28) - the reverse of the dates in the task brief. Section 1.1 also says opinions are 'effective June 17, 2026' (= Lowry resource date).",
+    "Units: tonnages are METRIC (reserve notes say 'All units are metric'; glossary defines t = metric tonne). No short tons used.",
+    "Economics are the integrated Johnny Lee + Lowry 'PFS Case' only (14.3 Mt reserve). This report contains NO Johnny Lee-only economic case; it only notes plant feed rose ~4.8 Mt vs the January 2026 PFS (9.5 Mt JL-only feed) and 5.5 Mt vs the 2020 FS (8.8 Mt). JL-only economics would be in the Jan 2026 report (eff. 16 Dec 2025).",
+    "Resource and reserve effective dates differ by deposit: JL resource 2025-11-05, Lowry resource 2026-06-17; JL reserve 2025-11-14, Lowry reserve 2026-06-30.",
+    "Lowry block model is from 10 Feb 2023 with no new drilling or testwork; only the NSR cut-off reporting was updated. Lowry recovery uses the JL recovery model; QP notes insufficient Lowry-specific met data.",
+    "Mining cost inconsistency: summary US$70M/a and US$64/t (p54) vs Table 21.8 US$75.5M/a and US$63.51/t (p582).",
+    "Recovery: reserve notes give 88% combined LOM recovery; economic model gives 87.5% (p599, p602); summary JL recovery 86.1% (p58) vs 78% JL UCZ in reserve notes.",
+    "Table numbering in Section 22 is off by one (text cites Tables 22.4/22.5 for sensitivities; captions read 22.5/22.6). Table 22.3 annual columns misalign (16 year columns, processed tonnes only 12 values).",
+    "Resource freight cost printed as 'US$174.27.00 per dmt' (typo, p336).",
+    "Page numbers are PDF page indices (1-based, 703 pages); printed page labels are 'Part N, Page M'.",
+    "Copper is the only payable metal; Ag and Co noted as anomalous but not estimated. Arsenic in concentrate 1,900-7,500 ppm (LOM avg 4,500 ppm), penalty applied above 3,500 ppm."
+   ]
+  },
+  {
+   "file": "SandfireAmerica_StrategicReview_20261026.pdf",
+   "project": "Black Butte",
+   "company": "Sandfire Resources America (TSXV: SFR)",
+   "title": "Sandfire Resources America - Announces Strategic Review (possible sale of the company; news release, 26 Oct 2026)",
+   "dtype": "News release (strategic review)",
+   "pdate": "2026-10-26",
+   "pages": [
+    [
+     1,
+     2
+    ]
+   ],
+   "occ": 578208,
+   "prj": "SAME:BlackButte_PFS_NI43101_20260728.pdf",
+   "comp": "NEW:sfra",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1106,
+   "rows": [],
+   "facts": [],
+   "flags": []
+  }
+ ]
+}
