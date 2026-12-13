@@ -25,11 +25,6 @@
    "MARI",
    "TSX"
   ],
-  "taseko": [
-   "Taseko Mines Ltd.",
-   "TKO",
-   "TSX"
-  ],
   "ivanhoeelectric": [
    "Ivanhoe Electric Inc.",
    "IE",
@@ -6483,8 +6478,8 @@
    "pages": null,
    "occ": 578348,
    "prj": "NEW",
-   "comp": "NEW:taseko",
-   "pname": "Florence Copper (Taseko Mines)",
+   "comp": 583,
+   "pname": "Florence Copper (Taseko Mines, now Trekor Metals)",
    "pstat": "PRODUCER",
    "pcom": 1106,
    "rows": [
@@ -12353,70 +12348,5 @@
     "Report date 31 Aug 2026 used as pdate; project is in construction, first production late 2028."
    ]
   }
- ],
- "urls": {
-  "Vicuna_PEA_20260216.pdf": "https://lundinmining.com/_resources/pdfs/technical_reports/technical_report_vicuna.pdf",
-  "LosAzules_FS_NI43101_20250903.pdf": "https://www.mcewenmining.com/files/technical_reports/los_azules/McEwen_NI43-101_TR_Los_Azules_Nov_2025.pdf",
-  "TacaTaca_TR_20251231.pdf": "https://www.first-quantum.com/wp-content/uploads/2026/02/Taca-Taca-Project-Technical-Report-2025-FINAL.pdf",
-  "SantoDomingo_FS_NI43101_20240731.pdf": "https://capstonecopper.com/wp-content/uploads/2024/09/Santo-Domingo-NI-43-101-Tech-Report-Feasibility-Study.pdf",
-  "Vizcachitas_PFS_NI43101_20230220.pdf": "https://losandescopper.com/site/assets/files/3685/techreport.pdf",
-  "CostaFuego_PFS_ASX_20250327.pdf": "https://www.hotchili.net.au/UploadImages/faqs/Hot-Chili-Costa-Fuego-PFS.pdf",
-  "Marimaca_DFS_release_20250825.pdf": "https://marimaca.com/wp-content/uploads/2026/07/News-Release_Marimaca-Oxide-Deposit-DFS_Final-for-Release-Clean-1.pdf",
-  "Pebble_PEA_NI43101_20230821.pdf": "https://www.northerndynastyminerals.com/site/assets/files/5158/pebble-project-ni-43-101-technical-report-update-on-pea-2023-09-18.pdf",
-  "KSM_PFS_PEA_NI43101_20220808.pdf": "https://ucarecdn.com/ebca9968-b874-4238-bd20-72bc9468c56d/1KSM20220808KSMPFSPEAFINALsml.pdf",
-  "Cascabel_PFS_NI43101_20231231.pdf": "https://wp-solgold-2023.s3.ca-central-1.amazonaws.com/media/2024/03/CAPR2807_Cascabel_PFS-report_V20240309_v2.pdf",
-  "Warintza_PFS_NI43101_20251101.pdf": "https://www.dropbox.com/scl/fi/6jrurhjtevdteyvc49erj/0724079-Solaris-Warintza-PFS-NI-43-101_SEDAR-Copy.pdf?rlkey=afiibbi9cmy0gj66h0nszzh1r&raw=1",
-  "RekoDiq_FS_NI43101_20241231.pdf": "https://s25.q4cdn.com/322814910/files/doc_downloads/reko_diq/Barrick_RekoDiq_TechnicalReport_20241231.pdf",
-  "Kharmagtai_PFS_ASX_20241014.pdf": "https://announcements.asx.com.au/asxpdf/20241014/pdf/0692nj3pj64qfz.pdf",
-  "Kharmagtai_OreReserve_MRE_ASX_20241014.pdf": "https://announcements.asx.com.au/asxpdf/20241014/pdf/0692nl50xzm100.pdf",
-  "Caravel_DFS_ASX_20261130.pdf": "https://announcements.asx.com.au/asxpdf/20261130/pdf/0777cybf11lpq7.pdf",
-  "Hillside_OFS_ASX_20221214.pdf": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jsd0dnw5w6fq.pdf",
-  "Hillside_MRE_OreReserve_ASX_20221214.pdf": "https://announcements.asx.com.au/asxpdf/20221214/pdf/45jsd4hzvc06mw.pdf",
-  "Kalkaroo_PFS_ASX_20190618.pdf": "https://announcements.asx.com.au/asxpdf/20190618/pdf/445xm614yw5s9f.pdf",
-  "Kalkaroo_MRE_OreReserve_clarification_ASX_20250326.pdf": "https://announcements.asx.com.au/asxpdf/20250326/pdf/06h0nd5jn9fc8w.pdf",
-  "Havieron_FS_ASX_20251201.pdf": "https://announcements.asx.com.au/asxpdf/20251201/pdf/06sr0q38vp39yx.pdf",
-  "Greatland_OreReserve_ASX_20260629.pdf": "https://announcements.asx.com.au/asxpdf/20260629/pdf/0713bb4p0gtp25.pdf",
-  "Winu_RioTinto_MRE_ASX_20250220.pdf": "https://announcements.asx.com.au/asxpdf/20250220/pdf/06fq16g7kmd14s.pdf",
-  "Motheo_MRE_OreReserve_ASX_20260826.pdf": "https://announcements.asx.com.au/asxpdf/20260826/pdf/0736tnfm0xzhhc.pdf",
-  "Nifty_PFS_ASX_20241127.pdf": "https://announcements.asx.com.au/asxpdf/20241127/pdf/06by03h11j6k0q.pdf",
-  "WhimCreek_DFS_update_ASX_20260224.pdf": "https://announcements.asx.com.au/asxpdf/20260224/pdf/06wnpkmpklc1k0.pdf",
-  "CopperWorld_DFS_NI43101_20260930.htm": "https://www.sec.gov/Archives/edgar/data/0001322422/000106299326005519/exhibit99-1.htm",
-  "Florence_TR_NI43101_20230315.htm": "https://www.sec.gov/Archives/edgar/data/878518/000106299323008376/exhibit99-1.htm",
-  "SantaCruz_PFS_SK1300_20260923.htm": "https://www.sec.gov/Archives/edgar/data/1879016/000110465926109810/tm2625798d1_ex99-1.htm",
-  "EvaCopper_TRS_SK1300_20260630.htm": "https://www.sec.gov/Archives/edgar/data/1023514/000162828026068459/evacopperproject-sxk1300tr.htm"
- },
- "htm_ranges": {
-  "CopperWorld_DFS_NI43101_20260930": [
-   [
-    46717,
-    117674
-   ]
-  ],
-  "EvaCopper_TRS_SK1300_20260630": [
-   [
-    59304,
-    109324
-   ]
-  ],
-  "Florence_TR_NI43101_20230315": [
-   [
-    1578,
-    12953
-   ],
-   [
-    300897,
-    314716
-   ],
-   [
-    424377,
-    432662
-   ]
-  ],
-  "SantaCruz_PFS_SK1300_20260923": [
-   [
-    33062,
-    102425
-   ]
-  ]
- }
+ ]
 }

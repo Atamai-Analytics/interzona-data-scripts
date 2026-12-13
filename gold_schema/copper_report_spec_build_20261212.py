@@ -20,7 +20,7 @@ ASSIGN = {
  "CostaFuego_PFS_ASX_20250327.pdf": (1277549, "NEW", "NEW:hotchili", "Costa Fuego Copper-Gold Project (Hot Chili)", D, CU),
  "Marimaca_DFS_release_20250825.pdf": (1228515, "NEW", "NEW:marimaca", "Marimaca Oxide Deposit (Marimaca Copper)", D, CU),
  "CopperWorld_DFS_NI43101_20260930.htm": (339342, "NEW", 541, "Copper World Project (Hudbay Minerals / Mitsubishi)", D, CU),
- "Florence_TR_NI43101_20230315.htm": (578348, "NEW", "NEW:taseko", "Florence Copper (Taseko Mines)", P, CU),
+ "Florence_TR_NI43101_20230315.htm": (578348, "NEW", 583, "Florence Copper (Taseko Mines, now Trekor Metals)", P, CU),
  "SantaCruz_PFS_SK1300_20260923.htm": (408326, "NEW", "NEW:ivanhoeelectric", "Santa Cruz Copper Project (Ivanhoe Electric)", D, CU),
  "EvaCopper_TRS_SK1300_20260630.htm": (1095819, "NEW", "NEW:harmony", "Eva Copper Project (Harmony Gold)", D, CU),
  "Pebble_PEA_NI43101_20230821.pdf": (531533, "NEW", "NEW:northerndynasty", "Pebble Copper-Gold-Molybdenum Project (Northern Dynasty Minerals)", "EXPLORATION", CU),
@@ -46,7 +46,7 @@ TELFER = 796993   # Greatland reserve rows labelled Telfer go to the Telfer occu
 NEW_COMPANIES = {
  "mcewen": ("McEwen Inc. (McEwen Copper)", "MUX", "NYSE"), "capstone": ("Capstone Copper Corp.", "CS", "TSX"),
  "losandes": ("Los Andes Copper Ltd.", "LA", "TSXV"), "hotchili": ("Hot Chili Ltd", "HCH", "ASX"), "marimaca": ("Marimaca Copper Corp.", "MARI", "TSX"),
- "taseko": ("Taseko Mines Ltd.", "TKO", "TSX"), "ivanhoeelectric": ("Ivanhoe Electric Inc.", "IE", "NYSE American"),
+ "ivanhoeelectric": ("Ivanhoe Electric Inc.", "IE", "NYSE American"),
  "harmony": ("Harmony Gold Mining Company Ltd", "HMY", "NYSE"), "northerndynasty": ("Northern Dynasty Minerals Ltd.", "NDM", "TSX"),
  "solgold": ("SolGold plc (Jiangxi Copper)", "SOLG", "LSE"), "solaris": ("Solaris Resources Inc.", "SLS", "TSX"),
  "xanadu": ("Xanadu Mines Ltd", "XAM", "ASX (delisted 2025)"), "caravel": ("Caravel Minerals Ltd", "CVV", "ASX"),
