@@ -1,0 +1,4871 @@
+{
+ "companies": {
+  "giyani": [
+   "Giyani Metals Corp.",
+   "EMM",
+   "TSXV",
+   1112
+  ],
+  "blackcanyon": [
+   "Black Canyon Ltd",
+   "BCA",
+   "ASX",
+   1112
+  ],
+  "firebird": [
+   "Firebird Metals Ltd",
+   "FRB",
+   "ASX",
+   1112
+  ],
+  "vr8": [
+   "Vanadium Resources Ltd",
+   "VR8",
+   "ASX",
+   1114
+  ],
+  "qem": [
+   "QEM Ltd",
+   "QEM",
+   "ASX",
+   1114
+  ],
+  "alkane": [
+   "Alkane Resources Ltd",
+   "ALK",
+   "ASX/TSX",
+   1116
+  ],
+  "rua": [
+   "Rua Gold Inc.",
+   "RUA",
+   "TSX",
+   1116
+  ]
+ },
+ "occurrences": {
+  "louisiana": [
+   "Element 25 Louisiana HPMSM refinery site (approximate)",
+   30.45,
+   -91.19,
+   "REGIONAL",
+   "United States",
+   "about 30 minutes' drive from Baton Rouge (feasibility study) - approximate",
+   1112
+  ],
+  "hunan": [
+   "Firebird HPMSM plant, Jinshi High-Tech Industrial Park, Hunan",
+   29.6,
+   111.88,
+   "REGIONAL",
+   "China",
+   "Jinshi, Changde, Hunan - approximate",
+   1112
+  ],
+  "oakover": [
+   "Oakover manganese project (Firebird; Sixty Sixer, Karen, Jay Eye)",
+   -23.31,
+   120.66,
+   "REGIONAL",
+   "Australia",
+   "about 85 km east of Newman - approximate",
+   1112
+  ],
+  "rjc": [
+   "Richmond-Julia Creek (Lilyvale) vanadium deposit",
+   -20.45,
+   142.85,
+   "REGIONAL",
+   "Australia",
+   "about 45 km north-west of Richmond, Queensland - approximate",
+   1114
+  ],
+  "maracas": [
+   "Maracas Menchen vanadium mine (Campbell pit), Bahia",
+   -13.44,
+   -40.43,
+   "TOWN_CENTROID",
+   "Brazil",
+   "town of Maracas; the mine is reached by road west of the town - approximate",
+   1114
+  ],
+  "auld": [
+   "Auld Creek gold-antimony deposit, Reefton",
+   -42.148,
+   171.877,
+   null,
+   "New Zealand",
+   "trench BZTR001 NZTM 1507181 E 5333135 N (PEA Table 9-2)",
+   1146
+  ]
+ },
+ "docs": [
+  {
+   "file": "KHill_DFS_NI43101_20260710.pdf",
+   "project": "K.Hill Battery-Grade Manganese Project",
+   "company": "Giyani Metals Corp. (TSXV: EMM)",
+   "title": "Giyani Metals Corp. - K.Hill Manganese Project, Botswana, NI 43-101 Technical Report Feasibility Study (DFS, NI 43-101, effective 28 May 2026)",
+   "dtype": "NI 43-101 Technical Report (FS)",
+   "pdate": "2026-07-10",
+   "pages": [
+    [
+     29,
+     30
+    ],
+    [
+     34,
+     40
+    ],
+    [
+     49,
+     59
+    ],
+    [
+     276,
+     277
+    ],
+    [
+     304,
+     304
+    ],
+    [
+     528,
+     540
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 305378,
+   "prj": "NEW",
+   "comp": "NEW:giyani",
+   "pname": "K.Hill Manganese Project + HPMSM plant (Giyani Metals, Botswana)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1112,
+   "rows": [
+    {
+     "commodity_id": 1112,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-10-20",
+     "t": 1.8,
+     "tu": "Mt",
+     "grade": 20.8,
+     "gu": "% MnO",
+     "cont": null,
+     "cu": null,
+     "note": "K.Hill; oxide; cut-off 8.8% MnO: Grade stated only as 20.8% MnO (no % Mn given), so Mn_pct left null; Al2O3 10.1%, SiO2 38.4%, Fe2O3 16.0%. In-pit (RPEEE shell) resource, inclusive of reserves. Same table on p277. (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-10-20",
+     "t": 4.2,
+     "tu": "Mt",
+     "grade": 14.7,
+     "gu": "% MnO",
+     "cont": null,
+     "cu": null,
+     "note": "K.Hill; oxide; cut-off 8.8% MnO: Grade 14.7% MnO (no % Mn given); Fe2O3 13.5%. Inclusive of reserves. (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-10-20",
+     "t": 4.4,
+     "tu": "Mt",
+     "grade": 14.7,
+     "gu": "% MnO",
+     "cont": null,
+     "cu": null,
+     "note": "K.Hill; oxide; cut-off 8.8% MnO: Grade 14.7% MnO (no % Mn given); Fe2O3 11.4%. Section 22 (p529) gives total M+I+I 10.4 Mt at 16.4% MnO (12.7% Mn). (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-04-30",
+     "t": 1.92,
+     "tu": "Mt",
+     "grade": 14.5,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "K.Hill; ROM plant feed; cut-off 8.8% MnO (6.8% Mn) break-even cut-off applied to resource and mining model (p38): Reported as 'Proven'; MnO grade 18.8%; Mn derived from MnO stoichiometrically; dry metric tonnes delivered to plant; 10% mining loss and 25 cm dilution applied. Same table p304. (p36)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-04-30",
+     "t": 3.42,
+     "tu": "Mt",
+     "grade": 10.6,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "K.Hill; ROM plant feed; cut-off 8.8% MnO (6.8% Mn): MnO grade 13.7%. (p36)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 481.5,
+     "unit": "US$M",
+     "text": "Base-case post-tax NPV at 8% real, 100% project basis, real Jan-2026 USD, discounted to project start 1 Apr 2027 (p53, p536). Post-tax NPV is 875.4 at 4%, 651.0 at 6%, 351.0 at 10% and 248.9 at 12% (p538)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 351.0,
+     "unit": "US$M",
+     "text": "Post-tax NPV at 10% real, from the discount-rate sensitivity table; 100% basis (p538)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 531.2,
+     "unit": "US$M",
+     "text": "Base-case pre-tax NPV at 8% real, 100% basis (p536)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 20.3,
+     "unit": "%",
+     "text": "Base-case post-tax IRR, real terms, 100% basis (p53, p536)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 21.1,
+     "unit": "%",
+     "text": "Base-case pre-tax IRR (p536)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 6.7,
+     "unit": "years",
+     "text": "Post-tax undiscounted payback measured from construction start, per Section 22 headline table (p536). The Section 1 summary instead gives about 4.8 years measured from start of processing (p53)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 535.2,
+     "unit": "US$M",
+     "text": "Project capital including 11.5% P80 contingency (US$55.1M) and pre-strip, AACE Class 3, Jan-2026 USD (p51, p531). Peak funding requirement is US$578.4M (p536; US$578.2M on p53)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 138.5,
+     "unit": "US$M",
+     "text": "LOM sustaining capital from 2032 (p53, p532)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "About 25-year open-pit life to 2053 at 220 kt/a ROM; mine life runs about 14 years past the current mining licence expiry in 2039, renewal assumed (p40, p530)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.22,
+     "unit": "Mtpa",
+     "text": "Steady-state 220 kt/a dry ROM ore feed to the hydrometallurgical plant (p43, p536)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 60,
+     "unit": "ktpa HPMSM",
+     "text": "LOM average about 60 kt/a HPMSM; about 83.5 kt/a in the 2029-2034 high-grade phase, 66 kt/a in transition, and 51.6-51.7 kt/a in the low-grade phase (p530, p533). The Section 1 opex text cites about 55 kt/a HPMSM plus 7.5 kt/a HPMO (p52). LOM totals are 1,504 kt HPMSM and 99 kt HPMO (p533)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 5.5,
+     "unit": "ktpa HPMO",
+     "text": "HPMO co-product in the high-grade phase (2029-2034); 4.3 kt/a in transition and 3.4 kt/a in the low-grade phase (p533). The opex summary cites 7.5 kt/a HPMO (p52)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3229,
+     "unit": "US$/t HPMSM",
+     "text": "Base-case LOM weighted-average real HPMSM price from Giyani's internal market study; HPMSM rises from US$2,700 in 2026 to US$3,300 by 2031, then about US$3,200 long term (p49). HPMO LOM average US$4,008/t and ammonium sulphate by-product US$150/t flat (p533)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 520,
+     "unit": "US$/t ore",
+     "text": "LOM site-gate operating cost per tonne processed, real Jan-2026 USD, excluding US$91.5M of product logistics. Equals US$1,614/t HPMSM-equivalent: US$1,325 in the high-grade phase and US$1,828 in the low-grade phase. LOM opex US$2,781M (p53, p534-535)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 3.09,
+     "unit": "US$/t ore",
+     "text": "Contractor mining rate per dry tonne ore (US$2.58/t waste) (p535). The opex table gives total mining dry cost of US$54/t processed (p53)."
+    }
+   ],
+   "flags": [
+    "Resource grades are stated only as % MnO (no % Mn per class), so Mn_pct is null for resource rows. The pit-shell note says 15.8% MnO = 12.2% Mn (p35), and Section 22 gives the M+I+I total as 16.4% MnO (12.7% Mn) (p529).",
+    "Resource effective date is inconsistent: 20 Oct 2025 (p34, Table 1-1 p35); Table 14-16 is titled 'as of 27 March 2026' (p277), which is also the date the MRE was reported; Section 22 says 30 April 2026 (p529). The rows use 20 Oct 2025.",
+    "Payback differs: 4.8 years from start of processing (p53) vs 6.7 years from construction start (p536). Peak funding: US$578.2M (p53) vs US$578.4M (p536).",
+    "HPMO output differs: 7.5 kt/a (p52, Section 1 opex basis, alongside 55 kt/a HPMSM) vs 5.5/4.3/3.4 kt/a by phase (p533).",
+    "The discount-rate sensitivity text says 5% in one place (p537) and 4% in another (p538); the table shows 4%.",
+    "Plant and cost design is based on a 16.08% Mn feed mass balance, but the LOM average is 12% Mn; the report notes the uncertainty in low-grade-phase costs (p531).",
+    "The integrated mine plus HPMSM/HPMO refinery is wholly owned (100% basis). The refinery is fed by the project's own reserve, so there is no separate refinery-only resource.",
+    "Exchange ticker is not stated in the report; TSXV: EMM is assumed from the company's listing.",
+    "The Section 22 'Reviewed Financial Model' definition still has unfilled placeholders, '[file name/version]' and '[date]' (p528)."
+   ]
+  },
+  {
+   "file": "BatteryHill_PFS_FactSheet_20261130.pdf",
+   "project": "Battery Hill",
+   "company": "Manganese X Energy Corp. (TSXV: MN)",
+   "title": "Manganese X Energy - Battery Hill Pre-Feasibility Study fact sheet (PFS, NI 43-101, 2026-11-30)",
+   "dtype": "PFS fact sheet (NI 43-101 results; technical repor",
+   "pdate": "2026-11-30",
+   "pages": [
+    [
+     1,
+     2
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 611472,
+   "prj": 3286,
+   "comp": 472,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1112,
+   "rows": [
+    {
+     "commodity_id": 1112,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-11-26",
+     "t": 22.36,
+     "tu": "Mt",
+     "grade": 6.31,
+     "gu": "% Mn",
+     "cont": 1.41,
+     "cu": "Mt Mn",
+     "note": "Sharpe Farm; cut-off 3% Mn: Reserve; 95% mining recovery, 10% dilution. Reserves include ~24.4 Mt at 5.1% Mn stockpiled for years 39-102 (p1). (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-11-26",
+     "t": 28.59,
+     "tu": "Mt",
+     "grade": 6.26,
+     "gu": "% Mn",
+     "cont": 1.79,
+     "cu": "Mt Mn",
+     "note": "Sharpe Farm; cut-off 3% Mn: Reserve (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-11-26",
+     "t": 0.45,
+     "tu": "Mt",
+     "grade": 9.83,
+     "gu": "% Mn",
+     "cont": 0.04,
+     "cu": "Mt Mn",
+     "note": "Moody Hill; cut-off 3% Mn: Reserve (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-10-26",
+     "t": 22.59,
+     "tu": "Mt",
+     "grade": 6.73,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 1.5% Mn within optimized pit shell: Fact sheet does not say whether resources are inclusive or exclusive of reserves (resource tonnage only slightly larger than reserves, so likely inclusive); contained Mn not stated (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-10-26",
+     "t": 31.17,
+     "tu": "Mt",
+     "grade": 6.7,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 1.5% Mn within optimized pit shell: Inclusive/exclusive of reserves not stated (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-10-26",
+     "t": 15.41,
+     "tu": "Mt",
+     "grade": 6.62,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 1.5% Mn within optimized pit shell: M+I total 53.76 Mt at 6.71% Mn also given (p2) (p2)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 1030,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV at 10% is US$1.03B (pre-tax US$1.81B), 100% basis, Q4 2026 real US$, avg HPMSM price US$3,073/t (p1-2)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1370,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8% given as US$1.37B alongside the NPV10 headline (p1)."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 1810,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 10% discount rate US$1.81B (p2)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 39,
+     "unit": "%",
+     "text": "After-tax IRR 39% vs 25% in the 2022 PEA (p1-2)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 52,
+     "unit": "%",
+     "text": "Pre-tax IRR 52% (p2)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.5,
+     "unit": "years",
+     "text": "After-tax payback 2.5 years from first day of operations (pre-tax 1.9 years) (p1-2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 367,
+     "unit": "US$M",
+     "text": "Initial capex US$367M incl. 25% contingency and closure bond; working capital US$31M separate (p1-2)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 295,
+     "unit": "US$M",
+     "text": "Sustaining capex US$295M over the 102-year project life (p1-2)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 661,
+     "unit": "US$M",
+     "text": "Total capex US$661M (p2)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 102,
+     "unit": "years",
+     "text": "Project life 102 years: 38 years open-pit mining plus 64 years of stockpile reclaim (p1)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3073,
+     "unit": "US$/t HPMSM",
+     "text": "Average assumed HPMSM price US$3,073/t (Marketeye forecast dated 20 May 2026, not contracted); 3% GMR applies (p1-2)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 1172,
+     "unit": "US$/t HPMSM",
+     "text": "Life-of-project average unit opex US$1,172/t HPMSM; US$990/t in mining phase (yrs 1-38) and US$1,518/t in stockpile phase (p1-2)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 128,
+     "unit": "ktpa HPMSM",
+     "text": "128 kt/yr HPMSM in mining phase years 1-38; 40 kt/yr in stockpile phase; 73 kt/yr life-of-project average (p1)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.35,
+     "unit": "Mtpa",
+     "text": "1.35 Mt/yr ore to XRF sorter (3,700 t/d), giving 365 kt/yr sorted leach feed (p1)."
+    }
+   ],
+   "flags": [
+    "Two-page company fact sheet summarising the 30 Nov 2026 PFS news release, not the technical report (NI 43-101 report to be filed within 45 days)",
+    "Updates/supersedes the 2022 Wood PEA (after-tax NPV10 US$486M, IRR 25%); fact sheet says NPV10 more than doubled with ~5% higher initial capex",
+    "Reserve Proved tonnes all at Sharpe Farm, whereas in the 2022 PEA resource all Measured was at Moody Hill - deposit naming/model changed between studies",
+    "Resources: inclusive/exclusive of reserves not stated; contained Mn not given for resources",
+    "No company-attributable split; Manganese X holds the claims (100% per 2022 PEA)"
+   ]
+  },
+  {
+   "file": "BatteryHill_PEA_NI43101_20220624.pdf",
+   "project": "Battery Hill",
+   "company": "Manganese X Energy Corp. (TSXV: MN)",
+   "title": "Manganese X Energy - NI 43-101 Technical Report on the Preliminary Economic Assessment of the Battery Hill Manganese Project (PEA, NI 43-101, 2022-05-12)",
+   "dtype": "NI 43-101 Technical Report (PEA)",
+   "pdate": "2022-06-24",
+   "pages": [
+    [
+     22,
+     23
+    ],
+    [
+     28,
+     30
+    ],
+    [
+     35,
+     36
+    ],
+    [
+     158,
+     160
+    ],
+    [
+     215,
+     215
+    ],
+    [
+     220,
+     220
+    ],
+    [
+     224,
+     225
+    ],
+    [
+     227,
+     229
+    ],
+    [
+     239,
+     239
+    ],
+    [
+     242,
+     242
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 611472,
+   "prj": 3286,
+   "comp": 472,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1112,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 486,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV10 US$486M at HPMSM US$2,900/t, constant real Q4 2021 US$, 100% basis (p23, p239)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 673,
+     "unit": "US$M",
+     "text": "After-tax NPV8 US$673M; NPV12 US$355M (p239)."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 933,
+     "unit": "US$M",
+     "text": "Pre-tax NPV10 US$933M (pre-tax NPV8 US$1,245M) (p239)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 25,
+     "unit": "%",
+     "text": "After-tax IRR 25% at base-case price (p23, p239)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 35,
+     "unit": "%",
+     "text": "Pre-tax IRR 35% (p239)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.8,
+     "unit": "years",
+     "text": "After-tax payback 2.8 years from start of operations; pre-tax 2.1 years (p239)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 350,
+     "unit": "US$M",
+     "text": "Initial capital US$350M in the financial model (p23, p227); Section 21 states it as C$438M (Q4 2021 C$, incl. C$97.4M contingency, Class 5 -30/+40%) (p35, p215)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 22,
+     "unit": "US$M",
+     "text": "Sustaining capital US$22M excluding closure (C$27.2M in Section 1.17) (p227, p35)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 372,
+     "unit": "US$M",
+     "text": "Total project capital US$372M excl. closure (C$465.2M) (p227, p35)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 47,
+     "unit": "years",
+     "text": "47-year project life: 40 years of mine production plus 7 years of stockpile reclaim, after 2-year pre-production (p23, p224)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2900,
+     "unit": "US$/t HPMSM",
+     "text": "Flat long-term HPMSM price US$2,900/t (CPM; 80% North America/20% Europe); alternate cases US$1,400-4,400/t in Table 22-6 (p224, p242)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 122,
+     "unit": "US$/t ore",
+     "text": "Operating cost US$122/t processed in Table 1-1 (p23); Section 21 gives C$152.86/t processed (C$2,597M LOM) (p35, p220)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 8.77,
+     "unit": "C$/t mined",
+     "text": "Contract mining cost averages C$8.77/t mined incl. reclaim, equal to C$23.03/t processed (p220)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 68,
+     "unit": "ktpa HPMSM",
+     "text": "Average annual HPMSM production 68,000 t (about 3,178 kt over project life) (p23, p224)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.365,
+     "unit": "Mtpa",
+     "text": "Mill feed 365 kt/a (1,000 t/d) from a 1.0 Mt/a total mining rate (p30)."
+    }
+   ],
+   "flags": [
+    "Superseded by the Nov 2026 PFS (see BatteryHill_PFS_FactSheet_20261130.pdf)",
+    "Currency mix: summary says report currency is C$ unless noted; economics in US$ (capex US$350M = C$438M; opex US$122/t vs C$152.86/t at 1.25 C$/US$)",
+    "M+I grade at 1.5% cut-off shown as 6.39% Mn in Tables 1-2/14-9 but 6.53% Mn in cut-off sensitivity Table 14-11 (p160)",
+    "PEA mine plan uses only a subset: 12.26 Mt M+I at 7.45% Mn + 4.73 Mt Inferred at 8.26% Mn (Table 1-3, p30, 3.3% Mn cut-off) - not recorded as resource rows; Inferred included in economics",
+    "Inflation note says constant real Q1 2022 terms (p229) while model parameters say Q4 2021 US$ (p224)"
+   ]
+  },
+  {
+   "file": "Butcherbird_FSupdate_ASX_20250122.pdf",
+   "project": "Butcherbird",
+   "company": "Element 25 Limited (ASX: E25)",
+   "title": "Element 25 - Updated Butcherbird Expansion Feasibility Study (FS, JORC 2012, 2025-01-22)",
+   "dtype": "FS announcement (JORC)",
+   "pdate": "2025-01-22",
+   "pages": [
+    [
+     3,
+     10
+    ],
+    [
+     13,
+     16
+    ],
+    [
+     31,
+     34
+    ],
+    [
+     36,
+     37
+    ],
+    [
+     40,
+     42
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 820543,
+   "prj": 728,
+   "comp": 304,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1112,
+   "rows": [
+    {
+     "commodity_id": 1112,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2024-10-29",
+     "t": 13.6,
+     "tu": "Mt",
+     "grade": 11.3,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 7% Mn: Depleted 2024 MRE (Yanneri Ridge/Coodamudgi by MEC 2024; other deposits 2017/2019); Si 20.6%; inclusive/exclusive of reserves not stated [Fe_pct 11.6] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-10-29",
+     "t": 116.0,
+     "tu": "Mt",
+     "grade": 10.1,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 7% Mn: Si 21.0%; inclusive/exclusive of reserves not stated [Fe_pct 11.4] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-10-29",
+     "t": 144.3,
+     "tu": "Mt",
+     "grade": 9.8,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 8% Mn: Si 20.6%; project total 273.9 Mt at 10.0% Mn [Fe_pct 11.5] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 11.9,
+     "tu": "Mt",
+     "grade": 11.7,
+     "gu": "% Mn",
+     "cont": 1.4,
+     "cu": "Mt Mn",
+     "note": "cut-off 7% Mn: Depleted Ore Reserve published 22 Jan 2025; recovered Mn 1.1 Mt (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 89.5,
+     "tu": "Mt",
+     "grade": 10.2,
+     "gu": "% Mn",
+     "cont": 9.1,
+     "cu": "Mt Mn",
+     "note": "cut-off 7% Mn: Recovered Mn 7.5 Mt (p13)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 561.7,
+     "unit": "A$M",
+     "text": "Base-case pre-tax real NPV8 A$561.7M incl. 2.6% Inferred (A$528.0M excluding Inferred), 100% basis (p9-10, p31)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 379.7,
+     "unit": "A$M",
+     "text": "Post-tax real NPV8 A$379.7M (shown as A$379M in Table 5) (p10, p31, p33)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 96,
+     "unit": "%",
+     "text": "Pre-tax IRR 96% (91% excluding Inferred); no post-tax IRR given (p9, p33)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.3,
+     "unit": "years",
+     "text": "Simple payback 1.3 years / 16 months from start of operations (p3-4)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 64.8,
+     "unit": "A$M",
+     "text": "Total capital A$64.8M: A$53.7M project capital, A$8.5M contingency, A$2.6M pre-operational; described as incl. working capital (p10, p33)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 18.3,
+     "unit": "years",
+     "text": "18.3-year mine life on the Proved and Probable reserve plus minor Inferred (p3, p10)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 6.06,
+     "unit": "US$/dmtu Mn",
+     "text": "Long-term average consensus price US$6.06/dmtu 44% Mn CIF China (AME, Project Blue, WoodMac, Nov 2024), discounted ~US$1.70/dmtu to FOB Port Hedland for 31.6% Mn product; pit optimisation used US$5.75/dmtu; breakeven US$3.19/dmtu FOB (p10, p16, p32, p42)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 2.86,
+     "unit": "US$/dmtu Mn",
+     "text": "LOM C1 cost US$2.86/dmtu (A$4.14/dmtu) FOB Port Hedland (p10, p33)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 142.12,
+     "unit": "A$/t Mn conc",
+     "text": "LOM C2 total operating cost A$142.12/dry t product, A$4.50 or US$3.10/dmtu FOB Port Hedland, incl. 5% state royalty (p34)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1100,
+     "unit": "ktpa Mn conc",
+     "text": "1.1 Mtpa manganese lump concentrate at 31.6% Mn, years 1-18 (p4, p10, p33)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 6.1,
+     "unit": "Mtpa",
+     "text": "Ore mined 6,100 ktpa per Table 5 (p33); material assumptions state 5.64 Mtpa ore (p36)."
+    }
+   ],
+   "flags": [
+    "Updates the January 2024 Butcherbird Feasibility Study (expansion to 1.1 Mtpa concentrate); Butcherbird is already producing (since 2021)",
+    "Inferred use described inconsistently: p7 says study does not rely on Inferred, p36 says Inferred not used, but base case includes 2.6% Inferred (p5, p9-10, p15)",
+    "Annual cashflow A$70.5M (p3, p33) vs A$70.2M years 4-18 average (p31); post-tax NPV A$379.7M vs A$379M (p33)",
+    "Ore mined 6.1 Mtpa (p33) vs 5.64 Mtpa (p36)",
+    "Capex basis stated as Q4 2023 A$ (p40) although study is Jan 2025; IRR is pre-tax only",
+    "Resource table is a project total (Yanneri Ridge + Coodamudgi + other deposits); not split by deposit and inclusive/exclusive of reserves not stated; Ore Reserve effective date not given beyond publication 22 Jan 2025"
+   ]
+  },
+  {
+   "file": "LouisianaHPMSM_FS_ASX_20230412.pdf",
+   "project": "Louisiana HPMSM facility",
+   "company": "Element 25 Limited (ASX: E25)",
+   "title": "Element 25 - Feasibility Study: battery grade high purity manganese processing facility, Louisiana (FS, JORC 2012, 2023-04-12)",
+   "dtype": "FS announcement (refinery; JORC production target ",
+   "pdate": "2023-04-12",
+   "pages": [
+    [
+     2,
+     9
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     21,
+     21
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:louisiana",
+   "prj": "NEW",
+   "comp": 304,
+   "pname": "Louisiana HPMSM Refinery (Element 25, USA)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1112,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1662,
+     "unit": "US$M",
+     "text": "Pre-tax NPV8 (real) US$1,662M for the two-train case at full production, 100% owned; NPV6 US$2,317M and NPV10 US$1,206M (p2, p5, p8)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1161,
+     "unit": "US$M",
+     "text": "Post-tax NPV8 (real) US$1,161M (p5)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 29.4,
+     "unit": "%",
+     "text": "Pre-tax IRR 29.4% (p5)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 25.0,
+     "unit": "%",
+     "text": "Post-tax IRR 25.0% (p5)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 289,
+     "unit": "US$M",
+     "text": "Train 1 construction capital US$289.4M incl. US$11.5M escalation and US$34.6M contingency (first fill/spares US$4.0M extra) (p5, p7)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 1188,
+     "unit": "US$/t HPMSM",
+     "text": "Average operating cost US$1,188/t HPMSM at two-train nameplate (US$154.4M p.a.); single train US$1,294/t (p5, p8)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 130,
+     "unit": "ktpa HPMSM",
+     "text": "130,000 t/yr HPMSM with two trains (65,000 t/yr per train; Train 2 commissioned year 5) (p2, p6, p9)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 28,
+     "unit": "years",
+     "text": "Study period 28 years, i.e. 25 years of Train 2 production (p5, p9)."
+    }
+   ],
+   "flags": [
+    "Refinery study: no resource of its own; feed is ~72 kt/yr (Train 1) Butcherbird concentrate at 30-33% Mn bought at market price; Butcherbird reserves referenced from 2022 Annual Report",
+    "No HPMSM price stated: revenue from Stellantis formula pricing, a cost-plus second offtake and Project Blue spot forecast - no fs_price_assumption recorded",
+    "US$187M Train 2 capital recorded as fs_sustaining_capex for lack of an expansion type - it is expansion capital",
+    "NPV called real, yet Table 2 lists 2.49% inflation rate (p6)",
+    "Study period stated as 28 years (p5, p9) and 25 years (p21); no payback stated",
+    "Sarawak, Malaysia alternative site costed but not in financial model"
+   ]
+  },
+  {
+   "file": "Wandanya_Scoping_ASX_20261202.pdf",
+   "project": "Wandanya Manganese and Iron Project",
+   "company": "Black Canyon Limited (ASX: BCA)",
+   "title": "Black Canyon - Wandanya Mn and Fe Project Scoping Study (scoping, JORC 2012, 2026-12-02)",
+   "dtype": "Scoping study announcement (JORC)",
+   "pdate": "2026-12-02",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     12,
+     19
+    ],
+    [
+     22,
+     23
+    ],
+    [
+     38,
+     42
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 810981,
+   "prj": "NEW",
+   "comp": "NEW:blackcanyon",
+   "pname": "Wandanya Mn-Fe Project (Black Canyon, East Pilbara)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1112,
+   "rows": [
+    {
+     "commodity_id": 1112,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 15.5,
+     "tu": "Mt",
+     "grade": 26.9,
+     "gu": "% Mn",
+     "cont": 4.2,
+     "cu": "Mt Mn",
+     "note": "Wandanya (Mn); cut-off 12% Mn: Manganese MRE (Table 2), global incl. oxide and carbonate; no Ore Reserve; contained Mn as stated (in situ Mn Mt) [Fe_pct 5.7] (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 6.3,
+     "tu": "Mt",
+     "grade": 22.9,
+     "gu": "% Mn",
+     "cont": 1.4,
+     "cu": "Mt Mn",
+     "note": "Wandanya (Mn); cut-off 12% Mn: Manganese MRE (Table 2), global incl. oxide and carbonate; no Ore Reserve; contained Mn as stated (in situ Mn Mt) [Fe_pct 3.4] (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 1.8,
+     "tu": "Mt",
+     "grade": 26.7,
+     "gu": "% Mn",
+     "cont": 0.5,
+     "cu": "Mt Mn",
+     "note": "Wandanya (Mn); cut-off 12% Mn: Manganese MRE (Table 2), global incl. oxide and carbonate; no Ore Reserve; contained Mn as stated (in situ Mn Mt) [Fe_pct 3.0] (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1111,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 11.6,
+     "tu": "Mt",
+     "grade": 55.1,
+     "gu": "% Fe",
+     "cont": 6.4,
+     "cu": "Mt Fe",
+     "note": "Wandanya (Fe); cut-off 50% Fe: Iron MRE (Table 3); contained figure is in the column headed 'In Situ Mn (Mt)' but reads as contained Fe; no Ore Reserve [Mn_pct 0.7] (p19)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1111,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 0.8,
+     "tu": "Mt",
+     "grade": 51.5,
+     "gu": "% Fe",
+     "cont": 0.4,
+     "cu": "Mt Fe",
+     "note": "Wandanya (Fe); cut-off 50% Fe: Iron MRE (Table 3); contained figure is in the column headed 'In Situ Mn (Mt)' but reads as contained Fe; no Ore Reserve [Mn_pct 0.7] (p19)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1111,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-09-30",
+     "t": 0.02,
+     "tu": "Mt",
+     "grade": 51.2,
+     "gu": "% Fe",
+     "cont": null,
+     "cu": null,
+     "note": "Wandanya (Fe); cut-off 50% Fe: Iron MRE (Table 3); contained figure is in the column headed 'In Situ Mn (Mt)' but reads as contained Fe; no Ore Reserve [Mn_pct 0.1] (p19)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 493,
+     "unit": "A$M",
+     "text": "Base case pre-tax NPV at 8% (at FID), real A$, 100% basis, AUD:USD 0.70 (p40; also p3)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 136,
+     "unit": "%",
+     "text": "Base case pre-tax IRR, real (p40)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1,
+     "unit": "years",
+     "text": "Pre-tax payback from first production, stated as 1 year in Table 10 and 12 months in highlights (p40, p2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 121.5,
+     "unit": "A$M",
+     "text": "Pre-production capital incl. A$15.9M contingency, real Q4 2026, +/-35% (p40-41)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 10,
+     "unit": "years",
+     "text": "Initial 10-year LOM; 7.2Mt Mn products at 38.8% Mn plus 2.2Mt Fe lump (p40, p23)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 5.14,
+     "unit": "US$/dmtu Mn",
+     "text": "LOM average Mn product price CIF (A$284.59/t); FOB equivalent US$4.76/dmtu (A$263.87/t); derived from Project Blue 44% Mn CIF deck (US$5.70 to 2030, US$6.08 to 2036, real); Fe lump priced off US$103.41/t CIF 62% Fe (p40, p38-39)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 2.73,
+     "unit": "US$/dmtu Mn",
+     "text": "LOM C1 cash cost CIF net of Fe by-product credit (A$151.40/t conc; A$75.33/t LOM) (p41)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 3.12,
+     "unit": "US$/dmtu Mn",
+     "text": "LOM AISC CIF net of Fe credit (A$173.15/t conc), incl. royalty A$20.61/t conc (p41)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 28.5,
+     "unit": "A$/t Mn conc",
+     "text": "Mining (drill, blast, grade control) cost per tonne of Mn concentrate; A$14.18 per t LOM (p41)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2.0,
+     "unit": "Mtpa",
+     "text": "2.0 Mtpa crushing/screening and 2.0 Mtpa DMS plant; 6.0 Mtpa total mining capacity (p22)."
+    }
+   ],
+   "flags": [
+    "High-grade Measured subset stated as 3.1Mt @ 39% Mn on p1 but 3.7Mt @ 39% Mn on p3 (Table 5: 3.7Mt is the DSO total at 35% Mn cut-off, 3.1Mt is its Measured part).",
+    "Resource class mix stated as 66/26/8% (MRE, p3) vs production-target mix 91/6/3% (p1-2, p23) vs 75/19/7% for the oxide subset (p14).",
+    "Iron resource table header labels the contained column 'In Situ Mn (Mt)'; values recorded as Fe_Mt.",
+    "Subset tables not loaded to avoid double counting: Mn oxide 16.6Mt @ 28.4% Mn (15% cut-off, Table 4) and DSO 3.7Mt @ 38.9% Mn (35% cut-off, Table 5); Mn carbonate 3.6Mt @ 25.9% Mn mentioned p44.",
+    "Pre-tax economics only; no post-tax NPV stated. No annual Mn production rate stated (only LOM totals)."
+   ]
+  },
+  {
+   "file": "HunanHPMSM_FS_ASX_20240507.pdf",
+   "project": "Battery Grade Manganese Sulphate Project Stage 1 (Jinshi, Hunan)",
+   "company": "Firebird Metals Limited (ASX: FRB)",
+   "title": "Firebird Metals - Feasibility Study & Progress Update: Battery Grade MnSO4 (50kt) & Mn3O4 (10kt) Stage 1 Project (FS, Chinese FS standard by HCEDI, 2024-05-07)",
+   "dtype": "Feasibility study announcement (ASX; Chinese-stand",
+   "pdate": "2024-05-07",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:hunan",
+   "prj": "NEW",
+   "comp": "NEW:firebird",
+   "pname": "Hunan HPMSM Plant, Jinshi (Firebird Metals, China)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1112,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_initial_capex",
+     "value": 83.5,
+     "unit": "US$M",
+     "text": "Total project capital incl. 15% contingency (US$10.9M), +/-15%, excl. working capital US$10.6M (p17-18)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 608.42,
+     "unit": "US$/t MnSO4",
+     "text": "Operating cost of battery-grade MnSO4 excl. VAT (US$30.4M p.a.); Mn3O4 cost US$1,763/t (p18)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1419,
+     "unit": "US$/t MnSO4",
+     "text": "Battery-grade MnSO4 price China, Benchmark forecast average, ex-factory incl. VAT; Mn3O4 US$3,365/t (management assumption); exports at 20% premium; ore feed bought at US$5.50/dmtu CIF China (p17-18)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 50,
+     "unit": "ktpa HPMSM",
+     "text": "Battery-grade MnSO4 nameplate; plus 10 ktpa Mn3O4 (72.5 ktpa MnSO4 equivalent), 15 ktpa sodium sulphate and 300 tpa each Ni and Co sulphide by-products (p10, p18)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 10,
+     "unit": "ktpa Mn3O4",
+     "text": "Manganese tetra oxide production (p10, p18)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 66,
+     "unit": "ktpa ore",
+     "text": "Third-party manganese ore feed (p7, p18)."
+    }
+   ],
+   "flags": [
+    "Refinery-only study: no Mineral Resource or Reserve; Stage 1 buys third-party ore (no supply agreement yet); Oakover feed only in future stages.",
+    "No NPV, IRR, payback or plant life stated.",
+    "Working capital US$10.6M (p17-18) vs approx. US$10.7M (p20).",
+    "Sales price quoted incl. VAT while opex excl. VAT.",
+    "Feasibility study prepared to Chinese standards (HCEDI), not a JORC/NI 43-101 study."
+   ]
+  },
+  {
+   "file": "Oakover_ScopingUpdate_ASX_20230830.pdf",
+   "project": "Oakover Manganese Project",
+   "company": "Firebird Metals Limited (ASX: FRB)",
+   "title": "Firebird Metals - Updated DMS Concentrate Scoping Study, Oakover (scoping, JORC 2012, 2023-08-30)",
+   "dtype": "Scoping study announcement (JORC)",
+   "pdate": "2023-08-30",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:oakover",
+   "prj": "NEW",
+   "comp": "NEW:firebird",
+   "pname": "Oakover Manganese Project (Firebird Metals, East Pilbara)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1112,
+   "rows": [
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 58.8,
+     "tu": "Mt",
+     "grade": 10.4,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Sixty Sixer; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 9.2] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 43.7,
+     "tu": "Mt",
+     "grade": 9.4,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Sixty Sixer; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 8.5] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 13.1,
+     "tu": "Mt",
+     "grade": 9.7,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Jay Eye; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 7.6] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 22.1,
+     "tu": "Mt",
+     "grade": 10.1,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Jay Eye; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 6.9] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 33.9,
+     "tu": "Mt",
+     "grade": 9.7,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Karen; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 8.9] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-03-23",
+     "t": 5.1,
+     "tu": "Mt",
+     "grade": 8.2,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Karen; cut-off 7% Mn: March 2023 MRE (Sixty Sixer from 10 Mar 2022, Karen/Jay Eye 23 Mar 2023); no Ore Reserve [Fe_pct 9.1] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 49.3,
+     "tu": "Mt",
+     "grade": 11.4,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Hill 616; cut-off 8% Mn: Hill 616 (E52/3633, 35km south of Oakover) MRE per ASX 1 Dec 2021; separate from the Oakover study; manganiferous shale [Fe_pct 17.3] (p28)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1112,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 8.1,
+     "tu": "Mt",
+     "grade": 17.4,
+     "gu": "% Mn",
+     "cont": null,
+     "cu": null,
+     "note": "Hill 616; cut-off 8% Mn: Hill 616 (E52/3633, 35km south of Oakover) MRE per ASX 1 Dec 2021; separate from the Oakover study; supergene manganese [Fe_pct 16.8] (p28)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 741.3,
+     "unit": "A$M",
+     "text": "Scenario one (Board's choice, 4 Mtpa from start) pre-tax NPV at 8%; +/-10% price gives A$874.8M/A$607.8M (p22, p25)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 73.1,
+     "unit": "%",
+     "text": "Scenario one pre-tax IRR (p22)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.3,
+     "unit": "years",
+     "text": "Stated as < 1.3 years in Table 2 and 16 months in highlights (p22, p2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 123.0,
+     "unit": "A$M",
+     "text": "Scenario one capital incl. contingency, excl. working capital (~A$35M) and finance; scenario two A$74.3M stage 1 + A$60.9M stage 2 (p23-24, p26)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 59.7,
+     "unit": "A$M",
+     "text": "Sustaining capex (public road maintenance and tailings) over life, scenario one (p23)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 18,
+     "unit": "years",
+     "text": "18-year LOM; 22.3Mt of 30-32% Mn product (p2, p11)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 4.8,
+     "unit": "US$/dmtu Mn",
+     "text": "Management assumption, CIF, for 30-32% Mn concentrate; A$205.70/t at AUD/USD 0.70 (p21-22)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1.2,
+     "unit": "Mtpa Mn conc",
+     "text": "~1.2 Mtpa of 30-32% Mn concentrate, scenario one (p22)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 4,
+     "unit": "Mtpa",
+     "text": "~4 Mtpa processing, scenario one (p22)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 123.65,
+     "unit": "A$/t Mn conc",
+     "text": "LOM C1 cash cost CIF basis per t concentrate (A$38.59/t ROM) (p25)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 139.22,
+     "unit": "A$/t Mn conc",
+     "text": "LOM AISC CIF per t concentrate incl. royalty A$12.98/t; US$3.25/dmtu (p25, p22)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 3.8,
+     "unit": "A$/t ore",
+     "text": "Mine cost per ROM tonne (A$12.19/t conc) (p25)."
+    }
+   ],
+   "flags": [
+    "Updates the 20 July 2022 scoping study (NPV A$329M, IRR 47%, 10-year LOM).",
+    "NPV/IRR labelled pre-tax in Table 2 (p22); headline does not say pre- or post-tax.",
+    "Payback stated three ways: 16 months (p2), < 1.3 years (p22), less than 2 years (p26). EBITDA A$86.6M (p22, p26) vs A$85.6M (p25).",
+    "Mine life 18 years (p2) vs 18 to 20 years (p11). Scenario two plant described as 1.5 Mtpa (p2, p6) and 2 Mtpa (p11).",
+    "Cost tables use '$' without currency; read as A$ from context. Contained Mn not stated in the MRE table.",
+    "Hill 616 resource is a separate tenement and not part of the study production target."
+   ]
+  },
+  {
+   "file": "Steelpoortdrift_DFS_ASX_20221004.pdf",
+   "project": "Steelpoortdrift Vanadium Project",
+   "company": "Vanadium Resources Limited (ASX: VR8)",
+   "title": "Vanadium Resources - DFS delivers A$1.9bn NPV confirming world class Steelpoortdrift Vanadium Project (FS, JORC 2012, 2022-10-04)",
+   "dtype": "DFS announcement (JORC)",
+   "pdate": "2022-10-04",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     22,
+     22
+    ],
+    [
+     35,
+     37
+    ],
+    [
+     41,
+     46
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1200089,
+   "prj": "NEW",
+   "comp": "NEW:vr8",
+   "pname": "Steelpoortdrift Vanadium Project (Vanadium Resources, South Africa)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2022-04-30",
+     "t": 145.45,
+     "tu": "Mt",
+     "grade": 0.72,
+     "gu": "% V2O5",
+     "cont": 1045000,
+     "cu": "t V2O5",
+     "note": "cut-off 0.45% V2O5: Inclusive of Ore Reserves; 100% basis (VR8 held 73.95% of VanRes); Fe2O3 % in situ reported (not Fe); Fe2O3 22.47% (p20)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2022-04-30",
+     "t": 327.29,
+     "tu": "Mt",
+     "grade": 0.7,
+     "gu": "% V2O5",
+     "cont": 2291000,
+     "cu": "t V2O5",
+     "note": "cut-off 0.45% V2O5: Inclusive of Ore Reserves; 100% basis (VR8 held 73.95% of VanRes); Fe2O3 % in situ reported (not Fe); Fe2O3 22.80% (p20)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2022-04-30",
+     "t": 207.37,
+     "tu": "Mt",
+     "grade": 0.68,
+     "gu": "% V2O5",
+     "cont": 1403000,
+     "cu": "t V2O5",
+     "note": "cut-off 0.45% V2O5: Inclusive of Ore Reserves; 100% basis (VR8 held 73.95% of VanRes); Fe2O3 % in situ reported (not Fe); Fe2O3 22.90% (p20)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2022-08-31",
+     "t": 30.23,
+     "tu": "Mt",
+     "grade": 0.7,
+     "gu": "% V2O5",
+     "cont": 213.09,
+     "cu": "kt V2O5",
+     "note": "Ore Reserve at US$9.50/lb, at point of delivery to processing; note says 100% basis 'of which VanRes owns 50%' (conflicts with ownership stated elsewhere) (p36)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2022-08-31",
+     "t": 46.62,
+     "tu": "Mt",
+     "grade": 0.72,
+     "gu": "% V2O5",
+     "cont": 337.32,
+     "cu": "kt V2O5",
+     "note": "Ore Reserve at US$9.50/lb, at point of delivery to processing; note says 100% basis 'of which VanRes owns 50%' (conflicts with ownership stated elsewhere) (p36)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax",
+     "value": 1212,
+     "unit": "US$M",
+     "text": "Post-tax NPV at 7.5% discount (no key for 7.5%), 100% project basis, flake US$9.50/lb, ZAR15.50/US$; 73.95% attributable US$896M; excl. Inferred US$1,143M (p2, p7, p44)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 42,
+     "unit": "%",
+     "text": "Post-tax IRR 42% (Table 1, p7); 41.7% in Table 12 (p44)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.25,
+     "unit": "years",
+     "text": "Payback 27 months from first flake production (p44). (stated in months)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 211,
+     "unit": "US$M",
+     "text": "Pre-production capex incl. contingency (p2); Phase 1 construction capex US$210.73M, Phase 1 total incl. capitalised opex US$240.97M/246.22M (p7, p42-43); Phase 2 expansion US$188M in years 3-5 funded from cash flow."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 54.93,
+     "unit": "US$M",
+     "text": "LOM stay-in-business capital (p43)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 481.68,
+     "unit": "US$M",
+     "text": "Total LOM project cost incl. both phases, capitalised opex and SIB (p43)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "25-year LOM constrained by Mining Right; 80.3Mt ROM at 0.71% V2O5, 484kt flake (p6-7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 9.5,
+     "unit": "US$/lb V2O5",
+     "text": ">98% V2O5 flake, Deloitte mid-range (range US$7.20-11.60/lb); 5% royalty; no TiO2 credits (p6, p41)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 3.24,
+     "unit": "US$/lb V2O5",
+     "text": "C3 opex per lb flake, no contingency (p2, p43)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 6.49,
+     "unit": "US$/t ore",
+     "text": "Variable mining cost per ROM t; fixed component separate (p43)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 19.4,
+     "unit": "kt V2O5/yr",
+     "text": "Average annual flake production over LOM; ~10.7 ktpa Phase 1 (yrs 1-4) and 21.0 ktpa Phase 2 (p3, p7)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 3.5,
+     "unit": "Mtpa",
+     "text": "Phase 2 ROM rate (yr 5 onward); Phase 1 1.6 Mtpa; SRL feed 0.72 then 1.25 Mtpa concentrate (p3)."
+    }
+   ],
+   "flags": [
+    "Accuracy stated as -10% to +20% (p2, p35) and -10% to +10% (p6).",
+    "Ore Reserve note says 'VanRes owns 50%' while VR8 holds 73.95% of VanRes, which holds the project (p9, p36).",
+    "Reserve total grade 0.72% V2O5 in Table 7 vs 0.70% in Table 8; Proved 0.70 and Probable 0.72 (p36-37).",
+    "Funding requirement (MCNCF) US$243M in text vs -210 in Table 12 (p44). IRR 42% vs 41.7%. Phase 1 capex rows differ between Table 1 and Table 10 (site overheads/contingency swapped).",
+    "Phase 1 flake ~12 ktpa in text (p3) vs 10.7 ktpa in Table 1.",
+    "Processing route (salt roast leach) superseded by the 2026 V-Iron scoping study, which does not rely on this Ore Reserve."
+   ]
+  },
+  {
+   "file": "AVP_BFS_ASX_20220406.pdf",
+   "project": "Australian Vanadium Project (Gabanintha)",
+   "company": "Australian Vanadium Limited (ASX: AVL)",
+   "title": "Australian Vanadium Limited - Bankable Feasibility Study for the Australian Vanadium Project (BFS, JORC 2012, 2022-04-06)",
+   "dtype": "BFS announcement (JORC)",
+   "pdate": "2022-04-06",
+   "pages": [
+    [
+     1,
+     6
+    ],
+    [
+     12,
+     17
+    ],
+    [
+     34,
+     37
+    ],
+    [
+     43,
+     45
+    ],
+    [
+     58,
+     62
+    ],
+    [
+     102,
+     102
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 783513,
+   "prj": 757,
+   "comp": 329,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 11.3,
+     "tu": "Mt",
+     "grade": 1.14,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "High-grade massive magnetite zone; massive magnetite (HG); cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis [Fe_pct 43.8, TiO2_pct 13.0] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 27.5,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "High-grade massive magnetite zone; massive magnetite (HG); cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis [Fe_pct 45.4, TiO2_pct 12.5] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 56.8,
+     "tu": "Mt",
+     "grade": 1.04,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "High-grade massive magnetite zone; massive magnetite (HG); cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis [Fe_pct 44.6, TiO2_pct 11.9] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 54.9,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Low-grade disseminated magnetite zones; disseminated magnetite (LG); cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis [Fe_pct 24.9, TiO2_pct 6.8] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 73.6,
+     "tu": "Mt",
+     "grade": 0.48,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Low-grade disseminated magnetite zones; disseminated magnetite (LG); cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis [Fe_pct 25.0, TiO2_pct 6.4] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 14.9,
+     "tu": "Mt",
+     "grade": 0.66,
+     "gu": "% V2O5",
+     "cont": 98600,
+     "cu": "t V2O5",
+     "note": "Transported detrital zone; transported; cut-off nominal 0.4% V2O5 wireframe (LG/transported), 0.7% V2O5 (HG): Nov 2021 MRE (announced 1 Nov 2021); inclusive of Ore Reserves; 100% basis; contained from text p13 [Fe_pct 29.0, TiO2_pct 7.8] (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 10.5,
+     "tu": "Mt",
+     "grade": 1.11,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Zones 10 and 2 (fresh/weathered blend); cut-off 0.7% V2O5: Ore Reserve as at April 2022 (Orelogy); Fe given only as Fe2O3 (Proved 61.6%, Probable 63.4%, Total 62.8% Fe2O3) so Fe_pct left null; table column 'V2O5 production kt' (Proved 70.9, Probable 152.9, Total 223.8) is recovered product, not in-situ contained, so not entered; 100% basis [TiO2_pct 12.8] (p62)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 20.4,
+     "tu": "Mt",
+     "grade": 1.07,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Zones 10 and 2 (fresh/weathered blend); cut-off 0.7% V2O5: Ore Reserve as at April 2022 (Orelogy); Fe given only as Fe2O3 (Proved 61.6%, Probable 63.4%, Total 62.8% Fe2O3) so Fe_pct left null; table column 'V2O5 production kt' (Proved 70.9, Probable 152.9, Total 223.8) is recovered product, not in-situ contained, so not entered; 100% basis [TiO2_pct 12.2] (p62)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax",
+     "value": 833,
+     "unit": "A$M",
+     "text": "Pre-tax NPV at 7.5% discount (A$833M = US$600M), base case US$10.50/lb V2O5 flat, A$:US$ 0.72, real terms not stated; 100% basis (p3, p44). US$12/lb upside case A$1,287M; US$9.50/lb case A$531M."
+    },
+    {
+     "type": "fs_npv_posttax",
+     "value": 507,
+     "unit": "A$M",
+     "text": "Post-tax NPV at 7.5% discount (A$507M = US$365M), base case US$10.50/lb V2O5 (p3, p44). Upside US$12/lb A$823M; US$9.50/lb A$295M. Reserve-only schedule at US$9.00/lb gives post-tax NPV7.5 A$229M (p102)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 20.6,
+     "unit": "%",
+     "text": "Equity IRR 20.6% at base case US$10.50/lb V2O5 (p3, p44); geared basis (upside text cites 7% debt interest and 65% gearing). Sensitivity text cites an ungeared base case project IRR of 13.67% (p45)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 7.3,
+     "unit": "years",
+     "text": "Payback 7.3 years from first production, base case (p3, p44)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 604,
+     "unit": "A$M",
+     "text": "Pre-production capital A$604M (US$435M) excluding contingency; contingency 6.1% gives US$462M total initial capital (p3, p34-35)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 129,
+     "unit": "A$M",
+     "text": "Post first V2O5 production capital (years 1-4) A$129M (US$92M) excluding contingency, mainly area road works (p35-36); not LOM sustaining capital."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "25-year mine life; mining 24.5 years plus about 2 years of stockpile processing (p3, p58)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 10.5,
+     "unit": "US$/lb V2O5",
+     "text": "Base-case long-term V2O5 price US$10.50/lb flat; FeTi coproduct US$67.43/t (30% discount to 62% Fe fines); A$:US$ 0.72 (p3, p60). Pit optimisation used US$8/lb (p60)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 4.43,
+     "unit": "US$/lb V2O5",
+     "text": "LOM average C1 cost US$4.43/lb V2O5 (A$6.15/lb) net of FeTi coproduct credit; C3 fully allocated US$6.11/lb (A$8.49/lb) (p3, p36)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 24.7,
+     "unit": "Mlb V2O5/yr",
+     "text": "Average annual production 24.7 Mlb (11,200 t) V2O5 as 99.5% flake, plus about 900,000 dtpa FeTi coproduct (p1, p3)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.6,
+     "unit": "Mtpa",
+     "text": "CMB circuit maximum design capacity 1.6 Mtpa ore feed (variable with mass yield) (p17)."
+    }
+   ],
+   "flags": [
+    "Reserve tables (Tables 2, 5, 15, 16) are images; read from rendered p62.",
+    "Headline IRR is an equity (geared) IRR of 20.6%; sensitivity text cites base project IRR 13.67% (p45) - recorded under fs_irr_posttax with caveat.",
+    "NPV discount rate 7.5% (not one of the standard fact keys) - recorded as fs_npv_pretax / fs_npv_posttax with rate in text.",
+    "Base-case NPV row in Table 13 is the flat US$10.50/lb column; another column uses US$10.50 yrs 1-5 then US$9.50 (A$623M pre-tax).",
+    "Mine plan includes ~21% Inferred material (stockpiled, fed from Year 19).",
+    "Updates the Dec 2020 PFS Update.",
+    "Magnetite concentrate output 894,718 dry t/yr (p3) not recorded as a fact (no suitable unit)."
+   ]
+  },
+  {
+   "file": "Murchison_Integration_ASX_20220805.pdf",
+   "project": "Murchison Technology Metals Project (Gabanintha + Yarrabubba)",
+   "company": "Technology Metals Australia Limited (ASX: TMT)",
+   "title": "Technology Metals Australia - MTMP Integration Study and Ore Reserve update (Integration study / Ore Reserve update, JORC 2012, 2022-08-05)",
+   "dtype": "Integration study / Ore Reserve update announcemen",
+   "pdate": "2022-08-05",
+   "pages": [
+    [
+     1,
+     12
+    ],
+    [
+     22,
+     23
+    ],
+    [
+     31,
+     31
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 816572,
+   "prj": "NEW",
+   "comp": 329,
+   "pname": "Murchison Technology Metals Project - Gabanintha North + Yarrabubba (Technology Metals Australia, now merged into AVL)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 1.2,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; massive magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 44.7, TiO2_pct 11.4] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 18.5,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; massive magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 49.1, TiO2_pct 12.9] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 12,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Yarrabubba; massive magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 48.2, TiO2_pct 12.5] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 41,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; massive magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 47.7, TiO2_pct 12.6] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 7,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Yarrabubba; massive magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 47.4, TiO2_pct 12.3] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 10.3,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; disseminated/banded magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 28.6, TiO2_pct 7.5] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 8.1,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Yarrabubba; disseminated/banded magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 28.5, TiO2_pct 7.3] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 38.5,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; disseminated/banded magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 27.1, TiO2_pct 6.9] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-10",
+     "t": 9.4,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Yarrabubba; disseminated/banded magnetite; cut-off 0.4% V2O5 lower cut-off within wireframes (nominal 0.9% V2O5 massive, 0.4% disseminated/banded): Global MTMP MRE (Nov 2021, CSA Global); North = Gabanintha Northern Block, South = Yarrabubba; inclusive of Ore Reserves; 100% basis [Fe_pct 26.6, TiO2_pct 6.9] (p31)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 15.88,
+     "tu": "Mt",
+     "grade": 0.87,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Yarrabubba; cut-off net value per block > 0: Ore Reserve Aug 2022 (Orelogy); 'Rec. V2O5 M lb' column is recovered V2O5, not in-situ contained, so not entered; 100% basis; recovered 203 Mlb V2O5 and 1,133 kt ilmenite (~47% TiO2); magnetic conc 7.04 Mt @ 1.61% V2O5 [TiO2_pct 10.03] (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 27.48,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; cut-off net value per block > 0: Ore Reserve Aug 2022 (Orelogy); 'Rec. V2O5 M lb' column is recovered V2O5, not in-situ contained, so not entered; 100% basis; recovered 369.4 Mlb V2O5 (report uses 'Proven') (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.12,
+     "tu": "Mt",
+     "grade": 0.95,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Gabanintha; cut-off net value per block > 0: Ore Reserve Aug 2022 (Orelogy); 'Rec. V2O5 M lb' column is recovered V2O5, not in-situ contained, so not entered; 100% basis; recovered 18.1 Mlb V2O5 (p4)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 942,
+     "unit": "A$M",
+     "text": "Pre-tax NPV8 (EBITDA basis) about A$942M from Orelogy DCF, at US$10.50/lb V2O5 and US$260/t FOB ilmenite, A$:US$ 0.70; Reserve-only schedule (Inferred excluded) (p6, p22). +10% price A$1,295M; -10% price A$589M (p22)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 23,
+     "unit": "%",
+     "text": "IRR about 23% from the same pre-tax DCF (p6, p22)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 604,
+     "unit": "A$M",
+     "text": "Total pre-production capex A$604M including 12% contingency (p5)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 208,
+     "unit": "A$M",
+     "text": "Life-of-mine sustaining capital A$208M (p5)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "25-year mine/processing life including 10.5 Mt Inferred at the end; Reserve-only life ~22.5 years incl. 6 months pre-strip (p1, p4-5)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 10.5,
+     "unit": "US$/lb V2O5",
+     "text": "Long-term V2O5 price US$10.50/lb (discount to H1 2022 average US$10.85/lb); ilmenite US$260/t FOB; A$:US$ 0.70 (p5, p22)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 27.5,
+     "unit": "Mlb V2O5/yr",
+     "text": "Targeted average ~12,500 tpa (27.5 Mlb/yr) V2O5 over the Reserve life; drops to ~7,000 tpa in the last 3 Inferred years (p1, p5)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 96500,
+     "unit": "t ilmenite/yr",
+     "text": "Average ilmenite production ~96,500 tpa in years 1-9 (peak ~170,000 tpa), 1.13 Mt LOM (p2, p5)."
+    }
+   ],
+   "flags": [
+    "Integration study, not a stand-alone FS: Gabanintha at FS confidence, Yarrabubba at PFS confidence (p4, p10); headline economics are Orelogy DCF for reserve purposes; company says bankable economics to follow after tendering (p6).",
+    "Updates the Aug 2019 Gabanintha DFS (29.6 Mt reserve) and Sep 2020 Yarrabubba reserve (9.4 Mt @ 0.97%).",
+    "p10 states pit-optimisation price as 'A$10.50/lb' while p5/p22 say US$10.50/lb - likely typo.",
+    "Global MRE table p31 gives grades to 1 decimal only (V2O5 0.5-1.1%); no contained V2O5 in resource table.",
+    "Reserve Gabanintha Total shows 10.7% TiO2 though class rows show none.",
+    "No opex per tonne or C1 stated; LOM opex A$4,748M, revenue A$8,812M, EBITDA A$182M/yr (p5).",
+    "TMT Gabanintha deposit is adjacent to AVL's Australian Vanadium Project (also called Gabanintha) - separate project."
+   ]
+  },
+  {
+   "file": "RichmondJuliaCreek_Prospectus_ASX_20221209.pdf",
+   "project": "Richmond-Julia Creek Vanadium Project (Lilyvale)",
+   "company": "Richmond Vanadium Technology Limited (ASX: RVT)",
+   "title": "Richmond Vanadium Technology - IPO Prospectus with SRK Independent Technical Assessment Report summarising the PFS (PFS, JORC 2012, 2022-10-14)",
+   "dtype": "IPO prospectus with Independent Technical Assessme",
+   "pdate": "2022-10-14",
+   "pages": [
+    [
+     10,
+     10
+    ],
+    [
+     46,
+     50
+    ],
+    [
+     130,
+     134
+    ],
+    [
+     156,
+     156
+    ],
+    [
+     162,
+     165
+    ],
+    [
+     177,
+     178
+    ],
+    [
+     184,
+     186
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:rjc",
+   "prj": 760,
+   "comp": 332,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2020-10-27",
+     "t": 1202,
+     "tu": "Mt",
+     "grade": 0.31,
+     "gu": "% V2O5",
+     "cont": 3.75,
+     "cu": "Mt V2O5",
+     "note": "Rothbury; oil shale; cut-off 0.30% V2O5: Mineral Resource as at October 2020 (Horizon ASX 27 Oct 2020); inclusive of Ore Reserve; 100% basis (RVT holds 100% of Project); prospectus summary p48 shows 0.30% (p156)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2020-10-27",
+     "t": 430,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% V2O5",
+     "cont": 2.15,
+     "cu": "Mt V2O5",
+     "note": "Lilyvale; oil shale; cut-off 0.30% V2O5: Mineral Resource as at October 2020 (Horizon ASX 27 Oct 2020); inclusive of Ore Reserve; 100% basis (RVT holds 100% of Project) (p156)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2020-10-27",
+     "t": 130,
+     "tu": "Mt",
+     "grade": 0.41,
+     "gu": "% V2O5",
+     "cont": 0.53,
+     "cu": "Mt V2O5",
+     "note": "Lilyvale; oil shale; cut-off 0.30% V2O5: Mineral Resource as at October 2020 (Horizon ASX 27 Oct 2020); inclusive of Ore Reserve; 100% basis (RVT holds 100% of Project) (p156)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2020-10-27",
+     "t": 76,
+     "tu": "Mt",
+     "grade": 0.35,
+     "gu": "% V2O5",
+     "cont": 0.26,
+     "cu": "Mt V2O5",
+     "note": "Manfred; oil shale; cut-off 0.30% V2O5: Mineral Resource as at October 2020 (Horizon ASX 27 Oct 2020); inclusive of Ore Reserve; 100% basis (RVT holds 100% of Project) (p156)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2020-10-27",
+     "t": 459.2,
+     "tu": "Mt",
+     "grade": 0.49,
+     "gu": "% V2O5",
+     "cont": 2.25,
+     "cu": "Mt V2O5",
+     "note": "Lilyvale; oxide; cut-off 0.30% V2O5: Ore Reserve as at October 2020; no Proved; Indicated only; reserve supports a >100-year pit of which PFS models 25 years (101.5 Mt) (p162)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_10pct",
+     "value": 613.0,
+     "unit": "A$M",
+     "text": "PFS update (Aug 2021) NPV at 10% A$613.0M (US$447.5M), concentrate in Australia and refining in China case, US$9.60/lb V2O5, A$:US$ 0.73 (p46-47, p133, p184); appears post-tax (tax deducted in Table 10-1) but not labelled. (tax basis not stated in the release)"
+    },
+    {
+     "type": "fs_irr",
+     "value": 38,
+     "unit": "%",
+     "text": "IRR 38% for the same base case (p46-47, p184); tax basis not explicitly labelled. (tax basis not stated in the release)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.2,
+     "unit": "years",
+     "text": "Payback 3.2 years, base case (p47, p184)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 242.2,
+     "unit": "A$M",
+     "text": "Up-front capital A$242.2M (US$176.8M) incl. concentrator with 20% contingency, power station, rail siding, infrastructure and an offshore (China) refinery of A$111.0M (p46-47). ITAR states A$243.0M (p133). Onshore refinery option A$335.8M for the refinery alone (p47)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 25,
+     "unit": "years",
+     "text": "Economic analysis uses a 25-year life from a reserve supporting >100 years (p47); ITAR says initial 20 years / 80.4 Mt ore (p132)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 9.6,
+     "unit": "US$/lb V2O5",
+     "text": "PFS update price US$9.60/lb V2O5 (A$13.15/lb), A$:US$ 0.73; original 2020 PFS used US$6.20/lb at 0.65 (p46, p185)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 8.66,
+     "unit": "A$/lb V2O5",
+     "text": "Operating cost A$8.66/lb (US$6.32/lb) of 98% V2O5 flake incl. mining, concentrating, transport and China refining (p46-47, p133)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 2.93,
+     "unit": "A$/t ore",
+     "text": "Mining cost averaged A$2.93/t ore (and A$2.93/BCM waste) at 8.4 Mtpa total movement (p133)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 12701,
+     "unit": "t V2O5/yr",
+     "text": "Average 12,700 t/yr of 98% V2O5 flake (12,701 t) from 790,000 tpa concentrate at ~1.82-1.83% V2O5 (p46-47, p132)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 4.2,
+     "unit": "Mtpa",
+     "text": "Concentrator throughput 4.2 Mtpa feed at 0.52% V2O5; ore mined 4.06 Mtpa (p132, p47)."
+    }
+   ],
+   "flags": [
+    "Document is an IPO prospectus (dated 14 Oct 2022; file name date 9 Dec 2022 is presumably the ASX release on listing); economics are the 2020 PFS as updated Aug 2021, summarised by SRK ITAR (Oct 2022) - not a new study.",
+    "ITAR p133 states study price as 'A$9.60/lb' while elsewhere US$9.60/lb (A$13.15/lb) - typo.",
+    "Capex differs: A$242.2M (prospectus p46-47) vs A$243.0M (ITAR p133).",
+    "Schedule differs: 101.5 Mt ore over 25 years (p46-47) vs 80.4 Mt over an initial 20 years (ITAR p132); concentrate grade 1.82% vs 1.83%.",
+    "Table 10-1 (p185-186) row labels appear misaligned (e.g. 'Less Depreciation' larger than EBITDA); onshore-refining NPV not stated.",
+    "SRK recommends 58-62% overall recovery vs PFS 86.1% refining recovery, and notes no sustaining capex in the model (p177-178); SRK estimates first shipment slipped to ~Oct 2026 (p183).",
+    "Rothbury grade 0.31% in ITAR Table 5-1 vs 0.30% in prospectus Table 3.",
+    "NPV tax basis not explicitly labelled; recorded as post-tax 10%."
+   ]
+  },
+  {
+   "file": "JuliaCreekQEM_Scoping_ASX_20240827.pdf",
+   "project": "Julia Creek (vanadium and oil shale)",
+   "company": "QEM Limited (ASX: QEM)",
+   "title": "QEM Limited - Julia Creek Project Scoping Study Completed (scoping, JORC 2012, 2024-08-27)",
+   "dtype": "Scoping study announcement (JORC) with RPM Advisor",
+   "pdate": "2024-08-27",
+   "pages": [
+    [
+     1,
+     9
+    ],
+    [
+     12,
+     12
+    ],
+    [
+     15,
+     19
+    ],
+    [
+     21,
+     25
+    ],
+    [
+     30,
+     30
+    ],
+    [
+     33,
+     38
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1095136,
+   "prj": "NEW",
+   "comp": "NEW:qem",
+   "pname": "Julia Creek Vanadium + Oil Shale Project (QEM, Queensland)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 461,
+     "tu": "Mt",
+     "grade": 0.28,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "oil shale / coquina (Toolebuc Formation), all strata; cut-off not stated in this release: Table ES 3 MRE as of February 2024 (first reported 5 Mar 2024); strata CQLA 167Mt@0.24, CQLB 128Mt@0.30, OSU 81Mt@0.31, OSL 84Mt@0.32. Whole-tenement resource; no Ore Reserve. Separate PRMS oil contingent resource 1C 6.3/2C 94/3C 654 MMbbl not additive. (p19)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 2406,
+     "tu": "Mt",
+     "grade": 0.31,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "oil shale / coquina (Toolebuc Formation), all strata; cut-off not stated in this release: Table ES 3 (Feb 2024); strata CQLA 697Mt@0.23, CQLB 826@0.39, OSU 432@0.31, OSL 451@0.29. Total resource 2,870 Mt @ 0.31% V2O5 (p3, p19). (p19)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1106,
+     "unit": "A$M",
+     "text": "Base-case post-tax NPV(8%) A$1,106M, real terms, 100% basis, at V2O5 US$11.56/lb, fuel A$1.202/L and AUD:USD 0.68; NPV(6%) A$1,670M and NPV(10%) A$704M; +/-15% price gives A$343M-1,847M (p5, p36)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 704,
+     "unit": "A$M",
+     "text": "Post-tax NPV at 10% discount, same base case (Table ES 7, p36)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 16.3,
+     "unit": "%",
+     "text": "Post-tax DCF-IRR 16.3% for the base case (p5, p36)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 5.0,
+     "unit": "years",
+     "text": "Payback about 5 years from start of mining/processing (p5, p36)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 1096,
+     "unit": "A$M",
+     "text": "Pre-production capital A$1,096M including 20% contingency, EPCM and owner's costs (Table ES 5, p34); A$791M excluding contingency and indirects (p2, p5). Page 1 and 9 instead quote A$744M excl. and A$1,095M incl."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 598,
+     "unit": "A$M",
+     "text": "Sustaining/replacement capital A$598M over 30 years (~A$20M/yr) (p6, p34)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 1694,
+     "unit": "A$M",
+     "text": "Total LOM capital A$1,694M (p6, p34); Table ES 7 shows A$1,693M (p36)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 30,
+     "unit": "years",
+     "text": "30-year mining schedule (32-year project life incl. 2-yr construction) (p5, p18)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 11.56,
+     "unit": "US$/lb V2O5",
+     "text": "Base-case price for 99.5% V2O5 US$11.56/lb (premium product; Vanitec long-term average US$12.26/lb); transport fuel A$1.202/L (A$191.18/bbl) excl. excise and GST; AUD:USD 0.68 (p5, p33)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 10571,
+     "unit": "t V2O5/yr",
+     "text": "LOM average 10,571 tpa (23.3 Mlb) of 99.5% V2O5, plus 313 ML/yr (5,960 bbl/d) of transport fuel, ~7% of which is used free by the mining contractor (p5, p18)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 23.3,
+     "unit": "Mlb V2O5/yr",
+     "text": "Same V2O5 output expressed in pounds (p2, p5)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 5.1,
+     "unit": "Mtpa",
+     "text": "Plant feed 5.1 Mt/yr dry (5.3 Mt wet) at 0.27% V2O5 and 54.1 L/t oil; 148.4M dmt scheduled over LOM, strip ratio 5:1 (p5, p18)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 83.36,
+     "unit": "A$/t ore",
+     "text": "Total operating cost A$83.36/dmt plant feed incl. royalties (A$3.79), transport and 5% contingency; mining A$25.64, processing A$42.30 (Tables ES 6-7, p35-36)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 25.64,
+     "unit": "A$/t ore",
+     "text": "Mining cost A$25.64 per dmt feed (contract mining with 15% margin, fuel supplied free from the project) (Table ES 7, p36)."
+    }
+   ],
+   "flags": [
+    "Pre-production capex quoted inconsistently: p1/p9 say A$744M excl. contingency/indirects and A$1,095M incl.; p2/p5/p15 say A$791M excl. and A$1,096M incl.; Table ES 5 A$1,096M. Total capex A$1,694M (p34) vs A$1,693M (Table ES 7).",
+    "Co-product project: revenue split V2O5 A$11.6bn vs transport fuel A$10.2bn; NPV depends heavily on oil shale fuel output (PRMS contingent resource, not JORC).",
+    "Production target includes Inferred (about 18-20% of plant feed); no Ore Reserve. Resource cut-off not stated in this release; MRE details are in the 5 Mar 2024 release.",
+    "Indicated + Inferred (461 + 2,406 = 2,867 Mt) vs stated total 2,870 Mt - rounding.",
+    "Sensitivity chart values (p37) differ from Table ES 8 values (e.g. price -15% chart 366 vs table 343)."
+   ]
+  },
+  {
+   "file": "VictoryBore_PFS_ASX_20231205.pdf",
+   "project": "Victory Bore",
+   "company": "Surefire Resources NL (ASX: SRN)",
+   "title": "Surefire Resources - Outstanding Pre-Feasibility Study for Victory Bore Vanadium Project (PFS, JORC 2012, 2023-12-05)",
+   "dtype": "PFS announcement (JORC) with updated Mineral Resou",
+   "pdate": "2023-12-05",
+   "pages": [
+    [
+     1,
+     2
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     20,
+     20
+    ],
+    [
+     24,
+     24
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 799147,
+   "prj": 762,
+   "comp": 334,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 25.3,
+     "tu": "Mt",
+     "grade": 0.35,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "vanadiferous titanomagnetite gabbro; cut-off 0.15% V2O5: Table 5 MRE as at December 2023; model unchanged from Feb 2023 MRE, re-reported at lower cut-off. Inclusive of reserves. Al2O3 17.0%, SiO2 34.9%. In-situ head grade. [TiO2_pct 4.96, Fe_pct 19.2] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 113.2,
+     "tu": "Mt",
+     "grade": 0.32,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "vanadiferous titanomagnetite gabbro; cut-off 0.15% V2O5: Table 5, December 2023; inclusive of reserves. [TiO2_pct 4.7, Fe_pct 18.19] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 326.1,
+     "tu": "Mt",
+     "grade": 0.28,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "vanadiferous titanomagnetite gabbro; cut-off 0.15% V2O5: Table 5, December 2023. Total 464.6 Mt @ 0.30% V2O5, 5.12% TiO2, 17.70% Fe. [TiO2_pct 5.28, Fe_pct 17.41] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 93.1,
+     "tu": "Mt",
+     "grade": 0.35,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "ROM, dry; cut-off variable block revenue-to-cost, roughly 0.2% V2O5: Maiden Ore Reserve as at November 2023 (Table 13). All in-pit Measured and Indicated converted to Probable only (no Proved). Pit inventory: 24.0 Mt from Measured + 69.2 Mt from Indicated (p12). [TiO2_pct 5.2, Fe_pct 19.8] (p13)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax",
+     "value": 1110,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 10% discount US$1,110M (A$1,708M at USD:AUD 0.65), 100% basis; PFS is pre-tax only - no post-tax figures (p2, p24)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 42.22,
+     "unit": "%",
+     "text": "Pre-tax IRR 42.22% (Table 1, p2)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.4,
+     "unit": "years",
+     "text": "Pre-tax payback 2.4 years (p2)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 498,
+     "unit": "US$M",
+     "text": "Capital cost US$498.4M (A$767M) covering the Victory Bore mine/beneficiation plant and the KSA downstream plant, incl. 10% contingency and US$31.6M working capital (Tables 1-2, p2, p4-5)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 24,
+     "unit": "years",
+     "text": "Life of mine 24 years (Table 1, p2)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 4.0,
+     "unit": "Mtpa",
+     "text": "About 4 Mt/yr ore to the beneficiation plant, producing about 1.25 Mt/yr V-Ti magnetite concentrate shipped to Saudi Arabia (p1, p10, p16)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 254,
+     "unit": "US$/t concentrate",
+     "text": "Total opex US$254.08/t of concentrate (Australia US$100.55 + KSA US$153.54), equal to US$79.50/t ROM feed; US$318M/yr (Table 3, p5)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 79.5,
+     "unit": "US$/t ore",
+     "text": "Total opex normalised to ROM feed US$79.50/t (Australian mining+beneficiation US$31.46/t; KSA processing US$48.04/t, shown for comparison) (p5)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 8.55,
+     "unit": "US$/t ore",
+     "text": "Mining cost US$8.55/t ROM feed (US$34.2M/yr) in the Australian opex (Table 3, p5)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 26750,
+     "unit": "US$/t FeV",
+     "text": "Financial model price for ferrovanadium US$26,750/t (76% of vanadium sold as FeV); V2O5 flake (electrolyte grade) US$20,944/t; TiO2 slag US$658/t; pig iron US$412/t; iron oxide pigment US$450/t; high-grade iron oxide US$128/t (Table 14, p24; p10)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 20944,
+     "unit": "US$/t V2O5",
+     "text": "High-purity V2O5 flake price US$20,944/t (24% of vanadium split) (Table 14, p24)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 5760,
+     "unit": "t FeV/yr",
+     "text": "About 5,760 t/yr ferrovanadium produced in KSA; also 192,880 t/yr TiO2 slag, 364,480 t/yr pig iron, 245,480 t/yr iron oxide pigment and 245,480 t/yr high-grade iron ore (p4)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2580,
+     "unit": "t V2O5/yr",
+     "text": "About 2,580 t/yr 'high purity vanadium' (V2O5 flake per the price table) (p4)."
+    }
+   ],
+   "flags": [
+    "All economics are pre-tax only (company cites tax uncertainty in Australia/KSA); NPV at 10%, which is not one of the standard pre-tax fact types.",
+    "Resource cut-off stated inconsistently on p6: table at 0.15% V2O5, but text also says 'a 0.3% V2O5 lower cut-off has been applied to reported tonnes'.",
+    "Pit optimisation inputs differ: initial run US$33/kg FeV80, AUD:USD 0.68, 4.6 Mt/a; validation run and model AUD:USD 0.65, 4.0 Mt/a (p9-10).",
+    "Ore Reserve table header (p13) has broken font in both the text layer and the rendered page; values read from the row (93.1 Mt, 0.35% V2O5, 5.2% TiO2, 19.8% Fe) match the pit inventory on p12.",
+    "Downstream processing in Saudi Arabia may be held in a joint venture; PFS figures assume no partner contribution (100% basis).",
+    "Cautionary statement (p1) refers to 'Indicated and Measured Ore Resource'; accuracy +/-25-35%."
+   ]
+  },
+  {
+   "file": "Mustavaara_PEA_NI43101_20210610.pdf",
+   "project": "Mustavaara",
+   "company": "Strategic Resources Inc. (TSXV: SR)",
+   "title": "Strategic Resources Inc. - NI 43-101 Technical Report, Preliminary Economic Assessment on the Mustavaara Vanadium Project, Finland (PEA, NI 43-101, 2021-05-04)",
+   "dtype": "NI 43-101 Technical Report (PEA)",
+   "pdate": "2021-06-10",
+   "pages": [
+    [
+     21,
+     31
+    ],
+    [
+     98,
+     99
+    ],
+    [
+     136,
+     138
+    ],
+    [
+     195,
+     203
+    ],
+    [
+     206,
+     211
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 3891,
+   "prj": "NEW",
+   "comp": 489,
+   "pname": "Mustavaara Vanadium Project (Strategic Resources, Finland)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2020-09-14",
+     "t": 64.0,
+     "tu": "Mt",
+     "grade": null,
+     "gu": null,
+     "cont": null,
+     "cu": null,
+     "note": "magnetite gabbro (V-Fe-Ti); cut-off 11% magnetite: Grades are NOT in-situ V2O5: magnetite 15.41%, V in magnetite concentrate (VinMC) 0.91% V, Ti in concentrate 3.75%, Fe in concentrate 63.3%; contained VinMC 90 kt V, Ti 370 kt, Fe 6,244 kt (all in concentrate). No reserves (PEA). [no in-situ grade stated] (p98)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2020-09-14",
+     "t": 39.7,
+     "tu": "Mt",
+     "grade": null,
+     "gu": null,
+     "cont": null,
+     "cu": null,
+     "note": "magnetite gabbro (V-Fe-Ti); cut-off 11% magnetite: Magnetite 15.27%, VinMC 0.88% V, Ti 3.53%, Fe 62.8% (in concentrate); contained VinMC 53 kt V, Ti 214 kt, Fe 3,805 kt. M+I total 103.7 Mt @ 15.36% magnetite, 0.90% VinMC. [no in-situ grade stated] (p98)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2020-09-14",
+     "t": 42.2,
+     "tu": "Mt",
+     "grade": null,
+     "gu": null,
+     "cont": null,
+     "cu": null,
+     "note": "magnetite gabbro (V-Fe-Ti), depth extension; cut-off 11% magnetite: Magnetite 15.11%, VinMC 0.92% V, Ti 3.75%, Fe 62.3% (in concentrate); contained VinMC 59 kt V, Ti 239 kt, Fe 3,971 kt. [no in-situ grade stated] (p99)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 190,
+     "unit": "EUR M",
+     "text": "Base-case post-tax NPV(8%) EUR 190M (189.8M), real Q4/2020 euros, 100% equity, at FeV80 US$32/kg V and pig iron US$450/t, EUR:USD 1.18; by-products add about EUR 31M (p29, p209)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 286,
+     "unit": "EUR M",
+     "text": "Pre-tax NPV(8%) EUR 286M (286.4M) (p29, p209)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 12.2,
+     "unit": "%",
+     "text": "Post-tax IRR 12.2% (p29, p209)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 13.9,
+     "unit": "%",
+     "text": "Pre-tax IRR 13.9% (p29, p209)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 6.4,
+     "unit": "years",
+     "text": "Post-tax payback 6.4 years (pre-tax 5.9) from start of production (p29, p209)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 597,
+     "unit": "EUR M",
+     "text": "Development capital EUR 596.7M incl. 10% contingency: mine 28.1, beneficiation 80.5, infra 43.0, Raahe smelter 321.3, indirects 69.5 (Table 21-1, p28, p197)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 94,
+     "unit": "EUR M",
+     "text": "Sustaining capital EUR 94.2M incl. about EUR 22M closure (p197)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 691,
+     "unit": "EUR M",
+     "text": "Total capital EUR 690.9M (p196-197)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 20,
+     "unit": "years",
+     "text": "Mine plan supports about 20 years of production (p24, p29); the schedule runs to period 22 and p206 refers to a 22-year mine life."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 3.25,
+     "unit": "Mtpa",
+     "text": "3.25 Mt/yr ore to concentrator producing 505 kt/yr concentrate at 63.4% Fe and 0.92% V; strip ratio 1.7 (p24-25)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4577,
+     "unit": "t FeV/yr",
+     "text": "About 4,577 t/yr FeV80 (78.9% V recovery concentrate to FeV80), plus 329 kt/yr pig iron and by-products TiO2 slag 83 kt, Ca-Al slag 8 kt, sodium sulphate 20 kt (p25, p197)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 32,
+     "unit": "US$/kg V",
+     "text": "FeV80 price US$32/kg V; pig iron US$450/t; by-product prices given inconsistently (see flags); EUR:USD 1.18 (p29, p206)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 44.1,
+     "unit": "EUR/t ore",
+     "text": "Total opex EUR 140.4M/yr = EUR 44.1/t ore (EUR 278.2/t concentrate; EUR 15.3/kg FeV80 with 50/50 cost allocation to FeV80 and pig iron) (Tables 21-2, 21-4, p198, p202)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 6.0,
+     "unit": "EUR/t ore",
+     "text": "Mining opex EUR 6.00/t ore (owner-operated fleet) (Table 21-5, p203)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 14.6,
+     "unit": "EUR/kg FeV80",
+     "text": "Cash cost net of by-products and incl. royalties EUR 14.6/kg FeV80 (EUR 203.6/t pig iron) with 50/50 allocation; total cash cost EUR 134.1M/yr (p28, p198, p202)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 15.2,
+     "unit": "EUR/kg FeV80",
+     "text": "All-in sustaining cash cost EUR 15.2/kg FeV80 (EUR 210.7/t pig iron), EUR 138.7M/yr (p198, p202)."
+    }
+   ],
+   "flags": [
+    "Resources reported as magnetite % and V in magnetite concentrate (VinMC), not in-situ V2O5; V2O5_pct and contained left blank. Resource is the Sept 2020 MRE (based on 2013 Outotec JORC model) re-used; no reserves.",
+    "By-product prices differ: summary p29 gives Ca-Al slag US$150/t, Ti-slag EUR 9/t, Na2SO4 EUR 400/t; section 22.2 p206 gives Ca-Al slag EUR 400/t, Ti-slag EUR 9/t, NaSO4 US$150/t.",
+    "Mine life stated as about 20 years (p24, p29) but 22 years on p206; the schedule has periods 1-22, with pre-strip in period 1.",
+    "Concentrate output 505 ktpa (p25, p197) vs 487 ktpa used for the power estimate (p26).",
+    "Pit optimisation and mine plan include Inferred resources.",
+    "Ticker not stated in the document (Strategic Resources Inc., Vancouver)"
+   ]
+  },
+  {
+   "file": "MaracasMenchen_TR_SEC_20241030.htm",
+   "project": "Maracas Menchen",
+   "company": "Largo Inc. (TSX: LGO; NASDAQ: LGO)",
+   "title": "Largo Inc. - Updated Life of Mine Plan for Gulcari A (Campbell Pit) and Pre-Feasibility Study for GAN, NAO, NAN and SJO, Maracas Menchen Project (PFS, NI 43-101, effective 30 Jan 2024)",
+   "dtype": "NI 43-101 Technical Report (updated LOMP + PFS), f",
+   "pdate": "2024-10-30",
+   "pages": null,
+   "char_ranges": [
+    [
+     89439,
+     166358
+    ],
+    [
+     634071,
+     660000
+    ],
+    [
+     762843,
+     764875
+    ],
+    [
+     993500,
+     996000
+    ],
+    [
+     1000000,
+     1039619
+    ]
+   ],
+   "occ": "NEW:maracas",
+   "prj": "NEW",
+   "comp": 725,
+   "pname": "Maracas Menchen Vanadium Mine (Largo, Brazil)",
+   "pstat": "PRODUCER",
+   "pcom": 1114,
+   "rows": [
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 30.28,
+     "tu": "Mt",
+     "grade": 0.71,
+     "gu": "% V2O5",
+     "cont": 215.73,
+     "cu": "kt V2O5",
+     "note": "Campbell Pit + GAN; in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (2,313.22 kt) are in situ head; Davis Tube 22.21%, magnetic concentrate 2.40% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.64] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 21.09,
+     "tu": "Mt",
+     "grade": 0.54,
+     "gu": "% V2O5",
+     "cont": 114.5,
+     "cu": "kt V2O5",
+     "note": "Campbell Pit + GAN; in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (1,536.38 kt) are in situ head; Davis Tube 18.51%, magnetic concentrate 2.14% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.28] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 29.94,
+     "tu": "Mt",
+     "grade": 0.54,
+     "gu": "% V2O5",
+     "cont": 162.2,
+     "cu": "kt V2O5",
+     "note": "Campbell Pit + GAN; in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (2,232.6 kt) are in situ head; Davis Tube 18.52%, magnetic concentrate 2.00% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.46] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 17.92,
+     "tu": "Mt",
+     "grade": 0.58,
+     "gu": "% V2O5",
+     "cont": 104.4,
+     "cu": "kt V2O5",
+     "note": "SJO (Sao Jose); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (1,571.6 kt) are in situ head; Davis Tube 22.78%, magnetic concentrate 1.90% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 8.77] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 15.19,
+     "tu": "Mt",
+     "grade": 0.52,
+     "gu": "% V2O5",
+     "cont": 78.9,
+     "cu": "kt V2O5",
+     "note": "SJO (Sao Jose); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (1,127.9 kt) are in situ head; Davis Tube 19.02%, magnetic concentrate 1.89% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.43] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 7.13,
+     "tu": "Mt",
+     "grade": 0.58,
+     "gu": "% V2O5",
+     "cont": 41.4,
+     "cu": "kt V2O5",
+     "note": "NAO (Novo Amparo); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (717.2 kt) are in situ head; Davis Tube 27.29%, magnetic concentrate 1.72% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 10.06] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 4.09,
+     "tu": "Mt",
+     "grade": 0.59,
+     "gu": "% V2O5",
+     "cont": 24.0,
+     "cu": "kt V2O5",
+     "note": "NAO (Novo Amparo); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (351.8 kt) are in situ head; Davis Tube 23.34%, magnetic concentrate 1.83% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 8.61] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 19.44,
+     "tu": "Mt",
+     "grade": 0.64,
+     "gu": "% V2O5",
+     "cont": 123.7,
+     "cu": "kt V2O5",
+     "note": "NAN (Novo Amparo Norte); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (1,753.6 kt) are in situ head; Davis Tube 22.88%, magnetic concentrate 2.14% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 9.02] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 8.93,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% V2O5",
+     "cont": 53.9,
+     "cu": "kt V2O5",
+     "note": "NAN (Novo Amparo Norte); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (815.6 kt) are in situ head; Davis Tube 21.90%, magnetic concentrate 2.14% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 9.14] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 6.88,
+     "tu": "Mt",
+     "grade": 0.66,
+     "gu": "% V2O5",
+     "cont": 45.7,
+     "cu": "kt V2O5",
+     "note": "NAN (Novo Amparo Norte); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (630.0 kt) are in situ head; Davis Tube 22.69%, magnetic concentrate 2.28% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 9.16] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 11.3,
+     "tu": "Mt",
+     "grade": 0.58,
+     "gu": "% V2O5",
+     "cont": 66.0,
+     "cu": "kt V2O5",
+     "note": "GAS (Gulcari A Sul); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (958.7 kt) are in situ head; Davis Tube 18.36%, magnetic concentrate 2.31% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 8.48] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 21.16,
+     "tu": "Mt",
+     "grade": 0.47,
+     "gu": "% V2O5",
+     "cont": 98.9,
+     "cu": "kt V2O5",
+     "note": "JAC (Jacare); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (1,645.3 kt) are in situ head; Davis Tube 18.57%, magnetic concentrate 1.74% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.78] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 13.27,
+     "tu": "Mt",
+     "grade": 0.41,
+     "gu": "% V2O5",
+     "cont": 55.0,
+     "cu": "kt V2O5",
+     "note": "RIOCON (Rio de Contas); in situ (head); cut-off 0.3% V2O5 head (TiO2 resource 1% TiO2 head): Mineral Resources inclusive of Mineral Reserves; 100% basis (VMSA 99.9% Largo). Contained V2O5 and TiO2 (959.3 kt) are in situ head; Davis Tube 16.15%, magnetic concentrate 1.63% V2O5. Resource pit shell at US$16/lb V2O5, US$4,000/t TiO2 pigment. Table 1-3 (p10); M+I total 104.78 Mt @0.62% V2O5. [TiO2_pct 7.23] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 5.21843,
+     "tu": "Mt",
+     "grade": null,
+     "gu": null,
+     "cont": null,
+     "cu": null,
+     "note": "Non-magnetic tailings ponds (BNM 02/03/04); tailings (non-magnetic concentrate): Reclaimable non-magnetic concentrate stockpiled in tailings ponds, TiO2 only (550.25 kt TiO2 contained); stated as 5,218.43 kt; surveyed 30 Jan 2024. Table 1-4 (p11). Same material is also declared as Probable Reserve. [TiO2_pct 10.54] [no in-situ grade stated] (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 16.16,
+     "tu": "Mt",
+     "grade": 0.86,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Campbell Pit; open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 114.23 kt (concentrate grade 3.15% V2O5) and TiO2 in non-magnetic concentrate 842.94 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 6.35] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 5.47,
+     "tu": "Mt",
+     "grade": 0.76,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "Campbell Pit; open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 33.14 kt (concentrate grade 3.23% V2O5) and TiO2 in non-magnetic concentrate 259.09 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 5.6] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 12.96,
+     "tu": "Mt",
+     "grade": 0.45,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "GAN (Gulcari A Norte); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 43.94 kt (concentrate grade 1.80% V2O5) and TiO2 in non-magnetic concentrate 922.31 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 7.66] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 11.34,
+     "tu": "Mt",
+     "grade": 0.42,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "GAN (Gulcari A Norte); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 34.23 kt (concentrate grade 1.79% V2O5) and TiO2 in non-magnetic concentrate 763.94 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 7.16] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 19.55,
+     "tu": "Mt",
+     "grade": 0.58,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "NAN (Novo Amparo Norte); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 84.22 kt (concentrate grade 2.05% V2O5) and TiO2 in non-magnetic concentrate 1,474.91 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 8.25] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 6.4,
+     "tu": "Mt",
+     "grade": 0.56,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "NAN (Novo Amparo Norte); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 27.84 kt (concentrate grade 1.98% V2O5) and TiO2 in non-magnetic concentrate 511.05 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 8.63] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 22.41,
+     "tu": "Mt",
+     "grade": 0.44,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "SJO (Sao Jose); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 71.32 kt (concentrate grade 1.76% V2O5) and TiO2 in non-magnetic concentrate 1,555.47 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 7.48] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 6.74,
+     "tu": "Mt",
+     "grade": 0.53,
+     "gu": "% V2O5",
+     "cont": null,
+     "cu": null,
+     "note": "NAO (Novo Amparo); open pit ore (head); cut-off pit optimisation (Whittle), no single cut-off stated: Mineral Reserve (report says Proven), delivered to crusher; 97% mine recovery, 10% dilution; prices US$8.50/lb V2O5 + US$1.00/lb high-purity premium, US$3,528/t TiO2 pigment. Grades are head; contained figures NOT in situ: V2O5 in magnetic concentrate 28.39 kt (concentrate grade 1.69% V2O5) and TiO2 in non-magnetic concentrate 562.27 kt, so contained left blank. Table 1-5 (p12). 100% basis. [TiO2_pct 9.17] (p12)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1114,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2024-01-30",
+     "t": 5.21843,
+     "tu": "Mt",
+     "grade": null,
+     "gu": null,
+     "cont": null,
+     "cu": null,
+     "note": "Non-magnetic tailings ponds (BNM 02/03/04); tailings (non-magnetic concentrate): TiO2-bearing non-magnetic concentrate in old tailings ponds, 5,218.43 kt @10.54% TiO2 (550.25 kt TiO2). Table 1-6 (p13). Section 1.24 (p28) states 2.175 Mt for the same ponds - inconsistent. [TiO2_pct 10.54] [no in-situ grade stated] (p13)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 1100.0,
+     "unit": "US$M",
+     "text": "After-tax NPV at 7% of US$1.1 billion for the whole Largo investment plan 2024-2061 (existing operation plus second kiln, ilmenite expansion and proposed TiO2 pigment plant); constant dollars, 100% basis, values the company's current operation plus expansions (p26, Table 22-7 p431)."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 1600.0,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 7% discount rate of US$1.6 billion, same whole-of-operation base case (p26, Table 22-7 p431)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 1029.5,
+     "unit": "US$M",
+     "text": "Life-of-mine capex including sustaining (2024-2061) of US$1,029.5M per the base-case cash flow; includes the proposed Camacari TiO2 pigment plant (US$480.1M, p419), ilmenite plant expansion (~US$22M) and second kiln (p430)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 15.72,
+     "unit": "US$M",
+     "text": "Sustaining capex is US$15.72M/yr in most years from 2032 to 2054 per Table 21-2 (lower in 2024-2031); text separately says average US$7.5M/yr 2024-2050 (p420-421)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 31.0,
+     "unit": "years",
+     "text": "31-year mining schedule (Campbell to 2032, then NAN, SJO, NAO, GAN); cash flow runs 2024-2061 with ilmenite/pigment from stockpiles after mining (p14, p28)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 8.5,
+     "unit": "US$/lb V2O5",
+     "text": "Base case standard-grade V2O5 US$8.50/lb from 2025 (US$7.00 in 2024), plus US$1.00/lb premium for high-purity on 50% of sales (US$9.50/lb); ilmenite US$213/t, TiO2 pigment US$3,332/t (ex-tax); R$5.10/US$ (Table 1-8, p21)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 2.94,
+     "unit": "US$/t moved",
+     "text": "Contract mining cost US$2.94/t moved (ore and waste) (Table 1-11, p25); reserve parameters use US$2.93/t."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 34.56,
+     "unit": "US$/t ore",
+     "text": "Vanadium processing cost US$34.56/t ore fed (Table 1-12, p26); ilmenite processing US$56.46/t ilmenite, pigment US$1,694/t TiO2, G&A US$6.3M/yr."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 3.4,
+     "unit": "Mtpa",
+     "text": "Plant feed target 3.4 Mtpa ROM (Campbell ~2.6 Mtpa in early years) (p13, p285)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 11047.0,
+     "unit": "t V2O5/yr",
+     "text": "Design criteria: 11,047 t/a V2O5 from 2027 onwards (11,196 t/a 2024-26; 9,627 t actual 2023); figures printed with dot thousands separators in Table 17-1 (p327)."
+    }
+   ],
+   "flags": [
+    "Producing operation (since 2014): economics are a whole-company 2024-2061 cash flow including proposed TiO2 pigment plant and expansions, not a standalone project; NPV is 7% discount, no 8% case.",
+    "IRR: summary (p26-28) calls 18.5% the 'marginal IRR', but Table 22-8 (p431) gives IRR N/A and MIRR 18.5% - not recorded as an IRR fact; no payback stated.",
+    "Page numbers in 'page' fields are the report's printed page numbers; file is SEC .htm text so char_ranges given instead of pages.",
+    "Pond reserves: Table 1-6 gives 5,218.43 kt @10.54% TiO2 but Section 1.24 (p28) says 2.175 Mt - inconsistent; ponds are both Indicated Resource and Probable Reserve.",
+    "Reserve contained V2O5 (435.31 kt) is in magnetic concentrate, not in situ; left out of contained fields.",
+    "Capex inconsistencies: pigment plant rows (211.24 in 2027 and 2028) exceed the 'Total CAPEX' row (209.01, 228.52); sustaining text says avg US$7.5M/yr but table shows 15.72/yr; pigment plant start given as 2028 and 2029 in different places; ilmenite plant initial capacity given as 100, 145 and 196 ktpy.",
+    "Updates the GE21 NI 43-101 of 16 Oct 2021 (LOMP Campbell + PFS NAN/GAN); adds SJO, NAO reserves and GAS, JAC, RIOCON inferred resources.",
+    "Titanium (ilmenite, TiO2 pigment) is a co-product with large revenue share (pigment US$12.9B of US$21.0B LOM gross revenue); TiO2 contained figures kept in notes because no TiO2 contained key exists."
+   ]
+  },
+  {
+   "file": "StibniteGold_TRS_SEC_20260331.htm",
+   "project": "Stibnite Gold Project",
+   "company": "Perpetua Resources Corp. (Nasdaq/TSX: PPTA)",
+   "title": "Perpetua Resources - Stibnite Gold Project S-K 1300 Technical Report Summary (PFS, S-K 1300, effective 31 Dec 2025)",
+   "dtype": "S-K 1300 Technical Report Summary (PFS), Exhibit 9",
+   "pdate": "2026-03-31",
+   "pages": null,
+   "char_ranges": [
+    [
+     51594,
+     137602
+    ],
+    [
+     559024,
+     582475
+    ],
+    [
+     634368,
+     640756
+    ],
+    [
+     892366,
+     916000
+    ]
+   ],
+   "occ": 310276,
+   "prj": "NEW",
+   "comp": 721,
+   "pname": "Stibnite Gold-Antimony Project (Perpetua Resources, Idaho)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1146,
+   "rows": [
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 56.445,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Sb",
+     "cont": 115.022,
+     "cu": "Mlb Sb",
+     "note": "Yellow Pine; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.1, Ag_koz 3820] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 56.445,
+     "tu": "Mt",
+     "grade": 1.67,
+     "gu": "g/t Au",
+     "cont": 3025,
+     "cu": "koz Au",
+     "note": "Yellow Pine; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.1, Ag_koz 3820] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.065,
+     "tu": "Mt",
+     "grade": 0.15,
+     "gu": "% Sb",
+     "cont": 90.925,
+     "cu": "Mlb Sb",
+     "note": "Hangar Flats; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 3.2, Ag_koz 2884] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.065,
+     "tu": "Mt",
+     "grade": 1.37,
+     "gu": "g/t Au",
+     "cont": 1239,
+     "cu": "koz Au",
+     "note": "Hangar Flats; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 3.2, Ag_koz 2884] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 60.963,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "g/t Au",
+     "cont": 1956,
+     "cu": "koz Au",
+     "note": "West End; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 1.25, Sb_pct 0.0, Ag_koz 2449, Sb_Mlb 0] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 2.687,
+     "tu": "Mt",
+     "grade": 0.17,
+     "gu": "% Sb",
+     "cont": 9.817,
+     "cu": "Mlb Sb",
+     "note": "Historical Tailings; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.86, Ag_koz 247] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 2.687,
+     "tu": "Mt",
+     "grade": 1.16,
+     "gu": "g/t Au",
+     "cont": 100,
+     "cu": "koz Au",
+     "note": "Historical Tailings; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.86, Ag_koz 247] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 8.021,
+     "tu": "Mt",
+     "grade": 0.0,
+     "gu": "% Sb",
+     "cont": 0.062,
+     "cu": "Mlb Sb",
+     "note": "Yellow Pine; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 0.59, Ag_koz 153] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 8.021,
+     "tu": "Mt",
+     "grade": 0.85,
+     "gu": "g/t Au",
+     "cont": 219,
+     "cu": "koz Au",
+     "note": "Yellow Pine; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 0.59, Ag_koz 153] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 17.021,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Sb",
+     "cont": 32.146,
+     "cu": "Mlb Sb",
+     "note": "Hangar Flats; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.3, Ag_koz 1259] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 17.021,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "g/t Au",
+     "cont": 548,
+     "cu": "koz Au",
+     "note": "Hangar Flats; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.3, Ag_koz 1259] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 26.895,
+     "tu": "Mt",
+     "grade": 0.97,
+     "gu": "g/t Au",
+     "cont": 837,
+     "cu": "koz Au",
+     "note": "West End; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 1.06, Sb_pct 0.0, Ag_koz 918, Sb_Mlb 0] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.191,
+     "tu": "Mt",
+     "grade": 0.16,
+     "gu": "% Sb",
+     "cont": 0.662,
+     "cu": "Mlb Sb",
+     "note": "Historical Tailings; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.64, Ag_koz 16] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.191,
+     "tu": "Mt",
+     "grade": 1.13,
+     "gu": "g/t Au",
+     "cont": 7,
+     "cu": "koz Au",
+     "note": "Historical Tailings; cut-off 0.40 g/t Au sulfide / 0.35 g/t Au oxide (US$1,500/oz pit shell): Inclusive of reserves; 100% basis; contained Sb stated as klb in source (converted only by x1/1000 to Mlb); Table 1-2 (= Table 11-26, p11-37); page = report page label 1-6 [Ag_gpt 2.64, Ag_koz 16] (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 47.847,
+     "tu": "Mt",
+     "grade": 0.106,
+     "gu": "% Sb",
+     "cont": 50629,
+     "cu": "t Sb",
+     "note": "Yellow Pine; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.23, Ag_koz 3423] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 47.847,
+     "tu": "Mt",
+     "grade": 1.77,
+     "gu": "g/t Au",
+     "cont": 2718,
+     "cu": "koz Au",
+     "note": "Yellow Pine; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.23, Ag_koz 3423] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 8.262,
+     "tu": "Mt",
+     "grade": 0.15,
+     "gu": "% Sb",
+     "cont": 12361,
+     "cu": "t Sb",
+     "note": "Hangar Flats; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.85, Ag_koz 756] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 8.262,
+     "tu": "Mt",
+     "grade": 1.56,
+     "gu": "g/t Au",
+     "cont": 414,
+     "cu": "koz Au",
+     "note": "Hangar Flats; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.85, Ag_koz 756] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 45.83,
+     "tu": "Mt",
+     "grade": 1.08,
+     "gu": "g/t Au",
+     "cont": 1587,
+     "cu": "koz Au",
+     "note": "West End; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 1.36, Ag_koz 2004] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 2.687,
+     "tu": "Mt",
+     "grade": 0.166,
+     "gu": "% Sb",
+     "cont": 4453,
+     "cu": "t Sb",
+     "note": "Historical Tailings; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.86, Ag_koz 247] (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 2.687,
+     "tu": "Mt",
+     "grade": 1.16,
+     "gu": "g/t Au",
+     "cont": 100,
+     "cu": "koz Au",
+     "note": "Historical Tailings; cut-off NSR-based; LOM average 0.48 g/t Au: Probable reserve, 100% basis, delivered to plant; tonnes/grades/Sb tonnes from metric Table 1-5 (p1-10), Au/Ag koz from imperial Table 1-4 (p1-9); reserve prices US$1,600/oz Au, US$20/oz Ag, US$3.50/lb Sb; Sb reported only for High Sb sulfide ore [Ag_gpt 2.86, Ag_koz 247] (p10)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 3457,
+     "unit": "US$M",
+     "text": "After-tax NPV at 5%, base Case A (US$3,250/oz Au, US$40/oz Ag, US$10/lb Sb), real Q4-2025 US$, 100% basis, 100% equity (p1-2, Table 1-14 p1-29). Cases B/C/D at US$4,000/4,500/5,000 Au give US$5,012M/6,045M/7,076M."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 4349,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 5% discount, base Case A (p1-29); after-tax undiscounted NPV0% is US$6,115M."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 23.5,
+     "unit": "%",
+     "text": "After-tax IRR, base Case A (p1-2, p1-29); Case B 29.0%, Case D 35.3%."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 26.6,
+     "unit": "%",
+     "text": "Pre-tax IRR, base Case A (p1-29)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.4,
+     "unit": "years",
+     "text": "After-tax payback in production years, base Case A (p1-2); pre-tax 2.3 years (p1-29)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 2575.8,
+     "unit": "US$M",
+     "text": "Initial capital incl. contingency and capitalised pre-production, Q4-2025 un-escalated US$ (Table 1-10 p1-25; US$2,576M on p1-2); US$2,523.7M net of US$52.1M pre-production revenue."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 766.9,
+     "unit": "US$M",
+     "text": "LOM sustaining capital (Table 1-10, p1-25); closure costs separately US$118.1M."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 3460.7,
+     "unit": "US$M",
+     "text": "Initial + sustaining + closure capital subtotal (Table 1-10, p1-25); US$3,408.7M adjusted for pre-production revenue."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 14.25,
+     "unit": "years",
+     "text": "Mill (processing) life 14.25 years; open-pit mining 12 years, then stockpile reclaim (Table 1-6 p1-14; Table 19-10)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3250,
+     "unit": "US$/oz Au",
+     "text": "Base-case gold price (Case A, long-term consensus as at 31 Dec 2025), with US$40/oz Ag and US$10.00/lb Sb flat (Table 1-9 p1-21). Reserves used US$1,600/oz Au, US$3.50/lb Sb. Other gold cases US$4,000, 4,500, 5,000/oz."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 10.0,
+     "unit": "US$/lb Sb",
+     "text": "Base-case antimony price, flat for all four cases (long-term consensus per company), with US$3,250/oz Au and US$40/oz Ag (Table 1-9 p1-21)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 296,
+     "unit": "koz Au/yr",
+     "text": "LOM average recovered gold (years 1-15), 463 koz/yr in years 1-4; total 4,223 koz recovered (Table 1-1 p1-2)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 10.4,
+     "unit": "Mlb Sb/yr",
+     "text": "Table 19-10 (p19-7) 'Average Annual Production - Sb' 10.4 Mlb/a; this matches contained Sb in mill feed (148.7 Mlb / 14.25 yr), not recovered metal. Recovered Sb in concentrate is 106 Mlb LOM (69 Mlb in years 1-4) (Table 1-1 p1-2); payable 90.5 Mlb."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 7.3,
+     "unit": "Mtpa",
+     "text": "Annual mill throughput 7.30 Mt/yr (20 kt/d; 22,046 st/d) (Table 1-6, p1-14)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 29.32,
+     "unit": "US$/st milled",
+     "text": "LOM cash operating cost before by-product credits and before royalties/refining (mining 10.78 + processing 14.00 + G&A 4.55) per short ton milled (Table 1-11 p1-26); Table 19-10 labels it US$/t milled."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 10.78,
+     "unit": "US$/st milled",
+     "text": "LOM mining cost per short ton milled (Table 1-11 p1-26); Table 1-6 (p1-14) also gives mining cost 3.44 per tonne mined, unit printed '$/Mt'."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 581,
+     "unit": "US$/oz Au",
+     "text": "LOM cash cost after by-product credits, before royalties and refining (Table 1-11 p1-26; 'Cash Costs' in Table 1-1 p1-2); years 1-4 US$250/oz. Total cash costs incl. royalties US$650/oz. Gold NSR royalty 1.7% to Franco-Nevada (p1-3)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 833,
+     "unit": "US$/oz Au",
+     "text": "LOM AISC net of by-product credits (Table 1-1 p1-2, Table 1-11 p1-26); years 1-4 US$498/oz."
+    }
+   ],
+   "flags": [
+    "Page numbers are report page labels: 6/7/9/10 mean pages 1-6, 1-7, 1-9, 1-10 of Section 1 (SEC text has no PDF pages).",
+    "Updates the 2022 TRS (effective 31 Dec 2021, amended 6 Jun 2022); remains PFS level.",
+    "Table 1-2 is titled '(Imperial Units)' but its columns are metric tonnes and g/t.",
+    "Imperial reserve Table 1-4 gives total Sb grade 0.422% (the High-Sb ore grade); metric Table 1-5 gives 0.064% - 0.422 appears to be a typo.",
+    "Antimony sub-domain table labels its Indicated-only total as 'Total M & I'.",
+    "Annual Sb production 10.4 Mlb/yr (Table 19-10) appears to be contained, not recovered; recovered LOM total is 106 Mlb. Gold annual average in Table 19-10 (337.9 koz/a) is likewise contained vs 296 koz/yr recovered in Table 1-1.",
+    "Pre-tax NPV is at 5% (no pretax_5pct fact type; recorded as fs_npv_pretax).",
+    "Cost unit: Table 1-11 says $/st milled (short tons) while Table 19-10 says US$/t milled; mining cost unit in Table 1-6 printed '$/Mt'.",
+    "Economics ~96% gold, 4% antimony, <1% silver (p1-29)."
+   ]
+  },
+  {
+   "file": "Hillgrove_DFS_ASX_20250506.pdf",
+   "project": "Hillgrove Antimony-Gold Project",
+   "company": "Larvotto Resources Limited (ASX: LRV)",
+   "title": "Larvotto Resources - Hillgrove Antimony-Gold Project Definitive Feasibility Study (FS, JORC 2012, 6 May 2025)",
+   "dtype": "FS announcement (JORC)",
+   "pdate": "2025-05-06",
+   "pages": [
+    [
+     1,
+     11
+    ],
+    [
+     16,
+     20
+    ],
+    [
+     36,
+     38
+    ],
+    [
+     70,
+     72
+    ],
+    [
+     104,
+     114
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1095817,
+   "prj": 710,
+   "comp": 289,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1146,
+   "rows": [
+    {
+     "commodity_id": 1146,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.219,
+     "tu": "Mt",
+     "grade": 4.1,
+     "gu": "% Sb",
+     "cont": 9,
+     "cu": "kt Sb",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.219,
+     "tu": "Mt",
+     "grade": 4.2,
+     "gu": "g/t Au",
+     "cont": 30,
+     "cu": "koz Au",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.948,
+     "tu": "Mt",
+     "grade": 1.2,
+     "gu": "% Sb",
+     "cont": 24,
+     "cu": "kt Sb",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.948,
+     "tu": "Mt",
+     "grade": 4.4,
+     "gu": "g/t Au",
+     "cont": 274,
+     "cu": "koz Au",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.078,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Sb",
+     "cont": 14,
+     "cu": "kt Sb",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.078,
+     "tu": "Mt",
+     "grade": 2.9,
+     "gu": "g/t Au",
+     "cont": 100,
+     "cu": "koz Au",
+     "note": "Metz; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.503,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% Sb",
+     "cont": 13,
+     "cu": "kt Sb",
+     "note": "Garibaldi; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.503,
+     "tu": "Mt",
+     "grade": 4.9,
+     "gu": "g/t Au",
+     "cont": 237,
+     "cu": "koz Au",
+     "note": "Garibaldi; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.205,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% Sb",
+     "cont": 6,
+     "cu": "kt Sb",
+     "note": "Garibaldi; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.205,
+     "tu": "Mt",
+     "grade": 4.1,
+     "gu": "g/t Au",
+     "cont": 159,
+     "cu": "koz Au",
+     "note": "Garibaldi; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.335,
+     "tu": "Mt",
+     "grade": 2.6,
+     "gu": "% Sb",
+     "cont": 9,
+     "cu": "kt Sb",
+     "note": "Clarks Gully; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.335,
+     "tu": "Mt",
+     "grade": 2.0,
+     "gu": "g/t Au",
+     "cont": 21,
+     "cu": "koz Au",
+     "note": "Clarks Gully; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.215,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% Sb",
+     "cont": 2,
+     "cu": "kt Sb",
+     "note": "Clarks Gully; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.215,
+     "tu": "Mt",
+     "grade": 2.4,
+     "gu": "g/t Au",
+     "cont": 17,
+     "cu": "koz Au",
+     "note": "Clarks Gully; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.097,
+     "tu": "Mt",
+     "grade": 1.7,
+     "gu": "g/t Au",
+     "cont": 5,
+     "cu": "koz Au",
+     "note": "Clarks Gully; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t [Sb_pct 0.0] (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.117,
+     "tu": "Mt",
+     "grade": 0.8,
+     "gu": "% Sb",
+     "cont": 1,
+     "cu": "kt Sb",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.117,
+     "tu": "Mt",
+     "grade": 5.0,
+     "gu": "g/t Au",
+     "cont": 19,
+     "cu": "koz Au",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.576,
+     "tu": "Mt",
+     "grade": 1.4,
+     "gu": "% Sb",
+     "cont": 8,
+     "cu": "kt Sb",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.576,
+     "tu": "Mt",
+     "grade": 4.4,
+     "gu": "g/t Au",
+     "cont": 81,
+     "cu": "koz Au",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.418,
+     "tu": "Mt",
+     "grade": 0.8,
+     "gu": "% Sb",
+     "cont": 11,
+     "cu": "kt Sb",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 1.418,
+     "tu": "Mt",
+     "grade": 4.2,
+     "gu": "g/t Au",
+     "cont": 191,
+     "cu": "koz Au",
+     "note": "Brackins Spur; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.054,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% Sb",
+     "cont": null,
+     "cu": null,
+     "note": "Stockpiles; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.054,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "g/t Au",
+     "cont": 2,
+     "cu": "koz Au",
+     "note": "Stockpiles; cut-off 2.3 g/t AuEq (UG, with 2.5 m min. grade-thickness); 0.65 g/t AuEq (open pit); 0.5 g/t Au (stockpiles): Inclusive of Ore Reserves (p136); AuEq factor 2.897 at US$2,500/oz Au, US$22,500/t Sb; 100% basis; Table 25 by mining area (kt converted to Mt); text-layer column headers are out of order but values read Au g/t, Sb %, AuEq g/t (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.36,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Sb",
+     "cont": 5.6,
+     "cu": "kt Sb",
+     "note": "Open Pit; open pit; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.36,
+     "tu": "Mt",
+     "grade": 2.0,
+     "gu": "g/t Au",
+     "cont": 23,
+     "cu": "koz Au",
+     "note": "Open Pit; open pit; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.4,
+     "tu": "Mt",
+     "grade": 2.3,
+     "gu": "% Sb",
+     "cont": 9.2,
+     "cu": "kt Sb",
+     "note": "Underground; underground; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 0.4,
+     "tu": "Mt",
+     "grade": 2.6,
+     "gu": "g/t Au",
+     "cont": 34,
+     "cu": "koz Au",
+     "note": "Underground; underground; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 2.48,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% Sb",
+     "cont": 21.1,
+     "cu": "kt Sb",
+     "note": "Underground; underground; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2025-05-06",
+     "t": 2.48,
+     "tu": "Mt",
+     "grade": 3.4,
+     "gu": "g/t Au",
+     "cont": 248,
+     "cu": "koz Au",
+     "note": "Underground; underground; cut-off 1.90 g/t AuEq open pit; 3.30 g/t AuEq UG stoping; 1.30 g/t AuEq UG development (diluted): Ore Reserve at US$2,000/oz Au, US$15,000/t Sb, A$:US$ 0.68 (p70); 100% basis (p71)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 280,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV at 8% real discount rate (Au US$2,400/oz, Sb US$25,000/t, AUD:USD 0.65); mid case A$694M (US$2,850/oz, US$41,000/t), spot case A$1,114M (highlights table p2 shows 1,269); 100% basis (p3, p11, p20)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 454,
+     "unit": "A$M",
+     "text": "Base case pre-tax NPV at 8% (mid A$1,045-1,046M, spot A$1,646M) (p7, p20)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 48,
+     "unit": "%",
+     "text": "Base case post-tax IRR; mid case 102%, spot 153% (p7, p20)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 74,
+     "unit": "%",
+     "text": "Base case pre-tax IRR; mid case 154%, spot 235% (p7, p20)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.2,
+     "unit": "years",
+     "text": "Base case post-tax payback of 2.2 years (26 months after first production); 11 months mid case, 8 months spot (p7, p11)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 139,
+     "unit": "A$M",
+     "text": "Pre-production capital net of A$12M pre-production revenue, base case (gross pre-production capital A$142M incl. A$9M contingency); first ore processed Q2 2026 (p7, p8)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 371,
+     "unit": "A$M",
+     "text": "LOM sustaining capital including contingencies (Table 2 shows A$374M production-period capital incl. closure items) (p7, p8)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 518,
+     "unit": "A$M",
+     "text": "Total LOM capital (pre-production 139 + production years 374 + closure 5) (p8)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 8,
+     "unit": "years",
+     "text": "Initial 8-year mine life, underground plus open pit (p6, p11)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2400,
+     "unit": "US$/oz Au",
+     "text": "Base case gold price; mid case US$2,850/oz (p114 lists US$2,800), spot US$3,300/oz; AUD:USD 0.65 base (p3, p113)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 25000,
+     "unit": "US$/t Sb",
+     "text": "Base case antimony price; mid case US$41,000/t, spot US$57,000/t (p3, p113)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 40566,
+     "unit": "oz Au/yr",
+     "text": "LOM average recovered gold (highlights p2; key physicals p6 give 40,556 oz); 324,445 oz Au over LOM; LOM average 85,710 oz AuEq/yr (p6)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4878,
+     "unit": "t Sb/yr",
+     "text": "LOM average recovered antimony in concentrate (5,696 t/yr years 1-5); 39,026 t Sb over LOM (p6)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.485,
+     "unit": "Mtpa",
+     "text": "LOM average ore processing rate 485,036 tpa; plant upgraded from 250,000 to 525,000 tpa nameplate (p6)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 195,
+     "unit": "A$/t milled",
+     "text": "Base case LOM production operating cost incl. royalties A$195/t milled (Table 8 on p19 shows A$194/t) (p8)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 103,
+     "unit": "A$/t milled",
+     "text": "Underground mining cost per tonne milled (open pit A$9/t milled; processing A$54/t; G&A A$11/t) (p8)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 999,
+     "unit": "A$/oz",
+     "text": "Base case C1 cost per AuEq oz (A$1,008/oz mid and spot cases) (p20)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 477,
+     "unit": "A$/oz",
+     "text": "Base case AISC per oz AuEq after by-product credits; A$1,641/oz excluding by-product NSR credit; mid case -A$1,367/oz, spot -A$3,269/oz (p6, p20)."
+    }
+   ],
+   "flags": [
+    "Updates the August 2024 PFS.",
+    "Annual gold production 40,566 oz (p2) vs 40,556 oz (p6).",
+    "Base post-tax NPV A$280M in most places but A$279M in p7 table; spot post-tax NPV A$1,269M on p2 vs A$1,114M on p7/p20.",
+    "Mid-case gold price US$2,850/oz throughout but US$2,800/oz on p114; spot AUD:USD 0.64 (p2) vs 0.67 (p114).",
+    "Risk section (p117) cites pre-production capital A$130M with ~A$15M contingency vs A$139M and A$9M contingency elsewhere; construction phase 12 months (p6) vs 7 months (p20).",
+    "Tables 9/54 label total gold 324,445 as 'koz' and antimony 39,026 as 'Kt' (actually oz and t).",
+    "Company presents mid case as its preferred view but the stated base case is used for fs_ facts.",
+    "Production target includes 19.1% Inferred material.",
+    "Project was in care and maintenance at the time; production targeted Q2 2026."
+   ]
+  },
+  {
+   "file": "Costerfield_TR_NI43101_20260911.pdf",
+   "project": "Costerfield Operation",
+   "company": "Alkane Resources Limited (ASX/TSX: ALK)",
+   "title": "Alkane Resources - Costerfield Operation, Victoria, Australia, NI 43-101 Technical Report (reserve statement, NI 43-101, effective 30 Jun 2026)",
+   "dtype": "NI 43-101 Technical Report (producing operation; r",
+   "pdate": "2026-09-11",
+   "pages": [
+    [
+     16,
+     18
+    ],
+    [
+     166,
+     170
+    ],
+    [
+     197,
+     197
+    ],
+    [
+     222,
+     224
+    ],
+    [
+     233,
+     239
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1095528,
+   "prj": "NEW",
+   "comp": "NEW:alkane",
+   "pname": "Costerfield Gold-Antimony Mine (Alkane Resources, ex-Mandalay, Victoria)",
+   "pstat": "PRODUCER",
+   "pcom": 1146,
+   "rows": [
+    {
+     "commodity_id": 1146,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.423,
+     "tu": "Mt",
+     "grade": 3.2,
+     "gu": "% Sb",
+     "cont": 13.7,
+     "cu": "kt Sb",
+     "note": "Costerfield (underground); underground; cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.423,
+     "tu": "Mt",
+     "grade": 10.0,
+     "gu": "g/t Au",
+     "cont": 136,
+     "cu": "koz Au",
+     "note": "Costerfield (underground); underground; cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.049,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% Sb",
+     "cont": 0.3,
+     "cu": "kt Sb",
+     "note": "Costerfield (stockpile); stockpile; cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.049,
+     "tu": "Mt",
+     "grade": 3.7,
+     "gu": "g/t Au",
+     "cont": 6,
+     "cu": "koz Au",
+     "note": "Costerfield (stockpile); stockpile; cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 1.521,
+     "tu": "Mt",
+     "grade": 1.8,
+     "gu": "% Sb",
+     "cont": 28.0,
+     "cu": "kt Sb",
+     "note": "cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 1.521,
+     "tu": "Mt",
+     "grade": 5.0,
+     "gu": "g/t Au",
+     "cont": 245,
+     "cu": "koz Au",
+     "note": "cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.969,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Sb",
+     "cont": 12.9,
+     "cu": "kt Sb",
+     "note": "cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.969,
+     "tu": "Mt",
+     "grade": 3.6,
+     "gu": "g/t Au",
+     "cont": 111,
+     "cu": "koz Au",
+     "note": "cut-off 3.0 g/t AuEq: Inclusive of Mineral Reserves; 3.0 g/t AuEq cut-off over 1.2 m min. width; AuEq = Au + 2.05 x Sb% (US$4,000/oz Au, US$26,400/t Sb); 100% basis; contained Sb column has no unit in the table but values are kt (notes say rounded to nearest hundred t); kt converted to Mt (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.22,
+     "tu": "Mt",
+     "grade": 1.7,
+     "gu": "% Sb",
+     "cont": 3.7,
+     "cu": "kt Sb",
+     "note": "Costerfield (underground); underground; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.22,
+     "tu": "Mt",
+     "grade": 7.4,
+     "gu": "g/t Au",
+     "cont": 52,
+     "cu": "koz Au",
+     "note": "Costerfield (underground); underground; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.049,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% Sb",
+     "cont": 0.3,
+     "cu": "kt Sb",
+     "note": "Costerfield (stockpile); stockpile; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.049,
+     "tu": "Mt",
+     "grade": 3.7,
+     "gu": "g/t Au",
+     "cont": 6,
+     "cu": "koz Au",
+     "note": "Costerfield (stockpile); stockpile; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.69,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Sb",
+     "cont": 10.9,
+     "cu": "kt Sb",
+     "note": "underground; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-30",
+     "t": 0.69,
+     "tu": "Mt",
+     "grade": 5.1,
+     "gu": "g/t Au",
+     "cont": 112,
+     "cu": "koz Au",
+     "note": "underground; cut-off 4.4 g/t AuEq sustaining; 2.5 g/t AuEq incremental: Mineral Reserve at Au US$3,100/oz, Sb US$22,000/t, US$:A$ 0.71 (table note; summary text says A$); sustaining cut-off 4.4 g/t AuEq, incremental 2.5 g/t AuEq; AuEq = Au + 1.61 x Sb%; kt converted to Mt (p18)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 3100,
+     "unit": "US$/oz Au",
+     "text": "Mineral Reserve gold price (rounded 3-year trailing average), exchange rate US$:A$ 0.71; resource price US$4,000/oz (p18, p169, p223). No economic analysis - producing issuer."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 22000,
+     "unit": "US$/t Sb",
+     "text": "Mineral Reserve antimony price (3-year trailing average); resource price US$26,400/t (p18, p223)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 227.9,
+     "unit": "A$M",
+     "text": "Total LoM capital estimate FY27-FY2033 (mostly sustaining: capital development A$76.3M, environmental A$50.5M, mining A$45.7M, closure A$27.7M) in 2026 A$, +/-10% (p233)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.15,
+     "unit": "Mtpa",
+     "text": "Brunswick Processing Plant current capacity about 150,000 tpa feed; forecast LoM rate about 11,000 t/month (p16, p198)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 266,
+     "unit": "A$/t ore",
+     "text": "Mining cost used for the operating cut-off grade (incremental A$114.45/t); processing A$107.16/t, G&A A$76.46/t, sustaining capital A$36.74/t; based on Jul 2025-Feb 2026 actuals (p169). Stoping A$194/t and jumbo development A$195/t (p235)."
+    }
+   ],
+   "flags": [
+    "No economic analysis: Section 22 states it is not required as Costerfield is a producing issuer with no planned material expansion (p239); no NPV/IRR/AISC.",
+    "Reserve prices given as A$3,100/oz and A$22,000/t in summary text (p18) but US$3,100/oz and US$22,000/t with US$:A$ 0.71 in table notes, Table 15.3 and Table 19.1 (p18, p169, p223).",
+    "Resource antimony price US$26,000/t in summary text (p17) vs US$26,400/t in table note and Table 19.1.",
+    "No mine life stated; capital schedule runs FY27-FY2033. Schedule ore 910,974 t differs from reserve tonnes (includes inferred/zero-grade development) (p197).",
+    "Operation acquired by Alkane via merger with Mandalay Resources in late 2025; updates the 2024 (Mandalay) resource/reserve."
+   ]
+  },
+  {
+   "file": "AuldCreek_PEA_NI43101_20260619.pdf",
+   "project": "Auld Creek Gold-Antimony Project",
+   "company": "Rua Gold Inc. (TSX: RUA)",
+   "title": "Rua Gold - Technical Report on the Preliminary Economic Assessment for the Auld Creek Gold-Antimony Project (PEA, NI 43-101, effective 19 Jun 2026)",
+   "dtype": "NI 43-101 Technical Report (PEA)",
+   "pdate": "2026-06-19",
+   "pages": [
+    [
+     22,
+     34
+    ],
+    [
+     149,
+     151
+    ],
+    [
+     255,
+     271
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:auld",
+   "prj": "NEW",
+   "comp": "NEW:rua",
+   "pname": "Auld Creek Gold-Antimony Project, Reefton (Rua Gold, New Zealand)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1146,
+   "rows": [
+    {
+     "commodity_id": 1146,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-19",
+     "t": 0.28,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "% Sb",
+     "cont": 3,
+     "cu": "kt Sb",
+     "note": "Auld Creek - Final MSO set; cut-off 1.5 g/t AuEq: AuEq = Au + 2.15 x Sb% (US$3,300/oz Au, US$27,000/t Sb); cut-off 1.5 g/t AuEq; no Mineral Reserves; 100% basis (RUA owns RRPL); Final MSO set after removing crown pillar and isolated shapes; p148 calls Table 14-21 the final MRE after these exclusions (p150)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-19",
+     "t": 0.28,
+     "tu": "Mt",
+     "grade": 2.5,
+     "gu": "g/t Au",
+     "cont": 23,
+     "cu": "koz Au",
+     "note": "Auld Creek - Final MSO set; cut-off 1.5 g/t AuEq: AuEq = Au + 2.15 x Sb% (US$3,300/oz Au, US$27,000/t Sb); cut-off 1.5 g/t AuEq; no Mineral Reserves; 100% basis (RUA owns RRPL); Final MSO set after removing crown pillar and isolated shapes; p148 calls Table 14-21 the final MRE after these exclusions (p150)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1146,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-19",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 0.7,
+     "gu": "% Sb",
+     "cont": 7,
+     "cu": "kt Sb",
+     "note": "Auld Creek - Final MSO set; cut-off 1.5 g/t AuEq: AuEq = Au + 2.15 x Sb% (US$3,300/oz Au, US$27,000/t Sb); cut-off 1.5 g/t AuEq; no Mineral Reserves; 100% basis (RUA owns RRPL); Final MSO set after exclusions (p150)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2026-06-19",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 1.9,
+     "gu": "g/t Au",
+     "cont": 59,
+     "cu": "koz Au",
+     "note": "Auld Creek - Final MSO set; cut-off 1.5 g/t AuEq: AuEq = Au + 2.15 x Sb% (US$3,300/oz Au, US$27,000/t Sb); cut-off 1.5 g/t AuEq; no Mineral Reserves; 100% basis (RUA owns RRPL); Final MSO set after exclusions (p150)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_5pct",
+     "value": 42,
+     "unit": "US$M",
+     "text": "Base case (Scenario 1, OHCAF with waste-rock fill) NPV at 5% ~US$42M; undiscounted cashflow ~US$70M; tax basis not labelled but model includes tax rate and royalties from RUA (p259, p261). Scenarios: DST fill ~US$40.4M, paste fill US$25.6M, 2.5 g/t COG US$31.6M. Later superseded by a Nov 2026 PFS (not in this file). (tax basis not stated in the release)"
+    },
+    {
+     "type": "fs_irr",
+     "value": 17,
+     "unit": "%",
+     "text": "Base case IRR ~17% (annualised from monthly cashflows); tax basis not labelled (p261). (tax basis not stated in the release)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.33,
+     "unit": "years",
+     "text": "Base case payback ~40 months (p261). (stated in months)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 133,
+     "unit": "US$M",
+     "text": "Pre-production capital in the economic model ~US$133M (p31, p261); Section 21 capital estimate totals US$226.3M (+/-43%, incl. 30% contingency) (p256)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 64,
+     "unit": "US$M",
+     "text": "Post-production (sustaining) capital ~US$64M (p261)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 197,
+     "unit": "US$M",
+     "text": "Total capital ~US$197M in the economic model (p261)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 5.5,
+     "unit": "years",
+     "text": "Base case mine life 5.5 years, 1,350 kt mined (p271)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3300,
+     "unit": "US$/oz Au",
+     "text": "Long-term gold price, base case and all scenarios; 95% payability assumed (p30, p261)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 27000,
+     "unit": "US$/t Sb",
+     "text": "Long-term antimony price, base case and all scenarios (p30, p261)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.25,
+     "unit": "Mtpa",
+     "text": "Production rate 250 ktpa ore to a 0.25 Mtpa processing plant (p256, p271)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 144,
+     "unit": "US$/t ore",
+     "text": "Average total operating cost ~US$144/t in the economic model (p31, p261); Section 21 estimate is US$167.3/t ROM (US$41.8M/yr) (p259)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 130.5,
+     "unit": "US$/t ore",
+     "text": "Total mining cost (OHCAF, contractor basis) (p256, p259)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 1399,
+     "unit": "US$/oz",
+     "text": "Cash cost ~US$1,399/oz ('USD/oz mined'), base case (p261)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 1835,
+     "unit": "US$/oz",
+     "text": "AISC ~US$1,835/oz ('USD/oz mined'), base case (p261)."
+    }
+   ],
+   "flags": [
+    "PEA economics later superseded by a Nov 2026 PFS (negative NPV) that is not in this file; PEA recorded as stated.",
+    "Unclear which MSO set is the MRE: p26 says the MRE is 'RAW MSO'; p148 says Table 14-21 is the final MRE after excluding the crown pillar and isolated shapes (Final MSO set). Both recorded.",
+    "Section 21 capital US$226.3M and opex US$167.3/t vs economic model pre-production capital ~US$133M (total ~US$197M) and opex ~US$144/t.",
+    "Discount rate stated as 5% (p259, p261) but Table 22-7 labels the row 'Project NPV7%'. Tax basis (pre/post) of NPV and IRR not labelled.",
+    "Production 1,350 kt (p271) does not match any single MRE row; annual Sb in the cashflow table is labelled 'Recovered Stibnite' (t). No steady-state annual production figure stated, so none recorded (peak FY29 17,657 oz Au).",
+    "Footnote says calculated COG 1.77 g/t AuEq but table shows 1.79; Scenario 2 TSF '~400 Mt' is presumably kt.",
+    "Ticker not stated in document (TSX-listed per p21)."
+   ]
+  },
+  {
+   "file": "Steelpoortdrift_VIronScoping_ASX_20261005.pdf",
+   "project": "Steelpoortdrift Project / V-Iron Plant (Highveld Industrial Park)",
+   "company": "Vanadium Resources Limited (ASX: VR8)",
+   "title": "Vanadium Resources - V-Iron Plant Scoping Study supports progression to feasibility study (scoping, JORC 2012, 2026-10-05)",
+   "dtype": "Scoping study announcement (JORC)",
+   "pdate": "2026-10-05",
+   "pages": [
+    [
+     1,
+     6
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     20,
+     22
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1200089,
+   "prj": "SAME:Steelpoortdrift_DFS_ASX_20221004.pdf",
+   "comp": "NEW:vr8",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1114,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 842,
+     "unit": "US$M",
+     "text": "Base case post-tax NPV10 real 2026, ungeared, 100% basis; 2016-2025 real median prices; spot case US$665M/31%; low US$53M/13%; high US$2,010M/63%; 100% export pig iron case US$386M/23% (p3, p11-13)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 36,
+     "unit": "%",
+     "text": "Base case post-tax IRR (p11)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.4,
+     "unit": "years",
+     "text": "Post-tax payback from first production; 4.0 years from construction start (p11)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 400,
+     "unit": "US$M",
+     "text": "Pre-production capex incl. contingency (ZAR 6,424M), +/-30% (p11, p13)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 19,
+     "unit": "US$M",
+     "text": "Furnace reline/refurbishment approx. every five years; closure provision US$40M separate (p11, p14)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 30,
+     "unit": "years",
+     "text": "30-year evaluation period; ~90Mt ROM production target (p9-10)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 7.86,
+     "unit": "US$/lb V2O5",
+     "text": "Base case V2O5 Rotterdam 98% reference (slag payability 50%, netback ~US$3.03/lb contained); pig iron US$456/t FOB Brazil, ~US$480/t ex-works local sale with 15% discount (p3, p10, p13)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 17300,
+     "unit": "t V2O5/yr",
+     "text": "Contained V2O5 in ~65,000 tpa vanadium slag at 26.7% V2O5, steady state (p3, p9)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 603,
+     "unit": "ktpa pig iron",
+     "text": "Saleable de-vanadised pig iron, steady state (602,900 tpa) (p3, p11)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.0,
+     "unit": "Mtpa",
+     "text": "Magnetite concentrate feed to V-Iron plant at ~2.15% V2O5; ROM 2.643 Mtpa yrs 1-4, 3.047 Mtpa thereafter (p9, p11)."
+    }
+   ],
+   "flags": [
+    "Alternative to / update of the 2022 DFS SRL route: the 2022 Ore Reserve is not relied on and no V-Iron reserve exists; mining information carried from the 2022 DFS.",
+    "Ownership now 86.49% of VanRes (73.95% in 2022 DFS); V-Iron plant 100% VR8; all figures on 100% basis.",
+    "Payback 4.0 years from construction start (p11) vs ~3.0 years in the debt servicing section (p14).",
+    "Capex items in Table 1 include allocated contingency (e.g. smelting US$181M) vs Table 3 before contingency (US$170M).",
+    "C1 operating cost stated only as ~ZAR 3,220M p.a. (p11); no per-unit cost.",
+    "Main revenue is pig iron; vanadium is a co-product in slag (payable 50%)."
+   ]
+  }
+ ]
+}
