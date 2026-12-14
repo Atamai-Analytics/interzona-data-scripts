@@ -1,0 +1,3001 @@
+{
+ "companies": {
+  "alphamin": [
+   "Alphamin Resources Corp.",
+   "AFM",
+   "TSXV",
+   1097
+  ],
+  "metalsx": [
+   "Metals X Ltd",
+   "MLX",
+   "ASX",
+   1097
+  ],
+  "cornish": [
+   "Cornish Metals Inc.",
+   "CUSN",
+   "AIM/TSXV",
+   1097
+  ],
+  "strategic": [
+   "Strategic Minerals plc",
+   "SML",
+   "AIM",
+   1097
+  ],
+  "firsttin": [
+   "First Tin plc",
+   "1SN",
+   "LSE",
+   1097
+  ],
+  "elementos": [
+   "Elementos Ltd",
+   "ELT",
+   "ASX",
+   1097
+  ],
+  "stellar": [
+   "Stellar Resources Ltd",
+   "SRZ",
+   "ASX",
+   1097
+  ],
+  "andrada": [
+   "Andrada Mining Ltd",
+   "ATM",
+   "AIM",
+   1097
+  ],
+  "timah": [
+   "PT Timah Tbk",
+   "TINS",
+   "IDX",
+   1097
+  ],
+  "minsur": [
+   "Minsur S.A.",
+   "MINSURI1",
+   "BVL",
+   1097
+  ]
+ },
+ "occurrences": {
+  "bisie": [
+   "Bisie tin deposits - Mpama North and Mpama South, Walikale, North Kivu",
+   -1.06,
+   27.71,
+   "REGIONAL",
+   "Congo, Democratic Republic of the",
+   "centre of exploitation permit PE13155 (27 39-27 46.5 E, 1 00-1 07 S, TR Table 4.1) - approximate",
+   1097
+  ],
+  "oropesa": [
+   "Oropesa tin deposit, Fuente Obejuna, Cordoba",
+   38.27,
+   -5.42,
+   "TOWN_CENTROID",
+   "Spain",
+   "municipality of Fuente Obejuna, about 75 km NW of Cordoba (DFS 11.2) - town position, approximate",
+   1097
+  ]
+ },
+ "docs": [
+  {
+   "file": "Bisie_TR_NI43101_20220422.pdf",
+   "project": "Bisie Tin Complex (Mpama North mine + Mpama South)",
+   "company": "Alphamin Resources Corp. (TSXV: AFM; JSE AltX: APH)",
+   "title": "Alphamin Resources - Updated Technical Report for the Bisie Tin Complex, North Kivu Province, DRC (Mpama South PEA, NI 43-101, effective 22 April 2022)",
+   "dtype": "NI 43-101 Technical Report (PEA for Mpama South; M",
+   "pdate": "2022-04-22",
+   "pages": [
+    [
+     25,
+     50
+    ],
+    [
+     139,
+     140
+    ],
+    [
+     182,
+     183
+    ],
+    [
+     187,
+     192
+    ],
+    [
+     316,
+     324
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:bisie",
+   "prj": "NEW",
+   "comp": "NEW:alphamin",
+   "pname": "Bisie Tin Mine - Mpama North + Mpama South (Alphamin, DRC)",
+   "pstat": "PRODUCER",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2022-03-29",
+     "t": 0.85,
+     "tu": "Mt",
+     "grade": 2.55,
+     "gu": "% Sn",
+     "cont": 21.5,
+     "cu": "kt Sn",
+     "note": "Mpama South; cut-off 1.0% Sn: Updated MRE (not used in the PEA); inclusive of reserves (no reserves declared at Mpama South); 100% gross basis, Alphamin 84.14% of ABM. Also Table 14.9 p140. (p33)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2022-03-29",
+     "t": 3.42,
+     "tu": "Mt",
+     "grade": 2.45,
+     "gu": "% Sn",
+     "cont": 83.7,
+     "cu": "kt Sn",
+     "note": "Mpama South; cut-off 1.0% Sn: Updated MRE (not used in the PEA); 100% gross basis, Alphamin 84.14% of ABM. Also Table 14.9 p140. (p33)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2019-06-30",
+     "t": 0.33,
+     "tu": "Mt",
+     "grade": 4.75,
+     "gu": "% Sn",
+     "cont": 15.6,
+     "cu": "kt Sn",
+     "note": "Mpama North; cut-off 0.50% Sn: Inclusive of reserves; depleted to 30 Jun 2019 only (about 1.1 Mt mined since); Pb 0.006 ppm as printed; 100% gross, Alphamin 84.14%. Also Table 14.28 p183. [Cu_pct 0.22, Zn_pct 0.12, Ag_gpt 1.4] (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2019-06-30",
+     "t": 3.99,
+     "tu": "Mt",
+     "grade": 4.59,
+     "gu": "% Sn",
+     "cont": 183.4,
+     "cu": "kt Sn",
+     "note": "Mpama North; cut-off 0.50% Sn: Inclusive of reserves; depleted to 30 Jun 2019 only; 100% gross, Alphamin 84.14%. [Cu_pct 0.32, Zn_pct 0.16, Ag_gpt 2.8] (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2019-06-30",
+     "t": 0.48,
+     "tu": "Mt",
+     "grade": 4.57,
+     "gu": "% Sn",
+     "cont": 21.8,
+     "cu": "kt Sn",
+     "note": "Mpama North; cut-off 0.50% Sn: Depleted to 30 Jun 2019 only; 100% gross, Alphamin 84.14%. [Cu_pct 0.16, Zn_pct 0.09, Ag_gpt 1.4] (p35)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2019-12-31",
+     "t": 0.05,
+     "tu": "Mt",
+     "grade": 3.77,
+     "gu": "% Sn",
+     "cont": 1.89,
+     "cu": "kt Sn",
+     "note": "Mpama North; cut-off 1.6% Sn in-situ (US$18,000/t Sn): Reserve repeated unchanged from the 31 Dec 2019 report; head grade delivered to plant; 100% attributable to ABM (Alphamin 84.14%). Also Table 15.6 p192. (p37)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2019-12-31",
+     "t": 3.28,
+     "tu": "Mt",
+     "grade": 4.01,
+     "gu": "% Sn",
+     "cont": 131.49,
+     "cu": "kt Sn",
+     "note": "Mpama North; cut-off 1.6% Sn in-situ (US$18,000/t Sn): Reserve repeated unchanged from the 31 Dec 2019 report; 100% attributable to ABM (Alphamin 84.14%). (p37)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_initial_capex",
+     "value": 115.97,
+     "unit": "US$M",
+     "text": "Mpama South PEA development capital, 100% project basis, incl. contingency (mining US$35.9M + plant/infrastructure US$80.1M); rounded to US$116M in text (p46, p43)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 40000,
+     "unit": "US$/t Sn",
+     "text": "PEA and business-plan tin price, about 10% below LME 3-month at the effective date (p46-47). Reserves were stated at US$18,000/t Sn (p37); resource RPEE at US$20,000/t (p139)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 7232,
+     "unit": "t Sn/yr",
+     "text": "Mpama South PEA average steady-state contained tin produced and sold in concentrate (>60% Sn), 100% basis, from the maiden resource only (p46)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 468,
+     "unit": "ktpa",
+     "text": "Mpama South PEA steady-state ROM mined and processed (about 40 ktpm), feed grade 2.21% Sn, 70% recovery (p46, p319)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 15188,
+     "unit": "US$/t Sn (cost)",
+     "text": "Mpama South PEA LoM average AISC per tonne contained tin sold at US$40,000/t: on-mine 7,950, off-mine 6,720 (incl. royalties, marketing to Aug 2024 only), sustaining 968; not net of by-products (p46, p322)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 15008,
+     "unit": "US$/t Sn (cost)",
+     "text": "Mpama North operating mine LoM steady-state AISC at US$40,000/t tin: on-mine 6,510, off-mine 7,546, sustaining capex 951 per t Sn sold (p45)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 10,
+     "unit": "US$M/yr",
+     "text": "Mpama North sustaining capex about US$10M per year after 2022 (US$11.56M in 2022) (p44)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 68.1,
+     "unit": "US$/t ore",
+     "text": "Mpama South PEA LoM average mining cost per tonne processed; processing US$37.1/t and G&A US$18/t also stated (p321-322, p43)."
+    }
+   ],
+   "flags": [
+    "No NPV or IRR calculated in the PEA (p47); economics given only as annual EBITDA US$187.3M/yr at US$40,000/t and pre-tax steady-state margins (p46).",
+    "PEA uses the superseded maiden Mpama South resource (24 Feb 2022) and includes Inferred material; the larger 29 Mar 2022 update was not used.",
+    "Mpama South update effective date given as 28 March 2022 in text (p31) but 29 March 2022 in Tables 1.1 and 14.9 (p33, p140); maiden MRE described as effective 24 Feb 2022 (p31) but 'declared on 07 March 2022' (p114).",
+    "Mpama North resources (30 Jun 2019) and reserves (31 Dec 2019) are repeated unchanged and are stale (about 1.1 Mt mined since); the Q3 2026 MD&A is much newer but gives no resource/reserve figures.",
+    "Table 15.6 (p192) labels the Probable row 'Probable Mineral Resource' (typo); 2019 LoM schedule totals 154 kt Sn content (p191) vs 133.38 kt reserve because 13.7% of scheduled tonnes are Inferred.",
+    "Mpama South PEA schedule (Table 22.2, p320) runs Y1-Y6 with 2.07 Mt ROM; mine life not stated explicitly so no fs_mine_life fact recorded."
+   ],
+   "operating": [
+    {
+     "metric": "tin produced",
+     "value": 11000,
+     "unit": "t Sn contained",
+     "period": "FY2021",
+     "page": 25,
+     "text": "Approximately 11,000 t contained tin produced at Mpama North in 2021 (~4% of world mined tin)."
+    },
+    {
+     "metric": "guidance (tin produced)",
+     "value": 12000,
+     "unit": "t Sn contained",
+     "period": "FY2022 guidance",
+     "page": 25,
+     "text": "2022 forecast production of 12,000 t contained tin."
+    }
+   ]
+  },
+  {
+   "file": "SouthCrofty_PEA_NI43101_20250929.pdf",
+   "project": "South Crofty",
+   "company": "Cornish Metals Inc. (TSX-V: CUSN; AIM: CUSN)",
+   "title": "Cornish Metals - South Crofty PEA Update Technical Report (PEA, NI 43-101, effective 2025-09-29)",
+   "dtype": "NI 43-101 Technical Report (PEA)",
+   "pdate": "2025-10-15",
+   "pages": [
+    [
+     2,
+     19
+    ],
+    [
+     182,
+     183
+    ],
+    [
+     207,
+     210
+    ],
+    [
+     332,
+     334
+    ],
+    [
+     340,
+     352
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 508452,
+   "prj": "NEW",
+   "comp": "NEW:cornish",
+   "pname": "South Crofty Tin Project (Cornish Metals, Cornwall)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-09-06",
+     "t": 0.26,
+     "tu": "Mt",
+     "grade": 0.69,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Upper Mine; cut-off 0.6% SnEq, 1.2 m MMW: Polymetallic Sn-Cu-Zn (killas-hosted), near surface to ~350 m; SnEq 0.99%, contained 2,583 t SnEq (no contained Sn stated). Table gives 260 kt. No Mineral Reserves, so no inclusive/exclusive issue. Same table as Table 14.11 (p182). [Cu_pct 0.78, Zn_pct 0.59] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-09-06",
+     "t": 0.465,
+     "tu": "Mt",
+     "grade": 0.66,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Upper Mine; cut-off 0.6% SnEq, 1.2 m MMW: Polymetallic Sn-Cu-Zn; SnEq 0.91%, contained 4,239 t SnEq (no contained Sn stated). Table gives 465 kt. Same as Table 14.11 (p182). [Cu_pct 0.63, Zn_pct 0.63] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-09-06",
+     "t": 2.896,
+     "tu": "Mt",
+     "grade": 1.5,
+     "gu": "% Sn",
+     "cont": 43573,
+     "cu": "t Sn",
+     "note": "Lower Mine; cut-off 0.6% Sn, 1.2 m MMW: Tin-only, granite-hosted, ~350-870 m depth; inclusive of remnants; table gives 2,896 kt. Lode-level split available on p10 / Table 14.27 (p208). No Mineral Reserves. (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-09-06",
+     "t": 2.626,
+     "tu": "Mt",
+     "grade": 1.42,
+     "gu": "% Sn",
+     "cont": 37364,
+     "cu": "t Sn",
+     "note": "Lower Mine; cut-off 0.6% Sn, 1.2 m MMW: Tin-only, granite-hosted; inclusive of remnants; table gives 2,626 kt. Lode-level split on p10 / Table 14.27 (p208). (p10)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax",
+     "value": 180,
+     "unit": "GBP M",
+     "text": "Base-case post-tax NPV at a 6% discount rate (NPV6%) of GBP 180M (stated as US$235M), real 2025 GBP, 100% basis, tin US$33,900/t (p14, p347-348)."
+    },
+    {
+     "type": "fs_npv_posttax",
+     "value": 235,
+     "unit": "US$M",
+     "text": "US$ equivalent of the base-case post-tax NPV6% (GBP 180M at US$1.30/GBP) as stated in the report (p14, p347)."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 237,
+     "unit": "GBP M",
+     "text": "Base-case pre-tax NPV6% of GBP 237M, real 2025 GBP (p15, p348)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 140,
+     "unit": "GBP M",
+     "text": "Post-tax NPV at 8% discount from the discount-rate table: GBP 140M (pre-tax GBP 189M); base case is 6% (p352)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 107,
+     "unit": "GBP M",
+     "text": "Post-tax NPV at 10% discount: GBP 107M (pre-tax GBP 148M) (p352)."
+    },
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 203,
+     "unit": "GBP M",
+     "text": "Post-tax NPV at 5% discount: GBP 203M (pre-tax GBP 264M) (p352)."
+    },
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 160,
+     "unit": "GBP M",
+     "text": "Post-tax NPV at 7% discount: GBP 160M (pre-tax GBP 212M) (p352)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 20,
+     "unit": "%",
+     "text": "Base-case post-tax IRR 20% (p14, p347-348)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 23,
+     "unit": "%",
+     "text": "Base-case pre-tax IRR 23% (p15, p348)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.3,
+     "unit": "years",
+     "text": "Post-tax (and pre-tax) payback of 3.3 years (p15, p348)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 198.3,
+     "unit": "GBP M",
+     "text": "Pre-production capital GBP 198.3M (rounded GBP 198M), spent over a 27-month pre-production period from 1 April 2026; includes GBP 17.3M contingency; spend before 31 Mar 2026 treated as funded/sunk (p13-14)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 42.6,
+     "unit": "GBP M",
+     "text": "Sustaining capital GBP 42.6M over operating years 1-14 (p13-14); economic table rounds 'development & sustaining' to GBP 43M (p15)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 240.9,
+     "unit": "GBP M",
+     "text": "LOM capital GBP 240.9M (stated as GBP 241M) = pre-production plus sustaining (p13-14)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 14,
+     "unit": "years",
+     "text": "14-year operating life extracting about 6.0 Mt (5,938 kt at 0.97% SnEq) (p11, p349)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 33900,
+     "unit": "US$/t Sn",
+     "text": "Base-case tin price US$33,900/t, Project Blue long-term average 2027-2040; copper US$10,500/t, zinc US$2,900/t, US$1.30/GBP (p349)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 14460,
+     "unit": "US$/t Sn",
+     "text": "LOM AISC US$14,460/t payable Sn (GBP 11,125/t), net of copper, zinc and aggregate credits, including royalties and sustaining capital (p15, p348)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 11125,
+     "unit": "GBP/t Sn",
+     "text": "LOM AISC GBP 11,125/t payable Sn (US$14,460/t), net of by-product credits (p15, p348)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 87.3,
+     "unit": "GBP/t ore",
+     "text": "Total operating cost GBP 87.3/t (text says GBP 87/t processed; table headed per t mined): mining and hoisting 52.5, pumping/water treatment 6.3, processing 16.0, G&A incl. closure 12.5; no inflation or contingency (p14)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 52.5,
+     "unit": "GBP/t ore",
+     "text": "Mining and hoisting cost GBP 52.5/t (LOM GBP 311.7M) (p14)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 500,
+     "unit": "ktpa",
+     "text": "Average mill feed of about 500 ktpa (1,370 t/d); Table 22.2 lists a nominal processing rate of 1,400 t/d (p266, p349)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4.5,
+     "unit": "kt Sn conc/yr",
+     "text": "Market section says the project would yield 4.5-5.0 ktpa of tin-in-concentrate at full capacity; value is the low end of that range (p315). LOM payable metal sold is 49,168 t Sn, 3,842 t Cu, 3,223 t Zn (p349-350)."
+    }
+   ],
+   "flags": [
+    "Base-case discount rate is 6% (NPV6%); there is no fs_npv_posttax_6pct type, so the base case is recorded as fs_npv_posttax / fs_npv_pretax with 6% in the text; 5/7/8/10% NPVs come from Table 22.6 (p352).",
+    "Mineral Resources (effective 6 Sep 2023) are reported under the JORC Code 2012 inside an NI 43-101 report; the PEA uses Indicated and Inferred material; no Mineral Reserves (Section 15 not applicable).",
+    "Upper Mine contained metal is given only as tin equivalent (SnEq), so contained Sn is left blank for those rows.",
+    "Lower Mine cut-off basis: the summary note says US$24,500/t Sn (p10), but Section 14.3.18 says US$24,000/t (p207).",
+    "Section 14.4 text says Inferred contained tin rose 15.5%, but Table 14.28 shows 15.3% (p209).",
+    "Throughput is given as 1,370 t/d (~500 ktpa) in the mining sections but as a 1,400 t/d nominal rate in Table 22.2; Table 22.2 is sourced 'Cornish Metals, 2024' while the others are 2025.",
+    "No explicit steady-state annual tin production in the economics; only the 4.5-5.0 ktpa tin-in-concentrate range in the market chapter (p315).",
+    "Opex table is headed GBP/t mined, but the text says GBP 87/t processed."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Redmoor_Sensitivity_RNS_20260326.pdf",
+   "project": "Redmoor",
+   "company": "Strategic Minerals plc (AIM: SML)",
+   "title": "Strategic Minerals - Redmoor Updated Economic Sensitivity Analysis (economic sensitivity analysis on 2020 Scoping Study, JORC 2012, 2026-03-26)",
+   "dtype": "Economic sensitivity analysis announcement with Mi",
+   "pdate": "2026-03-26",
+   "pages": [
+    [
+     1,
+     6
+    ],
+    [
+     20,
+     20
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 467414,
+   "prj": "NEW",
+   "comp": "NEW:strategic",
+   "pname": "Redmoor Tin-Tungsten-Copper Project (Strategic Minerals, Cornwall)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 7.3,
+     "tu": "Mt",
+     "grade": 0.12,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Tungsten HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 499/t; WO3Eq 0.98%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 7.3,
+     "tu": "Mt",
+     "grade": 0.83,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Tungsten HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 499/t; WO3Eq 0.98%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 7.3,
+     "tu": "Mt",
+     "grade": 0.53,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Tungsten HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 499/t; WO3Eq 0.98%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 7.3,
+     "tu": "Mt",
+     "grade": 7.0,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Tungsten HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 499/t; WO3Eq 0.98%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 1.95,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Tin HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 208/t; WO3Eq 0.44%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 1.95,
+     "tu": "Mt",
+     "grade": 0.14,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Tin HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 208/t; WO3Eq 0.44%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 1.95,
+     "tu": "Mt",
+     "grade": 0.5,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Tin HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 208/t; WO3Eq 0.44%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 1.95,
+     "tu": "Mt",
+     "grade": 7.6,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Tin HGDs; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 208/t; WO3Eq 0.44%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 8.02,
+     "tu": "Mt",
+     "grade": 0.13,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Cu Domain SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 196/t; WO3Eq 0.40%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 8.02,
+     "tu": "Mt",
+     "grade": 0.28,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Cu Domain SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 196/t; WO3Eq 0.40%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 8.02,
+     "tu": "Mt",
+     "grade": 0.34,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Cu Domain SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 196/t; WO3Eq 0.40%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 8.02,
+     "tu": "Mt",
+     "grade": 4.3,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Cu Domain SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 196/t; WO3Eq 0.40%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 0.12,
+     "tu": "Mt",
+     "grade": 0.1,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Low Grade SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 125/t; WO3Eq 0.25%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 0.12,
+     "tu": "Mt",
+     "grade": 0.17,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Low Grade SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 125/t; WO3Eq 0.25%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 0.12,
+     "tu": "Mt",
+     "grade": 0.16,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Low Grade SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 125/t; WO3Eq 0.25%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-23",
+     "t": 0.12,
+     "tu": "Mt",
+     "grade": 2.7,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Low Grade SVS; cut-off NSR US$110/t within MSO stope shapes, below -20 mRL (200 m crown pillar): NSR US 125/t; WO3Eq 0.25%. Domain row of the 2026 MRE (published 26 Mar 2026, 100% Inferred); no contained metal stated; 100% basis (CRL wholly owned). Low Grade SVS row on p6. (p5)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1540,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV(8%) stated as US 1.54B at WO3 US 1,200/mtu APT, Sn US 38,000/t, Cu US 11,000/t, Ag US 75/oz; other cases: Upside US 2.71B, 2026 MRE case US 0.88B, Low US 0.55B; 100% basis, sensitivity analysis on a 100% Inferred resource, not a study (p1)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 40,
+     "unit": "%",
+     "text": "Base-case after-tax IRR 40% (Upside 55%, 2026 MRE case 29%, Low case 22%) (p1)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 109.7,
+     "unit": "US$M",
+     "text": "Indicative pre-production capital US 109.7m: upfront mining 7.0M plus processing 102.7M; 2020 Scoping Study capex increased 20% for inflation (p1, p3-4)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 38000,
+     "unit": "US$/t Sn",
+     "text": "Base-case tin price 38,000 USD/t (Upside 44,000, 2026 MRE case 38,000, Low 32,500); prices selected 9 March 2026 (p1)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1200,
+     "unit": "US$/mtu WO3",
+     "text": "Base-case tungsten price 1,200 USD/mtu APT (Upside 1,800, 2026 MRE case 850, Low 704); tungsten is the main value driver. The LoM schedule and NSR cut-off used 850/mtu (p1-2)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 11000,
+     "unit": "US$/t Cu",
+     "text": "Base-case copper price 11,000 USD/t (Upside 12,500, Low 9,000) (p1)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 75,
+     "unit": "US$/oz Ag",
+     "text": "Base-case silver price 75 USD/oz (Upside 85, Low 65) (p1)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 29,
+     "unit": "years",
+     "text": "Potential mine life of about 29 years at the 2020 Scoping Study rate of 600 kt/yr on the 17.4 Mt resource (p2-3)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 600,
+     "unit": "ktpa",
+     "text": "Processing throughput of 600 ktpa assumed (same as the 2020 Scoping Study); alternative rates are left to the PFS (p3-4)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 110,
+     "unit": "US$/t ore",
+     "text": "Total opex raised from about US 66/t (2020) to about US 110/t, based on UK/Ireland comparators (p2-3)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 70.21,
+     "unit": "US$/t ore",
+     "text": "Mining cost 70.21 per t in Table 3 (currency symbol missing in the source; other ore costs total 40.26/t ore: processing 21.36, pumping/water 6.4, G&A 12.5) (p4)."
+    }
+   ],
+   "flags": [
+    "Not a study: an economic sensitivity analysis by Snowden Optiro that updates inputs to the 2020 Scoping Study, on a 100% Inferred resource; the RNS says it does not demonstrate economic viability. study_type 'scoping' is the nearest category.",
+    "Currency symbols ($) are missing throughout the source text and in the rendered images (for example 'US 1.54B', 'US 110/t'); US$ is inferred from the 'US' prefix. Table 3 cost units have no currency at all ('/t', 'M').",
+    "Effective date 23 Mar 2026 is for the economic analysis; the MRE was published 26 Mar 2026 with no separate effective date stated.",
+    "The base case uses WO3 US 1,200/mtu, but the mine schedule and NSR cut-off were built at US 850/mtu.",
+    "Tungsten-led project (WO3 0.49%, Sn 0.17%); no contained metal tonnages are tabulated.",
+    "Ticker: the RNS gives OTC as SMCDF (p1) and SMCDY (notes, p5); this is inconsistent but immaterial.",
+    "Royalty: JORC Table 1 notes a 3% NSR royalty to the mineral rights owner (p13); the RNS does not say whether it is in the model."
+   ],
+   "operating": []
+  },
+  {
+   "file": "EastKemptville_PEA_NI43101_20180830.pdf",
+   "project": "East Kemptville Tin Production and Site Remediation Project",
+   "company": "Avalon Advanced Materials Inc. (TSX: AVL)",
+   "title": "Avalon Advanced Materials - The East Kemptville Tin Production and Site Remediation Project, Preliminary Economic Assessment, Nova Scotia (PEA, NI 43-101, effective 2018-07-24)",
+   "dtype": "NI 43-101 Technical Report (PEA)",
+   "pdate": "2018-08-30",
+   "pages": [
+    [
+     1,
+     1
+    ],
+    [
+     18,
+     38
+    ],
+    [
+     203,
+     204
+    ],
+    [
+     207,
+     209
+    ],
+    [
+     268,
+     274
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 611467,
+   "prj": 3279,
+   "comp": 465,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 0.38,
+     "tu": "Mt",
+     "grade": 0.177,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Main Zone NE; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. Zone-level contained tin not tabulated. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 0.251,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Baby Zone; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. Zone-level contained tin not tabulated. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 20.91,
+     "tu": "Mt",
+     "grade": 0.148,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Main Zone NE; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 1.48,
+     "tu": "Mt",
+     "grade": 0.211,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Baby Zone; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 13.56,
+     "tu": "Mt",
+     "grade": 0.137,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Main Zone NE; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-05-07",
+     "t": 0.69,
+     "tu": "Mt",
+     "grade": 0.172,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Baby Zone; in situ hard rock (greisen); cut-off 0.10% Sn: Pit-constrained (2015 Whittle pit) in situ resource at the preferred 0.10% Sn cut-off; table also gives 0.08% and 0.12% cut-offs. No reserves declared. (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2015-11-16",
+     "t": 5.87,
+     "tu": "Mt",
+     "grade": 0.112,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Low Grade Stockpile (RAL legacy stockpile); stockpile (previously mined low-grade oxidized material): Separate stockpile resource (Hains Engineering, effective 16 Nov 2015), basis of most PEA mill feed. Cu 0.61% as printed (also Tables 14.2/14.21) - likely a typo for ~0.06% (RAL 1993 stockpile means 0.068% Cu, p207-208). No contained metal stated. [Zn_pct 0.1, Cu_pct 0.61] (p28)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 17.8,
+     "unit": "C$M",
+     "text": "Base-case pre-tax NPV at 8% real discount rate is CAD17.8 million at US$21,038/t tin and CAD1.30/USD, 100% basis (p34, p272); the overview and conclusion pages say CAD17.9 million (p18, p274)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 5.6,
+     "unit": "C$M",
+     "text": "Base-case after-tax NPV8 of CAD5.6 million, constant Q2 2018 real terms, 100% basis (p35, p272)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 15.0,
+     "unit": "%",
+     "text": "Pre-tax IRR of 15.0% in the base case (p34, p272)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 10.6,
+     "unit": "%",
+     "text": "After-tax IRR of 10.6% in the base case (p35, p272)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 8.0,
+     "unit": "years",
+     "text": "Undiscounted after-tax payback of 8.0 years, leaving 11 years of production; pre-tax undiscounted payback 6.7 years (p34-35)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 31.5,
+     "unit": "C$M",
+     "text": "Initial capital CAD31.5 million including CAD0.85M pit dewatering; the Table 1.4 total excluding dewatering is CAD30.688 million, scoping-level accuracy +50%/-35% (p33)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 6.62,
+     "unit": "C$M",
+     "text": "Only deferred capital is a CAD6.62 million bulk sulphide-removal circuit in Year 5; other sustaining items (incl. CAD5M tailings capping, CAD3M final remediation) are carried in operating costs (p33, p270)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 19,
+     "unit": "years",
+     "text": "Production schedule of 19 years processing the 5.87 Mt stockpile plus 9.22 Mt from the Main and Baby pits (p18, p29); p37 gives the operating life as 18.5 years."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 21038,
+     "unit": "US$/t Sn",
+     "text": "Constant base-case tin metal price of US$21,038/t (World Bank 2020 forecast) with CAD1.30/USD; no by-product revenue and no royalty modelled (p34, p268-269). Pit optimisation used US$20,656/t (p29)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1300,
+     "unit": "t Sn conc/yr",
+     "text": "Average about 1,300 t per year of a 55% Sn tin concentrate over 19 years (p18); LOM recovered tin 13,078 t in 23,777 t of concentrate (p271)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 806000,
+     "unit": "t ore/yr",
+     "text": "Concentrator design feed rate of 806,000 t/y at 100 t/h (p29); later years run at 841,466 t (p271)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 14.25,
+     "unit": "C$/t ore",
+     "text": "LOM average total production cost of CAD14.25 per tonne milled, including stockpile reclaim/mining, processing, concentrate transport, remediation and G&A (p34)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 4.7,
+     "unit": "C$/t mined",
+     "text": "Contract mining cost of CAD4.70/t mined for mill feed and waste, with legacy stockpile rehandle at CAD1.25/t, as used for pit optimisation (p29); LOM average stockpile reclaim and mining is CAD4.40/t milled (p34)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 12646,
+     "unit": "US$/t Sn (cost)",
+     "text": "Total production cash cost of US$12,646 per tonne of tin (CAD16,439/t), LOM average; no by-product credits since only tin concentrate is sold; excludes royalty (none) and smelter terms (p34)."
+    }
+   ],
+   "flags": [
+    "Pre-tax NPV8 is CAD17.8M on p34, p272 and p281 but CAD17.9M on p18 and p274.",
+    "Operating life is 19 years (p18, p29) vs 18.5 years (p37).",
+    "Low-grade stockpile Cu grade printed as 0.61% in Tables 1.2/14.2/14.21 - probably a typo for about 0.06% (RAL means 0.068%). Stockpile is Inferred and supplies about 39% of plant feed.",
+    "QP William Mercer is described as not independent of Avalon on p28 but as 'independent' in the Table 14.16 notes (p204).",
+    "No mineral reserves; the PEA uses Measured, Indicated and Inferred resources plus the Inferred stockpile. A 2018-era report on a tailings/stockpile-led restart."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Taronga_DFS_20240502.pdf",
+   "project": "Taronga Tin Project",
+   "company": "First Tin PLC (LSE: 1SN)",
+   "title": "First Tin - Taronga Definitive Feasibility Study Confirms Low Capex, High Margin Tin Mine with Attractive Economics (FS, JORC 2012, 2024-05-02)",
+   "dtype": "DFS announcement (JORC), LSE RNS 9778M",
+   "pdate": "2024-05-02",
+   "pages": [
+    [
+     1,
+     8
+    ],
+    [
+     13,
+     16
+    ],
+    [
+     42,
+     48
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1096023,
+   "prj": "NEW",
+   "comp": "NEW:firsttin",
+   "pname": "Taronga Tin Project (First Tin, New South Wales)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 33.0,
+     "tu": "Mt",
+     "grade": 0.13,
+     "gu": "% Sn",
+     "cont": 44.2,
+     "cu": "kt Sn",
+     "note": "in situ hard rock (sheeted veins); cut-off 0.05% Sn: H&SC 2023 MRE (first released in RNS 3792M, 14 Sep 2023), 0.05% Sn cut-off, to a nominal 300 m depth, 100% basis; whether inclusive of reserves is not stated. (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 38.9,
+     "tu": "Mt",
+     "grade": 0.11,
+     "gu": "% Sn",
+     "cont": 42.0,
+     "cu": "kt Sn",
+     "note": "in situ hard rock (sheeted veins); cut-off 0.05% Sn: H&SC 2023 MRE (first released in RNS 3792M, 14 Sep 2023), 0.05% Sn cut-off, to a nominal 300 m depth, 100% basis; whether inclusive of reserves is not stated. (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 61.1,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Sn",
+     "cont": 51.9,
+     "cu": "kt Sn",
+     "note": "in situ hard rock (sheeted veins); cut-off 0.05% Sn: H&SC 2023 MRE (first released in RNS 3792M, 14 Sep 2023), 0.05% Sn cut-off, to a nominal 300 m depth, 100% basis; whether inclusive of reserves is not stated. (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 19,
+     "tu": "Mt",
+     "grade": 0.13,
+     "gu": "% Sn",
+     "cont": 26,
+     "cu": "kt Sn",
+     "note": "North Pit; in situ hard rock (sheeted veins): Ore Reserve from final pit designs (AMDAD), 100% basis; cut-off not stated in the RNS. (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 7,
+     "tu": "Mt",
+     "grade": 0.14,
+     "gu": "% Sn",
+     "cont": 10,
+     "cu": "kt Sn",
+     "note": "South Pit; in situ hard rock (sheeted veins): Ore Reserve from final pit designs (AMDAD), 100% basis; cut-off not stated in the RNS. (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 9,
+     "tu": "Mt",
+     "grade": 0.11,
+     "gu": "% Sn",
+     "cont": 10,
+     "cu": "kt Sn",
+     "note": "North Pit; in situ hard rock (sheeted veins): Ore Reserve from final pit designs (AMDAD), 100% basis; cut-off not stated in the RNS. (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 5,
+     "tu": "Mt",
+     "grade": 0.12,
+     "gu": "% Sn",
+     "cont": 6,
+     "cu": "kt Sn",
+     "note": "South Pit; in situ hard rock (sheeted veins): Ore Reserve from final pit designs (AMDAD), 100% basis; cut-off not stated in the RNS. (p8)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 143.1,
+     "unit": "A$M",
+     "text": "DFS base-case pre-tax ungeared NPV8 of A$143.1 million at US$26,000/t tin and AUD:USD 0.66, 100% basis (p44); rounded to A$143M on p1. At spot US$33,097/t it rises to A$331M (p1)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 98.3,
+     "unit": "A$M",
+     "text": "Base-case post-tax ungeared NPV8 of A$98.3 million (p45); A$169M at US$30,000/t and A$345M at US$40,000/t (p47)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 24.3,
+     "unit": "%",
+     "text": "Base-case pre-tax IRR of 24.3% (p45); 42% at spot price (p1)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 20.4,
+     "unit": "%",
+     "text": "Base-case post-tax IRR of 20.4% (p45)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.97,
+     "unit": "years",
+     "text": "After-tax payback of 2.97 years in the base case (p45)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 176.4,
+     "unit": "A$M",
+     "text": "Pre-production capital of A$176.4 million (about US$116M), including A$16.6M contingency and A$28M for an on-site solar and gas power plant (p2, p4)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 5.7,
+     "unit": "A$M",
+     "text": "LOM sustaining capital of A$5.7 million (p4, p44)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 9,
+     "unit": "years",
+     "text": "Mine life of 9 years from the Ore Reserve (p15, p45)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 26000,
+     "unit": "US$/t Sn",
+     "text": "Conservative DFS base-case tin price of US$26,000/t (A$39,394/t) at AUD:USD 0.66, flat; NSW royalty 4%, tax 30%, payability 88.4% (p3, p44). Pit optimisation used A$39,286/t (p14)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3600,
+     "unit": "t Sn/yr",
+     "text": "Average annual production of 3,600 t of tin in concentrate (p2); LOM tin produced 30,613 t at 59% plant recovery (p44)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 5,
+     "unit": "Mtpa",
+     "text": "Processing plant at 5 Mtpa ore with about 10 Mtpa total material movement (p6, p10)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 14.03,
+     "unit": "A$/t ore",
+     "text": "LOM C1 site cost (mining, processing, G&A) of A$14.03 per tonne treated (US$9.26/t); AISC A$18.51/t treated (p4)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 3.84,
+     "unit": "A$/t mined",
+     "text": "Average mining cost of A$3.84/t mined including fixed costs, equal to A$6.73/t treated (p16)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 18192,
+     "unit": "A$/t Sn (cost)",
+     "text": "LOM C1 site cash cost of A$18,192 (US$12,007) per tonne of tin produced; no by-product credits (p2, p5)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 24005,
+     "unit": "A$/t Sn (cost)",
+     "text": "LOM AISC of A$24,005 (US$15,843) per tonne of tin sold, including off-site realisation costs, royalties, rehab bond and sustaining capital (p2, p5)."
+    }
+   ],
+   "flags": [
+    "Spot-price post-tax case given as A$230M NPV8 and 34% IRR (p1, p3, table 24/20 ... 42/34) but A$231M and 35% on p47.",
+    "Pits and Ore Reserve were designed on a 54% average recovery, while the economic model uses an updated ~59% recovery (p14, p44); the DFS economics are therefore not fully consistent with the reserve pit design.",
+    "1-year average tin price quoted as US$26,350 (p3) and US$26,355 (p43).",
+    "RNS only: the full Ore Reserve Statement and JORC Table 1 are behind an external link (p49) and not in this file; reserve cut-off and resource inclusive/exclusive basis are not stated.",
+    "MRE effective date not given in this RNS; it refers to RNS 3792M of 14 Sep 2023."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Oropesa_DFS_ASX_20250404.pdf",
+   "project": "Oropesa Tin Project",
+   "company": "Elementos Limited (ASX: ELT)",
+   "title": "Elementos - Oropesa Tin Project: Definitive Feasibility Study Results and Maiden Ore Reserve Statement (FS, JORC 2012, 2025-04-04)",
+   "dtype": "DFS announcement with Ore Reserve statement (JORC)",
+   "pdate": "2025-04-04",
+   "pages": [
+    [
+     1,
+     30
+    ],
+    [
+     51,
+     53
+    ],
+    [
+     109,
+     111
+    ],
+    [
+     212,
+     218
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:oropesa",
+   "prj": "NEW",
+   "comp": "NEW:elementos",
+   "pname": "Oropesa Tin Project (Elementos, Cordoba, Spain)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 7.418212,
+     "tu": "Mt",
+     "grade": 0.36,
+     "gu": "% Sn",
+     "cont": 26801,
+     "cu": "t Sn",
+     "note": "Oropesa; cut-off 0.15% Sn: Tin MRE as of January 2023 (announced 14 Feb 2023); inclusive of Ore Reserves; tonnes stated as 7,418,212 t (p22)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 11.113471,
+     "tu": "Mt",
+     "grade": 0.41,
+     "gu": "% Sn",
+     "cont": 45012,
+     "cu": "t Sn",
+     "note": "Oropesa; cut-off 0.15% Sn: Tin MRE Jan 2023; inclusive of Ore Reserves (p22)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.0707,
+     "tu": "Mt",
+     "grade": 0.38,
+     "gu": "% Sn",
+     "cont": 4021,
+     "cu": "t Sn",
+     "note": "Oropesa; cut-off 0.15% Sn: Tin MRE Jan 2023 (p22)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 8.664418,
+     "tu": "Mt",
+     "grade": 0.37,
+     "gu": "% Zn",
+     "cont": 31670,
+     "cu": "t Zn",
+     "note": "Oropesa (zinc by-product MRE); zinc (sphalerite); cut-off 0.05% Zn: Separate 2023 zinc MRE, own tonnage envelope (not additive to tin MRE); not used in the DFS (p111)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 14.052877,
+     "tu": "Mt",
+     "grade": 0.39,
+     "gu": "% Zn",
+     "cont": 54356,
+     "cu": "t Zn",
+     "note": "Oropesa (zinc by-product MRE); zinc (sphalerite); cut-off 0.05% Zn: Separate 2023 zinc MRE; not used in the DFS (p111)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.028073,
+     "tu": "Mt",
+     "grade": 1.32,
+     "gu": "% Zn",
+     "cont": 13545,
+     "cu": "t Zn",
+     "note": "Oropesa (zinc by-product MRE); zinc (sphalerite); cut-off 0.05% Zn: Separate 2023 zinc MRE; Inferred grade 1.32% Zn as stated (p111)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 6.1,
+     "tu": "Mt",
+     "grade": 0.34,
+     "gu": "% Sn",
+     "cont": 21028,
+     "cu": "t Sn",
+     "note": "Oropesa; open pit, ROM; cut-off 0.15% Sn: Maiden Ore Reserve (Apr 2025), ROM basis incl. mining loss and dilution, reference point ROM pad; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 9.8,
+     "tu": "Mt",
+     "grade": 0.37,
+     "gu": "% Sn",
+     "cont": 36866,
+     "cu": "t Sn",
+     "note": "Oropesa; open pit, ROM; cut-off 0.15% Sn: Maiden Ore Reserve; ROM basis (p5)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 270.4,
+     "unit": "A$M",
+     "text": "Base case (US$30,000/t Sn LME plus US$975/t European premium) pre-tax NPV8%, real, ungeared, 100% basis; also US$162.5M / EUR155.5M. Model built in EUR and converted at flat FX (p3)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 215.9,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV8%, real, ungeared, 100%; US$129.8M / EUR124.2M (p3)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 25.65,
+     "unit": "%",
+     "text": "Base case pre-tax IRR, real ungeared; rises to 41.9% at spot US$38,575/t (p3, p4)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 23.75,
+     "unit": "%",
+     "text": "Base case post-tax IRR, real ungeared (p3)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.7,
+     "unit": "years",
+     "text": "Base case payback 32.4 months (about 2.7 years), pre-tax per Table 3; 20.3 months at spot price (p3, p4, p51)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 149.3,
+     "unit": "EUR M",
+     "text": "Post-FID capital incl. pre-strip and 10.4% contingency, EUR149.347M (A$259-260M, US$156M at flat FX), Feb 2025 base date, AACE Class 3 (p3, p19)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 7.0,
+     "unit": "US$M",
+     "text": "LoM sustaining capital US$7.0M (EUR7M) in the summary table; separately EUR47.62M master-ramp development and EUR5.99M other LoM capital are post-production capital (p3, p214)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11.75,
+     "unit": "years",
+     "text": "Base-case operating mine life 11.75 years (about 12 years) (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 30000,
+     "unit": "US$/t Sn",
+     "text": "Flat LME reference tin price for the base case, plus US$975/t European tin premium; spot case US$38,575/t and consensus US$35,400/t shown as sensitivities. Zinc not in the DFS (p3, p4)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 14400,
+     "unit": "US$/t Sn",
+     "text": "LoM C1 cash cost per tonne of tin metal (US$14,440 in Table 4); no by-product credits (tin only) (p3, p4)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 15000,
+     "unit": "US$/t Sn",
+     "text": "LoM AISC per tonne tin metal (EUR14,400, A$25,000), includes royalties and sustaining capital, no by-products (p3, p4)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 36.19,
+     "unit": "US$/t ore",
+     "text": "Total C1 cash operating cost per tonne ROM ore, LoM (p4)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 15.71,
+     "unit": "US$/t ore",
+     "text": "LoM mining cost per tonne ROM ore (US$250.7M total) (p4)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3404,
+     "unit": "t Sn/yr",
+     "text": "Average annual tin metal (ingot, after toll smelting in Spain) over LoM; 3,405 t in highlights, 3,400 t in Table 19.4; 40,000 t LoM (p1, p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 5400,
+     "unit": "t Sn conc/yr",
+     "text": "Average annual tin concentrate at 63.2% Sn (p3)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.359,
+     "unit": "Mtpa",
+     "text": "Average ROM ore mined/crushed 1,359,000 t/yr (1.4 Mtpa crusher feed; about 1 Mtpa concentrator feed after ore sorting) (p3, p11)."
+    }
+   ],
+   "flags": [
+    "Release says the project is 'free from any government royalties' (p30); the cost build includes US$15.3M royalties, which is a private 1.35% NSR to the previous owner (p216).",
+    "TC/RC: US$890/t concentrate in Table 1 (p3) vs smelting charge US$850/t in revenue assumptions (p213); tin payable 98% in pit optimisation (p25) vs 99% in financial model (p213).",
+    "Annual tin metal 3,404 t (Table 1), 3,405 t (highlights), 3,400 t (Table 19.4).",
+    "Post-tax NPV8 (A$215.9M) equals the pre-tax NPV at 10% in Table 2 (A$215.9M); may be coincidence or a table error.",
+    "Capex given in EUR (model currency); USD/AUD figures are flat-FX conversions (EUR:USD 1.05, EUR:AUD 1.74).",
+    "MRE dates from Jan 2023 (announced 14 Feb 2023); exact effective date not given, so left null. Zinc MRE has its own envelope and is excluded from the DFS.",
+    "Ore Reserve effective date not stated separately; announcement date 2025-04-04."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Tallebung_PFS_ASX_20260810.pdf",
+   "project": "Tallebung Tin-Tungsten-Silver Project",
+   "company": "Sky Metals Limited (ASX: SKY)",
+   "title": "Sky Metals - Tallebung Project Pre-Feasibility Study (PFS, JORC 2012, 2026-08-10)",
+   "dtype": "PFS announcement (JORC) with PFS Executive Summary",
+   "pdate": "2026-08-10",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     13,
+     20
+    ],
+    [
+     22,
+     23
+    ],
+    [
+     29,
+     36
+    ],
+    [
+     41,
+     42
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1095801,
+   "prj": 755,
+   "comp": 328,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 0.19,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE (Manna Hill Geoconsulting); SnEq 0.22%; Ag grade and contained metal not given by class; no Ore Reserve (p15)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 0.033,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE (Manna Hill Geoconsulting); SnEq 0.22%; Ag grade and contained metal not given by class; no Ore Reserve (p15)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 12.3,
+     "tu": "Mt",
+     "grade": 0.14,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE; SnEq 0.17% (p15)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 12.3,
+     "tu": "Mt",
+     "grade": 0.029,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE; SnEq 0.17% (p15)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 19.9,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Sn",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE; SnEq 0.15% (p15)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1103,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 19.9,
+     "tu": "Mt",
+     "grade": 0.039,
+     "gu": "% WO3",
+     "cont": null,
+     "cu": null,
+     "note": "Tallebung; cut-off US$20/t NSR: July 2026 MRE; SnEq 0.15% (p15)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 438.11,
+     "unit": "A$M",
+     "text": "Base case (US$45,000/t Sn, US$1,500/mtu WO3, US$50/oz Ag, A$:US$ 0.70) pre-tax NPV8%, real, post-royalty, 100% basis; A$995M in spot case, A$211M in low case (p33, p34)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 309.28,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV8%, real, pre-financing, 100% basis (p33)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 68.7,
+     "unit": "%",
+     "text": "Base case pre-tax IRR (69%); 130% in spot case (p1, p33)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 57.2,
+     "unit": "%",
+     "text": "Base case post-tax IRR (p33)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.5,
+     "unit": "years",
+     "text": "Base case post-tax payback about 1.5 years from first production; highlights say under 17 months (p1, p34)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 138.77,
+     "unit": "A$M",
+     "text": "Pre-production capital excluding contingency (direct A$129.06M + indirect A$9.71M), AACE Class 4; a 10% contingency is said to be used but no inclusive total is given (p30, p31)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 10.38,
+     "unit": "A$M",
+     "text": "LoM sustaining capital (A$1.5M/yr allowance plus A$2.85M flotation provision), excluding closure of A$21.26M pre-contingency (A$27.63M incl.) (p30)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 7.25,
+     "unit": "years",
+     "text": "Operating mine life about 7.25 years (7.3 in highlights), on 21.476 Mt ROM with 34% of the production target from Inferred resources (p1, p14)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 45000,
+     "unit": "US$/t Sn",
+     "text": "Base-case tin price (trailing one-year average); spot case US$56,450/t, low case US$37,500/t (p34)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1500,
+     "unit": "US$/mtu WO3",
+     "text": "Base-case tungsten (APT) price, 70% payability; spot US$3,075/mtu, low US$1,000/mtu (p34)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 50,
+     "unit": "US$/oz Ag",
+     "text": "Base-case silver price (also low case); spot US$61.9/oz; 90% payability (p34)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 2125,
+     "unit": "US$/t Sn (cost)",
+     "text": "C1 cost per tonne of tin, net of tungsten and silver co-product credits, base case (p31)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 5653,
+     "unit": "US$/t Sn (cost)",
+     "text": "AISC per tonne tin produced, net of co-products, base case; negative US$18,935/t at spot prices (p1, p31)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 32.76,
+     "unit": "A$/t ore",
+     "text": "LoM operating cost (mining, processing, G&A, transport) per ROM tonne, A$703.51M total, excludes 4% NSW royalty (A$64.27M) (p31, p32)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 16.29,
+     "unit": "A$/t ore",
+     "text": "Mining opex (ore + waste) per ROM tonne, contract mining (p31)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2040,
+     "unit": "t Sn/yr",
+     "text": "Average annual tin (payable tin in concentrate, about 60% Sn conc); LoM payable 14,804 t Sn (p1, p33)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 31700,
+     "unit": "mtu WO3/yr",
+     "text": "Average annual WO3 in about 50% WO3 concentrate; LoM payable 229,594 mtu (p1, p33)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 315,
+     "unit": "koz Ag/yr",
+     "text": "Average annual silver in Ag-Fe intermediate/dore; LoM payable 2,282 koz (p1, p33)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 3.0,
+     "unit": "Mtpa",
+     "text": "Plant design rate 3.0 Mtpa ROM from Year 2 (p14, p34)."
+    }
+   ],
+   "flags": [
+    "No Ore Reserve; the production target is 66% M&I and 34% Inferred, which conflicts with the highlight that mine life is 'constrained by current M&I Resources' (p1 vs p3, p20).",
+    "Average annual pre-tax free cashflow A$89.4M and LoM pre-tax cashflow A$648M (p33-34) vs A$115.71M and A$838.90M in Conclusions (p42).",
+    "Highlights say capex A$138.8M 'comprising' A$113.44M plant + A$26.33M site/mine (sums to A$139.77M) (p1); Table 11 sustaining total A$37.98M includes closure, vs A$10.38M sustaining in text (p30-31).",
+    "Silver recovery 40% in the MRE NSR table (p16) vs 50% in PFS recovery basis (p22-23, p33); base-case price window 5 Aug 2025-5 Aug 2026 (p3) vs 24 Jul 2025-24 Jul 2026 (p34); silver price typed as 'US$50g/t' and 'US$50/t' in places.",
+    "Low-case NPV A$211M in Table 15 vs A$324.55M low tin case in Table 16 (the latter is tin-only sensitivity, not contradictory but easy to misread).",
+    "Mill-feed head grade 0.0922% Sn is below the MRE Indicated grade because blocks below the US$20/t NSR cutoff are scheduled (p15, p18). MRE exact effective date not given (July 2026).",
+    "Page numbers are PDF pages; the executive summary's own page labels are PDF page minus 8. No JORC Table 1 in this file."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Heemskirk_Scoping_ASX_20240902.pdf",
+   "project": "Heemskirk Tin Project",
+   "company": "Stellar Resources Limited (ASX: SRZ)",
+   "title": "Stellar Resources - Updated Heemskirk Tin Scoping Study Confirms Attractive Economics (scoping, JORC 2012, 2024-09-02)",
+   "dtype": "Scoping study announcement (JORC)",
+   "pdate": "2024-09-02",
+   "pages": [
+    [
+     1,
+     5
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     20,
+     21
+    ],
+    [
+     30,
+     34
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1094875,
+   "prj": "NEW",
+   "comp": "NEW:stellar",
+   "pname": "Heemskirk Tin Project - Queen Hill, Severn, Montana (Stellar Resources, Tasmania)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1097,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 122,
+     "unit": "A$M",
+     "text": "Base case pre-tax NPV8% about A$122M at US$28,000/t Sn and AUD:USD 0.67, 100% basis, accuracy +/-35% (p5, p31). Spot case (US$32,000/t) gives A$190M (p32)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 75,
+     "unit": "A$M",
+     "text": "Base case post-tax NPV8% about A$75M at US$28,000/t Sn, 30% tax rate; spot case US$32,000/t gives A$123M (p5, p31-32)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 33,
+     "unit": "%",
+     "text": "Base case pre-tax IRR about 33% at US$28,000/t Sn; 46% in the US$32,000/t spot case (p5, p31)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 26,
+     "unit": "%",
+     "text": "Post-tax IRR 26% at the US$28,000/t base price, from the tin price sensitivity table (p5, p34)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.5,
+     "unit": "years",
+     "text": "Base case payback about 3.5 years from start of plant production; spot case about 2.75 years (p31-32)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 71,
+     "unit": "A$M",
+     "text": "Total development capital A$71M (US$48M), incl. A$12M working capital and A$2M contingency, +/-35% (p32)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 9,
+     "unit": "A$M",
+     "text": "LOM sustaining capital A$9M (A$0.7M/yr), included in AISC; includes A$4.0M tailings embankment raise in year 7 (p33)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 12,
+     "unit": "years",
+     "text": "12-year mine life scheduled on Indicated material (97% of production target Indicated) at ~350ktpa (p5, p7)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.35,
+     "unit": "Mtpa",
+     "text": "Base case mining and processing rate of ~350ktpa ore; 3,894 kt LOM ore at 0.78% Sn, 75% recovery (p5, p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 28000,
+     "unit": "US$/t Sn",
+     "text": "Base case tin price US$28,000/t (A$41,791/t at 0.67); spot case US$32,000/t (p5, p31)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 18260,
+     "unit": "US$/t Sn",
+     "text": "LOM AISC about US$18,260/t recovered tin, including mining, processing, concentrate transport and smelting, sustaining capital and royalties (p2, p5); Table 12 gives US$18,256/t (A$27,247/t) (p33)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 160,
+     "unit": "A$/t ore",
+     "text": "Total AISC per tonne ore A$160/t (mining A$78, processing A$43, transport and smelting A$21, sustaining A$2, royalties A$15) (p33)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 78,
+     "unit": "A$/t ore",
+     "text": "Mining cost A$78/t ore in the operating cost summary, incl. sustaining mine development (p33); the mining section states a contract mining operating cost of A$64/t (p20)."
+    }
+   ],
+   "flags": [
+    "Scoping economics (Sep 2024) pre-date both later resource updates (Queen Hill Feb 2026, Severn Jul 2026); the study used the Sep 2023 MRE at 0.6% Sn cut-off.",
+    "LOM total operating cost (AISC) is A$489M in Tables 1/10 (p5, p31) but A$622M in Table 12 (p33); AISC US$18,260/t vs US$18,256/t.",
+    "Mining cost A$64/t (p20) vs A$78/t ore (p33, includes sustaining development).",
+    "Spot-case payback given as ~2.8 years (p4) and 2.75 years (p32, p34); spot LME price quoted as US$32,425/t (30/08/2024, p5) and US$33,605/t (29/08/2024, p34).",
+    "Tin recovery shown as '0.75 %' on p5 and '75 %' on p31; no annual tin production figure stated (only LOM 22,818 t tin in concentrate).",
+    "Inferred subtotal Zn printed as '030' (p12)."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Renison_MRE_ASX_20260629.pdf",
+   "project": "Renison Tin Operation",
+   "company": "Metals X Limited (ASX: MLX)",
+   "title": "Metals X - 2026 Renison Mineral Resource Update (MRE, JORC 2012, effective 2026-03-31)",
+   "dtype": "Mineral Resource statement (JORC)",
+   "pdate": "2026-06-29",
+   "pages": [
+    [
+     1,
+     5
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1095221,
+   "prj": "NEW",
+   "comp": "NEW:metalsx",
+   "pname": "Renison Tin Operation (Tasmania Tin JV, Metals X 50%)",
+   "pstat": "PRODUCER",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 1.73,
+     "gu": "% Sn",
+     "cont": 64.1,
+     "cu": "kt Sn",
+     "note": "Renison Bell; underground hard rock; cut-off 0.65% Sn: 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); inclusive of Ore Reserves; includes Ringrose [Cu_pct 0.23, Cu_kt 8.5] (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 14.9,
+     "tu": "Mt",
+     "grade": 1.34,
+     "gu": "% Sn",
+     "cont": 200.1,
+     "cu": "kt Sn",
+     "note": "Renison Bell; underground hard rock; cut-off 0.65% Sn: 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); inclusive of Ore Reserves; includes Ringrose [Cu_pct 0.17, Cu_kt 25.8] (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 3.1,
+     "tu": "Mt",
+     "grade": 1.15,
+     "gu": "% Sn",
+     "cont": 36.0,
+     "cu": "kt Sn",
+     "note": "Renison Bell; underground hard rock; cut-off 0.65% Sn: 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); inclusive of Ore Reserves; includes Ringrose [Cu_pct 0.13, Cu_kt 4.0] (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 27.5,
+     "tu": "Mt",
+     "grade": 0.43,
+     "gu": "% Sn",
+     "cont": 119.3,
+     "cu": "kt Sn",
+     "note": "Rentails; tailings; cut-off 0.0% Sn: Tailings resource, unchanged from 4 Nov 2024 estimate; 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); inclusive of Ore Reserves [Cu_pct 0.23, Cu_kt 62.3] (p2)",
+     "occ": null
+    }
+   ],
+   "facts": [],
+   "flags": [
+    "Resource statement only; no economics. Renison Bell 100% basis, Metals X 50%; Rentails is a separate tailings resource (Measured only, unchanged since Nov 2024).",
+    "Ore Reserve update was flagged for Q3 2026 (p1); see the 8 Dec 2026 reserve release.",
+    "Concentrate grade target 57% Sn and mining dilution 5-15% noted (p4)."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Uis_AnnualReport_FY2026.pdf",
+   "project": "Uis tin mine (V1/V2 pegmatites)",
+   "company": "Andrada Mining Limited (AIM: ATM)",
+   "title": "Andrada Mining - Annual Report FY2026 (year ended 28 February 2026) (annual report, no reporting code cited, 2026-08-27)",
+   "dtype": "Annual report (producer; no resource/reserve state",
+   "pdate": "2026-08-27",
+   "pages": [
+    [
+     4,
+     4
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     19,
+     20
+    ],
+    [
+     26,
+     28
+    ],
+    [
+     63,
+     63
+    ],
+    [
+     85,
+     86
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1197863,
+   "prj": "NEW",
+   "comp": "NEW:andrada",
+   "pname": "Uis Tin Mine (Andrada Mining, Namibia)",
+   "pstat": "PRODUCER",
+   "pcom": 1097,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "No Mineral Resource or Ore Reserve table in the annual report: only a '135 Mt resource' for V1/V2, with no class, grade or code. No tantalum or lithium resource is tabulated either. Take the resource detail from the Andrada MRE/CPR.",
+    "No FY2027 production, AISC or cost guidance is given. The 2,900 t concentrate figure is an impairment-model assumption.",
+    "Page numbers are PDF page indices; the printed page numbers are PDF page minus 2.",
+    "The FY runs to 28 Feb 2026, so 'FY2026' covers Mar 2025 to Feb 2026. Report dated 27 Aug 2026."
+   ],
+   "operating": [
+    {
+     "metric": "ore processed",
+     "value": 1042299,
+     "unit": "t",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Processed ore up 8% to 1,042,299 t (FY2025: 965,058 t); FY ended 28 Feb 2026 (p4)."
+    },
+    {
+     "metric": "tin concentrate produced",
+     "value": 1740,
+     "unit": "t",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Tin concentrate production up 15% to 1,740 t (FY2025: 1,507 t) (p4)."
+    },
+    {
+     "metric": "tin produced",
+     "value": 1036,
+     "unit": "t Sn contained",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Contained tin produced up 13% to 1,036 t (FY2025: 921 t) (p4)."
+    },
+    {
+     "metric": "tin recovery",
+     "value": 72,
+     "unit": "%",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Tin recovery held at 72% (FY2025: 72%) (p4)."
+    },
+    {
+     "metric": "tin sold",
+     "value": 1036,
+     "unit": "t Sn contained",
+     "period": "FY2026",
+     "page": 26,
+     "text": "Contained tin sales volume rose 13% to 1,036 t (p26)."
+    },
+    {
+     "metric": "tin shipments",
+     "value": 63,
+     "unit": "shipments",
+     "period": "FY2026",
+     "page": 4,
+     "text": "63 tin shipments (FY2025: 59) (p4)."
+    },
+    {
+     "metric": "tantalum concentrate produced",
+     "value": 37,
+     "unit": "t",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Tantalum concentrate fell to 37 t (FY2025: 51 t) (p4)."
+    },
+    {
+     "metric": "C1",
+     "value": 20032,
+     "unit": "US$/t Sn",
+     "period": "FY2026",
+     "page": 4,
+     "text": "C1 operating cash cost of US$20,032 per tonne of contained tin (£14,995; FY2025 US$20,735). Excludes selling expenses and sustaining capex (p4)."
+    },
+    {
+     "metric": "C2",
+     "value": 26300,
+     "unit": "US$/t Sn",
+     "period": "FY2026",
+     "page": 4,
+     "text": "C2 of US$26,300/t Sn (£19,688; FY2025 US$24,472). This is C1 plus selling costs (logistics, smelting, royalties), net of tantalum credits (p4)."
+    },
+    {
+     "metric": "AISC",
+     "value": 32045,
+     "unit": "US$/t Sn",
+     "period": "FY2026",
+     "page": 4,
+     "text": "AISC of US$32,045 per tonne of contained tin (£23,988; FY2025 US$29,429), including tantalum credits (p4)."
+    },
+    {
+     "metric": "realised price",
+     "value": 37133,
+     "unit": "US$/t Sn",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Realised average tin price up 20% to US$37,133/t (£27,797; FY2025 US$31,081) (p4)."
+    },
+    {
+     "metric": "revenue",
+     "value": 30.1,
+     "unit": "GBP M",
+     "period": "FY2026",
+     "page": 4,
+     "text": "Revenue of £30.1m (FY2025 restated £22.4m), of which £28.8m from tin and £0.7m from tantalum (p4, p26)."
+    },
+    {
+     "metric": "guidance (impairment-model forecast)",
+     "value": 2900,
+     "unit": "t Sn conc/yr",
+     "period": "within 3 years (from FY2028)",
+     "page": 86,
+     "text": "Management's impairment forecast assumes tin concentrate output rises 63% to 2,900 t within three years, after the ore-sorter expansion. This is not formal guidance; no FY2027 production or cost guidance is given (p86)."
+    }
+   ]
+  },
+  {
+   "file": "Timah_AnnualReport_2025.pdf",
+   "project": "PT Timah tin operations (Bangka-Belitung and Riau Islands IUPs, onshore and offshore alluvial)",
+   "company": "PT TIMAH (Persero) Tbk (IDX: TINS)",
+   "title": "PT Timah - Annual Report 2025 (annual report, reporting code not stated, 2026-04-30)",
+   "dtype": "Annual report (bilingual Indonesian/English) with ",
+   "pdate": "2026-04-30",
+   "pages": [
+    [
+     25,
+     25
+    ],
+    [
+     44,
+     44
+    ],
+    [
+     72,
+     73
+    ],
+    [
+     76,
+     76
+    ],
+    [
+     83,
+     83
+    ],
+    [
+     256,
+     262
+    ],
+    [
+     315,
+     315
+    ],
+    [
+     739,
+     739
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 322471,
+   "prj": "NEW",
+   "comp": "NEW:timah",
+   "pname": "PT Timah tin operations - Bangka Belitung (Indonesia)",
+   "pstat": "PRODUCER",
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Measured+Indicated+Inferred",
+     "standard": "",
+     "eff": "2025-12-31",
+     "t": null,
+     "tu": null,
+     "grade": null,
+     "gu": null,
+     "cont": 456640,
+     "cu": "t Sn",
+     "note": "Onshore (darat); alluvial/onshore: 2025 tin resource, given only as tonnes of tin by onshore/offshore in a bar chart. No ore tonnage, grade, classification or code is given. Presumably inclusive of reserves (the text says reserves are part of the resource: 'Of this amount... total reserves'). The legend colour shows the onshore figure. [Sn_t 456640] [no in-situ grade stated] (p257)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Measured+Indicated+Inferred",
+     "standard": "",
+     "eff": "2025-12-31",
+     "t": null,
+     "tu": null,
+     "grade": null,
+     "gu": null,
+     "cont": 342952,
+     "cu": "t Sn",
+     "note": "Offshore (laut); alluvial/offshore: 2025 offshore tin resource, tonnes of tin only (bar chart). No ore volume or tonnage, grade or classification. Inclusive of reserves. [Sn_t 342952] [no in-situ grade stated] (p257)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven+Probable",
+     "standard": "",
+     "eff": "2025-12-31",
+     "t": null,
+     "tu": null,
+     "grade": null,
+     "gu": null,
+     "cont": 129562,
+     "cu": "t Sn",
+     "note": "Onshore (darat); alluvial/onshore: 2025 onshore tin reserve, tonnes of tin only. The Proved/Probable split is not given, so class is assumed to be total reserves. [Sn_t 129562] [no in-situ grade stated] (p257)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Proven+Probable",
+     "standard": "",
+     "eff": "2025-12-31",
+     "t": null,
+     "tu": null,
+     "grade": null,
+     "gu": null,
+     "cont": 183438,
+     "cu": "t Sn",
+     "note": "Offshore (laut); alluvial/offshore: 2025 offshore tin reserve, tonnes of tin only. The Proved/Probable split is not given. Most reserves are offshore (p257). [Sn_t 183438] [no in-situ grade stated] (p257)",
+     "occ": null
+    }
+   ],
+   "facts": [],
+   "flags": [
+    "Resources and reserves are stated only as tonnes of contained tin, split onshore/offshore (bar chart p257). No ore volume or tonnage, grade, Measured/Indicated/Inferred or Proved/Probable split, reporting code (KCMI/JORC) or breakdown by IUP or region is given.",
+    "Reserve class is set to 'Proved+Probable' only as a stand-in for 'total reserves'. Resources are presumed inclusive of reserves ('Of this amount...'). Effective date is taken as year-end 2025; the report says 'in 2025'.",
+    "Onshore/offshore assignment comes from the chart legend colours (onshore light blue) and agrees with the text that most reserves are offshore.",
+    "Note 3a (p739) says much tin ore production comes from mining partners working inferred resources, and that reserve estimates allow for inferred-to-reserve conversion. Treat reserve quality with caution.",
+    "The realised price is approximate ('range of USD 35,000'). Production fell short because many IUPs expired mid-2025 and RKAB/export-permit approvals were delayed (p44, p72)."
+   ],
+   "operating": [
+    {
+     "metric": "tin ore produced",
+     "value": 18635,
+     "unit": "t Sn",
+     "period": "FY2025",
+     "page": 260,
+     "text": "Tin ore production of 18,635 t Sn (2024: 19,437; -4%), which was 87% of the 21,500 t RKAP target (p260, p25, p72, p315)."
+    },
+    {
+     "metric": "tin metal produced",
+     "value": 17815,
+     "unit": "t",
+     "period": "FY2025",
+     "page": 260,
+     "text": "Tin metal production of 17,815 t (2024: 18,915; -6%), which was 83% of the 21,545 t target (p260, p315)."
+    },
+    {
+     "metric": "tin metal sold",
+     "value": 16634,
+     "unit": "t",
+     "period": "FY2025",
+     "page": 260,
+     "text": "Tin metal sales of 16,634 t (2024: 17,507; -4.99%), which was 87% of the 19,065 t target (p260, p315)."
+    },
+    {
+     "metric": "tin metal sold (export via Indometal London)",
+     "value": 5319,
+     "unit": "t",
+     "period": "FY2025",
+     "page": 261,
+     "text": "Export sales through subsidiary Indometal (London) were 5,319 t (2024: 5,754), 73.58% of its 7,229 t target (p261)."
+    },
+    {
+     "metric": "realised price",
+     "value": 35000,
+     "unit": "US$/t Sn",
+     "period": "FY2025",
+     "page": 76,
+     "text": "The average tin selling price was 'in the range of' US$35,000/t, about US$6,000/t above the RKAP assumption. This is an approximate figure (p76)."
+    },
+    {
+     "metric": "guidance tin ore production",
+     "value": 30000,
+     "unit": "t Sn",
+     "period": "FY2026 target (RKAP)",
+     "page": 315,
+     "text": "2026 RKAP target for tin ore production: 30,000 t Sn (p315, p83)."
+    },
+    {
+     "metric": "guidance tin metal production",
+     "value": 29085,
+     "unit": "t",
+     "period": "FY2026 target (RKAP)",
+     "page": 315,
+     "text": "2026 RKAP target for tin metal production: 29,085 t (p315)."
+    },
+    {
+     "metric": "guidance tin metal sales",
+     "value": 25270,
+     "unit": "t",
+     "period": "FY2026 target (RKAP)",
+     "page": 315,
+     "text": "2026 RKAP target for tin metal sales: 25,270 t (p315)."
+    }
+   ]
+  },
+  {
+   "file": "Minsur_4Q25_Results.pdf",
+   "project": "San Rafael mine + B2 tailings + Pisco smelter (Peru); Pitinga (Brazil) divested",
+   "company": "Minsur S.A. (BVL: MINSURI1)",
+   "title": "Minsur - Consolidated Results Fourth Quarter 2025 (quarterly results release, no reporting code, 2026-03-02)",
+   "dtype": "Quarterly results release (4Q25 / FY2025)",
+   "pdate": "2026-03-02",
+   "pages": [
+    [
+     2,
+     3
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     15,
+     15
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1228375,
+   "prj": "NEW",
+   "comp": "NEW:minsur",
+   "pname": "San Rafael Tin Mine (Minsur, Peru)",
+   "pstat": "PRODUCER",
+   "pcom": 1097,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "No reserves, resources or LoM figures for San Rafael or Pitinga in this release.",
+    "Pitinga (Mineração Taboca) is a discontinued operation: Taboca was sold in 2025 for US$164.6M (p13). The release gives no Pitinga production or cost figures, and sales volumes exclude Taboca.",
+    "The tables on p5, p8, p9 and p15 are images and were read from page renders.",
+    "No tin cash-cost-per-tonne guidance for 2026 is given; guidance covers only San Rafael cost per tonne treated.",
+    "Table 1 on p2 labels copper as 'Copper (Au)', a typo in the source."
+   ],
+   "operating": [
+    {
+     "metric": "ore treated (San Rafael)",
+     "value": 1411435,
+     "unit": "t",
+     "period": "FY2025",
+     "page": 5,
+     "text": "San Rafael treated 1,411,435 t ore in 2025 (2024: 1,359,136); 4Q25 368,701 t (Table 4, image; p5)."
+    },
+    {
+     "metric": "head grade (San Rafael)",
+     "value": 2.58,
+     "unit": "% Sn",
+     "period": "FY2025",
+     "page": 5,
+     "text": "San Rafael head grade 2.58% Sn in 2025 (2024: 2.43%); 4Q25 2.71% (p5)."
+    },
+    {
+     "metric": "tin produced (San Rafael, contained)",
+     "value": 26037,
+     "unit": "t Sn",
+     "period": "FY2025",
+     "page": 5,
+     "text": "San Rafael contained tin production 26,037 t in 2025 (2024: 24,442); 4Q25 6,386 t (p5)."
+    },
+    {
+     "metric": "tin produced (B2 tailings, contained)",
+     "value": 7782,
+     "unit": "t Sn",
+     "period": "FY2025",
+     "page": 5,
+     "text": "B2 tailings plant contained tin 7,782 t in 2025 (2024: 7,868); 4Q25 2,008 t (p5)."
+    },
+    {
+     "metric": "tin produced (Pisco refined)",
+     "value": 32981,
+     "unit": "t Sn",
+     "period": "FY2025",
+     "page": 5,
+     "text": "Refined tin from the Pisco smelter was 32,981 t in 2025 (+7%; 2024: 30,926) (p2, p5)."
+    },
+    {
+     "metric": "tin produced (Pisco refined)",
+     "value": 8596,
+     "unit": "t Sn",
+     "period": "Q4 2025",
+     "page": 5,
+     "text": "4Q25 refined tin 8,596 t (-7% vs 4Q24 9,288 t) (p5)."
+    },
+    {
+     "metric": "C1",
+     "value": 8307,
+     "unit": "US$/t Sn",
+     "period": "FY2025",
+     "page": 5,
+     "text": "Cash cost per tonne of tin US$8,307 in 2025 (2024: US$9,236). Covers San Rafael + B2 + Pisco production costs plus selling expenses and concentrate movement, excluding profit sharing and D&A. Not stated to be net of by-products (p5)."
+    },
+    {
+     "metric": "C1",
+     "value": 8647,
+     "unit": "US$/t Sn",
+     "period": "Q4 2025",
+     "page": 5,
+     "text": "4Q25 cash cost per tonne of tin US$8,647 (+7% vs 4Q24 US$8,098) (p5)."
+    },
+    {
+     "metric": "cash cost per tonne treated (San Rafael)",
+     "value": 127,
+     "unit": "US$/t ore",
+     "period": "FY2025",
+     "page": 5,
+     "text": "San Rafael cash cost per tonne treated US$127 in 2025 (2024: US$143); 4Q25 US$132 (p5-6)."
+    },
+    {
+     "metric": "tin sold",
+     "value": 32928,
+     "unit": "t Sn",
+     "period": "FY2025",
+     "page": 9,
+     "text": "Tin sales volume 32,928 t in 2025 (2024: 30,115); 4Q25 9,577 t. Excludes discontinued Taboca (p9)."
+    },
+    {
+     "metric": "tin revenue (San Rafael - Pisco)",
+     "value": 1158.8,
+     "unit": "US$M",
+     "period": "FY2025",
+     "page": 9,
+     "text": "Tin net revenue from San Rafael-Pisco US$1,158.8M in 2025 (2024: US$922.1M); 4Q25 US$375.0M (p9)."
+    },
+    {
+     "metric": "market price (LME average, not realised)",
+     "value": 34042,
+     "unit": "US$/t Sn",
+     "period": "FY2025",
+     "page": 3,
+     "text": "Average tin market price US$34,042/t in 2025 and US$38,090/t in 4Q25 (Bloomberg). The realised price is not given as a figure; realised tin prices are described as +23% in 4Q25 and +13% for FY2025 (p3, p11-12)."
+    },
+    {
+     "metric": "sustaining capex (San Rafael + B2)",
+     "value": 76.0,
+     "unit": "US$M",
+     "period": "FY2025",
+     "page": 8,
+     "text": "Capex for San Rafael + B2 was US$76.0M in 2025, and US$6.7M at Pisco (p8)."
+    },
+    {
+     "metric": "guidance tin produced (Pisco refined) - low",
+     "value": 29.8,
+     "unit": "kt Sn",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for Pisco refined tin is 29.8-34.8 kt (this row is the low end) (p15)."
+    },
+    {
+     "metric": "guidance tin produced (Pisco refined) - high",
+     "value": 34.8,
+     "unit": "kt Sn",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for Pisco refined tin is 29.8-34.8 kt (this row is the high end) (p15)."
+    },
+    {
+     "metric": "guidance cash cost per tonne treated (San Rafael) - low",
+     "value": 116.9,
+     "unit": "US$/t ore",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for San Rafael cash cost per tonne treated is US$116.9-135.3 (p15)."
+    },
+    {
+     "metric": "guidance cash cost per tonne treated (San Rafael) - high",
+     "value": 135.3,
+     "unit": "US$/t ore",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for San Rafael cash cost per tonne treated is US$116.9-135.3 (p15)."
+    },
+    {
+     "metric": "guidance sustaining capex (San Rafael + Pisco) - low",
+     "value": 133,
+     "unit": "US$M",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for San Rafael and Pisco sustaining capex is US$133-154M (p15)."
+    },
+    {
+     "metric": "guidance sustaining capex (San Rafael + Pisco) - high",
+     "value": 154,
+     "unit": "US$M",
+     "period": "FY2026 guidance",
+     "page": 15,
+     "text": "2026 guidance for San Rafael and Pisco sustaining capex is US$133-154M (p15)."
+    }
+   ]
+  },
+  {
+   "file": "Bisie_MDA_Q3_2026.pdf",
+   "project": "Bisie Tin Mine (Mpama North + Mpama South)",
+   "company": "Alphamin Resources Corp. (TSXV: AFM; JSE AltX: APH)",
+   "title": "Alphamin Resources - Management's Discussion and Analysis, Quarterly Highlights, three and nine months ended 30 September 2026 (MD&A, IFRS / non-IFRS, 12 November 2026)",
+   "dtype": "Quarterly MD&A (Quarterly Highlights)",
+   "pdate": "2026-11-12",
+   "pages": [
+    [
+     2,
+     3
+    ],
+    [
+     7,
+     11
+    ]
+   ],
+   "char_ranges": null,
+   "occ": "NEW:bisie",
+   "prj": "SAME:Bisie_TR_NI43101_20220422.pdf",
+   "comp": "NEW:alphamin",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "Not a technical report: MD&A with production, cost and price figures only; contains no resource or reserve figures (states updated MRE/reserve planned for late Q4 2026, p7). Newer than the 2022 NI 43-101 (dated 12 Nov 2026).",
+    "Despite the 'three and nine months' title, the comparison tables show Q3 2026 vs Q2 2026 and Q3 2026 vs Q3 2025; no 9M production or AISC totals tabulated (only 9M realised price and profit before tax US$426M).",
+    "AISC definition (p14) says divided by tonnes produced, while the table mixes per-tonne-produced (on-mine, sustaining) and per-tonne-sold (off-mine) components.",
+    "All figures 100% basis; Alphamin owns 84.14% of ABM (DRC government 5%, IDC 10.86%)."
+   ],
+   "operating": [
+    {
+     "metric": "tin produced",
+     "value": 5030,
+     "unit": "t Sn contained",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "Contained tin produced, 100% basis (Q2 2026: 5,013 t; Q3 2025: 5,190 t, p8)."
+    },
+    {
+     "metric": "tin produced",
+     "value": 5013,
+     "unit": "t Sn contained",
+     "period": "Q2 2026",
+     "page": 2,
+     "text": "Contained tin produced, 100% basis."
+    },
+    {
+     "metric": "tin produced",
+     "value": 5190,
+     "unit": "t Sn contained",
+     "period": "Q3 2025",
+     "page": 8,
+     "text": "Contained tin produced, 100% basis."
+    },
+    {
+     "metric": "tin sold",
+     "value": 5046,
+     "unit": "t Sn contained",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "Contained tin sold (Q2 2026: 5,014 t)."
+    },
+    {
+     "metric": "AISC",
+     "value": 20642,
+     "unit": "US$/t Sn sold",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "AISC per tonne contained tin sold, up 8% q/q on diesel, logistics and price-linked off-mine costs; components on-mine 10,425/t produced, off-mine 8,680/t sold, sustaining 1,537/t produced (p9)."
+    },
+    {
+     "metric": "AISC",
+     "value": 19042,
+     "unit": "US$/t Sn sold",
+     "period": "Q2 2026",
+     "page": 2,
+     "text": "AISC per tonne contained tin sold."
+    },
+    {
+     "metric": "AISC",
+     "value": 15978,
+     "unit": "US$/t Sn sold",
+     "period": "Q3 2025",
+     "page": 9,
+     "text": "AISC per tonne contained tin sold."
+    },
+    {
+     "metric": "realised price",
+     "value": 54377,
+     "unit": "US$/t Sn",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "Average tin price achieved (Q2 2026: 51,957; Q3 2025: 33,878)."
+    },
+    {
+     "metric": "realised price",
+     "value": 51877,
+     "unit": "US$/t Sn",
+     "period": "9M 2026",
+     "page": 9,
+     "text": "YTD 2026 average tin price achieved (YTD 2025: 33,011)."
+    },
+    {
+     "metric": "ore processed",
+     "value": 213454,
+     "unit": "t",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "Ore processed at 3.2% Sn feed grade with 72.9% overall plant recovery."
+    },
+    {
+     "metric": "EBITDA",
+     "value": 170.946,
+     "unit": "US$M",
+     "period": "Q3 2026",
+     "page": 2,
+     "text": "Non-IFRS EBITDA, 100% basis (Q2 2026: US$167.3M)."
+    },
+    {
+     "metric": "revenue",
+     "value": 262.869,
+     "unit": "US$M",
+     "period": "Q3 2026",
+     "page": 8,
+     "text": "Revenue (Q3 2025: US$169.3M)."
+    },
+    {
+     "metric": "guidance (tin produced)",
+     "value": 20000,
+     "unit": "t Sn/yr",
+     "period": "FY2026 guidance",
+     "page": 3,
+     "text": "Forecast guidance and strategic target of 20,000 t contained tin per annum (p3, p7)."
+    },
+    {
+     "metric": "DRC feasibility study forecast",
+     "value": 20225,
+     "unit": "t Sn",
+     "period": "FY2026 (FS forecast)",
+     "page": 11,
+     "text": "The most recently approved DRC Feasibility Study forecast 2026 production of 20,225 t and EBE of about US$377M at a 2026 tin price of US$30,333/t (p10-11); used for super-profit tax thresholds."
+    }
+   ]
+  },
+  {
+   "file": "Heemskirk_QueenHill_MRE_ASX_20260223.pdf",
+   "project": "Heemskirk Tin Project (Queen Hill)",
+   "company": "Stellar Resources Limited (ASX: SRZ)",
+   "title": "Stellar Resources - Queen Hill Resource Up 41%, Heemskirk Tin Inventory Over 100kt (MRE, JORC 2012, 2026-02-23)",
+   "dtype": "Mineral Resource estimate announcement (JORC)",
+   "pdate": "2026-02-23",
+   "pages": [
+    [
+     1,
+     2
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1094875,
+   "prj": "SAME:Heemskirk_Scoping_ASX_20240902.pdf",
+   "comp": "NEW:stellar",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [],
+   "facts": [],
+   "flags": [
+    "Heemskirk total mixes cut-offs: Queen Hill 2026 at 0.4% Sn, Severn 2023 and Montana at 0.6% Sn.",
+    "Montana estimate dated 2019 in Table 1 (p2, p7) but text on p7 says Montana (2014) MRE.",
+    "Superseded for Severn by the 2 Jul 2026 release; scoping-study economics (Sep 2024) pre-date this update.",
+    "Cut-off analysis used US$39,000/t Sn and AUD:USD 0.70 (p6); no effective date stated beyond 'February 2026'.",
+    "Combined resource base incl. St Dizier: 11.77 Mt @ 0.87% Sn, 101.9 kt Sn (p2)."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Heemskirk_Severn_MRE_ASX_20260702.pdf",
+   "project": "Heemskirk Tin Project (Severn)",
+   "company": "Stellar Resources Limited (ASX: SRZ)",
+   "title": "Stellar Resources - Severn Resource Up 64% with 125% Increase in Indicated Category (MRE, JORC 2012, 2026-07-02)",
+   "dtype": "Mineral Resource estimate announcement (JORC)",
+   "pdate": "2026-07-02",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1094875,
+   "prj": "SAME:Heemskirk_Scoping_ASX_20240902.pdf",
+   "comp": "NEW:stellar",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.54,
+     "tu": "Mt",
+     "grade": 0.81,
+     "gu": "% Sn",
+     "cont": 4.39,
+     "cu": "kt Sn",
+     "note": "Upper Queen Hill; cut-off 0.4% Sn: Queen Hill Feb 2026 estimate carried forward; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.13, Zn_pct 0.62] (p3)",
+     "occ": 1125936
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.72,
+     "tu": "Mt",
+     "grade": 0.97,
+     "gu": "% Sn",
+     "cont": 16.8,
+     "cu": "kt Sn",
+     "note": "Lower Queen Hill; cut-off 0.4% Sn: Queen Hill Feb 2026 estimate carried forward; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.03, Zn_pct 0.3] (p3)",
+     "occ": 1125936
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 6.05,
+     "tu": "Mt",
+     "grade": 0.84,
+     "gu": "% Sn",
+     "cont": 50.74,
+     "cu": "kt Sn",
+     "note": "Severn; cut-off 0.4% Sn: updated 2026 Severn estimate; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.07, Zn_pct 0.03] (p3)",
+     "occ": 1095681
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 0.66,
+     "gu": "% Sn",
+     "cont": 1.5,
+     "cu": "kt Sn",
+     "note": "Upper Queen Hill; cut-off 0.4% Sn: Queen Hill Feb 2026 estimate carried forward; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.27, Zn_pct 0.12] (p3)",
+     "occ": 1125936
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.6,
+     "tu": "Mt",
+     "grade": 0.75,
+     "gu": "% Sn",
+     "cont": 12.2,
+     "cu": "kt Sn",
+     "note": "Lower Queen Hill; cut-off 0.4% Sn: Queen Hill Feb 2026 estimate carried forward; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.03, Zn_pct 0.07] (p3)",
+     "occ": 1125936
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 2.5,
+     "tu": "Mt",
+     "grade": 0.77,
+     "gu": "% Sn",
+     "cont": 19.3,
+     "cu": "kt Sn",
+     "note": "Severn; cut-off 0.4% Sn: updated 2026 Severn estimate; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.05, Zn_pct 0.03] (p3)",
+     "occ": 1095681
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 0.7,
+     "tu": "Mt",
+     "grade": 1.54,
+     "gu": "% Sn",
+     "cont": 10.4,
+     "cu": "kt Sn",
+     "note": "Montana; cut-off 0.6% Sn: Montana 2019 estimate carried forward; 100% basis; Indicated+Inferred, no reserves; Table 1 June 2026 statement, repeated as Table 3 p8 [Cu_pct 0.08, Zn_pct 1.42] (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.2,
+     "tu": "Mt",
+     "grade": 0.69,
+     "gu": "% Sn",
+     "cont": 8.3,
+     "cu": "kt Sn",
+     "note": "St Dizier: St Dizier satellite open-pit deposit, March 2014 estimate restated (Table 8); separate from Heemskirk total; cut-off not stated here (p16)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1.06,
+     "tu": "Mt",
+     "grade": 0.52,
+     "gu": "% Sn",
+     "cont": 5.5,
+     "cu": "kt Sn",
+     "note": "St Dizier: St Dizier satellite open-pit deposit, March 2014 estimate restated (Table 8); separate from Heemskirk total; cut-off not stated here (p16)",
+     "occ": null
+    }
+   ],
+   "facts": [],
+   "flags": [
+    "Latest Heemskirk resource; the Sep 2024 scoping economics pre-date both the Feb 2026 Queen Hill and this Jul 2026 Severn update. PFS expected Q3 2026 (not in this set).",
+    "Text on p8 also quotes 12.66 Mt @ 0.83% Sn (104,875 t Sn) as the 'updated Heemskirk MRE' (apparently excluding Montana) alongside the 13.36 Mt total; not recorded as a row.",
+    "Footnote markers on deposits in Table 1 (p3) look misassigned (e.g. Severn 2026 row footnoted to the 2023 announcement).",
+    "p15 text says 'the 2026 Queen Hill update' when describing the Severn 0.6% comparison (likely a typo). Table 7 (p16) gives 2023 Severn Indicated as 22.56 kt vs 22.53 kt elsewhere.",
+    "Combined base incl. St Dizier 15.6 Mt @ 0.83% Sn, 129.1 kt Sn (p3). Metals X became a 16.4% shareholder in Stellar (p2)."
+   ],
+   "operating": []
+  },
+  {
+   "file": "Renison_OreReserve_ASX_20261208.txt",
+   "project": "Renison Tin Operation",
+   "company": "Metals X Limited (ASX: MLX)",
+   "title": "Metals X - 2026 Renison Ore Reserve Update (reserve statement, JORC 2012, effective 2026-03-31)",
+   "dtype": "Ore Reserve statement (JORC)",
+   "pdate": "2026-12-08",
+   "pages": null,
+   "char_ranges": null,
+   "occ": 1095221,
+   "prj": "SAME:Renison_MRE_ASX_20260629.pdf",
+   "comp": "NEW:metalsx",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1097,
+   "rows": [
+    {
+     "commodity_id": 1097,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 2.75,
+     "tu": "Mt",
+     "grade": 1.48,
+     "gu": "% Sn",
+     "cont": 40900,
+     "cu": "t Sn",
+     "note": "Renison Bell; underground hard rock; cut-off 0.75% Sn: 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); ore reserve at 31 Mar 2026; tonnes stated as 2750 kt [Cu_pct 0.18, Cu_t 4900] (p1)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1097,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-03-31",
+     "t": 5.53,
+     "tu": "Mt",
+     "grade": 1.27,
+     "gu": "% Sn",
+     "cont": 70300,
+     "cu": "t Sn",
+     "note": "Renison Bell; underground hard rock; cut-off 0.75% Sn: 100% basis (Metals X 50% equity via Bluestone Mines Tasmania JV); ore reserve at 31 Mar 2026; tonnes stated as 5530 kt [Cu_pct 0.16, Cu_t 8800] (p1)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_mine_life",
+     "value": 9.5,
+     "unit": "years",
+     "text": "Reserve mine life about 9.5 years, mainly from Area 5, Leatherwood, Central Federal Bassett and Ringrose; 100% basis (p1)."
+    }
+   ],
+   "flags": [
+    "Plain-text copy of the first two pages (highlights and tables) of the ASX release taken from Listcorp, not the full PDF; pages null; page numbers 1-2 are approximate (highlights and Table 1 taken as p1, Table 2 as p2).",
+    "Reserve effective 31 Mar 2026 though released 8 Dec 2026. Reserve grade 1.34% Sn; expected mill feed 1.64% Sn after ore sorting (p1). Prior reserve 7.50 Mt for 102,700 t Sn at 31 Mar 2025.",
+    "Resource table restates the 29 Jun 2026 MRE unchanged.",
+    "Text also lists Metals X news on a cash offer for First Tin PLC (20 Nov 2026) - not Renison data."
+   ],
+   "operating": [
+    {
+     "metric": "reserve depletion (tin mined)",
+     "value": 14000,
+     "unit": "t Sn",
+     "period": "12 months to 31 Mar 2026",
+     "page": 1,
+     "text": "About 14,000 t contained tin depleted from reserve by mining over 12 months, more than replaced by 22,500 t of additions; 100% basis."
+    }
+   ]
+  }
+ ]
+}
