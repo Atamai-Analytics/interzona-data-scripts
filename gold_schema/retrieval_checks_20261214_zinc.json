@@ -1,0 +1,14 @@
+[
+ {"q": "Hermosa Taylor zinc project update capex schedule South32 2026", "expect": [1002]},
+ {"q": "Hermosa final investment decision Taylor feasibility NPV South32", "expect": [1001, 1002]},
+ {"q": "Tala Hamza zinc mining study Terramin Algeria NPV", "expect": [1003]},
+ {"q": "Kudz Ze Kayah updated feasibility study BMC Yukon ABM", "expect": [1004]},
+ {"q": "Prieska copper zinc DFS Orion Minerals South Africa", "expect": [1005]},
+ {"q": "Kipushi zinc feasibility study Big Zinc germanium Ivanhoe", "expect": [1006]},
+ {"q": "Bunker Hill mine restart pre-feasibility Idaho lead zinc silver", "expect": [1007]},
+ {"q": "Dugald River zinc ore reserve MMG", "expect": [1008]},
+ {"q": "Rosebery mine resources reserves MMG Tasmania", "expect": [1009]},
+ {"q": "Tara mine Navan Boliden zinc mineral reserves", "expect": [1010]},
+ {"q": "Red Dog mine zinc reserves Teck Alaska mine life", "expect": [1011]},
+ {"q": "Aripuana zinc mine Nexa mineral reserves 2025", "expect": [1012, 1013]}
+]

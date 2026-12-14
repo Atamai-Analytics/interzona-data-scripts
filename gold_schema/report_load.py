@@ -110,7 +110,7 @@ for d in SPEC["docs"]:
         pid = PRJ[d["prj"][5:]]
     else:
         pid = d["prj"]
-    PRJ[d["file"]] = pid
+    PRJ[d.get("key", d["file"])] = pid
     if not DRY: c.execute("UPDATE core.projects SET occurrence_id = %s, modified_by = %s, modified_date = now() WHERE project_id = %s AND occurrence_id IS NULL", (occ, TAG, pid))
     c.execute("SELECT jurisdiction_id FROM core.occurrences WHERE occurrence_id = %s", (occ,)); jur = c.fetchone()[0]
     path, text = text_of(d)

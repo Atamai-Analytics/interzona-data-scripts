@@ -1,0 +1,5427 @@
+{
+ "companies": {
+  "terramin": [
+   "Terramin Australia Ltd",
+   "TZN",
+   "ASX",
+   1109
+  ],
+  "orion": [
+   "Orion Minerals Ltd",
+   "ORN",
+   "ASX/JSE",
+   1109
+  ],
+  "bunkerhill": [
+   "Bunker Hill Mining Corp.",
+   "BNKR",
+   "TSXV",
+   1109
+  ],
+  "nexa": [
+   "Nexa Resources S.A.",
+   "NEXA",
+   "NYSE/TSX",
+   1109
+  ]
+ },
+ "occurrences": {},
+ "docs": [
+  {
+   "file": "Hermosa_FID_ASX_20240215.pdf",
+   "key": "Hermosa_FID_ASX_20240215.pdf",
+   "project": "Hermosa (Taylor deposit)",
+   "company": "South32 Limited (ASX: S32)",
+   "title": "South32 - Final investment approval to develop Hermosa's Taylor deposit (FS, JORC 2012, 15 Feb 2024)",
+   "dtype": "FS results and final investment decision announcem",
+   "pdate": "2024-02-15",
+   "pages": [
+    [
+     1,
+     13
+    ],
+    [
+     16,
+     16
+    ],
+    [
+     18,
+     18
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 337099,
+   "prj": 85,
+   "comp": 21,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1109,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 686,
+     "unit": "US$M",
+     "text": "Taylor FS post-tax NPV at 7.0% real, valuation date January 2024, South32 long-term prices, 100% basis (p4, p13). Superseded by the Apr 2026 update (~US$3,100M)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 12,
+     "unit": "%",
+     "text": "Post-tax IRR (nominal) of ~12%, cash flows from 1 Jan 2024 (p4, p18 fn6)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 2160,
+     "unit": "US$M",
+     "text": "Pre-production direct (~US$1,525M) plus indirect (~US$635M, incl. ~13% contingency) growth capex from Jan 2024 to first production H2 FY27, real; excludes ~US$366M already spent since the Jan 2022 PFS and ~US$103M holding costs (p4, p11). Superseded by ~US$3,300M in Apr 2026."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 36,
+     "unit": "US$M",
+     "text": "Annual average sustaining capex, real (p4, p11)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 28,
+     "unit": "years",
+     "text": "Initial operating life ~28 years; the Ore Reserve covers the first ~19 years (p4, p7)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 4.3,
+     "unit": "Mtpa",
+     "text": "Nameplate processing capacity ~4.3Mtpa (p4)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 132,
+     "unit": "kt Zn/yr",
+     "text": "Steady-state (FY30-FY51) payable zinc ~132kt/yr; LoM average ~114kt/yr (p4, p8)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 163,
+     "unit": "kt Pb/yr",
+     "text": "Steady-state payable lead ~163kt/yr; LoM average ~142kt/yr (p4, p8)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 8.5,
+     "unit": "Moz Ag/yr",
+     "text": "Steady-state payable silver ~8.5Moz/yr; LoM average ~7.4Moz/yr (p4, p8)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 290,
+     "unit": "kt ZnEq/yr",
+     "text": "Steady-state payable zinc-equivalent ~290kt/yr at FS long-term prices (LoM avg ~253kt) (p4). The Apr 2026 update restates this FS figure as ~364kt at new prices."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3207,
+     "unit": "US$/t Zn",
+     "text": "South32 long-term zinc price from FY31, real; FY27-FY30 prices in a range of US$2,738-3,135/t (p4)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2069,
+     "unit": "US$/t Pb",
+     "text": "Long-term lead price from FY31, real; FY27-FY30 US$2,051-2,066/t (p4)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 20.2,
+     "unit": "US$/oz Ag",
+     "text": "Long-term silver price from FY31, real; FY27-FY30 US$20.4-21.4/oz (p4)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 86,
+     "unit": "US$/t ore",
+     "text": "Average operating unit cost per tonne ore processed incl. transport and ~2.2% private NSR royalties (p4, p10)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 33,
+     "unit": "US$/t ore",
+     "text": "Mining cost ~US$33/t ore processed (p10)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 0.16,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "Steady-state AISC per lb payable Zn net of lead and silver credits, incl. royalties, TC/RCs and sustaining capex (p4, p10, p18 fn13)."
+    }
+   ],
+   "flags": [
+    "Production target includes 9% Inferred and 24% Exploration Target tonnage (p1).",
+    "Operating unit cost per lb (-US$0.47/lb) is not called C1 by South32; recorded under fs_c1_cost with that caveat - drop if not wanted.",
+    "NPV is real at 7% but IRR is nominal (p4).",
+    "Clark manganese resource given only in text (55Mt at 9.08% Mn, 2.31% Zn, 78 g/t Ag, p16), not tabulated - not recorded.",
+    "Taylor and Clark Exploration Targets (p14, p16) not recorded."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "The February 2024 Taylor feasibility study and final investment decision gave a post-tax NPV of about US$686M (7% real) and capex of about US$2.16B; these economics are superseded by South32's April 2026 project update."
+    },
+    {
+     "kind": "basis",
+     "note": "South32 reports Taylor NPV in real terms at a 7% discount rate but IRR in nominal terms; production and cost-per-pound figures are on a payable basis, with costs net of lead and silver credits."
+    },
+    {
+     "kind": "ownership",
+     "note": "Hermosa is 100% owned by South32, so all figures are on a 100% basis."
+    }
+   ]
+  },
+  {
+   "file": "Hermosa_ProjectUpdate_ASX_20260430.pdf",
+   "key": "Hermosa_ProjectUpdate_ASX_20260430.pdf",
+   "project": "Hermosa (Taylor deposit)",
+   "company": "South32 Limited (ASX: S32)",
+   "title": "South32 - Hermosa project update (Taylor capex/schedule update, Mineral Resource and Ore Reserve, JORC 2012, 30 Apr 2026)",
+   "dtype": "Project update with Mineral Resource and Ore Reser",
+   "pdate": "2026-04-30",
+   "pages": [
+    [
+     1,
+     15
+    ],
+    [
+     18,
+     19
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 337099,
+   "prj": 85,
+   "comp": 21,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 57,
+     "tu": "Mt",
+     "grade": 4.56,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 57,
+     "tu": "Mt",
+     "grade": 4.68,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 57,
+     "tu": "Mt",
+     "grade": 75,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 86,
+     "tu": "Mt",
+     "grade": 3.11,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 86,
+     "tu": "Mt",
+     "grade": 3.86,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 86,
+     "tu": "Mt",
+     "grade": 78,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 26,
+     "tu": "Mt",
+     "grade": 2.48,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 26,
+     "tu": "Mt",
+     "grade": 2.18,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 26,
+     "tu": "Mt",
+     "grade": 67,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; inclusive of Ore Reserves; 100% basis (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 41,
+     "tu": "Mt",
+     "grade": 5.02,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 41,
+     "tu": "Mt",
+     "grade": 5.12,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 41,
+     "tu": "Mt",
+     "grade": 79,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 58,
+     "tu": "Mt",
+     "grade": 3.19,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 58,
+     "tu": "Mt",
+     "grade": 4.05,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 58,
+     "tu": "Mt",
+     "grade": 76,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Taylor; sulphide; cut-off NSR US$90/dmt: UG sulphide; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 33,
+     "tu": "Mt",
+     "grade": 0.28,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Peake; sulphide; cut-off NSR US$90/dmt: Copper-lead-zinc-silver deposit south of Taylor; all Inferred; 1.78% CuEq where CuEq = Cu + 0.3577*Zn + 0.2421*Pb + 0.0203*Ag (internal prices not disclosed); replaces 25Mt (30 Jun 2025, NSR US$80/dmt); 100% basis (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 33,
+     "tu": "Mt",
+     "grade": 0.32,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Peake; sulphide; cut-off NSR US$90/dmt: Copper-lead-zinc-silver deposit south of Taylor; all Inferred; 1.78% CuEq where CuEq = Cu + 0.3577*Zn + 0.2421*Pb + 0.0203*Ag (internal prices not disclosed); replaces 25Mt (30 Jun 2025, NSR US$80/dmt); 100% basis (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 33,
+     "tu": "Mt",
+     "grade": 36,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Peake; sulphide; cut-off NSR US$90/dmt: Copper-lead-zinc-silver deposit south of Taylor; all Inferred; 1.78% CuEq where CuEq = Cu + 0.3577*Zn + 0.2421*Pb + 0.0203*Ag (internal prices not disclosed); replaces 25Mt (30 Jun 2025, NSR US$80/dmt); 100% basis (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-04-30",
+     "t": 33,
+     "tu": "Mt",
+     "grade": 0.87,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Peake; sulphide; cut-off NSR US$90/dmt: Copper-lead-zinc-silver deposit south of Taylor; all Inferred; 1.78% CuEq where CuEq = Cu + 0.3577*Zn + 0.2421*Pb + 0.0203*Ag (internal prices not disclosed); replaces 25Mt (30 Jun 2025, NSR US$80/dmt); 100% basis (p6)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 3100,
+     "unit": "US$M",
+     "text": "Project-update base case post-tax NPV at 7.0% real, valuation date 1 Jul 2026, South32 long-term prices; replaces the FS ~US$686M (p3, p11)."
+    },
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 4500,
+     "unit": "US$M",
+     "text": "Spot-price case (April 2026 spot: Zn US$3,470/t, Pb US$1,940/t, Ag US$77/oz) post-tax NPV at 7.0% real - sensitivity, not base case (p3, p11)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 19,
+     "unit": "%",
+     "text": "Base-case post-tax IRR (nominal) ~19%; spot case ~22% (p3, p11)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 3300,
+     "unit": "US$M",
+     "text": "Revised Taylor growth capex ~US$3,300M (real, 1 Jul 2026) from 1 Jan 2024, including actual spend to 31 Mar 2026; ~US$2,100M remains for Q4 FY26-H2 FY28; up ~US$1,100M on the FID estimate (p3, p10)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 50,
+     "unit": "US$M",
+     "text": "LoM average sustaining capex ~US$50M/yr including decline and underground infrastructure FY28-FY30; steady-state ~US$37M/yr (p3, p10)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 33,
+     "unit": "years",
+     "text": "Initial operating life extended to ~33 years; Ore Reserve covers ~25 years (p3, p5)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 4.3,
+     "unit": "Mtpa",
+     "text": "Nameplate capacity ~4.3Mtpa unchanged; full capacity now FY31 (p3, p8)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 123,
+     "unit": "kt Zn/yr",
+     "text": "Steady-state (FY31-FY59) payable zinc ~123kt/yr; LoM average ~111kt (p3, p9)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 155,
+     "unit": "kt Pb/yr",
+     "text": "Steady-state payable lead ~155kt/yr; LoM average ~141kt (p3, p9)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 8.2,
+     "unit": "Moz Ag/yr",
+     "text": "Steady-state payable silver ~8.2Moz/yr; LoM average ~7.5Moz (p3, p9)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 346,
+     "unit": "kt ZnEq/yr",
+     "text": "Steady-state payable zinc-equivalent ~346kt/yr at updated long-term prices; LoM average ~314kt (p3, p9)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3390,
+     "unit": "US$/t Zn",
+     "text": "Base-case long-term zinc price from FY34, real; FY28-FY33 in a ~US$3,250-3,400/t range (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2200,
+     "unit": "US$/t Pb",
+     "text": "Base-case long-term lead price from FY34, real; FY28-FY33 ~US$2,000-2,200/t (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 50,
+     "unit": "US$/oz Ag",
+     "text": "Base-case long-term silver price from FY34, real; FY28-FY33 ~US$50-70/oz (p3)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 100,
+     "unit": "US$/t ore",
+     "text": "Average operating unit cost revised to ~US$100/t ore processed (FS ~US$86/t), real 1 Jul 2026 (p2, p3)."
+    }
+   ],
+   "flags": [
+    "Supersedes the Feb 2024 FID/FS: capex US$2,160M -> ~US$3,300M, first production H2 FY27 -> H2 FY28, nameplate FY30 -> FY31, life ~28 -> ~33 years, NPV US$686M -> ~US$3,100M (at much higher silver price, US$50/oz vs US$20.2/oz), Ore Reserve 65Mt -> 99Mt, MRE 153Mt -> 169Mt.",
+    "The FS steady-state ZnEq figure is restated here as ~364kt (and LoM ~8.9Mt) using new prices, versus ~290kt / ~7.1Mt in the Feb 2024 release (p3, p9).",
+    "Capex base differs: FID US$2,160M excluded pre-2024 spend; US$3,300M counts from 1 Jan 2024 including actuals to 31 Mar 2026.",
+    "No AISC or per-lb cost given in this update.",
+    "Production target includes 10% Inferred and 10% Exploration Target tonnage (p1).",
+    "Annexure gives superseded 30 Jun 2025 estimates (Taylor MRE 153Mt, reserve 65Mt, Peake 25Mt at 0.79% Cu, 0.45% Zn, 0.47% Pb, 42 g/t Ag) - not recorded as rows.",
+    "Clark not tabulated - not recorded."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "superseded",
+     "note": "South32's 30 April 2026 Hermosa project update replaces the February 2024 feasibility-study figures for Taylor: quote its ~US$3.3B growth capex, first production in H2 FY28, ~33-year life and 99Mt Ore Reserve rather than the FID numbers."
+    },
+    {
+     "kind": "price_case",
+     "note": "The ~US$3.1B Taylor NPV rests on South32's long-term prices of about US$3,390/t zinc, US$2,200/t lead and US$50/oz silver; silver is the largest revenue stream, and a spot-price case (US$77/oz silver) is shown separately as ~US$4.5B."
+    },
+    {
+     "kind": "caution",
+     "note": "Taylor is under construction and has been delayed by shaft-sinking contractor underperformance, with nameplate now expected in FY31; capex rose about US$1.1B on inflation, tariffs, shaft costs and added decline access."
+    },
+    {
+     "kind": "basis",
+     "note": "Taylor NPV is real at 7% while IRR is nominal; capex is in real 1 July 2026 dollars and counts spend from 1 January 2024; all figures are 100% basis (South32 owns 100%)."
+    }
+   ]
+  },
+  {
+   "file": "TalaHamza_MiningStudy_ASX_20260330.pdf",
+   "key": "TalaHamza_MiningStudy_ASX_20260330.pdf",
+   "project": "Tala Hamza",
+   "company": "Terramin Australia Limited (ASX: TZN)",
+   "title": "Terramin - Tala Hamza Zinc Project revised 2.0 Mtpa Mining Study (Mining Study, JORC 2012, 30 Mar 2026)",
+   "dtype": "Mining Study announcement (JORC; production target",
+   "pdate": "2026-03-30",
+   "pages": [
+    [
+     1,
+     4
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     24,
+     26
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1200105,
+   "prj": "NEW",
+   "comp": "NEW:terramin",
+   "pname": "Tala Hamza Zinc Project (Terramin / WMZ JV, Algeria)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2018-01-01",
+     "t": 44.2,
+     "tu": "Mt",
+     "grade": 5.54,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 3.0% Zn.eq (Zn.eq = Zn% + 0.856 Pb%): Contained metal stated as 2.44 Mt Zn and 0.64 Mt Pb (Mt units, not keyed). Inclusive of the production target; 100% of JV (Terramin 49%). Estimate based on data at 1 Jan 2018, labelled 'July 2025' in heading. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2018-01-01",
+     "t": 44.2,
+     "tu": "Mt",
+     "grade": 1.44,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 3.0% Zn.eq (Zn.eq = Zn% + 0.856 Pb%): Contained metal stated as 2.44 Mt Zn and 0.64 Mt Pb (Mt units, not keyed). Inclusive of the production target; 100% of JV (Terramin 49%). Estimate based on data at 1 Jan 2018, labelled 'July 2025' in heading. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2018-01-01",
+     "t": 8.9,
+     "tu": "Mt",
+     "grade": 4.0,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 3.0% Zn.eq (Zn.eq = Zn% + 0.856 Pb%): Contained 0.35 Mt Zn, 0.06 Mt Pb as stated. 100% of JV. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2018-01-01",
+     "t": 8.9,
+     "tu": "Mt",
+     "grade": 0.7,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "cut-off 3.0% Zn.eq (Zn.eq = Zn% + 0.856 Pb%): Contained 0.35 Mt Zn, 0.06 Mt Pb as stated. 100% of JV. (p17)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 640,
+     "unit": "US$M",
+     "text": "Base-case post-tax NPV at 8%, NOMINAL (prices and costs escalated 2% p.a.), 100% of project, ungeared (p3, p13)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 790,
+     "unit": "US$M",
+     "text": "Pre-tax nominal NPV at 8%, 100% basis; also quoted as ~A$1,130M (p1, p13)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1130,
+     "unit": "A$M",
+     "text": "Same pre-tax nominal NPV (8%) quoted in A$ in the highlights (p1)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 23,
+     "unit": "%",
+     "text": "Post-tax nominal IRR (p3, p13)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 24,
+     "unit": "%",
+     "text": "Pre-tax nominal IRR (p1, p13)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 4,
+     "unit": "years",
+     "text": "Payback ~4 years from first concentrate, undiscounted (p3, p13)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 415,
+     "unit": "US$M",
+     "text": "Pre-production capital ~US$415.2M in 2025 dollars, including US$11.4M contingency, US$20.0M interest during construction and US$25.8M 'working cost' (p10-11, p13)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 40,
+     "unit": "US$M",
+     "text": "Indicative LoM sustaining capital total (not annual) (p3)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 455,
+     "unit": "US$M",
+     "text": "Life-of-mine capital including pre-production and sustaining (p1, p13)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 20,
+     "unit": "years",
+     "text": "~20-year life from first ore (p1, p14)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2.0,
+     "unit": "Mtpa",
+     "text": "Nominal processing rate 2.0Mtpa, up from 1.32Mtpa in the 2018 DFS (p2, p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 93,
+     "unit": "kt Zn/yr",
+     "text": "~93ktpa zinc contained in ~178ktpa of 51% Zn concentrate, average after ~2-year ramp-up (p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 178,
+     "unit": "kt Zn conc/yr",
+     "text": "Average zinc concentrate output at 51% Zn; peak 215ktpa (p1, p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 19,
+     "unit": "kt Pb/yr",
+     "text": "~19ktpa lead contained in ~33ktpa of 58% Pb concentrate (p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 33,
+     "unit": "kt Pb conc/yr",
+     "text": "Average lead concentrate output at 58% Pb; peak 40ktpa (p1, p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2800,
+     "unit": "US$/t Zn",
+     "text": "Zinc US$2,800/t (US$1.27/lb) in 2025 terms, escalated 2% p.a. in the nominal model (p3, p8, p13)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2000,
+     "unit": "US$/t Pb",
+     "text": "Lead US$2,000/t (US$0.91/lb), escalated 2% p.a. (p3, p8, p13)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 63.8,
+     "unit": "US$/t ore",
+     "text": "Total site operating cost per tonne ore mined, 2025 dollars, averaged over full-capacity years 2031-2045 (excl. royalties); total cash cost incl. royalties US$68.8/t (p12)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 32.8,
+     "unit": "US$/t ore",
+     "text": "Mining cost per tonne ore mined, 2031-2045 average (p12)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 0.56,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "C1 cash cost per lb payable zinc NET of lead by-product credits, excl. royalties, full-capacity years 2031-2045 (56.40 USc/lb) (p1, p3, p12)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 0.61,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "AISC per lb payable zinc net of lead credits, incl. royalties and sustaining capital (60.88 USc/lb), 2031-2045 average (p1, p3, p12)."
+    }
+   ],
+   "flags": [
+    "The release calls it a 'Mining Study' (revised 2.0 Mtpa); the Competent Person statement (p5) refers to it as the '2025 Tala Hamza Feasibility Study'. No Ore Reserve: CP says modifying factors need further validation; outputs are a production target only.",
+    "Mined tonnage differs between pages: 37Mt @ 6.0% Zn, 1.6% Pb (p1, p3); production target 36.83Mt @ 6.07% Zn, 1.62% Pb (p17); LOM material mined ~34.6Mt @ 5.8% Zn (p13); ore trucking 35.86Mt (p25).",
+    "Cut-off for production target given as 3.5% Zn.eq (p1, p24) and 3.5% Zn+Pb (p4, p17, p24).",
+    "Zinc recovery given as 87.6% (p4), 87% (p9) and 88% (p2, p24); lead 68.5% / 68%.",
+    "Capex footnote says start-up capital excludes working capital (p3) but the capex table includes US$25.8M 'Working Cost' and US$20M interest (p11).",
+    "Real vs nominal mixed: NPV/IRR nominal (2% escalation); capex and unit costs in 2025 dollars, yet C1 footnote says costs escalated 2% p.a. (p3).",
+    "Mineral Resource is the 2018 estimate (data at 1 Jan 2018) though headed 'July 2025' (p17). Historical 2018 Probable Ore Reserve (25.9Mt @ 6.3% Zn, 1.8% Pb, p25) is shown for comparison only, not validated by the CP - not recorded.",
+    "Contained metal stated in Mt (not an allowed key) - given in resource notes instead.",
+    "Ticker TZN is not printed in the release (taken from general knowledge)."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Terramin's March 2026 Tala Hamza release is a revised 2.0 Mtpa 'Mining Study' with a production target only and NO current Ore Reserve; the Competent Person says modifying factors need more validation before a reserve can be declared."
+    },
+    {
+     "kind": "basis",
+     "note": "Tala Hamza NPV and IRR are nominal (prices and costs escalated 2% a year), post-tax at 8% and ungeared, while capex and unit costs are quoted in 2025 dollars."
+    },
+    {
+     "kind": "ownership",
+     "note": "Tala Hamza is held by the Bejaia Zinc & Lead joint venture: Terramin 49%, Algerian state company ENOF 48.5% and ORGM 2.5%; all study figures are for 100% of the project, with Terramin as manager."
+    },
+    {
+     "kind": "caution",
+     "note": "The Tala Hamza Mineral Resource dates from a 2018 estimate based on 1988-2010 drilling, and the release gives slightly different mined tonnages and recoveries on different pages."
+    },
+    {
+     "kind": "caution",
+     "note": "On 29 October 2026 Terramin said it is reviewing its options for Tala Hamza; check the project's current status before describing it as advancing."
+    }
+   ]
+  },
+  {
+   "file": "KudzZeKayah_FS_ASX_20261102.pdf",
+   "key": "KudzZeKayah_FS_ASX_20261102.pdf",
+   "project": "Kudz Ze Kayah (KZK) - ABM Deposit",
+   "company": "BMC Minerals Ltd (ASX: BMC)",
+   "title": "BMC Minerals - Updated 2026 Feasibility Study confirms KZK as a significant global silver polymetallic project (FS, JORC 2012 / NI 43-101, 2 Nov 2026)",
+   "dtype": "FS announcement with Updated 2026 Feasibility Stud",
+   "pdate": "2026-11-02",
+   "pages": [
+    [
+     1,
+     13
+    ],
+    [
+     24,
+     27
+    ],
+    [
+     38,
+     39
+    ],
+    [
+     50,
+     56
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 611598,
+   "prj": 3530,
+   "comp": 611,
+   "pname": null,
+   "pstat": null,
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 14.6,
+     "tu": "Mt",
+     "grade": 6.1,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 328 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 14.6,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 328 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 14.6,
+     "tu": "Mt",
+     "grade": 132,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 328 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 14.6,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 328 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 14.6,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 328 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.3,
+     "tu": "Mt",
+     "grade": 4.5,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 306 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.3,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 306 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.3,
+     "tu": "Mt",
+     "grade": 117,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 306 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.3,
+     "tu": "Mt",
+     "grade": 1.5,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 306 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.3,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 306 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 7.1,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 430 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 430 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 211,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 430 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 0.6,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 430 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 3.7,
+     "tu": "Mt",
+     "grade": 1.8,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 430 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 8.9,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 377 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 1.7,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 377 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 160,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 377 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 0.8,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 377 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-03",
+     "t": 0.5,
+     "tu": "Mt",
+     "grade": 1.2,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone; massive sulfide; cut-off NSR US$40/t (shallow zone) and US$150/t (deeper zone): Inclusive of Probable Ore Reserves; 100% BMC; JORC 2012 and CIM; resource NSR at US$22.5/oz Ag, US$1.65/lb Zn, US$0.90/lb Pb, US$4.50/lb Cu, US$1,875/oz Au. AgEq uses LT prices US$50.80/oz Ag, US$1.23/lb Zn, US$3,609/oz Au, US$4.81/lb Cu, US$0.92/lb Pb and LoM recoveries (no ZnEq given). No contained metal tabulated for resources. AgEq 377 g/t. (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13.4,
+     "tu": "Mt",
+     "grade": 5.9,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 321 g/t. Open-pit total (ABM + Krakatoa pits) 14.0 Mt contains 61 Moz Ag, 828 kt Zn, 596 koz Au, 128 kt Cu, 226 kt Pb (summary p23 = PDF p39). (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13.4,
+     "tu": "Mt",
+     "grade": 1.5,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 321 g/t. Open-pit total (ABM + Krakatoa pits) 14.0 Mt contains 61 Moz Ag, 828 kt Zn, 596 koz Au, 128 kt Cu, 226 kt Pb (summary p23 = PDF p39). (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13.4,
+     "tu": "Mt",
+     "grade": 131,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 321 g/t. Open-pit total (ABM + Krakatoa pits) 14.0 Mt contains 61 Moz Ag, 828 kt Zn, 596 koz Au, 128 kt Cu, 226 kt Pb (summary p23 = PDF p39). (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13.4,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 321 g/t. Open-pit total (ABM + Krakatoa pits) 14.0 Mt contains 61 Moz Ag, 828 kt Zn, 596 koz Au, 128 kt Cu, 226 kt Pb (summary p23 = PDF p39). (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13.4,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "ABM Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 321 g/t. Open-pit total (ABM + Krakatoa pits) 14.0 Mt contains 61 Moz Ag, 828 kt Zn, 596 koz Au, 128 kt Cu, 226 kt Pb (summary p23 = PDF p39). (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 6.3,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 441 g/t. (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 441 g/t. (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 246,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 441 g/t. (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 0.4,
+     "gu": "% Cu",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 441 g/t. (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 1.9,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Krakatoa Zone (open pit); massive sulfide; cut-off NSR cut-off (practical pit design): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 441 g/t. (p6)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.7,
+     "tu": "Mt",
+     "grade": 5.0,
+     "gu": "% Zn",
+     "cont": 87,
+     "cu": "kt Zn",
+     "note": "Krakatoa Zone (underground); massive sulfide; cut-off NSR cut-off (long-hole stoping with paste fill): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 301 g/t; contained metal from Table 6 (PDF p39). (p39)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.7,
+     "tu": "Mt",
+     "grade": 2.3,
+     "gu": "% Pb",
+     "cont": 40,
+     "cu": "kt Pb",
+     "note": "Krakatoa Zone (underground); massive sulfide; cut-off NSR cut-off (long-hole stoping with paste fill): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 301 g/t; contained metal from Table 6 (PDF p39). (p39)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.7,
+     "tu": "Mt",
+     "grade": 147,
+     "gu": "g/t Ag",
+     "cont": 8,
+     "cu": "Moz Ag",
+     "note": "Krakatoa Zone (underground); massive sulfide; cut-off NSR cut-off (long-hole stoping with paste fill): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 301 g/t; contained metal from Table 6 (PDF p39). (p39)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.7,
+     "tu": "Mt",
+     "grade": 0.4,
+     "gu": "% Cu",
+     "cont": 7,
+     "cu": "kt Cu",
+     "note": "Krakatoa Zone (underground); massive sulfide; cut-off NSR cut-off (long-hole stoping with paste fill): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 301 g/t; contained metal from Table 6 (PDF p39). (p39)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.7,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "g/t Au",
+     "cont": 70,
+     "cu": "koz Au",
+     "note": "Krakatoa Zone (underground); massive sulfide; cut-off NSR cut-off (long-hole stoping with paste fill): Probable Ore Reserve effective 30 Jun 2026 (unchanged in tonnes and grade from the Oct 2023 / IPO estimate); JORC 2012 and CIM May 2014; NSR cut-off; 100% BMC. AgEq 301 g/t; contained metal from Table 6 (PDF p39). (p39)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax",
+     "value": 2636,
+     "unit": "US$M",
+     "text": "Base-case pre-tax NPV at a 5% real discount rate, US$ real June 2026 cost base, consensus (CIBC) price curve, 100% basis, includes Wheaton precious metals purchase agreement (p3, p55)."
+    },
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 1696,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV at 5% real discount rate, 100% basis, consensus price curve (p3, p55)."
+    },
+    {
+     "type": "fs_npv_posttax_7pct",
+     "value": 1485,
+     "unit": "US$M",
+     "text": "After-tax NPV at 7% discount, given for comparison with the IPO Technical Assessment Report which used 7% (p4)."
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 2313,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 7% discount (comparison case, not base); the prior IPO report gave pre-tax NPV7% of US$835M (p4)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 65.7,
+     "unit": "%",
+     "text": "Pre-tax IRR, base case (p3)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 54.0,
+     "unit": "%",
+     "text": "After-tax IRR, base case (p3)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.4,
+     "unit": "years",
+     "text": "Payback measured from commencement of ore processing (p3)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 665,
+     "unit": "US$M",
+     "text": "Pre-production capital incl. 20% contingency (US$111M); excludes US$90M of equipment to be lease-financed (lease costs sit in opex) (p4, p10)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 245,
+     "unit": "US$M",
+     "text": "Sustaining and closure capital over LoM (US$172M sustaining + US$73M closure) (p4, p10)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 909,
+     "unit": "US$M",
+     "text": "Total capital, pre-production plus sustaining and closure (p3, p10)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 9,
+     "unit": "years",
+     "text": "Approximately nine years including pre-production mining; eight years of processing in the schedule (p3, p4)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1.23,
+     "unit": "US$/lb Zn",
+     "text": "Long-term (2030+) consensus zinc price (CIBC, June 2026); a declining curve is used before that: 1.40 (2026), 1.35 (2027), 1.31 (2028-29) (p3, p55)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.92,
+     "unit": "US$/lb Pb",
+     "text": "Long-term consensus lead price (curve 0.89-0.92) (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 50.8,
+     "unit": "US$/oz Ag",
+     "text": "Long-term consensus silver price; curve from US$75.75/oz in 2026 down to 50.80 from 2030 (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 4.81,
+     "unit": "US$/lb Cu",
+     "text": "Long-term consensus copper price (curve 5.57 in 2026 to 4.81) (p3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3609,
+     "unit": "US$/oz Au",
+     "text": "Long-term consensus gold price (curve 4,782 in 2026 to 3,609) (p3)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 108.6,
+     "unit": "kt Zn/yr",
+     "text": "Steady-state zinc contained in zinc concentrate (excludes first and last years); 1,757 Mlb (797.2 kt) LoM (p4, p54)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 25.4,
+     "unit": "kt Pb/yr",
+     "text": "Steady-state lead contained in HPM concentrate (p4, p54)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 14.4,
+     "unit": "kt Cu/yr",
+     "text": "Steady-state copper contained in copper concentrate (p4, p54)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 7.9,
+     "unit": "Moz Ag/yr",
+     "text": "Steady-state silver contained in all concentrates (7,889 koz) (p4, p54)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 58,
+     "unit": "koz Au/yr",
+     "text": "Steady-state gold contained in concentrates (58.2 koz) (p4, p54)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 22,
+     "unit": "Moz AgEq/yr",
+     "text": "Steady-state silver-equivalent recovered metal in concentrate at long-term prices (p3)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2.0,
+     "unit": "Mtpa",
+     "text": "Average processing rate producing copper, HPM (high precious metals) and zinc concentrates (p7, p13)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 175.4,
+     "unit": "US$/t ore",
+     "text": "LoM average operating cost per tonne processed incl. freight, TC/RC, leases, First Nations and PMPA payments; US$114/t excluding freight, TC/RC and penalties (p3, p11)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 35.16,
+     "unit": "US$/t ore",
+     "text": "Open-pit mining cost per tonne of ore processed (LoM US$553M) (p11)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 11.81,
+     "unit": "US$/t ore",
+     "text": "Underground mining cost spread per tonne of ore processed (LoM US$186M) (p11)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 16.67,
+     "unit": "US$/payable oz AgEq",
+     "text": "LoM C1 cash cost per payable silver-equivalent ounce (co-product AgEq basis, no by-product credits) (p3, p52)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 20.47,
+     "unit": "US$/payable oz AgEq",
+     "text": "LoM AISC per payable silver-equivalent ounce (p3, p52)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": -42.48,
+     "unit": "US$/payable oz Ag (net of by-p",
+     "text": "C1 on a silver by-product basis, net of US$4,617M of Zn/Au/Cu/Pb credits (summary Table 11, PDF p52)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": -32.13,
+     "unit": "US$/payable oz Ag (net of by-p",
+     "text": "AISC on a silver by-product basis (summary Table 11, PDF p52)."
+    }
+   ],
+   "flags": [
+    "No zinc-unit C1/AISC: costs are per payable oz AgEq or per oz Ag by-product; no US$/lb Zn cost figure in the document.",
+    "GP4F is only a JORC Exploration Target (1.7-2.6 Mt; PDF p34), not a Mineral Resource - no GP4F resource rows recorded. Its table header labels Zn as g/t and Au as %, apparently swapped units.",
+    "Resource cut-off zone named 'Greater Zone' in the release (p5) but 'Deep Zone' in the summary (PDF p38).",
+    "Processing opex US$402M in the opex table (p11) vs US$420M in the cash cost table (PDF p52); the latter seems to include water treatment (US$18M).",
+    "Contained metal is tabulated only for the reserve (open pit total, underground, total), not per zone and not for resources.",
+    "Pages in facts refer to PDF pages; the attached FS Summary has its own page numbers (summary page = PDF page - 16)."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "The 2 Nov 2026 Updated Feasibility Study (effective 30 Jun 2026) re-costs the earlier KZK feasibility study to a June 2026 cost base and consensus prices; the Ore Reserve, mine plan and production profile are unchanged. FID is not yet taken and the Quartz Mining Licence and Type A Water Licence were still pending."
+    },
+    {
+     "kind": "basis",
+     "note": "Base-case NPV uses a 5% real discount rate (the prior IPO report used 7%; after-tax NPV7% is US$1,485M). Figures are in real US$, 100% basis, and include the Wheaton precious metals purchase agreement."
+    },
+    {
+     "kind": "basis",
+     "note": "KZK is marketed as a silver polymetallic project: over 50% of revenue is silver and gold, and C1/AISC are quoted per payable silver-equivalent ounce rather than per pound of zinc. Resources are inclusive of reserves."
+    },
+    {
+     "kind": "price_case",
+     "note": "Revenue uses a CIBC consensus price curve declining to long-term prices from 2030 of US$1.23/lb Zn, US$0.92/lb Pb, US$50.80/oz Ag, US$4.81/lb Cu and US$3,609/oz Au; the high silver price drives the result."
+    },
+    {
+     "kind": "study_status",
+     "note": "BMC signed a zinc concentrate sales agreement with Teck on 10 December 2026, after the updated feasibility study."
+    }
+   ]
+  },
+  {
+   "file": "Prieska_DFS_ASX_20250328.pdf",
+   "key": "Prieska_DFS_ASX_20250328.pdf",
+   "project": "Prieska Copper Zinc Mine (PCZM)",
+   "company": "Orion Minerals Ltd (ASX/JSE: ORN)",
+   "title": "Orion Minerals - 2025 Definitive Feasibility Study for Prieska Copper Zinc Mine (DFS-25) (FS, JORC 2012, 28 Mar 2025)",
+   "dtype": "DFS announcement (JORC)",
+   "pdate": "2025-03-28",
+   "pages": [
+    [
+     1,
+     13
+    ],
+    [
+     17,
+     18
+    ],
+    [
+     21,
+     22
+    ],
+    [
+     27,
+     28
+    ],
+    [
+     30,
+     32
+    ],
+    [
+     39,
+     42
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 370587,
+   "prj": "NEW",
+   "comp": "NEW:orion",
+   "pname": "Prieska Copper Zinc Mine (Orion Minerals, Northern Cape)",
+   "pstat": "DEVELOPMENT",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-03-28",
+     "t": 1.5,
+     "tu": "Mt",
+     "grade": 1.79,
+     "gu": "% Zn",
+     "cont": 27000,
+     "cu": "t Zn",
+     "note": "+105 Level (Upper Levels); oxide + supergene sulphide/hypogene; cut-off 0.3% Cu (oxide); 0.7% Cu (supergene sulphide + hypogene): +105 Level (Upper Levels) Mineral Resource, effective 28 Mar 2025; inclusive of Ore Reserves; JORC 2012. Split: oxide 0.7 Mt @ 0.73% Cu, 0.77% Zn; supergene sulphide + hypogene 0.8 Mt @ 2.84% Cu, 2.67% Zn. Zn grade 1.79% on p17 but 1.7% on p18. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-03-28",
+     "t": 1.5,
+     "tu": "Mt",
+     "grade": 1.86,
+     "gu": "% Cu",
+     "cont": 28000,
+     "cu": "t Cu",
+     "note": "+105 Level (Upper Levels); oxide + supergene sulphide/hypogene; cut-off 0.3% Cu (oxide); 0.7% Cu (supergene sulphide + hypogene): +105 Level (Upper Levels) Mineral Resource, effective 28 Mar 2025; inclusive of Ore Reserves; JORC 2012. Split: oxide 0.7 Mt @ 0.73% Cu, 0.77% Zn; supergene sulphide + hypogene 0.8 Mt @ 2.84% Cu, 2.67% Zn. Zn grade 1.79% on p17 but 1.7% on p18. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-03-28",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 0.9,
+     "gu": "% Zn",
+     "cont": 5000,
+     "cu": "t Zn",
+     "note": "+105 Level (Upper Levels); oxide + supergene sulphide/hypogene; cut-off 0.3% Cu (oxide); 0.7% Cu (supergene sulphide + hypogene): +105 Level (Upper Levels) Mineral Resource, effective 28 Mar 2025; inclusive of Ore Reserves; JORC 2012. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-03-28",
+     "t": 0.6,
+     "tu": "Mt",
+     "grade": 1.8,
+     "gu": "% Cu",
+     "cont": 10000,
+     "cu": "t Cu",
+     "note": "+105 Level (Upper Levels); oxide + supergene sulphide/hypogene; cut-off 0.3% Cu (oxide); 0.7% Cu (supergene sulphide + hypogene): +105 Level (Upper Levels) Mineral Resource, effective 28 Mar 2025; inclusive of Ore Reserves; JORC 2012. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2018-12-15",
+     "t": 19.0,
+     "tu": "Mt",
+     "grade": 3.6,
+     "gu": "% Zn",
+     "cont": 670000,
+     "cu": "t Zn",
+     "note": "Deep Sulphide (Deeps); hypogene sulphide; cut-off zero cut-off within 3% ZnEq wireframe: Deep Sulphide Mineral Resource (PCZM + Vardocube tenements), effective 15 Dec 2018; wireframe at 3% ZnEq (Zn% + 2xCu%), stated at zero cut-off; inclusive of Ore Reserves. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2018-12-15",
+     "t": 19.0,
+     "tu": "Mt",
+     "grade": 1.17,
+     "gu": "% Cu",
+     "cont": 220000,
+     "cu": "t Cu",
+     "note": "Deep Sulphide (Deeps); hypogene sulphide; cut-off zero cut-off within 3% ZnEq wireframe: Deep Sulphide Mineral Resource (PCZM + Vardocube tenements), effective 15 Dec 2018; wireframe at 3% ZnEq (Zn% + 2xCu%), stated at zero cut-off; inclusive of Ore Reserves. (p17)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2018-12-15",
+     "t": 10.0,
+     "tu": "Mt",
+     "grade": 4.1,
+     "gu": "% Zn",
+     "cont": 420000,
+     "cu": "t Zn",
+     "note": "Deep Sulphide (Deeps); hypogene sulphide; cut-off zero cut-off within 3% ZnEq wireframe: Deep Sulphide Mineral Resource (PCZM + Vardocube tenements), effective 15 Dec 2018; wireframe at 3% ZnEq (Zn% + 2xCu%), stated at zero cut-off; inclusive of Ore Reserves. Tonnage misprinted as '10,00,000' on p17; 10,000,000 on p18. (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2018-12-15",
+     "t": 10.0,
+     "tu": "Mt",
+     "grade": 1.1,
+     "gu": "% Cu",
+     "cont": 120000,
+     "cu": "t Cu",
+     "note": "Deep Sulphide (Deeps); hypogene sulphide; cut-off zero cut-off within 3% ZnEq wireframe: Deep Sulphide Mineral Resource (PCZM + Vardocube tenements), effective 15 Dec 2018; wireframe at 3% ZnEq (Zn% + 2xCu%), stated at zero cut-off; inclusive of Ore Reserves. Tonnage misprinted as '10,00,000' on p17; 10,000,000 on p18. (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2024-12-31",
+     "t": 0.629,
+     "tu": "Mt",
+     "grade": 2.3,
+     "gu": "% Cu",
+     "cont": 14.5,
+     "cu": "kt Cu",
+     "note": "Upper Levels (+105); supergene sulphide; cut-off 0.7% Cu: Ore Reserve from the Reserves-only plan; zinc reports to the copper concentrate but is not payable, so no Zn grade is reserved. Shown as 0.6 Mt / 15 kt Cu in the combined table (p31). (p22)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2024-12-31",
+     "t": 14.9,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% Zn",
+     "cont": 458,
+     "cu": "kt Zn",
+     "note": "Deeps; hypogene sulphide; cut-off breakeven 0.99-1.13% CuEq by mining method: Includes ~0.5 Mt (~4%) Inferred as zero-grade dilution. CuEq 1.6% (234 kt CuEq) where CuEq = Cu% + 0.185 x Zn% (US$8,900/t Cu, US$2,450/t Zn, NSR 101.3% Cu / 69.7% Zn, recoveries 85.8% Cu / 82.1% Zn). (p28)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2024-12-31",
+     "t": 14.9,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "% Cu",
+     "cont": 150,
+     "cu": "kt Cu",
+     "note": "Deeps; hypogene sulphide; cut-off breakeven 0.99-1.13% CuEq by mining method: Includes ~0.5 Mt (~4%) Inferred as zero-grade dilution. CuEq 1.6% (234 kt CuEq) where CuEq = Cu% + 0.185 x Zn% (US$8,900/t Cu, US$2,450/t Zn, NSR 101.3% Cu / 69.7% Zn, recoveries 85.8% Cu / 82.1% Zn). (p28)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 9966,
+     "unit": "ZAR M",
+     "text": "Pre-tax NPV at 8%, combined Upper-Level + Deeps LoM plan (incl. ~35% Inferred in the Deeps plan), real (non-inflation-adjusted) terms, consensus long-term prices (p1, p6)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 797,
+     "unit": "A$M",
+     "text": "Same pre-tax NPV8% in A$ at ZAR12.50:A$ (p1, p6)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 7105,
+     "unit": "ZAR M",
+     "text": "Post-tax NPV at 8%, combined LoM plan, real terms, 27% corporate tax (p1, p5, p6)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 568,
+     "unit": "A$M",
+     "text": "Same post-tax NPV8% in A$ (p1, p6)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 31,
+     "unit": "%",
+     "text": "Pre-tax IRR, combined LoM plan (p1, p6)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 26,
+     "unit": "%",
+     "text": "Post-tax IRR, combined LoM plan (p1, p6)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 5.8,
+     "unit": "years",
+     "text": "Payback from start of construction (p1, p5); Table 1 gives 4.8 years from start of concentrate production (p6) and Table 2 gives 3.8 years undiscounted from first concentrate (p9)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 6170,
+     "unit": "ZAR M",
+     "text": "Project start-up capital expenditure (A$494M) per the Table 1 dashboard (p6). Upper-Level Phase capex to first concentrate is ZAR560M (A$49M) (p1); peak funding ZAR7,230M (A$578M) incl. 11% contingency (p1, p5)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 494,
+     "unit": "A$M",
+     "text": "Project start-up capital expenditure in A$ (p6)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 1211,
+     "unit": "ZAR M",
+     "text": "LoM sustaining capital (A$97M) (p6, p9)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 7592,
+     "unit": "ZAR M",
+     "text": "Total project capital incl. 11% contingency: Upper Levels ZAR611M + Deeps ZAR6,981M (A$607M) (p1, p39-40)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 607,
+     "unit": "A$M",
+     "text": "Total project capital incl. contingency in A$ (p1, p9)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 13.2,
+     "unit": "years",
+     "text": "Combined LoM: Upper Levels 4.3 years plus Deeps 11 years, overlapping 2.2 years (p1, p6)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2665,
+     "unit": "US$/t Zn",
+     "text": "LoM weighted-average zinc price from consensus long-term forecasts (Dec 2024) (p5, p6)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 9401,
+     "unit": "US$/t Cu",
+     "text": "LoM weighted-average copper price, consensus (Dec 2024) (p5, p6)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 27,
+     "unit": "US$/oz Ag",
+     "text": "Weighted-average silver price (p6)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2160,
+     "unit": "US$/oz Au",
+     "text": "Weighted-average gold price (p6)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 65,
+     "unit": "kt Zn/yr",
+     "text": "Nameplate (steady-state Deeps) annual zinc production; peak year 72.5 kt zinc in concentrate (Table 13) (p1, p3, p30)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 22,
+     "unit": "kt Cu/yr",
+     "text": "Nameplate annual copper production at Deeps steady state (p1, p3)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2.4,
+     "unit": "Mtpa",
+     "text": "Deeps processing rate; Upper-Level Phase plant 240 ktpa (p2, p6)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.24,
+     "unit": "Mtpa",
+     "text": "Upper-Level Phase processing rate (p2)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 2.06,
+     "unit": "US$/lb CuEq sold",
+     "text": "LoM AISC per lb of copper-equivalent metal sold (US$4,550/t) (p1, p6)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 1.08,
+     "unit": "US$/lb payable Cu (net of by-p",
+     "text": "AISC net of zinc, gold and silver by-product credits, US$2,359/t payable Cu (p1)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 0.59,
+     "unit": "US$/lb ZnEq sold",
+     "text": "AISC per lb zinc-equivalent sold (US$1,292/t) (p6)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 1176,
+     "unit": "ZAR/t ore",
+     "text": "Average cash operating unit cost labelled C1 per ROM tonne (A$94/t); AISC per ROM tonne ZAR1,389 (A$111) (p6)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 1353,
+     "unit": "ZAR/t ore",
+     "text": "LoM operating cost per ROM tonne incl. royalties and SIB capex, up from ZAR971/t in BFS-20 (p11)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 644,
+     "unit": "ZAR/t ore",
+     "text": "LoM mining cost per ROM tonne (Upper Levels 1,169, Deeps 596 ZAR/t) (p11, p41)."
+    }
+   ],
+   "flags": [
+    "Payback figure differs by basis: 5.8 years from start of construction (p1, p5), 4.8 years from start of concentrate production (p6), 3.8 years undiscounted from first concentrate (p9).",
+    "LoM metal in concentrate is 213,055 t Cu and 610,630 t Zn in Table 1 (p6) but 182.1 kt Cu and 510.6 kt Zn in Table 13 (p30).",
+    "First concentrate given as month 13 in text (p8, p19) but month 12 in Table 2 (p9).",
+    "+105 Indicated Zn grade 1.79% (p17) vs 1.7% (p18); Deep Sulphide Inferred tonnes misprinted '10,00,000' on p17.",
+    "Total capex ZAR7,592M (p1, p39) differs from start-up ZAR6,170M + sustaining ZAR1,211M in Table 1 (p6); different definitions, not reconciled in the document.",
+    "Sensitivity text has a typo 'ZAR3.5.1 billion' (p5). CuEq formula uses May 2024 prices (US$8,900 Cu, US$2,450 Zn) unlike the economic deck (US$9,401, US$2,665).",
+    "Tables 2, 3, 13-16 and Table 1 are partly image/graphic but text-extractable; Table 2 read from render."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "DFS-25 (Definitive Feasibility Study, effective 31 Dec 2024, released 28 Mar 2025) replaces the 2020 BFS with a two-phase plan: a small Upper-Level supergene phase (copper concentrate only) followed by the Deeps copper-zinc operation. The production target relies on about 35% Inferred Resources in the Deeps plan; a Reserves-only Deeps plan gives a post-tax NPV of about ZAR2.7 billion."
+    },
+    {
+     "kind": "basis",
+     "note": "Economics are in real terms at an 8% discount rate and quoted in both ZAR and A$ (ZAR12.50:A$1, ZAR18.90:US$1); costs and AISC are in US$. Zinc is only payable from the Deeps; Upper-Level zinc is not paid for."
+    },
+    {
+     "kind": "ownership",
+     "note": "Orion holds 70% of PCZM, with 30% held by BEE parties (community trust 5%, employee trust 5%, Prieska Resources 20%); the IDC can convert a R250 million loan into about 15.8%. The DFS does not state whether NPV figures are 100% or attributable - they appear to be project (100%) level."
+    },
+    {
+     "kind": "caution",
+     "note": "The project is not yet financed: a Triple Flag precious metals stream and IDC funding are in place but peak funding of about ZAR7.2 billion (A$578M) must still be raised. The mine is flooded and must be dewatered before Deeps mining."
+    },
+    {
+     "kind": "study_status",
+     "note": "Orion announced funding arrangements with Glencore on 19 October 2026, after DFS-25; the 'not yet financed' position in the DFS may be out of date."
+    }
+   ]
+  },
+  {
+   "file": "Kipushi_FS_NI43101_20220303.pdf",
+   "key": "Kipushi_FS_NI43101_20220303.pdf",
+   "project": "Kipushi",
+   "company": "Ivanhoe Mines (TSX: IVN)",
+   "title": "Ivanhoe Mines - Kipushi 2022 Feasibility Study (FS, NI 43-101, effective 2022-02-14)",
+   "dtype": "NI 43-101 Technical Report (FS)",
+   "pdate": "2022-03-03",
+   "pages": [
+    [
+     27,
+     30
+    ],
+    [
+     40,
+     46
+    ],
+    [
+     59,
+     65
+    ],
+    [
+     268,
+     270
+    ],
+    [
+     277,
+     277
+    ],
+    [
+     510,
+     510
+    ],
+    [
+     513,
+     514
+    ],
+    [
+     517,
+     521
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 426565,
+   "prj": "NEW",
+   "comp": 694,
+   "pname": "Kipushi Zinc Mine (Ivanhoe Mines / Gecamines, DRC)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 3.65,
+     "tu": "Mt",
+     "grade": 39.87,
+     "gu": "% Zn",
+     "cont": 3210.6,
+     "cu": "Mlb Zn",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 3.65,
+     "tu": "Mt",
+     "grade": 0.35,
+     "gu": "% Pb",
+     "cont": 27.8,
+     "cu": "Mlb Pb",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 3.65,
+     "tu": "Mt",
+     "grade": 18,
+     "gu": "g/t Ag",
+     "cont": 2.06,
+     "cu": "Moz Ag",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 3.65,
+     "tu": "Mt",
+     "grade": 0.65,
+     "gu": "% Cu",
+     "cont": 52.3,
+     "cu": "Mlb Cu",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 3.65,
+     "tu": "Mt",
+     "grade": 56,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 7.25,
+     "tu": "Mt",
+     "grade": 34.36,
+     "gu": "% Zn",
+     "cont": 5489.0,
+     "cu": "Mlb Zn",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 7.25,
+     "tu": "Mt",
+     "grade": 1.29,
+     "gu": "% Pb",
+     "cont": 206.6,
+     "cu": "Mlb Pb",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 7.25,
+     "tu": "Mt",
+     "grade": 19,
+     "gu": "g/t Ag",
+     "cont": 4.48,
+     "cu": "Moz Ag",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 7.25,
+     "tu": "Mt",
+     "grade": 0.62,
+     "gu": "% Cu",
+     "cont": 98.7,
+     "cu": "Mlb Cu",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 7.25,
+     "tu": "Mt",
+     "grade": 53,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 35.32,
+     "gu": "% Zn",
+     "cont": 764.0,
+     "cu": "Mlb Zn",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Pb",
+     "cont": 1.9,
+     "cu": "Mlb Pb",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 8,
+     "gu": "g/t Ag",
+     "cont": 0.26,
+     "cu": "Moz Ag",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 1.18,
+     "gu": "% Cu",
+     "cont": 25.5,
+     "cu": "Mlb Cu",
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 62,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Big Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.88,
+     "tu": "Mt",
+     "grade": 24.52,
+     "gu": "% Zn",
+     "cont": 476.5,
+     "cu": "Mlb Zn",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.88,
+     "tu": "Mt",
+     "grade": 1.95,
+     "gu": "% Pb",
+     "cont": 37.8,
+     "cu": "Mlb Pb",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.88,
+     "tu": "Mt",
+     "grade": 75,
+     "gu": "g/t Ag",
+     "cont": 2.11,
+     "cu": "Moz Ag",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.88,
+     "tu": "Mt",
+     "grade": 2.97,
+     "gu": "% Cu",
+     "cont": 57.6,
+     "cu": "Mlb Cu",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.88,
+     "tu": "Mt",
+     "grade": 188,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 24.37,
+     "gu": "% Zn",
+     "cont": 86.7,
+     "cu": "Mlb Zn",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 1.2,
+     "gu": "% Pb",
+     "cont": 4.3,
+     "cu": "Mlb Pb",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 38,
+     "gu": "g/t Ag",
+     "cont": 0.2,
+     "cu": "Moz Ag",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 1.64,
+     "gu": "% Cu",
+     "cont": 5.8,
+     "cu": "Mlb Cu",
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.16,
+     "tu": "Mt",
+     "grade": 61,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Southern Zinc; sulphide; cut-off 7% Zn: Zinc-rich body, Table 1.1 (repeated as Table 14.11). 100% project basis (Ivanhoe 68%). Table footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); contained Ge given in Moz in the report, not recorded. Co also tabulated (ppm). (p42)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.14,
+     "tu": "Mt",
+     "grade": 1.52,
+     "gu": "% Zn",
+     "cont": 4.7,
+     "cu": "Mlb Zn",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.14,
+     "tu": "Mt",
+     "grade": 0.04,
+     "gu": "% Pb",
+     "cont": 0.1,
+     "cu": "Mlb Pb",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.14,
+     "tu": "Mt",
+     "grade": 16,
+     "gu": "g/t Ag",
+     "cont": 0.07,
+     "cu": "Moz Ag",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.14,
+     "tu": "Mt",
+     "grade": 2.74,
+     "gu": "% Cu",
+     "cont": 8.5,
+     "cu": "Mlb Cu",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Measured",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.14,
+     "tu": "Mt",
+     "grade": 21,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 1.22,
+     "tu": "Mt",
+     "grade": 3.32,
+     "gu": "% Zn",
+     "cont": 89.7,
+     "cu": "Mlb Zn",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 1.22,
+     "tu": "Mt",
+     "grade": 0.09,
+     "gu": "% Pb",
+     "cont": 2.5,
+     "cu": "Mlb Pb",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 1.22,
+     "tu": "Mt",
+     "grade": 21,
+     "gu": "g/t Ag",
+     "cont": 0.82,
+     "cu": "Moz Ag",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 1.22,
+     "tu": "Mt",
+     "grade": 4.11,
+     "gu": "% Cu",
+     "cont": 110.8,
+     "cu": "Mlb Cu",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 1.22,
+     "tu": "Mt",
+     "grade": 30,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 2.58,
+     "gu": "% Zn",
+     "cont": 11.1,
+     "cu": "Mlb Zn",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 0.07,
+     "gu": "% Pb",
+     "cont": 0.3,
+     "cu": "Mlb Pb",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 18,
+     "gu": "g/t Ag",
+     "cont": 0.12,
+     "cu": "Moz Ag",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 3.11,
+     "gu": "% Cu",
+     "cont": 13.4,
+     "cu": "Mlb Cu",
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.2,
+     "tu": "Mt",
+     "grade": 23,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Fault Zone; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.93,
+     "tu": "Mt",
+     "grade": 2.43,
+     "gu": "% Zn",
+     "cont": 49.8,
+     "cu": "Mlb Zn",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.93,
+     "tu": "Mt",
+     "grade": 0.02,
+     "gu": "% Pb",
+     "cont": 0.5,
+     "cu": "Mlb Pb",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.93,
+     "tu": "Mt",
+     "grade": 23,
+     "gu": "g/t Ag",
+     "cont": 0.69,
+     "cu": "Moz Ag",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.93,
+     "tu": "Mt",
+     "grade": 4.14,
+     "gu": "% Cu",
+     "cont": 84.6,
+     "cu": "Mlb Cu",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.93,
+     "tu": "Mt",
+     "grade": 4,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.03,
+     "tu": "Mt",
+     "grade": 0.06,
+     "gu": "% Zn",
+     "cont": 0.04,
+     "cu": "Mlb Zn",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. [Pb_pct 0.0, Pb_Mlb 0.0] (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.03,
+     "tu": "Mt",
+     "grade": 8,
+     "gu": "g/t Ag",
+     "cont": 0.01,
+     "cu": "Moz Ag",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. [Pb_pct 0.0, Pb_Mlb 0.0] (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.03,
+     "tu": "Mt",
+     "grade": 1.81,
+     "gu": "% Cu",
+     "cont": 1.3,
+     "cu": "Mlb Cu",
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. [Pb_pct 0.0, Pb_Mlb 0.0] (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.03,
+     "tu": "Mt",
+     "grade": 0.3,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Serie Recurrente; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. [Pb_pct 0.0, Pb_Mlb 0.0] (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.21,
+     "tu": "Mt",
+     "grade": 19.84,
+     "gu": "% Zn",
+     "cont": 93.7,
+     "cu": "Mlb Zn",
+     "note": "Fault Zone Splay; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.21,
+     "tu": "Mt",
+     "grade": 0.01,
+     "gu": "% Pb",
+     "cont": 0.1,
+     "cu": "Mlb Pb",
+     "note": "Fault Zone Splay; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.21,
+     "tu": "Mt",
+     "grade": 21,
+     "gu": "g/t Ag",
+     "cont": 0.14,
+     "cu": "Moz Ag",
+     "note": "Fault Zone Splay; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.21,
+     "tu": "Mt",
+     "grade": 4.91,
+     "gu": "% Cu",
+     "cont": 23.2,
+     "cu": "Mlb Cu",
+     "note": "Fault Zone Splay; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1145,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2018-06-14",
+     "t": 0.21,
+     "tu": "Mt",
+     "grade": 93,
+     "gu": "ppm Ge",
+     "cont": null,
+     "cu": null,
+     "note": "Fault Zone Splay; sulphide; cut-off 1.5% Cu: Copper-rich body, Table 1.2 (repeated as Table 14.12); reported at 1.5% Cu cut-off. 100% project basis. Footnote says 'exclusive of Mineral Reserves' - see flags. Ge in g/t (=ppm); Co also tabulated. (p43)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2022-02-14",
+     "t": 3.33,
+     "tu": "Mt",
+     "grade": 37.4,
+     "gu": "% Zn",
+     "cont": 1246,
+     "cu": "kt Zn",
+     "note": "sulphide; cut-off US$135/t NSR (elevated; marginal cut-off US$50/t NSR): Mineral Reserve (Table 1.7 / Table 15.3), effective 14 Feb 2022, 100% project basis, based on the 14 June 2018 resource; reserve zinc price US$1.10/lb and TC US$170/t (economics use US$1.20/lb, TC US$190/t). Only Zn grade/contained tabulated; zone split not given in the reserve table. Report text calls the class 'Proven'. (p46)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2022-02-14",
+     "t": 7.48,
+     "tu": "Mt",
+     "grade": 29.4,
+     "gu": "% Zn",
+     "cont": 2199,
+     "cu": "kt Zn",
+     "note": "sulphide; cut-off US$135/t NSR (elevated; marginal cut-off US$50/t NSR): Mineral Reserve (Table 1.7 / Table 15.3), effective 14 Feb 2022, 100% project basis, based on the 14 June 2018 resource; reserve zinc price US$1.10/lb and TC US$170/t (economics use US$1.20/lb, TC US$190/t). Only Zn grade/contained tabulated; zone split not given in the reserve table. (p46)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 941,
+     "unit": "US$M",
+     "text": "Base case after-tax NPV at 8% real discount (mid-year), 100% project basis, US$1.20/lb Zn flat, TC US$190/t (p61, p62; Table 22.7 p520)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1175,
+     "unit": "US$M",
+     "text": "Before-tax NPV at 8%, base case, 100% basis (Table 1.9 p62)."
+    },
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 1228,
+     "unit": "US$M",
+     "text": "After-tax NPV at 5% discount, base case, 100% basis (Table 1.9 p62)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 790,
+     "unit": "US$M",
+     "text": "After-tax NPV at 10% discount, base case, 100% basis (Table 1.9 p62)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 41,
+     "unit": "%",
+     "text": "After-tax IRR, base case, 100% basis (p61, Table 1.9 p62)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 44,
+     "unit": "%",
+     "text": "Before-tax IRR, base case (Table 1.9 p62)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.3,
+     "unit": "years",
+     "text": "After-tax payback 2.3 years per Table 1.9 (text says 2.33 years) (p61-62)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 382,
+     "unit": "US$M",
+     "text": "Pre-production capital after contingency (US$24M contingency), real US$, 100% basis (Table 1.13 p64; Table 22.2 p514)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 159,
+     "unit": "US$M",
+     "text": "Production-period capital over LOM, including US$25M closure and net of VAT refunds (Table 1.13 p64)."
+    },
+    {
+     "type": "fs_total_capex",
+     "value": 540,
+     "unit": "US$M",
+     "text": "Total LOM project capital after contingency (pre-production 382 + production 159) (Table 1.13 p64)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 14,
+     "unit": "years",
+     "text": "LOM of about 14 years producing 10.8 Mt at 31.85% Zn (p30)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1.2,
+     "unit": "US$/lb Zn",
+     "text": "Flat real zinc price US$1.20/lb (US$2,646/t) from a review of consensus forecasts; zinc is the only revenue in the model (p30, p62, p517)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2646,
+     "unit": "US$/t Zn",
+     "text": "Same base-case zinc price expressed per tonne (p30, p517)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 240,
+     "unit": "kt Zn/yr",
+     "text": "LOM annual average zinc metal in concentrate (contained, not payable); 5-year average 278 kt (Table 1.8 p59)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 437,
+     "unit": "kt Zn conc/yr",
+     "text": "LOM annual average zinc concentrate at 54.79% Zn (dry); 5-year average 508 kt (Table 1.8 p59; p30)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 0.8,
+     "unit": "Mtpa",
+     "text": "Planned mine/plant production rate of 0.8 Mtpa (LOM average 787 kt/yr treated) (p30, Table 1.8 p59)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 0.65,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "LOM average C1 cash cost per lb payable Zn (5-year average US$0.63/lb); no by-product credits as zinc is the only revenue (Table 1.15 p65; p513)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 103,
+     "unit": "US$/t milled",
+     "text": "LOM average site operating cost per tonne milled (5-year average US$107/t) (Table 1.14 p65)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 59,
+     "unit": "US$/t milled",
+     "text": "LOM average mining cost per tonne milled (Table 1.14 p65)."
+    }
+   ],
+   "flags": [
+    "Resource table footnotes (Tables 1.1-1.6, p42-45) say the resource is 'exclusive of Mineral Reserves', yet the 10.82 Mt reserve is derived from the same 11.78 Mt M+I zinc resource; the resource is almost certainly inclusive - treat the footnote as doubtful.",
+    "Table 1.13 (p64) shows pre-production 'Capital Cost Before Contingency' as 57; Table 22.6 (p518) gives 357, which reconciles with 382 after contingency - p64 is a typo.",
+    "Summary sensitivity Tables 1.11 and 1.12 (p62-63) show NPV8% US$890M / IRR 39% at US$1.20/lb and TC US$190/t, inconsistent with the US$941M / 41% base case; Section 22 Tables 22.9-22.10 (p521) do reconcile to 941. Use Section 22.",
+    "Valuation date stated as real 1 Jan 2021 on p30 but 1 Jan 2022 on p61 and p510; p510 also says '2021 constant US dollars'.",
+    "Payback stated as 2.3 years (tables) and 2.33 years (text).",
+    "Contained germanium tabulated in 'Moz' (p42-43); not recorded because the unit is unusual and not in the schema."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "This is the February 2022 Kipushi Feasibility Study (NI 43-101, report dated 3 March 2022, effective 14 February 2022), a pre-development study; Kipushi has since been brought into production, so its costs and production figures are study estimates, not operating results."
+    },
+    {
+     "kind": "basis",
+     "note": "Economics are real (constant) US dollars, after-tax NPV at 8% with mid-year discounting, on a 100% project basis; zinc is the only revenue counted, so C1 cost of US$0.65/lb payable Zn has no by-product credits. The resource is from June 2018 (unchanged); the reserve is dated February 2022."
+    },
+    {
+     "kind": "price_case",
+     "note": "Base case uses a flat US$1.20/lb (US$2,646/t) zinc price and a US$190/t treatment charge; the reserve itself was estimated at US$1.10/lb and US$170/t."
+    },
+    {
+     "kind": "ownership",
+     "note": "Ivanhoe Mines holds 68% of Kipushi through Kipushi Holding and Gecamines holds 32% via the operating company KICO; all study figures are 100% project basis. New joint-venture terms were agreed in February 2022 but not yet finalised at the report date."
+    },
+    {
+     "kind": "study_status",
+     "note": "Kipushi has been producing zinc concentrate since 2024; the 2022 feasibility study is still the latest technical report, so its economics are pre-production estimates, not operating results."
+    }
+   ]
+  },
+  {
+   "file": "BunkerHill_TRS_SK1300_20230414.htm",
+   "key": "BunkerHill_TRS_SK1300_20230414.htm",
+   "project": "Bunker Hill",
+   "company": "Bunker Hill Mining Corp. (CSE: BNKR)",
+   "title": "Bunker Hill Mining Corp. - Bunker Hill Mine Pre-Feasibility Study Technical Report Summary (PFS, S-K 1300, effective 2022-08-29)",
+   "dtype": "S-K 1300 Technical Report Summary (PFS)",
+   "pdate": "2023-04-14",
+   "pages": null,
+   "char_ranges": [
+    [
+     20000,
+     44000
+    ],
+    [
+     261100,
+     298200
+    ],
+    [
+     361800,
+     363200
+    ],
+    [
+     400300,
+     415400
+    ]
+   ],
+   "occ": 401683,
+   "prj": "NEW",
+   "comp": "NEW:bunkerhill",
+   "pname": "Bunker Hill Mine restart (Bunker Hill Mining, Idaho)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 2.374,
+     "tu": "M short tons",
+     "grade": 5.37,
+     "gu": "% Zn",
+     "cont": 254.811,
+     "cu": "Mlb Zn",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$119.60/st. Silver grade 1.01 oz/short ton as stated (no g/t given). [Ag_koz 2404] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 2.374,
+     "tu": "M short tons",
+     "grade": 2.46,
+     "gu": "% Pb",
+     "cont": 116.574,
+     "cu": "Mlb Pb",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$119.60/st. Silver grade 1.01 oz/short ton as stated (no g/t given). [Ag_koz 2404] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 4.662,
+     "tu": "M short tons",
+     "grade": 5.48,
+     "gu": "% Zn",
+     "cont": 510.964,
+     "cu": "Mlb Zn",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$119.81/st. Silver grade 1.0 oz/short ton as stated (no g/t given). [Ag_koz 4657] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 4.662,
+     "tu": "M short tons",
+     "grade": 2.37,
+     "gu": "% Pb",
+     "cont": 221.295,
+     "cu": "Mlb Pb",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$119.81/st. Silver grade 1.0 oz/short ton as stated (no g/t given). [Ag_koz 4657] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 6.943,
+     "tu": "M short tons",
+     "grade": 4.96,
+     "gu": "% Zn",
+     "cont": 688.482,
+     "cu": "Mlb Zn",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$126.28/st. Silver grade 1.52 oz/short ton as stated (no g/t given). [Ag_koz 10532] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 6.943,
+     "tu": "M short tons",
+     "grade": 2.87,
+     "gu": "% Pb",
+     "cont": 398.901,
+     "cu": "Mlb Pb",
+     "note": "sulphide; cut-off US$70/short ton NSR: Exclusive of Mineral Reserves; 100% basis; short tons (table gives tons x1,000 and lbs x1,000 - shown here as Mst and Mlb by decimal shift only). NSR at US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. Project total for Quill, Newgard and UTZ; no deposit split tabulated. Average NSR US$126.28/st. Silver grade 1.52 oz/short ton as stated (no g/t given). [Ag_koz 10532] (pimg 001 (=img 118))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 3.36,
+     "tu": "M short tons",
+     "grade": 5.3,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "sulphide; cut-off US$80/short ton NSR (mine plan): Probable only (Measured converted to Probable). Short tons; contained given in klbs/koz in the report (shown as Mlb by decimal shift). Mine plan at US$80/st NSR; prices US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. 'Total Plan' row including planned and 5% unplanned zero-grade dilution - this is the stated reserve (footnote 3 says reserves include all dilution). The undiluted Probable subtotal is 3,200 kst at 5.81% Zn, 2.59% Pb, 1.12 opt Ag with 372,120 klbs Zn - see flags. Silver grade 1.02 oz/short ton as stated (no g/t given). Contained metal not recorded: the report's Total Plan contained figures do not match tonnage x grade. (pimg 155 (=img 127))",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2022-08-29",
+     "t": 3.36,
+     "tu": "M short tons",
+     "grade": 2.4,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "sulphide; cut-off US$80/short ton NSR (mine plan): Probable only (Measured converted to Probable). Short tons; contained given in klbs/koz in the report (shown as Mlb by decimal shift). Mine plan at US$80/st NSR; prices US$1.20/lb Zn, US$1.00/lb Pb, US$20/oz Ag. 'Total Plan' row including planned and 5% unplanned zero-grade dilution - this is the stated reserve (footnote 3 says reserves include all dilution). The undiluted Probable subtotal is 3,200 kst at 5.81% Zn, 2.59% Pb, 1.12 opt Ag with 372,120 klbs Zn - see flags. Silver grade 1.02 oz/short ton as stated (no g/t given). Contained metal not recorded: the report's Total Plan contained figures do not match tonnage x grade. (pimg 155 (=img 127))",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 51.813,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8% of US$51.8M (US$51,813k), discounted from free cash flow after taxes; 100% basis; declining price curve (Table 1-3 img 002; Table 19-1 img 150; s19.2)."
+    },
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 62.826,
+     "unit": "US$M",
+     "text": "After-tax NPV at 5% of US$62.8M; the report presents both 5% and 8% (img 002, img 150)."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 36,
+     "unit": "%",
+     "text": "After-tax IRR 36.0% (img 002, img 150)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.1,
+     "unit": "years",
+     "text": "Payback 2.1 years (img 002, img 150)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 54.853,
+     "unit": "US$M",
+     "text": "Initial capex US$54.853M over a 16-month initial period (text rounds to US$55M incl. contingency) (img 002, img 150; s19)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 70.45,
+     "unit": "US$M",
+     "text": "LOM sustaining capex US$70.45M (US$21/t) (img 002, img 150)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 5,
+     "unit": "years",
+     "text": "5 production years after a 16-month initial capex period, on Probable reserves only (img 150; s19)."
+    },
+    {
+     "type": "fs_aisc",
+     "value": 0.77,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "LOM AISC net of by-product credits (img 002, img 150)."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 0.5,
+     "unit": "US$/lb Zn payable (cost)",
+     "text": "LOM by-product cash cost per payable lb Zn, net of by-product credits (labelled 'Cash costs: by-prod.', not C1) (img 002, img 150)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1.29,
+     "unit": "US$/lb Zn",
+     "text": "LOM average zinc price from a declining curve: US$1.50/lb in the initial period, 1.40, 1.30, then 1.25 flat from year 3 (img 150)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.95,
+     "unit": "US$/lb Pb",
+     "text": "Lead flat at US$0.95/lb across the LOM (img 150)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 21.7,
+     "unit": "US$/oz Ag",
+     "text": "LOM average silver US$21.7/oz: US$22 in early years, US$21.50 from year 3 (img 150)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 61.787,
+     "unit": "Mlb Zn/yr",
+     "text": "Average zinc in zinc concentrate over years 1-5: 61,787 klbs a year, contained in concentrate at 58% Zn (img 150)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 28.719,
+     "unit": "Mlb Pb/yr",
+     "text": "Average lead in lead concentrate: 28,719 klbs a year (img 150)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 0.598,
+     "unit": "Moz Ag/yr",
+     "text": "Average silver in lead concentrate: 598 koz a year (img 150)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1800,
+     "unit": "st/day (short tons)",
+     "text": "1,800 short tons per day; about 655 kst ore a year in years 1-5 (s1.3, img 150)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 67,
+     "unit": "US$/t ore",
+     "text": "LOM total opex US$67 per short ton (mining 37, processing 21, G&A 9) (img 002, img 150)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 37,
+     "unit": "US$/t ore",
+     "text": "LOM mining cost US$37 per short ton (img 002, img 150)."
+    }
+   ],
+   "flags": [
+    "Table images obtained afterwards from BunkerHill_images; image numbers do not follow document order (Table 1-2 reserve is img 155; Table 1-1 = img 001 duplicated as img 118; reserve repeated as img 127).",
+    "Prices settled by Table 19-1 (img 150): a declining zinc curve of US$1.50, 1.40, 1.30, then 1.25/lb (LOM avg 1.29); lead 0.95; silver 22 then 21.50 (avg 21.7). The text in s1.3 (1.20/1.00/20) matches the resource and reserve NSR prices, not the economics. The s19 text (1.25/0.95/21.50) gives only the long-term values.",
+    "Free cash flow settled by Table 19-1: pre-tax US$94.1M and after-tax US$86.2M including initial capex and US$12.3M land/salvage (matches s1.3). The s19 text figures of US$137M/US$129M exclude initial capex and salvage.",
+    "NPV confirmed after-tax: NPV5%/NPV8% are computed on free cash flow after taxes (img 150).",
+    "Table 1-3 (img 002) labels ore production 'kt' (3,360) but this equals the reserve in thousand short tons; treat as short tons.",
+    "Reserve table: the undiluted Probable subtotal (3,200 kst at 5.81% Zn, 372,120 klbs Zn) contains about twice the zinc of the diluted 'Total Plan' (3,360 kst at 5.30% Zn, 186,060 klbs Zn). Grade times tonnage supports about 356 Mlb, so the Total Plan contained figures look wrong (possibly payable or a typo). LOM zinc in concentrate is 316,674 klbs.",
+    "Contained metal and tonnes are stated in thousands (x1,000 tons, klbs); recorded as Mst/Mlb by decimal shift only. Silver grades are in oz/short ton and are given in the notes, not as g/t."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "This is the Bunker Hill S-K 1300 Pre-Feasibility Study (effective 29 August 2022, signed 14 April 2023) for restarting a historic mine. It supports Probable reserves only (no Proven) and an initial 5-year mine life."
+    },
+    {
+     "kind": "basis",
+     "note": "Mineral resources are reported exclusive of mineral reserves, and all tonnages are short tons with NSR cut-offs in US$ per short ton. NPV and IRR are after-tax on a 100% basis and exclude the Sprott royalty convertible debenture and stream; historic EPA water-treatment liabilities of US$17M are treated as corporate costs outside the analysis."
+    },
+    {
+     "kind": "price_case",
+     "note": "The economics use a declining price curve, with zinc starting at US$1.50/lb and falling to US$1.25/lb from year 3 (LOM average US$1.29/lb); lead is US$0.95/lb and silver about US$21.50-22/oz. Resources and reserves were cut at lower prices: US$1.20/lb zinc, US$1.00/lb lead and US$20/oz silver."
+    },
+    {
+     "kind": "caution",
+     "note": "The report's own text gives inconsistent prices and free cash flow. Use the Table 19-1 figures: after-tax NPV8% of US$51.8M, IRR of 36% and after-tax free cash flow of US$86.2M."
+    },
+    {
+     "kind": "ownership",
+     "note": "Bunker Hill is 100% owned by Bunker Hill Mining Corp. through its subsidiary Silver Valley Metals Corp.; figures are on a 100% basis."
+    },
+    {
+     "kind": "study_status",
+     "note": "Bunker Hill Mining reported first concentrate production in June 2026; the 2023 PFS has not been updated, so its economics pre-date the restart."
+    }
+   ]
+  },
+  {
+   "file": "DugaldRiver_MMG_MROR_20260630.pdf",
+   "key": "DugaldRiver_MMG_MROR_20260630.pdf",
+   "project": "Dugald River",
+   "company": "MMG Limited (HKEX: 1208)",
+   "title": "MMG Limited - Mineral Resources and Ore Reserves Statement as at 30 June 2026 (reserve statement, JORC 2012, 30 Jun 2026) - Dugald River",
+   "dtype": "Mineral Resource and Ore Reserve statement (JORC) ",
+   "pdate": "2026-08-11",
+   "pages": [
+    [
+     1,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     158,
+     159
+    ],
+    [
+     189,
+     190
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1094881,
+   "prj": "NEW",
+   "comp": 625,
+   "pname": "Dugald River Zinc Mine (MMG, Queensland)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 17,
+     "tu": "Mt",
+     "grade": 13.2,
+     "gu": "% Zn",
+     "cont": 2260,
+     "cu": "kt Zn",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100% (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 17,
+     "tu": "Mt",
+     "grade": 1.9,
+     "gu": "% Pb",
+     "cont": 320,
+     "cu": "kt Pb",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100% (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 17,
+     "tu": "Mt",
+     "grade": 42,
+     "gu": "g/t Ag",
+     "cont": 23,
+     "cu": "Moz Ag",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100% (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 15,
+     "tu": "Mt",
+     "grade": 12.5,
+     "gu": "% Zn",
+     "cont": 1860,
+     "cu": "kt Zn",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100%; Ag 9.1 g/t in Technical Appendix vs 9 g/t in summary table p10 (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 15,
+     "tu": "Mt",
+     "grade": 1.7,
+     "gu": "% Pb",
+     "cont": 260,
+     "cu": "kt Pb",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100%; Ag 9.1 g/t in Technical Appendix vs 9 g/t in summary table p10 (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 15,
+     "tu": "Mt",
+     "grade": 9.1,
+     "gu": "g/t Ag",
+     "cont": 4.4,
+     "cu": "Moz Ag",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: Measured+Indicated inclusive of Ore Reserves (p3); 100% basis, MMG 100%; Ag 9.1 g/t in Technical Appendix vs 9 g/t in summary table p10 (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 32,
+     "tu": "Mt",
+     "grade": 10.7,
+     "gu": "% Zn",
+     "cont": 3440,
+     "cu": "kt Zn",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: 100% basis (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 32,
+     "tu": "Mt",
+     "grade": 1.2,
+     "gu": "% Pb",
+     "cont": 380,
+     "cu": "kt Pb",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: 100% basis (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 32,
+     "tu": "Mt",
+     "grade": 4.2,
+     "gu": "g/t Ag",
+     "cont": 4.4,
+     "cu": "Moz Ag",
+     "note": "Dugald River - Primary Zinc; primary zinc (Zn-Pb-Ag) sulphide; cut-off A$201/t NSR: 100% basis (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 1.5,
+     "gu": "% Cu",
+     "cont": 80,
+     "cu": "kt Cu",
+     "note": "Dugald River - Primary Copper; primary copper; cut-off 1% Cu: Separate copper resource; contained gold stated as 0.04 Moz Au (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 0.23,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Dugald River - Primary Copper; primary copper; cut-off 1% Cu: Separate copper resource; contained gold stated as 0.04 Moz Au (p159)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 14,
+     "tu": "Mt",
+     "grade": 10.6,
+     "gu": "% Zn",
+     "cont": 1500,
+     "cu": "kt Zn",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary table p13 shows 11.0% Zn for Proved - see flags; 100% basis (p189)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 14,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": 230,
+     "cu": "kt Pb",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary table p13 shows 11.0% Zn for Proved - see flags; 100% basis (p189)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 14,
+     "tu": "Mt",
+     "grade": 34,
+     "gu": "g/t Ag",
+     "cont": 15,
+     "cu": "Moz Ag",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary table p13 shows 11.0% Zn for Proved - see flags; 100% basis (p189)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13,
+     "tu": "Mt",
+     "grade": 11.1,
+     "gu": "% Zn",
+     "cont": 1400,
+     "cu": "kt Zn",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary p13 shows 11.0% Zn; 100% basis (p189)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": 210,
+     "cu": "kt Pb",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary p13 shows 11.0% Zn; 100% basis (p189)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 13,
+     "tu": "Mt",
+     "grade": 9,
+     "gu": "g/t Ag",
+     "cont": 4,
+     "cu": "Moz Ag",
+     "note": "Dugald River - Primary Zinc; primary zinc; cut-off A$184-242/t NSR (variable by mine area): Technical Appendix Table 14; summary p13 shows 11.0% Zn; 100% basis (p189)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 1.34,
+     "unit": "US$/lb Zn",
+     "text": "Ore Reserve zinc price, real long-term (1 Jul 2026 terms), MMG Board October 2025 long-term prices; Mineral Resources use US$1.60/lb (p17)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.93,
+     "unit": "US$/lb Pb",
+     "text": "Ore Reserve lead price, real long-term; Resources use US$1.12/lb (p17)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2,
+     "unit": "Mtpa",
+     "text": "Planned mine production rate of 2 Mtpa used for cut-off costs; stated as above the annual budgeted tonnage (p190)."
+    }
+   ],
+   "flags": [
+    "Ore Reserve grades differ between summary table (p13: Proved 14 Mt, Probable 13 Mt, all at 11.0% Zn) and Technical Appendix Table 14 (p189: 10.6% / 11.1% / total 10.8% Zn). Appendix figures used because they agree with stated contained metal (2,900 kt Zn).",
+    "Ore Reserve silver price differs: US$30.42/oz on p17 vs US$36.00/oz on p27 (Mo also 19.20 vs 16.22).",
+    "Indicated Ag 9 g/t (p10) vs 9.1 g/t (p159).",
+    "File covers all MMG assets (372 pages); only Dugald River and Rosebery extracted."
+   ],
+   "operating": [
+    {
+     "metric": "milled depletion",
+     "value": 2.09,
+     "unit": "Mt",
+     "period": "FY 1 Jul 2025 - 30 Jun 2026",
+     "page": 159,
+     "text": "Milled depletion of 2.09 Mt containing 207 kt Zn, 35 kt Pb and 3.8 Moz Ag over the 12 months to 30 June 2026 (contained in ore milled, not concentrate production) (p159)."
+    }
+   ],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Dugald River is a producing underground zinc-lead-silver mine (commercial production since August 2018); this is MMG's annual 30 June 2026 resource and reserve statement with no NPV, IRR or capital figures."
+    },
+    {
+     "kind": "basis",
+     "note": "MMG reports Dugald River on a 100% basis (MMG owns 100%); Measured and Indicated Resources are inclusive of Ore Reserves."
+    },
+    {
+     "kind": "caution",
+     "note": "The 2026 Ore Reserve zinc grade is shown as 11.0% Zn in MMG's summary table but 10.8% Zn (10.6% Proved, 11.1% Probable) in the Technical Appendix; contained zinc of 2.9 Mt matches the appendix grades."
+    }
+   ]
+  },
+  {
+   "file": "DugaldRiver_MMG_MROR_20260630.pdf",
+   "key": "DugaldRiver_MMG_MROR_20260630.pdf#Rosebery",
+   "project": "Rosebery",
+   "company": "MMG Limited (HKEX: 1208)",
+   "title": "MMG Limited - Mineral Resources and Ore Reserves Statement as at 30 June 2026 (reserve statement, JORC 2012, 30 Jun 2026) - Rosebery",
+   "dtype": "Mineral Resource and Ore Reserve statement (JORC) ",
+   "pdate": "2026-08-11",
+   "pages": [
+    [
+     3,
+     4
+    ],
+    [
+     10,
+     10
+    ],
+    [
+     13,
+     13
+    ],
+    [
+     15,
+     20
+    ],
+    [
+     205,
+     206
+    ],
+    [
+     227,
+     229
+    ],
+    [
+     244,
+     244
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1096114,
+   "prj": "NEW",
+   "comp": 625,
+   "pname": "Rosebery Zinc-Lead Mine (MMG, Tasmania)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9.9,
+     "tu": "Mt",
+     "grade": 6.6,
+     "gu": "% Zn",
+     "cont": 660,
+     "cu": "kt Zn",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; contained Au 0.44 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9.9,
+     "tu": "Mt",
+     "grade": 2.2,
+     "gu": "% Pb",
+     "cont": 220,
+     "cu": "kt Pb",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; contained Au 0.44 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9.9,
+     "tu": "Mt",
+     "grade": 110,
+     "gu": "g/t Ag",
+     "cont": 34,
+     "cu": "Moz Ag",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; contained Au 0.44 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9.9,
+     "tu": "Mt",
+     "grade": 0.26,
+     "gu": "% Cu",
+     "cont": 26,
+     "cu": "kt Cu",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; contained Au 0.44 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9.9,
+     "tu": "Mt",
+     "grade": 1.4,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; contained Au 0.44 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12.4,
+     "tu": "Mt",
+     "grade": 6.3,
+     "gu": "% Zn",
+     "cont": 780,
+     "cu": "kt Zn",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; tonnes 12.4 Mt on p10, 12 Mt on p206; contained Au 0.61 Moz (p206) (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12.4,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": 200,
+     "cu": "kt Pb",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; tonnes 12.4 Mt on p10, 12 Mt on p206; contained Au 0.61 Moz (p206) (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12.4,
+     "tu": "Mt",
+     "grade": 78,
+     "gu": "g/t Ag",
+     "cont": 31,
+     "cu": "Moz Ag",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; tonnes 12.4 Mt on p10, 12 Mt on p206; contained Au 0.61 Moz (p206) (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12.4,
+     "tu": "Mt",
+     "grade": 0.26,
+     "gu": "% Cu",
+     "cont": 32,
+     "cu": "kt Cu",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; tonnes 12.4 Mt on p10, 12 Mt on p206; contained Au 0.61 Moz (p206) (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12.4,
+     "tu": "Mt",
+     "grade": 1.5,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: Measured+Indicated inclusive of Ore Reserves; 100% basis, MMG 100%; tonnes 12.4 Mt on p10, 12 Mt on p206; contained Au 0.61 Moz (p206) (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8.6,
+     "tu": "Mt",
+     "grade": 7.1,
+     "gu": "% Zn",
+     "cont": 610,
+     "cu": "kt Zn",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: 100% basis; contained Au 0.35 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8.6,
+     "tu": "Mt",
+     "grade": 2.0,
+     "gu": "% Pb",
+     "cont": 170,
+     "cu": "kt Pb",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: 100% basis; contained Au 0.35 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8.6,
+     "tu": "Mt",
+     "grade": 87,
+     "gu": "g/t Ag",
+     "cont": 24,
+     "cu": "Moz Ag",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: 100% basis; contained Au 0.35 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8.6,
+     "tu": "Mt",
+     "grade": 0.25,
+     "gu": "% Cu",
+     "cont": 21,
+     "cu": "kt Cu",
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: 100% basis; contained Au 0.35 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8.6,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Rosebery; polymetallic sulphide (Zn-Pb-Cu-Ag-Au); cut-off A$207/t NSR: 100% basis; contained Au 0.35 Moz (p206)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 3.6,
+     "gu": "% Zn",
+     "cont": 69,
+     "cu": "kt Zn",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: Historic Hercules mine near Rosebery, first reported since 2015; no Ore Reserve; Ag 118 g/t in summary p10 vs 120 g/t p244; contained Au 0.13 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 1.8,
+     "gu": "% Pb",
+     "cont": 35,
+     "cu": "kt Pb",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: Historic Hercules mine near Rosebery, first reported since 2015; no Ore Reserve; Ag 118 g/t in summary p10 vs 120 g/t p244; contained Au 0.13 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 120,
+     "gu": "g/t Ag",
+     "cont": 7.4,
+     "cu": "Moz Ag",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: Historic Hercules mine near Rosebery, first reported since 2015; no Ore Reserve; Ag 118 g/t in summary p10 vs 120 g/t p244; contained Au 0.13 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 0.13,
+     "gu": "% Cu",
+     "cont": 2.4,
+     "cu": "kt Cu",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: Historic Hercules mine near Rosebery, first reported since 2015; no Ore Reserve; Ag 118 g/t in summary p10 vs 120 g/t p244; contained Au 0.13 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 1.9,
+     "tu": "Mt",
+     "grade": 2.0,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: Historic Hercules mine near Rosebery, first reported since 2015; no Ore Reserve; Ag 118 g/t in summary p10 vs 120 g/t p244; contained Au 0.13 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 2.9,
+     "tu": "Mt",
+     "grade": 6.7,
+     "gu": "% Zn",
+     "cont": 190,
+     "cu": "kt Zn",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.09 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 2.9,
+     "tu": "Mt",
+     "grade": 2.0,
+     "gu": "% Pb",
+     "cont": 59,
+     "cu": "kt Pb",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.09 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 2.9,
+     "tu": "Mt",
+     "grade": 61,
+     "gu": "g/t Ag",
+     "cont": 5.7,
+     "cu": "Moz Ag",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.09 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 2.9,
+     "tu": "Mt",
+     "grade": 0.32,
+     "gu": "% Cu",
+     "cont": 9.1,
+     "cu": "kt Cu",
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.09 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 2.9,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Hercules; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.09 Moz (p244)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.0,
+     "tu": "Mt",
+     "grade": 5.0,
+     "gu": "% Zn",
+     "cont": 250,
+     "cu": "kt Zn",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.16 Moz; 100% basis (p227)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.0,
+     "tu": "Mt",
+     "grade": 1.9,
+     "gu": "% Pb",
+     "cont": 93,
+     "cu": "kt Pb",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.16 Moz; 100% basis (p227)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.0,
+     "tu": "Mt",
+     "grade": 94,
+     "gu": "g/t Ag",
+     "cont": 15,
+     "cu": "Moz Ag",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.16 Moz; 100% basis (p227)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.0,
+     "tu": "Mt",
+     "grade": 0.16,
+     "gu": "% Cu",
+     "cont": 7.9,
+     "cu": "kt Cu",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.16 Moz; 100% basis (p227)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 5.0,
+     "tu": "Mt",
+     "grade": 1.0,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: contained Au 0.16 Moz; 100% basis (p227)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 3.9,
+     "tu": "Mt",
+     "grade": 5.3,
+     "gu": "% Zn",
+     "cont": 200,
+     "cu": "kt Zn",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: Au 0.91 g/t on p13, 0.9 g/t on p227; contained Au 0.11 Moz (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 3.9,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Pb",
+     "cont": 51,
+     "cu": "kt Pb",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: Au 0.91 g/t on p13, 0.9 g/t on p227; contained Au 0.11 Moz (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 3.9,
+     "tu": "Mt",
+     "grade": 55,
+     "gu": "g/t Ag",
+     "cont": 6.8,
+     "cu": "Moz Ag",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: Au 0.91 g/t on p13, 0.9 g/t on p227; contained Au 0.11 Moz (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 3.9,
+     "tu": "Mt",
+     "grade": 0.18,
+     "gu": "% Cu",
+     "cont": 6.8,
+     "cu": "kt Cu",
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: Au 0.91 g/t on p13, 0.9 g/t on p227; contained Au 0.11 Moz (p13)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 3.9,
+     "tu": "Mt",
+     "grade": 0.91,
+     "gu": "g/t Au",
+     "cont": null,
+     "cu": null,
+     "note": "Rosebery; polymetallic sulphide; cut-off A$207/t NSR: Au 0.91 g/t on p13, 0.9 g/t on p227; contained Au 0.11 Moz (p13)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 1.34,
+     "unit": "US$/lb Zn",
+     "text": "MMG Ore Reserve zinc price (real long-term), common to all MMG sites; Resources use US$1.60/lb (p17)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.93,
+     "unit": "US$/lb Pb",
+     "text": "MMG Ore Reserve lead price (real long-term) (p17)."
+    }
+   ],
+   "flags": [
+    "Rosebery Indicated tonnes 12.4 Mt in summary (p10) vs 12 Mt in appendix (p206); Total Rosebery Ag 89 g/t in table rows vs 92 g/t in appendix total line (p206).",
+    "Hercules Indicated Ag 118 g/t (p10) vs 120 g/t (p244).",
+    "Same file as Dugald River (MMG group statement)."
+   ],
+   "operating": [
+    {
+     "metric": "mining depletion",
+     "value": 1.0,
+     "unit": "Mt",
+     "period": "FY 1 Jul 2025 - 30 Jun 2026",
+     "page": 206,
+     "text": "About 1 Mt of ore depleted (50 kt Zn, 24 kt Pb, 3.3 Moz Ag, 40 koz Au, 1.5 kt Cu contained) from the Lower Mine; Rosebery milled about 1 Mt in the year (p205-206)."
+    }
+   ],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Rosebery is a producing underground polymetallic (zinc-lead-copper-silver-gold) mine in Tasmania operating since 1936; this is MMG's 30 June 2026 resource and reserve statement with no economic study."
+    },
+    {
+     "kind": "basis",
+     "note": "Figures are on a 100% basis (MMG owns 100%); Measured and Indicated Resources include Ore Reserves. The Rosebery total of 36 Mt includes the historic Hercules deposit (4.8 Mt), which has resources only and no reserve."
+    },
+    {
+     "kind": "caution",
+     "note": "The reserve statement assumes approval of a new tailings facility; it is not limited by existing planned tailings storage capacity."
+    }
+   ]
+  },
+  {
+   "file": "Tara_Boliden_MRMR_20251231.pdf",
+   "key": "Tara_Boliden_MRMR_20251231.pdf",
+   "project": "Tara",
+   "company": "Boliden AB (Nasdaq Stockholm: BOL)",
+   "title": "Boliden - Summary Report Boliden Tara Mines: Mineral Resources and Mineral Reserves 2025 (reserve statement, PERC 2021, 31 Dec 2025)",
+   "dtype": "Mineral Resource and Mineral Reserve summary repor",
+   "pdate": "2026-01-26",
+   "pages": [
+    [
+     3,
+     4
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     26,
+     26
+    ],
+    [
+     29,
+     30
+    ],
+    [
+     33,
+     33
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 487968,
+   "prj": "NEW",
+   "comp": 708,
+   "pname": "Tara Zinc Mine (Boliden, Navan, Ireland)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 5.3,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off combined Zn+Pb 5.5% (total costs): Reported as 5,300 kt; Boliden 100% (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Proven",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 1.2,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off combined Zn+Pb 5.5% (total costs): Reported as 5,300 kt; Boliden 100% (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 11.3,
+     "tu": "Mt",
+     "grade": 5.5,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off combined Zn+Pb 5.5%: Reported as 11,300 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 11.3,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off combined Zn+Pb 5.5%: Reported as 11,300 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 0,
+     "tu": "Mt",
+     "grade": 0.0,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off US$68/t NSR (~5.1% Zn+Pb): Resources EXCLUSIVE of Mineral Reserves; reported inside optimized stopes; Boliden 100%; nil Measured outside reserves [Pb_pct 0.0] (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 5.2,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off US$68/t NSR (~5.1% Zn+Pb): Resources EXCLUSIVE of Mineral Reserves; reported inside optimized stopes; Boliden 100%; reported as 980 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 0.98,
+     "tu": "Mt",
+     "grade": 1.4,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off US$68/t NSR (~5.1% Zn+Pb): Resources EXCLUSIVE of Mineral Reserves; reported inside optimized stopes; Boliden 100%; reported as 980 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 7.5,
+     "tu": "Mt",
+     "grade": 5.1,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off US$68/t NSR (~5.1% Zn+Pb): Resources EXCLUSIVE of Mineral Reserves; reported inside optimized stopes; Boliden 100%; reported as 7,500 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 7.5,
+     "tu": "Mt",
+     "grade": 1.3,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Navan (Tara Mines); cut-off US$68/t NSR (~5.1% Zn+Pb): Resources EXCLUSIVE of Mineral Reserves; reported inside optimized stopes; Boliden 100%; reported as 7,500 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 27.0,
+     "tu": "Mt",
+     "grade": 8.4,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Tara Deep; cut-off 5% combined Zn+Pb: Satellite deposit 1 km SE of mine at 1-2 km depth; unchanged from 2024; reported as 27,000 kt (p3)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "PERC 2021",
+     "eff": "2025-12-31",
+     "t": 27.0,
+     "tu": "Mt",
+     "grade": 1.6,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Tara Deep; cut-off 5% combined Zn+Pb: Satellite deposit 1 km SE of mine at 1-2 km depth; unchanged from 2024; reported as 27,000 kt (p3)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 2800,
+     "unit": "US$/t Zn",
+     "text": "Boliden long-term planning price (25LTP27, approx. 10-year average expectation) used for 2025 resources and reserves (p26)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 2000,
+     "unit": "US$/t Pb",
+     "text": "Boliden long-term planning price for lead (p26)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 1.8,
+     "unit": "Mtpa",
+     "text": "Production target for 2026 of 1.8 Mt, to rise to 2.2 Mt (over 3 years per p8; over 5 years per p3)."
+    }
+   ],
+   "flags": [
+    "Report date not printed; pdate 2026-01-26 taken from PDF creation metadata.",
+    "Ramp-up to 2.2 Mt stated as over 5 years (p3) and over 3 years (p8).",
+    "Table 7 on p30 is captioned '2024-12-31' but holds the same 2025/2024 comparison as Table 1.",
+    "No contained metal, silver, or zone-level (Zone 2 etc.) split is given; only Tara Mines vs Tara Deep."
+   ],
+   "operating": [
+    {
+     "metric": "ore milled",
+     "value": 1440918,
+     "unit": "t",
+     "period": "2025",
+     "page": 12,
+     "text": "2025 milled tonnage 1,440,918 t at 5.55% Zn, 0.98% Pb (also stated as 1.44 Mt hoisted, p3)."
+    },
+    {
+     "metric": "zinc metal in concentrate",
+     "value": 75817,
+     "unit": "t Zn",
+     "period": "2025",
+     "page": 12,
+     "text": "143,323 t of zinc concentrate at 52.9% Zn, 94.7% recovery (p12)."
+    },
+    {
+     "metric": "lead metal in concentrate",
+     "value": 7307,
+     "unit": "t Pb",
+     "period": "2025",
+     "page": 12,
+     "text": "16,048 t of lead concentrate at 45.5% Pb, 51.6% recovery (p12)."
+    }
+   ],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Tara (Navan, Ireland) is a producing underground zinc-lead mine owned 100% by Boliden; this is its annual PERC resource and reserve summary with no NPV, IRR or capital figures."
+    },
+    {
+     "kind": "caution",
+     "note": "Tara was on care and maintenance from July 2023 to September 2024 (production restarted October 2024); 2025 is the first resource and reserve update since 2022."
+    },
+    {
+     "kind": "basis",
+     "note": "Boliden reports Mineral Resources exclusive of Mineral Reserves. Tara Deep (27 Mt Inferred at 8.4% Zn) is an exploration-stage deposit with no reserve."
+    },
+    {
+     "kind": "basis",
+     "note": "State royalty rates are reduced for 2026 (1.0%) and 2027 (2.75%) before returning to 3.0% for State minerals (1.5% private) thereafter."
+    }
+   ]
+  },
+  {
+   "file": "RedDog_Teck_AIF_2025.pdf",
+   "key": "RedDog_Teck_AIF_2025.pdf",
+   "project": "Red Dog",
+   "company": "Teck Resources Limited (TSX: TECK.B; NYSE: TECK)",
+   "title": "Teck Resources - Annual Information Form for the year ended December 31, 2025 (reserve statement, NI 43-101, 31 Dec 2025) - Red Dog",
+   "dtype": "Annual Information Form (reserve and resource tabl",
+   "pdate": "2026-02-18",
+   "pages": [
+    [
+     27,
+     30
+    ],
+    [
+     41,
+     41
+    ],
+    [
+     43,
+     48
+    ],
+    [
+     52,
+     53
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 304921,
+   "prj": "NEW",
+   "comp": 602,
+   "pname": "Red Dog Zinc Mine (Teck, Alaska)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 22.8,
+     "tu": "Mt",
+     "grade": 11.2,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq); open pit sulphide; cut-off US$0.00/t breakeven operational: No Proven reserve; 22,800 kt. Table gives RECOVERABLE metal (in concentrate): 2,130 kt Zn, 360 kt Pb, 26,240 koz Ag - not contained metal (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 22.8,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq); open pit sulphide; cut-off US$0.00/t breakeven operational: No Proven reserve; 22,800 kt. Table gives RECOVERABLE metal (in concentrate): 2,130 kt Zn, 360 kt Pb, 26,240 koz Ag - not contained metal (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 22.8,
+     "tu": "Mt",
+     "grade": 57.4,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq); open pit sulphide; cut-off US$0.00/t breakeven operational: No Proven reserve; 22,800 kt. Table gives RECOVERABLE metal (in concentrate): 2,130 kt Zn, 360 kt Pb, 26,240 koz Ag - not contained metal (p44)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 8.5,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 6.4,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 5.3,
+     "tu": "Mt",
+     "grade": 126.0,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 12.2,
+     "tu": "Mt",
+     "grade": 10.1,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 12.2,
+     "tu": "Mt",
+     "grade": 3.9,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 12.2,
+     "tu": "Mt",
+     "grade": 72.4,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog Mine (Aqqaluk, Qanaiyaq, Paalaaq); sulphide; cut-off US$0/t breakeven (open pit); US$125/t NSR (Paalaaq UG): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100% (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 42.2,
+     "tu": "Mt",
+     "grade": 15.8,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Aktigiruq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; zinc table labels this row 'Aktigiruq & Anarraaq', lead table 'Aktigiruq'; no silver grade given (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 42.2,
+     "tu": "Mt",
+     "grade": 4.1,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Aktigiruq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; zinc table labels this row 'Aktigiruq & Anarraaq', lead table 'Aktigiruq'; no silver grade given (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 18.8,
+     "tu": "Mt",
+     "grade": 11.8,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Aktigiruq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; same labelling ambiguity (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 18.8,
+     "tu": "Mt",
+     "grade": 3.1,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Aktigiruq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; same labelling ambiguity (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 17.0,
+     "tu": "Mt",
+     "grade": 14,
+     "gu": "% Zn",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Anarraaq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; silver row labelled 'Aktigiruq & Anarraaq' at 17,000 kt (p47) (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 17.0,
+     "tu": "Mt",
+     "grade": 4.0,
+     "gu": "% Pb",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Anarraaq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; silver row labelled 'Aktigiruq & Anarraaq' at 17,000 kt (p47) (p45)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "NI 43-101 (CIM 2014)",
+     "eff": "2025-12-31",
+     "t": 17.0,
+     "tu": "Mt",
+     "grade": 78.3,
+     "gu": "g/t Ag",
+     "cont": null,
+     "cu": null,
+     "note": "Red Dog District - Anarraaq; underground sulphide; cut-off US$125/t NSR (stope shapes): Resources EXCLUSIVE of reserves (p48); mine/property totals, Teck 100%; silver row labelled 'Aktigiruq & Anarraaq' at 17,000 kt (p47) (p45)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 1.2,
+     "unit": "US$/lb Zn",
+     "text": "Long-term price used for Red Dog 2025 reserves and resources (p52)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.9,
+     "unit": "US$/lb Pb",
+     "text": "Long-term lead price, Red Dog (p52)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 24.0,
+     "unit": "US$/oz Ag",
+     "text": "Long-term silver price, Red Dog (p52)."
+    }
+   ],
+   "flags": [
+    "Page numbers are PDF pages; printed AIF page numbers are one lower.",
+    "Reserve table gives recoverable (in-concentrate) metal, not contained metal - kept in notes only.",
+    "Red Dog District row labels inconsistent between zinc, lead and silver tables ('Aktigiruq & Anarraaq' vs 'Aktigiruq'); text (p52-53) gives District Indicated 42.2 Mt and Inferred 35.9 Mt.",
+    "Some guidance values are ranges, entered as strings.",
+    "File is the whole Teck AIF; only Red Dog extracted."
+   ],
+   "operating": [
+    {
+     "metric": "zinc in concentrate",
+     "value": 463,
+     "unit": "kt",
+     "period": "2025",
+     "page": 41,
+     "text": "Red Dog 2025 zinc production, metal contained in concentrate (p41)."
+    },
+    {
+     "metric": "zinc in concentrate guidance",
+     "value": "375-415",
+     "unit": "kt",
+     "period": "2026",
+     "page": 41,
+     "text": "Guidance; 2027 330-370 kt and 2028 230-270 kt (p41)."
+    },
+    {
+     "metric": "lead in concentrate",
+     "value": 107,
+     "unit": "kt",
+     "period": "2025",
+     "page": 41,
+     "text": "Guidance 70-90 kt (2026), 60-80 kt (2027), 50-65 kt (2028) (p41)."
+    },
+    {
+     "metric": "mine life end",
+     "value": 2031,
+     "unit": "year",
+     "period": "as of AIF",
+     "page": 28,
+     "text": "Current mine life based on existing developed deposits expected to extend through 2031; Red Dog MLE (Aktigiruq, PFS stage) studies underway (p28, p30)."
+    },
+    {
+     "metric": "NANA royalty expense",
+     "value": 372,
+     "unit": "US$M",
+     "period": "2025",
+     "page": 27,
+     "text": "NANA royalty at 40% of net proceeds of production, rising to 45% expected October 2027 (p27)."
+    },
+    {
+     "metric": "capital cost guidance",
+     "value": "180-220",
+     "unit": "US$M",
+     "period": "2026",
+     "page": 29,
+     "text": "Sustaining 55-65, growth incl. Red Dog MLE 120-145, capitalised stripping 5-10 (p29)."
+    },
+    {
+     "metric": "cash operating cost guidance",
+     "value": "405-485",
+     "unit": "US$M",
+     "period": "2026",
+     "page": 29,
+     "text": "Excludes transportation and royalties (p29)."
+    },
+    {
+     "metric": "reserve depletion",
+     "value": 5.1,
+     "unit": "Mt",
+     "period": "2025",
+     "page": 52,
+     "text": "Mine depletion of about 5.1 Mt; reserves fell 6.3 Mt year on year (p52)."
+    }
+   ],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Red Dog (Alaska) is a producing open-pit zinc-lead mine owned 100% by Teck; this AIF gives reserves, resources and production guidance only, with no project economics."
+    },
+    {
+     "kind": "caution",
+     "note": "Current Red Dog mine life runs only through 2031 on existing pits; extension depends on the Red Dog Mine Life Extension (Aktigiruq-Anarraaq underground), still at prefeasibility stage."
+    },
+    {
+     "kind": "basis",
+     "note": "Teck reports Red Dog resources exclusive of reserves, and the reserve table gives recoverable metal in concentrate rather than contained metal."
+    },
+    {
+     "kind": "basis",
+     "note": "Red Dog pays NANA a royalty of 40% of net proceeds of production, scheduled to rise to 45% around October 2027, plus Alaska Mining License Tax of about 7% of taxable income."
+    }
+   ]
+  },
+  {
+   "file": "Aripuana_Nexa_YE2025_Reserves_20260326.pdf",
+   "key": "Aripuana_Nexa_YE2025_Reserves_20260326.pdf",
+   "project": "Aripuana",
+   "company": "Nexa Resources S.A. (NYSE: NEXA)",
+   "title": "Nexa Resources - 2025 Year-End Mineral Reserves and Mineral Resources (reserve statement, S-K 1300, 31 Dec 2025) - Aripuana",
+   "dtype": "Mineral Reserve and Resource press release (S-K 13",
+   "pdate": "2026-03-26",
+   "pages": [
+    [
+     1,
+     3
+    ],
+    [
+     5,
+     8
+    ]
+   ],
+   "char_ranges": null,
+   "occ": 1276056,
+   "prj": "NEW",
+   "comp": "NEW:nexa",
+   "pname": "Aripuana Zinc Mine (Nexa Resources, Mato Grosso)",
+   "pstat": "PRODUCER",
+   "pcom": 1109,
+   "rows": [
+    {
+     "commodity_id": 1109,
+     "class": "Proven",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 5.67,
+     "tu": "Mt",
+     "grade": 3.59,
+     "gu": "% Zn",
+     "cont": 203.5,
+     "cu": "kt Zn",
+     "note": "Aripuana; cut-off US$63.86/t NSR (incremental US$49.56-63.86/t): Proven; mill feed reference point; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Proven",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 5.67,
+     "tu": "Mt",
+     "grade": 1.28,
+     "gu": "% Pb",
+     "cont": 72.8,
+     "cu": "kt Pb",
+     "note": "Aripuana; cut-off US$63.86/t NSR (incremental US$49.56-63.86/t): Proven; mill feed reference point; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Proven",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 5.67,
+     "tu": "Mt",
+     "grade": 31.1,
+     "gu": "g/t Ag",
+     "cont": 5672,
+     "cu": "koz Ag",
+     "note": "Aripuana; cut-off US$63.86/t NSR (incremental US$49.56-63.86/t): Proven; mill feed reference point; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Proven",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 5.67,
+     "tu": "Mt",
+     "grade": 0.16,
+     "gu": "% Cu",
+     "cont": 9.3,
+     "cu": "kt Cu",
+     "note": "Aripuana; cut-off US$63.86/t NSR (incremental US$49.56-63.86/t): Proven; mill feed reference point; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Proven",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 5.67,
+     "tu": "Mt",
+     "grade": 0.23,
+     "gu": "g/t Au",
+     "cont": 41.0,
+     "cu": "koz Au",
+     "note": "Aripuana; cut-off US$63.86/t NSR (incremental US$49.56-63.86/t): Proven; mill feed reference point; 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.41,
+     "tu": "Mt",
+     "grade": 4.24,
+     "gu": "% Zn",
+     "cont": 1205.4,
+     "cu": "kt Zn",
+     "note": "Aripuana; cut-off US$63.86/t NSR: 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.41,
+     "tu": "Mt",
+     "grade": 1.63,
+     "gu": "% Pb",
+     "cont": 463.2,
+     "cu": "kt Pb",
+     "note": "Aripuana; cut-off US$63.86/t NSR: 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.41,
+     "tu": "Mt",
+     "grade": 38.5,
+     "gu": "g/t Ag",
+     "cont": 35166,
+     "cu": "koz Ag",
+     "note": "Aripuana; cut-off US$63.86/t NSR: 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.41,
+     "tu": "Mt",
+     "grade": 0.1,
+     "gu": "% Cu",
+     "cont": 29.1,
+     "cu": "kt Cu",
+     "note": "Aripuana; cut-off US$63.86/t NSR: 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Probable",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 28.41,
+     "tu": "Mt",
+     "grade": 0.18,
+     "gu": "g/t Au",
+     "cont": 163.4,
+     "cu": "koz Au",
+     "note": "Aripuana; cut-off US$63.86/t NSR: 100% basis (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.39,
+     "tu": "Mt",
+     "grade": 2.59,
+     "gu": "% Zn",
+     "cont": 10.1,
+     "cu": "kt Zn",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.39,
+     "tu": "Mt",
+     "grade": 0.83,
+     "gu": "% Pb",
+     "cont": 3.2,
+     "cu": "kt Pb",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.39,
+     "tu": "Mt",
+     "grade": 21.1,
+     "gu": "g/t Ag",
+     "cont": 263,
+     "cu": "koz Ag",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.39,
+     "tu": "Mt",
+     "grade": 0.29,
+     "gu": "% Cu",
+     "cont": 1.1,
+     "cu": "kt Cu",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 0.39,
+     "tu": "Mt",
+     "grade": 0.37,
+     "gu": "g/t Au",
+     "cont": 4.6,
+     "cu": "koz Au",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 4.27,
+     "tu": "Mt",
+     "grade": 3.88,
+     "gu": "% Zn",
+     "cont": 165.6,
+     "cu": "kt Zn",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 4.27,
+     "tu": "Mt",
+     "grade": 1.44,
+     "gu": "% Pb",
+     "cont": 61.5,
+     "cu": "kt Pb",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 4.27,
+     "tu": "Mt",
+     "grade": 36.2,
+     "gu": "g/t Ag",
+     "cont": 4975,
+     "cu": "koz Ag",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 4.27,
+     "tu": "Mt",
+     "grade": 0.18,
+     "gu": "% Cu",
+     "cont": 7.7,
+     "cu": "kt Cu",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 4.27,
+     "tu": "Mt",
+     "grade": 0.28,
+     "gu": "g/t Au",
+     "cont": 38.6,
+     "cu": "koz Au",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1109,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 43.78,
+     "tu": "Mt",
+     "grade": 3.02,
+     "gu": "% Zn",
+     "cont": 1320.4,
+     "cu": "kt Zn",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1108,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 43.78,
+     "tu": "Mt",
+     "grade": 1.16,
+     "gu": "% Pb",
+     "cont": 507.6,
+     "cu": "kt Pb",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1115,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 43.78,
+     "tu": "Mt",
+     "grade": 39.5,
+     "gu": "g/t Ag",
+     "cont": 55611,
+     "cu": "koz Ag",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1106,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 43.78,
+     "tu": "Mt",
+     "grade": 0.3,
+     "gu": "% Cu",
+     "cont": 130.3,
+     "cu": "kt Cu",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1116,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 43.78,
+     "tu": "Mt",
+     "grade": 0.4,
+     "gu": "g/t Au",
+     "cont": 560.4,
+     "cu": "koz Au",
+     "note": "Aripuana; cut-off US$63.86/t NSR: Resources EXCLUSIVE of reserves; 100% basis (Nexa 100%) (p8)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_price_assumption",
+     "value": 1.36,
+     "unit": "US$/lb Zn",
+     "text": "Long-term reserve price (US$2,999.30/t) used for all Nexa reserves; resources use US$1.56/lb (p7, p10)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.89,
+     "unit": "US$/lb Pb",
+     "text": "Long-term reserve lead price (p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 29.11,
+     "unit": "US$/oz Ag",
+     "text": "Long-term reserve silver price (p7)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 4.26,
+     "unit": "US$/lb Cu",
+     "text": "Long-term reserve copper price (p7)."
+    }
+   ],
+   "flags": [
+    "Reserve and resource tables are images (rendered and read); text layer holds only the narrative.",
+    "File covers all Nexa mines; only Aripuana extracted.",
+    "Document does not mention any Boliden transaction."
+   ],
+   "operating": [
+    {
+     "metric": "reserve depletion (contained zinc)",
+     "value": 43.9,
+     "unit": "kt Zn",
+     "period": "2025",
+     "page": 3,
+     "text": "Aripuana reserve depletion in 2025 (p3)."
+    },
+    {
+     "metric": "LOM end year",
+     "value": 2041,
+     "unit": "year",
+     "period": "as of 31 Dec 2025",
+     "page": 2,
+     "text": "Current life-of-mine plan extends to 2041, up from 2039 a year earlier (p2, p7)."
+    }
+   ],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "Aripuana (Mato Grosso, Brazil) is an operating underground zinc-lead-copper-silver-gold mine owned 100% by Nexa; this is Nexa's 31 Dec 2025 reserve and resource update with no economics."
+    },
+    {
+     "kind": "basis",
+     "note": "Nexa reports resources exclusive of reserves, on a 100% basis; reserves use long-term prices of US$1.36/lb Zn and resources US$1.56/lb Zn."
+    },
+    {
+     "kind": "superseded",
+     "note": "These end-2025 reserves (34.1 Mt at 4.13% Zn, life of mine to 2041) supersede the 2020 reserve in the January 2021 technical report summary (23.5 Mt at 3.66% Zn); quote these for current reserves."
+    },
+    {
+     "kind": "ownership",
+     "note": "Votorantim agreed on 27 August 2026 to sell its controlling stake in Nexa Resources to Boliden (Nexa press release); check the deal status before stating current ownership."
+    }
+   ]
+  },
+  {
+   "file": "Aripuana_Nexa_TRS_20210115.htm",
+   "key": "Aripuana_Nexa_TRS_20210115.htm",
+   "project": "Aripuana",
+   "company": "Nexa Resources S.A. (NYSE: NEXA; TSX: NEXA)",
+   "title": "Nexa Resources - Technical Report Summary on the Aripuana Zinc Project (FS, S-K 1300, effective 30 Sep 2020)",
+   "dtype": "S-K 1300 Technical Report Summary (FS)",
+   "pdate": "2021-01-15",
+   "pages": null,
+   "char_ranges": [
+    [
+     16600,
+     64000
+    ],
+    [
+     221400,
+     226000
+    ],
+    [
+     315100,
+     318500
+    ],
+    [
+     519300,
+     570200
+    ]
+   ],
+   "occ": 1276056,
+   "prj": "SAME:Aripuana_Nexa_YE2025_Reserves_20260326.pdf",
+   "comp": "NEW:nexa",
+   "pname": null,
+   "pstat": null,
+   "pcom": 1109,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax",
+     "value": 356,
+     "unit": "US$M",
+     "text": "Base case after-tax NPV at 9% (the report's base rate), excluding capital spent before 2021; 100% basis, Nexa internal price projections (s1.2.2, Table 1-1)."
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 388,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8%, excluding pre-2021 capital (Table 1-1)."
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 326,
+     "unit": "US$M",
+     "text": "After-tax NPV at 10%, excluding pre-2021 capital (Table 1-1)."
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 542,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 8% (Table 1-1); pre-tax NPV at 9% is US$503M."
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 31.9,
+     "unit": "%",
+     "text": "After-tax IRR excluding capital spent before 2021; IRR including sunk capital is 9.8% (s1.1.1.7)."
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 45.0,
+     "unit": "%",
+     "text": "Pre-tax IRR (Table 1-1)."
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.3,
+     "unit": "years",
+     "text": "After-tax payback (pre-tax 3.0 years) (Table 1-1)."
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 234,
+     "unit": "US$M",
+     "text": "Pre-production capital remaining from 2021 onward; total project pre-production capital forecast US$547M, of which US$312M spent by end-2020; 2018 FS estimate was US$392M (s18.1)."
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 201,
+     "unit": "US$M",
+     "text": "LOM sustaining capital including US$66M mine development and US$20M closure (s1.1.1.7, s18.1.3)."
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11,
+     "unit": "years",
+     "text": "LOM 11 years processing 23.5 Mt (s19.1.2)."
+    },
+    {
+     "type": "fs_opex_per_t",
+     "value": 34.35,
+     "unit": "US$/t ore",
+     "text": "Average LOM operating cost: mining 15.34, processing 13.31, G&A 5.69 US$/t (s18.2)."
+    },
+    {
+     "type": "fs_mining_cost",
+     "value": 15.34,
+     "unit": "US$/t ore",
+     "text": "LOM average mining cost (s18.2)."
+    },
+    {
+     "type": "fs_throughput",
+     "value": 2.2,
+     "unit": "Mtpa",
+     "text": "Nominal 6,065 tpd; deposits support 2.2 Mtpa (s1.1.1.2)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 70,
+     "unit": "kt Zn/yr",
+     "text": "Average zinc production per year (contained vs payable not stated; zinc-equivalent 119 kt/yr) (s1.1.1.2)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 1.11,
+     "unit": "US$/lb Zn",
+     "text": "Nexa internal projection curve converging to long-term US$1.11/lb from 2026 (consensus-aligned); the sensitivity table base case shows US$1.26/lb Zn (s1.1.1.7, s19.3)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 0.87,
+     "unit": "US$/lb Pb",
+     "text": "Long-term lead price from 2026 (s19.1.1)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 16.87,
+     "unit": "US$/oz Ag",
+     "text": "Long-term silver price from 2026 (s19.1.1)."
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 3.01,
+     "unit": "US$/lb Cu",
+     "text": "Long-term copper price from 2026 (s19.1.1)."
+    }
+   ],
+   "flags": [
+    "Front matter shows signature date 15 Jan 2021 and amended date 18 Oct 2021; summary text says effective date 'remains September 30, 2021' while tables and cover say 30 Sep 2020 - likely typo.",
+    "Zinc price: long-term US$1.11/lb vs US$1.26/lb Zn shown as base case in sensitivity Table 19-2; capital cost base in Table 19-2 is US$349M vs US$234M remaining capex.",
+    "Inferred Ag 43.0 Moz in summary text vs 42.9 Moz in Table 1-2/11-1.",
+    "Mine has since been commissioned and is operating (see Nexa YE2025 statement); these economics are as of construction."
+   ],
+   "operating": [],
+   "notes": [
+    {
+     "kind": "study_status",
+     "note": "This January 2021 S-K 1300 technical report summary (effective 30 Sep 2020, amended Oct 2021) gives construction-stage economics; Aripuana has since been commissioned and is operating, so its NPV, IRR and capex are historical."
+    },
+    {
+     "kind": "basis",
+     "note": "The headline after-tax NPV of US$356M (9% discount) and IRR of 31.9% exclude about US$312M already spent by end-2020; including sunk capital the NPV at 9% is only US$27M and IRR 9.8%."
+    },
+    {
+     "kind": "price_case",
+     "note": "Prices follow Nexa's internal projection curve converging to long-term US$1.11/lb Zn, US$0.87/lb Pb and US$16.87/oz Ag from 2026."
+    },
+    {
+     "kind": "superseded",
+     "note": "The 2020 reserve (23.5 Mt at 3.66% Zn) and resources in this report are superseded by Nexa's end-2025 statement (34.1 Mt at 4.13% Zn reserve)."
+    }
+   ]
+  }
+ ]
+}
