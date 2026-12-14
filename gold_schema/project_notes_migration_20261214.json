@@ -1,0 +1,2308 @@
+{
+ "notes": [
+  {
+   "project_id": 251,
+   "project_name": "Cinovec",
+   "kind": "study_status",
+   "note": "Headline study economics are from the DFS of December 2025 (technical-report summary in the library).",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 279,
+   "project_name": "Barroso",
+   "kind": "study_status",
+   "note": "Headline study economics are from the Phase 1 DFS of July 2026.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 351,
+   "project_name": "Songwe Hill",
+   "kind": "study_status",
+   "note": "Headline study economics are from the updated DFS of March 2026.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 352,
+   "project_name": "Hemerdon / Tungsten West",
+   "kind": "study_status",
+   "note": "Headline study economics are from the May 2025 plan (Tungsten West). Hemerdon is also one of the tungsten projects.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 254,
+   "project_name": "Keliber",
+   "kind": "study_status",
+   "note": "Headline study economics are from the S-K 1300 technical report summary effective 31 Dec 2024.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 343,
+   "project_name": "Dumont",
+   "kind": "study_status",
+   "note": "Headline study economics are from the 2019 feasibility study.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 250,
+   "project_name": "Chvaletice",
+   "kind": "study_status",
+   "note": "Economics are from a 2026 PEA - not a feasibility study; say so.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 316,
+   "project_name": "Zinnwald",
+   "kind": "study_status",
+   "note": "Economics are from the 2025 PFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 268,
+   "project_name": "Vulcan Lionheart",
+   "kind": "study_status",
+   "note": "Economics are from the 2023 Bridging Engineering Study.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 283,
+   "project_name": "Rovina",
+   "kind": "study_status",
+   "note": "Economics are from the 2022 DFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 319,
+   "project_name": "Skouries",
+   "kind": "study_status",
+   "note": "Economics are from the 2022 FS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 319,
+   "project_name": "Skouries",
+   "kind": "caution",
+   "note": "Eldorado has since revised the capex - the 2022 FS capex is out of date; say so.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 289,
+   "project_name": "Aguablanca",
+   "kind": "study_status",
+   "note": "Economics are from the 2024 PFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 346,
+   "project_name": "Maniry",
+   "kind": "study_status",
+   "note": "Economics are from the 2022 DFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 350,
+   "project_name": "Sarytogan",
+   "kind": "study_status",
+   "note": "Economics are from the October 2026 upstream DFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 340,
+   "project_name": "Viscaria",
+   "kind": "basis",
+   "note": "Economics are from the May 2025 FS; figures are in MSEK (million Swedish kronor) - quote the currency.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 339,
+   "project_name": "Touro / Cobre San Rafael",
+   "kind": "study_status",
+   "note": "Economics are from the 2018 PFS.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 290,
+   "project_name": "Cobre Las Cruces PMR",
+   "kind": "basis",
+   "note": "PRE-TAX figures only - there is no post-tax NPV.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 300,
+   "project_name": "Hautalampi",
+   "kind": "basis",
+   "note": "Economics are from the 2023 PFS, in EUR, with the NPV at a 5% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3381,
+   "project_name": "Georgia Lake",
+   "kind": "basis",
+   "note": "PRE-TAX figures only; economics in US$ (not C$).",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3372,
+   "project_name": "Crawford",
+   "kind": "basis",
+   "note": "Mixed currencies: the NPV is in US$M but the capex is in C$M - state the currency of every figure.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3431,
+   "project_name": "McIlvenna Bay",
+   "kind": "study_status",
+   "note": "The fs_ facts hold the mine life only - the economics are in the summary document.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3489,
+   "project_name": "Wicheeda",
+   "kind": "basis",
+   "note": "Economics are in US$ (not C$).",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3542,
+   "project_name": "NICO",
+   "kind": "basis",
+   "note": "The NPV is at a 7% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3379,
+   "project_name": "Marathon",
+   "kind": "basis",
+   "note": "The NPV is at a 6% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 756,
+   "project_name": "Watershed",
+   "kind": "basis",
+   "note": "DFS November 2026, A$.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 753,
+   "project_name": "Mt Mulgine",
+   "kind": "basis",
+   "note": "PFS September 2026, A$.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 750,
+   "project_name": "Molyhil",
+   "kind": "study_status",
+   "note": "SCOPING study April 2026, A$ - not a feasibility study; say which study figures come from.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 750,
+   "project_name": "Molyhil",
+   "kind": "price_case",
+   "note": "The study uses a STEPPED price assumption - say so.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 752,
+   "project_name": "Mt Lindsay",
+   "kind": "study_status",
+   "note": "SCOPING study September 2026, A$, tin-tungsten project - not a feasibility study; say which study figures come from.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3612,
+   "project_name": "Sangdong",
+   "kind": "basis",
+   "note": "Almonty, 2025 technical report, US$. The NPV is at 5% and covers 'onwards only' (from the valuation date forward) - say so.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3613,
+   "project_name": "Pilot Mountain",
+   "kind": "basis",
+   "note": "Guardian Metal, Nevada; 2026 S-K 1300 PFS, US$.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 333,
+   "project_name": "Borralha",
+   "kind": "study_status",
+   "note": "PEA March 2026, C$ - not a feasibility study; say which study figures come from.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 333,
+   "project_name": "Borralha",
+   "kind": "price_case",
+   "note": "The base case is at the Argus forecast price; the US$1,000/mtu case is in the text.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3529,
+   "project_name": "Mactung",
+   "kind": "study_status",
+   "note": "Fireweed; resource only, no economics - the feasibility study is due in 2027.",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3669,
+   "project_name": "Vicuña",
+   "kind": "basis",
+   "note": "Lundin/BHP; combines Josemaría and Filo del Sol. PEA February 2026, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3669,
+   "project_name": "Vicuña",
+   "kind": "study_status",
+   "note": "Resource only - NO reserve.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3670,
+   "project_name": "Los Azules",
+   "kind": "basis",
+   "note": "McEwen; FS 2025, US$, heap leach. Resource rows are EXCLUSIVE of reserves; contained Cu is in Blb/Mlb - quote the unit.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3671,
+   "project_name": "Taca Taca",
+   "kind": "basis",
+   "note": "First Quantum; December 2025 technical report, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3675,
+   "project_name": "Santo Domingo",
+   "kind": "basis",
+   "note": "Capstone; FS 2024, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3676,
+   "project_name": "Vizcachitas",
+   "kind": "basis",
+   "note": "Los Andes; PFS 2023, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3673,
+   "project_name": "Costa Fuego",
+   "kind": "basis",
+   "note": "Hot Chili; PFS March 2025, US$. Productora, Alice, San Antonio and Cortadera are separate deposit rows.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3672,
+   "project_name": "Marimaca",
+   "kind": "basis",
+   "note": "DFS news release August 2025, US$; oxide SX-EW project.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3679,
+   "project_name": "Pebble",
+   "kind": "basis",
+   "note": "Northern Dynasty; PEA 2023, US$. Figures are RECOVERABLE, not contained, metal - say so.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3507,
+   "project_name": "KSM",
+   "kind": "basis",
+   "note": "Seabridge; PFS 2022, US$. The base NPV is at a 5% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3677,
+   "project_name": "Cascabel / Alpala",
+   "kind": "basis",
+   "note": "SolGold; PFS 2024, US$. Costs are TOTAL cash cost, not C1 - say so.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3678,
+   "project_name": "Warintza",
+   "kind": "basis",
+   "note": "Solaris; PFS November 2025, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3680,
+   "project_name": "Reko Diq",
+   "kind": "basis",
+   "note": "Barrick; FS 2024, US$. Contained Cu is in Mt. The production figure is concentrate output, not annual Cu.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3681,
+   "project_name": "Copper World",
+   "kind": "basis",
+   "note": "Hudbay; DFS September 2026, US$; tonnage in METRIC tonnes.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3682,
+   "project_name": "Florence",
+   "kind": "basis",
+   "note": "Taseko; in-situ copper recovery (ISCR), 2023 report, US$; tonnage in M SHORT TONS.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3682,
+   "project_name": "Florence",
+   "kind": "study_status",
+   "note": "Now producing.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3683,
+   "project_name": "Santa Cruz",
+   "kind": "basis",
+   "note": "Ivanhoe Electric; S-K 1300 PFS September 2026, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3692,
+   "project_name": "Eva Copper",
+   "kind": "basis",
+   "note": "Harmony; S-K 1300 FS 2026, A$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3692,
+   "project_name": "Eva Copper",
+   "kind": "price_case",
+   "note": "The base case is 'Harmony Mid', NPV A$361M; the reserve-price case is lower.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3684,
+   "project_name": "Kharmagtai",
+   "kind": "basis",
+   "note": "Xanadu/Zijin, Mongolia; PFS October 2024, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3685,
+   "project_name": "Caravel",
+   "kind": "basis",
+   "note": "DFS November 2026, A$; NPV at a 7% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3686,
+   "project_name": "Hillside",
+   "kind": "basis",
+   "note": "Rex; OFS (optimised feasibility study) December 2022, A$; NPV at about 5%.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3674,
+   "project_name": "Kalkaroo",
+   "kind": "basis",
+   "note": "Havilah; economics from the 2019 PFS, resource and reserve from the March 2025 clarification; A$. The base rate 7.5% NPV is stored as fs_npv_posttax.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3687,
+   "project_name": "Havieron",
+   "kind": "basis",
+   "note": "Greatland; FS December 2025, in A$ BILLIONS (A$B). Gold-copper project: the primary commodity is gold.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3687,
+   "project_name": "Havieron",
+   "kind": "caution",
+   "note": "Some Greatland reserve rows are TELFER (occurrence 796993), not Havieron - do not mix them.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3688,
+   "project_name": "Winu",
+   "kind": "study_status",
+   "note": "Rio Tinto; resource February 2025, NO study.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3689,
+   "project_name": "Motheo",
+   "kind": "study_status",
+   "note": "Sandfire; PRODUCER - figures from the August 2026 statement.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3690,
+   "project_name": "Nifty",
+   "kind": "basis",
+   "note": "Cyprium; PFS November 2024, A$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3691,
+   "project_name": "Whim Creek",
+   "kind": "basis",
+   "note": "Anax; DFS update February 2026, A$. Cu, Zn, Pb, Au and Ag rows cover copper-dominant AND zinc-dominant domains - read the note, never add them.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3713,
+   "project_name": "Sulphur Springs",
+   "kind": "basis",
+   "note": "Develop; updated DFS October 2025, A$, PRE-TAX only. ZINC-copper project: the primary commodity is zinc.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3720,
+   "project_name": "Jervois",
+   "kind": "basis",
+   "note": "KGL; FS update February 2025, A$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3720,
+   "project_name": "Jervois",
+   "kind": "caution",
+   "note": "The headline reserve metal differs from the reserve table - quote the table.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3718,
+   "project_name": "Yerington",
+   "kind": "basis",
+   "note": "Lion Copper; PFS 2025, US$, NPV at 7%; tonnage in M SHORT TONS.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3718,
+   "project_name": "Yerington",
+   "kind": "price_case",
+   "note": "The headline case is Scenario 1, 'acid sold'.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3719,
+   "project_name": "Altar",
+   "kind": "basis",
+   "note": "Aldebaran; PEA September 2025, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3717,
+   "project_name": "Elizabeth Creek",
+   "kind": "study_status",
+   "note": "Coda; SCOPING-level economics, March 2026, A$, NPV at 7%; Cu-Co-Ag project.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3721,
+   "project_name": "NorthMet",
+   "kind": "basis",
+   "note": "NewRange (PolyMet-Teck); 2018 FS, US$, NPV at 7%, Phase I+II case. Cu-Ni-Co-Pt-Pd-Au rows are in M SHORT TONS; Pt/Pd/Au grades were converted from ppb to g/t.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3486,
+   "project_name": "Yellowhead",
+   "kind": "basis",
+   "note": "Taseko/Trekor; 2025 update, C$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3493,
+   "project_name": "Kwanika-Stardust",
+   "kind": "basis",
+   "note": "NorthWest; PEA 2023, C$, NPV at 7%.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3493,
+   "project_name": "Kwanika-Stardust",
+   "kind": "study_status",
+   "note": "An updated PEA is pending.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3509,
+   "project_name": "Schaft Creek",
+   "kind": "basis",
+   "note": "Teck/Copper Fox; PEA 2021, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3709,
+   "project_name": "Lumwana",
+   "kind": "basis",
+   "note": "Barrick; operating mine - Super Pit expansion FS December 2024, US$.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3709,
+   "project_name": "Lumwana",
+   "kind": "price_case",
+   "note": "Base price US$3.00/lb - NPV8 US$216M; the consensus-price case is in the text.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3710,
+   "project_name": "Kansanshi",
+   "kind": "basis",
+   "note": "First Quantum; operating mine - December 2023 report including S3, NPV at 10%.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3711,
+   "project_name": "Cobre Panama",
+   "kind": "caution",
+   "note": "First Quantum; March 2019 report - the mine is now on CARE AND MAINTENANCE; say so.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3711,
+   "project_name": "Cobre Panama",
+   "kind": "basis",
+   "note": "The only NPV is PRE-TAX at 8.5%, with spent capital treated as sunk.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3712,
+   "project_name": "Khoemacau",
+   "kind": "basis",
+   "note": "MMG; an HKEX Competent Person Report for MMG's 2024 acquisition - the reserve is the consultant's estimate, and NPVs are per mine area.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3714,
+   "project_name": "Mantoverde",
+   "kind": "basis",
+   "note": "Capstone; FS July 2024. Operating, so no IRR; the capex is expansion capex.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3715,
+   "project_name": "Pinto Valley",
+   "kind": "basis",
+   "note": "Capstone; operating mine, 2021 report.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3716,
+   "project_name": "Constancia",
+   "kind": "basis",
+   "note": "Hudbay; operating mine, 2021 report; resources EXCLUSIVE of reserves.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3515,
+   "project_name": "Copper Mountain",
+   "kind": "basis",
+   "note": "Hudbay; operating mine, December 2023 report; capex in C$, cash costs in US$ - keep each currency.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3518,
+   "project_name": "Gibraltar",
+   "kind": "basis",
+   "note": "Taseko/Trekor; operating mine, 2022 report; tonnage in M SHORT TONS. The after-tax NPV is Taseko's 75% share.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3523,
+   "project_name": "Red Chris",
+   "kind": "ownership",
+   "note": "Newcrest (now Newmont) 70% / Imperial 30%.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3523,
+   "project_name": "Red Chris",
+   "kind": "basis",
+   "note": "2021 block cave PFS; NPV at 4.5%, stated as C$ in the summary and US$ elsewhere - say so.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3722,
+   "project_name": "Morenci",
+   "kind": "basis",
+   "note": "Freeport S-K 1300 report, FY2025. Freeport reserve contained metal is RECOVERABLE metal.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3723,
+   "project_name": "Cerro Verde",
+   "kind": "basis",
+   "note": "Freeport S-K 1300 report, FY2024. Freeport reserve contained metal is RECOVERABLE metal.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3724,
+   "project_name": "Grasberg",
+   "kind": "basis",
+   "note": "Freeport S-K 1300 report, FY2022 - the latest; NPVs in US$ BILLIONS. Freeport reserve contained metal is RECOVERABLE metal.",
+   "source_document_id": null,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3726,
+   "project_name": "Black Butte",
+   "kind": "basis",
+   "note": "Sandfire Resources America, Montana. PFS update effective 8 Jul 2026 (report 28 Jul 2026), integrated Johnny Lee + Lowry underground case, US$, METRIC tonnes; all reserves Probable. Johnny Lee and Lowry have different effective dates - quote them.",
+   "source_document_id": 820,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3726,
+   "project_name": "Black Butte",
+   "kind": "caution",
+   "note": "Lowry still needs permits.",
+   "source_document_id": 820,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3726,
+   "project_name": "Black Butte",
+   "kind": "caution",
+   "note": "On 26 Oct 2026 the company began a STRATEGIC REVIEW that may include a sale of the company - mention it when discussing ownership or outlook.",
+   "source_document_id": 821,
+   "paragraph": "p2_copper"
+  },
+  {
+   "project_id": 3754,
+   "project_name": "Kabanga",
+   "kind": "basis",
+   "note": "S-K 1300 FS July 2025 (Lifezone), US$, NPV at 8% (NPV8).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3754,
+   "project_name": "Kabanga",
+   "kind": "basis",
+   "note": "Resources and reserves are on Lifezone's 84% ATTRIBUTABLE basis, while the economics are on a 100% basis - say which basis each figure is on.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3494,
+   "project_name": "Baptiste",
+   "kind": "basis",
+   "note": "PFS 2023 (FPX), US$. Awaruite (nickel-iron alloy) deposit.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3504,
+   "project_name": "Turnagain",
+   "kind": "basis",
+   "note": "PFS 2023 (Giga Metals), US$, NPV at 7%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3375,
+   "project_name": "Shakespeare",
+   "kind": "basis",
+   "note": "FS 2022 (Magna), C$, NPV discount rate 6%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3387,
+   "project_name": "Kenbridge",
+   "kind": "basis",
+   "note": "PEA 2022 (Tartisan), C$, NPV at 5%; costs are per lb nickel-equivalent (NiEq).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3755,
+   "project_name": "Idaho Cobalt",
+   "kind": "basis",
+   "note": "BFS 2020 (Jervois), US$.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3755,
+   "project_name": "Idaho Cobalt",
+   "kind": "caution",
+   "note": "Construction was suspended in 2023 - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3757,
+   "project_name": "Araguaia",
+   "kind": "caution",
+   "note": "Horizonte Minerals has been IN ADMINISTRATION since May 2024 - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3757,
+   "project_name": "Araguaia",
+   "kind": "study_status",
+   "note": "FS dated November 2018, amended 2021, for a ferronickel operation. Capex has since risen to about US$1bn - the study capex is out of date.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3758,
+   "project_name": "Vermelho",
+   "kind": "study_status",
+   "note": "PFS October 2019 (Horizonte), amended 2021. Horizonte is in administration since May 2024.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3759,
+   "project_name": "Tamarack",
+   "kind": "basis",
+   "note": "PEA 2021 (Talon) with three scenarios - the nickel powder case is the one used; NPV at 7%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3759,
+   "project_name": "Tamarack",
+   "kind": "superseded",
+   "note": "Document 847 is the November 2022 resource update, which REPLACES the PEA resource - quote the 2022 resource.",
+   "source_document_id": 847,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3759,
+   "project_name": "Tamarack",
+   "kind": "study_status",
+   "note": "An FS is due (not yet in the library).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 714,
+   "project_name": "NiWest",
+   "kind": "basis",
+   "note": "DFS November 2024 (Alliance), A$.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 714,
+   "project_name": "NiWest",
+   "kind": "caution",
+   "note": "Project 768 is the separate midstream prospectus entry - do not mix the two.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3764,
+   "project_name": "Jaguar",
+   "kind": "superseded",
+   "note": "The May 2025 value-engineering update (Centaurus, US$) is the headline - quote it over the July 2024 FS (document 848).",
+   "source_document_id": 848,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 713,
+   "project_name": "Kalgoorlie Nickel / Goongarrie Hub",
+   "kind": "basis",
+   "note": "PFS July 2023 (Ardea), A$, NPV at 7%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 713,
+   "project_name": "Kalgoorlie Nickel / Goongarrie Hub",
+   "kind": "study_status",
+   "note": "The DFS has been delayed; the PFS is the latest study.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 715,
+   "project_name": "Wingellina",
+   "kind": "basis",
+   "note": "PFS December 2022 (Nico Resources), A$; the resource is the 2016 Metals X estimate - say it is old.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3765,
+   "project_name": "West Musgrave",
+   "kind": "basis",
+   "note": "FS September 2022 (OZ Minerals), A$. NPV at 6.5% real is given as a RANGE - the low end is stored; say it is a range.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3765,
+   "project_name": "West Musgrave",
+   "kind": "caution",
+   "note": "BHP has SUSPENDED the project - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3766,
+   "project_name": "Sunrise",
+   "kind": "superseded",
+   "note": "2018 DFS plus the September 2020 execution plan (document 849), which REPLACES the DFS resource - quote the 2020 resource.",
+   "source_document_id": 849,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3766,
+   "project_name": "Sunrise",
+   "kind": "caution",
+   "note": "The nickel-cobalt plan is shelved; the company now leads with scandium - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3767,
+   "project_name": "Kambalda / Cassini",
+   "kind": "basis",
+   "note": "DFS March 2020 (Mincor), A$, NPV at 7%. Reserves are in document 850.",
+   "source_document_id": 850,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3767,
+   "project_name": "Kambalda / Cassini",
+   "kind": "caution",
+   "note": "Now Wyloo-owned and on care and maintenance - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3768,
+   "project_name": "Mt Thirsty",
+   "kind": "basis",
+   "note": "PFS February 2020 (Conico/Greenstone), A$, cobalt-led; the NPV discount rate is not stated - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3760,
+   "project_name": "Eagle",
+   "kind": "study_status",
+   "note": "Operating mine, owned by Talon since January 2026; latest is the April 2026 report, mine life to 2030.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3761,
+   "project_name": "Ravensthorpe",
+   "kind": "study_status",
+   "note": "First Quantum, 2022 report; the operation is on care and maintenance - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3769,
+   "project_name": "Nova-Bollinger",
+   "kind": "study_status",
+   "note": "IGO FY26 statement; mining is ending in late 2026 - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3770,
+   "project_name": "Hengjaya",
+   "kind": "ownership",
+   "note": "Nickel Industries holds 80%; figures are on a 100% basis.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3770,
+   "project_name": "Hengjaya",
+   "kind": "basis",
+   "note": "February 2026 resource update, split into limonite and saprolite.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3762,
+   "project_name": "Reid",
+   "kind": "study_status",
+   "note": "Canada Nickel; resource only, no economics.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3763,
+   "project_name": "Mann",
+   "kind": "study_status",
+   "note": "Canada Nickel; resource only, no economics.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3763,
+   "project_name": "Mann",
+   "kind": "ownership",
+   "note": "Held 80/20 by Canada Nickel and Noble.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3545,
+   "project_name": "Ferguson Lake",
+   "kind": "study_status",
+   "note": "Resource only, no economics.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3756,
+   "project_name": "Iron Creek",
+   "kind": "study_status",
+   "note": "Cobalt project; resource only, no economics.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3793,
+   "project_name": "Graphite Creek",
+   "kind": "basis",
+   "note": "FS April 2025 (Graphite One) for an INTEGRATED mine plus Ohio anode plant: NPV8 US$5.0bn, capex US$4.9bn - say the economics include the anode plant.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3793,
+   "project_name": "Graphite Creek",
+   "kind": "price_case",
+   "note": "The price is a weighted anode-product price, not a concentrate basket - do not compare it with concentrate prices.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3794,
+   "project_name": "Molo",
+   "kind": "study_status",
+   "note": "NextSource, FS update 2026; producing.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3795,
+   "project_name": "Kilbourne",
+   "kind": "basis",
+   "note": "Titan Mining PEA in the December 2025 Empire State Mines report, NPV at 7%; tonnages in short tons ('k sh tons').",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3795,
+   "project_name": "Kilbourne",
+   "kind": "caution",
+   "note": "The zinc rows of that report sit on the Empire State zinc mine, not on Kilbourne.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3377,
+   "project_name": "Albany",
+   "kind": "basis",
+   "note": "PEA September 2026 (Zentek), NPV at 5%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3377,
+   "project_name": "Albany",
+   "kind": "price_case",
+   "note": "Priced as purified 4N-5N graphite, not concentrate.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3796,
+   "project_name": "Coosa",
+   "kind": "basis",
+   "note": "Westwater S-K 1300 initial assessment 2023; tonnages in SHORT TONS ('k sh tons').",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3796,
+   "project_name": "Coosa",
+   "kind": "caution",
+   "note": "The Kellyton plant DFS is not public.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3310,
+   "project_name": "Miller",
+   "kind": "study_status",
+   "note": "PEA 2016 (Canada Carbon), graphite plus marble - old.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3797,
+   "project_name": "Santa Cruz",
+   "kind": "study_status",
+   "note": "PFS 2020 (South Star).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3365,
+   "project_name": "Bissett Creek",
+   "kind": "study_status",
+   "note": "Expansion PEA 2013 (Northern Graphite) - old.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3798,
+   "project_name": "Okanjande",
+   "kind": "study_status",
+   "note": "PEA July 2023 (Northern Graphite).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3799,
+   "project_name": "Epanko",
+   "kind": "basis",
+   "note": "Updated BFS February 2026 (EcoGraf). NPVs are GEARED (39% debt) and NOMINAL while costs are real 2025 - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3800,
+   "project_name": "Kasiya",
+   "kind": "basis",
+   "note": "DFS April 2026 (Sovereign), RUTILE-led with graphite as a co-product.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3800,
+   "project_name": "Kasiya",
+   "kind": "caution",
+   "note": "The DFS reports PRE-TAX results; the post-tax NPV8 US$1,196M is only in the JORC Table 1 and is called conceptual - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3801,
+   "project_name": "Chilalo",
+   "kind": "study_status",
+   "note": "DFS update 2023 (Evolution).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3801,
+   "project_name": "Chilalo",
+   "kind": "ownership",
+   "note": "The government holds a 16% free-carried interest.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3802,
+   "project_name": "Mahenge",
+   "kind": "basis",
+   "note": "FEED/eDFS update October 2022 (Black Rock), NPV at 10%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3802,
+   "project_name": "Mahenge",
+   "kind": "superseded",
+   "note": "The 2019 eDFS is document 882; the October 2022 update is the latest.",
+   "source_document_id": 882,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3803,
+   "project_name": "Ancuabe",
+   "kind": "basis",
+   "note": "DFS December 2017 (Triton): the headline NPV is PRE-TAX US$298M; there is NO post-tax NPV.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3803,
+   "project_name": "Ancuabe",
+   "kind": "superseded",
+   "note": "The July 2023 update changes only capex and plant size.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3804,
+   "project_name": "Nachu",
+   "kind": "caution",
+   "note": "Magnis was DELISTED in January 2026 - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3805,
+   "project_name": "Bunyu",
+   "kind": "study_status",
+   "note": "Stage 1 FS update 2023 (Volt).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3806,
+   "project_name": "Lindi Jumbo",
+   "kind": "caution",
+   "note": "Walkabout has been IN RECEIVERSHIP since November 2024 - say so. Latest study is the updated DFS 2019.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3807,
+   "project_name": "Montepuez",
+   "kind": "basis",
+   "note": "Battery Minerals 2017 DFS plus a spherical graphite PFS; PRE-TAX.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3808,
+   "project_name": "Siviour",
+   "kind": "basis",
+   "note": "Integrated mine plus anode study August 2023 (Renascor), A$, NPV at 10%. Reserves come from the August 2023 reserve release (document 884).",
+   "source_document_id": 884,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 719,
+   "project_name": "McIntosh",
+   "kind": "ownership",
+   "note": "GCM holds 80%.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 719,
+   "project_name": "McIntosh",
+   "kind": "basis",
+   "note": "PFS June 2025, A$; figures differ between pages of the study - say which figure is quoted.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3809,
+   "project_name": "Kookaburra Gully",
+   "kind": "basis",
+   "note": "PFS October/November 2024 (Lincoln), PRE-TAX only.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 720,
+   "project_name": "Uley 2",
+   "kind": "basis",
+   "note": "DFS financial update December 2023 (Quantum Graphite); the tax basis of the NPV/IRR is NOT STATED - say so.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3810,
+   "project_name": "Munglinup",
+   "kind": "study_status",
+   "note": "DFS January 2020 (Mineral Commodities).",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3811,
+   "project_name": "Springdale-Collie",
+   "kind": "basis",
+   "note": "SCOPING study January 2024 (International Graphite), uncoated-product case; mine and plant capex are stated separately.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 294,
+   "project_name": "Vittangi",
+   "kind": "basis",
+   "note": "DFS July 2021 (Talga), pre-tax only.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 27,
+   "project_name": "Vidalia",
+   "kind": "basis",
+   "note": "Anode plant (no resource rows). DFS April 2023 (Syrah); the middle price case is used.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3812,
+   "project_name": "Mo i Rana anode plant",
+   "kind": "basis",
+   "note": "Anode plant (no resource rows). Mineral Commodities PFS 2020.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3812,
+   "project_name": "Mo i Rana anode plant",
+   "kind": "caution",
+   "note": "Skaland has since been sold.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3813,
+   "project_name": "Tuscaloosa refinery",
+   "kind": "basis",
+   "note": "Volt's refinery (no resource rows): scoping study June 2025 for industrial flake purification, NOT battery anode.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 26,
+   "project_name": "Balama",
+   "kind": "study_status",
+   "note": "Resource/reserve only: Syrah March 2023 statement, still current per Syrah.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3331,
+   "project_name": "Lac-des-Iles",
+   "kind": "study_status",
+   "note": "Resource only: Northern Graphite 2024 report, no reserve.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 3814,
+   "project_name": "Mt Dromedary",
+   "kind": "study_status",
+   "note": "Resource only (Lithium Energy); no economics.",
+   "source_document_id": null,
+   "paragraph": "p3_nico_graphite"
+  },
+  {
+   "project_id": 727,
+   "project_name": "Tabba Tabba",
+   "kind": "study_status",
+   "note": "DFS October 2026 (Wildcat); petalite/tantalum PFS reserve rows are also loaded.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 727,
+   "project_name": "Tabba Tabba",
+   "kind": "price_case",
+   "note": "The base case is US$1,500/t SC6 flat, even though the Fastmarkets curve is labelled 'base case' in one table - quote the flat US$1,500/t case as the base case.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3842,
+   "project_name": "Mt Ida",
+   "kind": "study_status",
+   "note": "SCOPING study November 2026 (Delta) only.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 725,
+   "project_name": "Manna",
+   "kind": "superseded",
+   "note": "Global Lithium has a December 2025 DFS (document 888) and a September 2026 Nova-plant integration study (document 887), which is now the headline - quote document 887.",
+   "source_document_id": 887,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 725,
+   "project_name": "Manna",
+   "kind": "basis",
+   "note": "Reserves come from the September 2026 integration study (document 887).",
+   "source_document_id": 887,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 726,
+   "project_name": "Pilgangoora P2000",
+   "kind": "basis",
+   "note": "PLS: FS summary in the October 2026 FID release plus the June 2024 PFS. Economics are INCREMENTAL expansion economics, not whole-mine - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3843,
+   "project_name": "Kathleen Valley",
+   "kind": "study_status",
+   "note": "Liontown, PRODUCING: economics are from the 2021 DFS plus the September 2026 expansion FID summary with June 2026 resources/reserves, which has NO NPV.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 724,
+   "project_name": "Finniss",
+   "kind": "study_status",
+   "note": "Core restart study May 2025 - NO NPV, free cash flow only.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3844,
+   "project_name": "Ewoyaa",
+   "kind": "study_status",
+   "note": "DFS 2023 (Atlantic).",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3845,
+   "project_name": "Goulamina",
+   "kind": "ownership",
+   "note": "Now owned by Ganfeng and producing; the study is the Firefinch DFS update 2021.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3846,
+   "project_name": "Manono",
+   "kind": "caution",
+   "note": "AVZ DFS 2020. Ownership is disputed with the DRC/Zijin and AVZ is not developing it - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3847,
+   "project_name": "Arcadia",
+   "kind": "ownership",
+   "note": "Now owned by Huayou and producing; the study is the Prospect optimised FS 2021.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3848,
+   "project_name": "Karibib",
+   "kind": "caution",
+   "note": "Lepidico has been IN ADMINISTRATION since December 2024 - say so. The 2023 update includes an Abu Dhabi chemical plant.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3849,
+   "project_name": "Cauchari-Olaroz",
+   "kind": "ownership",
+   "note": "Minera Exar = Lithium Argentina / Ganfeng; PRODUCING.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3849,
+   "project_name": "Cauchari-Olaroz",
+   "kind": "study_status",
+   "note": "The 2026 S-K 1300 report has NO NPV/IRR - the economic section was not updated; say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3850,
+   "project_name": "PPG",
+   "kind": "study_status",
+   "note": "SCOPING study 2026 (Lithium Argentina), 3 phases.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3850,
+   "project_name": "PPG",
+   "kind": "basis",
+   "note": "Post-tax NPV10 US$5.8bn includes RIGI benefits - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 119,
+   "project_name": "Fenix",
+   "kind": "basis",
+   "note": "Rio Tinto (ex-Allkem/Livent/Arcadium) S-K 1300 report of 2023.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 119,
+   "project_name": "Fenix",
+   "kind": "caution",
+   "note": "The report is internally inconsistent: payback 1.2 vs 3.6 years, capex US$1,191M vs US$1,372M - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 123,
+   "project_name": "Sal de Vida",
+   "kind": "basis",
+   "note": "Rio Tinto (ex-Allkem/Livent/Arcadium) S-K 1300 report of 2023; the Stage 1 FS is the headline.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 120,
+   "project_name": "Olaroz",
+   "kind": "basis",
+   "note": "Rio Tinto (ex-Allkem/Livent/Arcadium) S-K 1300 report of 2023; Olaroz declares NO reserves.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 121,
+   "project_name": "Cauchari (Allkem)",
+   "kind": "basis",
+   "note": "Allkem's own Cauchari; Rio Tinto (ex-Allkem/Livent/Arcadium) S-K 1300 report of 2023. Separate from Cauchari-Olaroz (Minera Exar).",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3851,
+   "project_name": "Salar de Atacama (Albemarle)",
+   "kind": "basis",
+   "note": "Albemarle's own Salar de Atacama operation, PFS-level 2026 - separate from SQM's. Contained lithium is in Li metal.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3852,
+   "project_name": "Kachi",
+   "kind": "study_status",
+   "note": "Lake Resources DFS 2023; a 2025 addendum is not loaded.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3852,
+   "project_name": "Kachi",
+   "kind": "basis",
+   "note": "The brine reserve is AFTER process recovery - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3853,
+   "project_name": "Arizaro",
+   "kind": "study_status",
+   "note": "Lithium Chile PFS 2024.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3853,
+   "project_name": "Arizaro",
+   "kind": "basis",
+   "note": "The brine reserve is AFTER process recovery - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3854,
+   "project_name": "Thacker Pass",
+   "kind": "study_status",
+   "note": "Lithium Americas: the December 2024 S-K 1300 report is an updated PRE-FEASIBILITY study.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3854,
+   "project_name": "Thacker Pass",
+   "kind": "basis",
+   "note": "NPV8 US$8.7bn is the 85-year case; US$5.9bn is for years 1-25. Phase 1 capex US$2.93bn.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3855,
+   "project_name": "Rhyolite Ridge",
+   "kind": "basis",
+   "note": "ioneer, April 2026 report, NPV8 US$2.24bn. Boron rows are commodity 1144 in kt H3BO3.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3856,
+   "project_name": "South West Arkansas",
+   "kind": "study_status",
+   "note": "Standard Lithium/Equinor DFS 2025, Smackover brine.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3857,
+   "project_name": "Franklin East Texas",
+   "kind": "study_status",
+   "note": "Standard Lithium/Equinor JV, PEA 2026; the resource is Inferred-heavy - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3858,
+   "project_name": "Angel Island / Clayton Valley",
+   "kind": "basis",
+   "note": "Century, FS January 2026; the NPV covers 40 of 62 years - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3859,
+   "project_name": "Tonopah Flats",
+   "kind": "caution",
+   "note": "ABTC PFS 2025; capex differs between sections (US$2.0bn vs 1.6bn) - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3860,
+   "project_name": "McDermitt",
+   "kind": "study_status",
+   "note": "Jindalee, JORC PFS 2024.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3861,
+   "project_name": "Carolina Lithium",
+   "kind": "caution",
+   "note": "Elevra (ex-Piedmont); project ON HOLD - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3861,
+   "project_name": "Carolina Lithium",
+   "kind": "caution",
+   "note": "DFS TRS amended 2023: NPV US$1,183M in the tables vs US$1,310M in the summary text - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3471,
+   "project_name": "Clearwater",
+   "kind": "basis",
+   "note": "E3 Lithium, Alberta brine PFS 2024; reserves are at the saleable-product point (after process recovery) - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3414,
+   "project_name": "Lake Superior Lithium refinery",
+   "kind": "caution",
+   "note": "Avalon PEA 2024 - an INTERNAL DRA study, not a filed NI 43-101; say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3862,
+   "project_name": "Root",
+   "kind": "study_status",
+   "note": "Green Technology Metals optimised PEA 2025.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3382,
+   "project_name": "Seymour",
+   "kind": "study_status",
+   "note": "Green Technology Metals optimised PEA 2025.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3301,
+   "project_name": "Adina",
+   "kind": "study_status",
+   "note": "Winsome scoping study 2024 (ASX release).",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3867,
+   "project_name": "Grota do Cirilo",
+   "kind": "study_status",
+   "note": "Sigma, PRODUCING. March 2025 NI 43-101 filed with the SEC: new resources, while reserves and economics are carried over. Combined NPV8 US$5.73bn.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3867,
+   "project_name": "Grota do Cirilo",
+   "kind": "caution",
+   "note": "The capex and price tables were images and are missing - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3866,
+   "project_name": "Bandeira",
+   "kind": "study_status",
+   "note": "Lithium Ionic, DFS update October 2025.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3868,
+   "project_name": "Neves",
+   "kind": "basis",
+   "note": "Atlas Lithium, FS-level S-K 1300 2025, NPV at 7%.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3863,
+   "project_name": "Colina",
+   "kind": "study_status",
+   "note": "PLS (ex-Latin Resources), PEA 2023; PLS targets an FS in late 2027.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3865,
+   "project_name": "Wolfsberg",
+   "kind": "basis",
+   "note": "Critical Metals (ex-European Lithium), DFS 2023, NPV at 6%.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3864,
+   "project_name": "San Jose",
+   "kind": "study_status",
+   "note": "Infinity, Spain, updated SCOPING study 2023.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3864,
+   "project_name": "San Jose",
+   "kind": "caution",
+   "note": "Permitting is contested - say so.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 270,
+   "project_name": "Guben converter",
+   "kind": "basis",
+   "note": "Rock Tech, FEL3 engineering study summary May 2023, EUR.",
+   "source_document_id": null,
+   "paragraph": "p4_lithium"
+  },
+  {
+   "project_id": 3882,
+   "project_name": "Platreef",
+   "kind": "study_status",
+   "note": "Ivanhoe; Phase 1 is PRODUCING. The latest study is the IDP25 NI 43-101 report (doc 928) plus its results release (doc 946).",
+   "source_document_id": 928,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3882,
+   "project_name": "Platreef",
+   "kind": "basis",
+   "note": "Phase 2 FS: after-tax NPV8 US$1,393M, IRR 19.8%, capex US$1,243M, 432 koz 4E per year.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3882,
+   "project_name": "Platreef",
+   "kind": "caution",
+   "note": "The Phase 3 PEA figures (NPV8 US$3,195M, 927 koz per year) carry '(Phase 3 PEA)' in the fact text: never mix the Phase 2 FS and Phase 3 PEA figures.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3883,
+   "project_name": "Waterberg",
+   "kind": "study_status",
+   "note": "Platinum Group Metals Ltd; DFS update October 2024: NPV8 US$569M / R11.6bn, IRR 14.2%.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3884,
+   "project_name": "Marikana",
+   "kind": "basis",
+   "note": "Sibanye-Stillwater S-K 1300 report, December 2025. NPV in ZAR M, discounted at about 15.7% real (fs_npv_posttax, rate in the text) - this is an operating-mine valuation. Figures are on a 100% basis (attributable share in the comment).",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3885,
+   "project_name": "Rustenburg (incl. former Kroondal)",
+   "kind": "basis",
+   "note": "Rustenburg including the former Kroondal operation. Sibanye-Stillwater S-K 1300 report, December 2025. NPV in ZAR M, discounted at about 15.7% real (fs_npv_posttax, rate in the text) - this is an operating-mine valuation. Figures are on a 100% basis (attributable share in the comment).",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3887,
+   "project_name": "PPM-Sedibelo-Magazynskraal",
+   "kind": "study_status",
+   "note": "Sedibelo Resources; PFS-level S-K 1300 report of 2021.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3887,
+   "project_name": "PPM-Sedibelo-Magazynskraal",
+   "kind": "caution",
+   "note": "Mining was SUSPENDED in December 2023 (company news, not in the report). Chrome rows (commodity 1110, % Cr2O3) are loaded for this project.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3888,
+   "project_name": "Bokoni",
+   "kind": "study_status",
+   "note": "African Rainbow Minerals; DFS July 2026 - SUMMARY ONLY, a 4-page JSE announcement: NPV R5.9bn nominal, IRR 28%, restart approved.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3889,
+   "project_name": "Tharisa underground",
+   "kind": "study_status",
+   "note": "Tharisa; DFS results PRESENTATION October 2025: IRR >25%. Chrome rows (commodity 1110, % Cr2O3) are loaded for Tharisa.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3889,
+   "project_name": "Tharisa underground",
+   "kind": "caution",
+   "note": "The US$985M NPV10 on the slides is for the WHOLE mine at spot prices.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3890,
+   "project_name": "Bengwenyama",
+   "kind": "study_status",
+   "note": "Southern Palladium; updated PFS October 2026: NPV8 US$1.96bn, peak funding US$329M. Chrome rows (commodity 1110, % Cr2O3) are loaded for this project.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3890,
+   "project_name": "Bengwenyama",
+   "kind": "caution",
+   "note": "The occurrence position is approximate.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3892,
+   "project_name": "Volspruit",
+   "kind": "study_status",
+   "note": "Sylvania; SCOPING-level CPR August 2024 - the posted copy is marked DRAFT.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3893,
+   "project_name": "Bakubung",
+   "kind": "study_status",
+   "note": "Wesizwe; SAMREC CPR 2021 with a valuation, NPV8 R19.1bn.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3891,
+   "project_name": "Karo",
+   "kind": "study_status",
+   "note": "Tharisa, Zimbabwe; CPR April 2025 on the FS.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3891,
+   "project_name": "Karo",
+   "kind": "caution",
+   "note": "Company model NPV8 US$83M, IRR 12.7%; the independent valuation is about zero at 14.4% - quote both. The ~US$1bn figure in company media includes underground and is NOT in the report.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3894,
+   "project_name": "Samapleu-Grata",
+   "kind": "study_status",
+   "note": "Sama Resources / Ivanhoe Electric (West Africa); Ni-Cu project with Pd/Pt credits; PEA 2024, NPV8 US$277M.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3894,
+   "project_name": "Samapleu-Grata",
+   "kind": "basis",
+   "note": "The report gives no PGM basket: there are separate Pd (1119) and Pt (1120) rows, plus Ni/Cu/Co rows.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3886,
+   "project_name": "Stillwater + East Boulder",
+   "kind": "basis",
+   "note": "Sibanye-Stillwater S-K 1300 report, December 2024: NPV5 US$2,126M, an operating-mine valuation. Grades are 2E (Pt+Pd) - never compare them with 4E or 3E grades.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3383,
+   "project_name": "Thunder Bay North",
+   "kind": "study_status",
+   "note": "Clean Air Metals; PEA November 2025, toll-milled, NPV8 C$157.5M after tax. Grades are 2E (Pt+Pd); Ni/Cu/Co rows are loaded.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3368,
+   "project_name": "River Valley",
+   "kind": "study_status",
+   "note": "New Age Metals; PEA 2023, NPV5 C$140M.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3368,
+   "project_name": "River Valley",
+   "kind": "basis",
+   "note": "The report gives no PGM basket: there are separate Pd (1119) and Pt (1120) rows, plus Ni/Cu/Co rows.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3537,
+   "project_name": "Nickel Shaw (ex-Wellgreen)",
+   "kind": "study_status",
+   "note": "Formerly Wellgreen. Nickel Creek Platinum; PFS 2023: NPV5 C$143M, IRR 5.8%, capex C$1.7bn.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3537,
+   "project_name": "Nickel Shaw (ex-Wellgreen)",
+   "kind": "basis",
+   "note": "The report gives no PGM basket: there are separate Pd (1119) and Pt (1120) rows, plus Ni/Cu/Co rows.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3371,
+   "project_name": "Crean Hill",
+   "kind": "study_status",
+   "note": "Magna Mining; PEA 2024 for a Ni-Cu-PGM restart, NPV8 C$194M.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3371,
+   "project_name": "Crean Hill",
+   "kind": "basis",
+   "note": "The report gives no PGM basket: there are separate Pd (1119) and Pt (1120) rows, plus Ni/Cu/Co rows.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 731,
+   "project_name": "Gonneville",
+   "kind": "study_status",
+   "note": "Chalice; PFS + maiden Ore Reserve December 2025: NPV8 A$1.0bn post-tax. Grades are on a 3E basis (Pt+Pd+Au); Ni/Cu/Co rows are loaded.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3916,
+   "project_name": "K.Hill",
+   "kind": "study_status",
+   "note": "Giyani, Botswana; DFS July 2026 for the mine + HPMSM plant: NPV8 US$482M post-tax, about 60 ktpa HPMSM.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3916,
+   "project_name": "K.Hill",
+   "kind": "basis",
+   "note": "Resources are given only in % MnO - never compare MnO with Mn grades.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3286,
+   "project_name": "Battery Hill",
+   "kind": "study_status",
+   "note": "Manganese X; the PFS of November 2026 is a 2-page FACT SHEET (doc 962; the full report is not yet filed): NPV10 US$1.03bn, 128 ktpa HPMSM.",
+   "source_document_id": 962,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3286,
+   "project_name": "Battery Hill",
+   "kind": "superseded",
+   "note": "The 2022 PEA (doc 963) is superseded but loaded.",
+   "source_document_id": 963,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 728,
+   "project_name": "Butcherbird",
+   "kind": "study_status",
+   "note": "Element 25; updated expansion study January 2025: NPV8 A$380M post-tax.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 728,
+   "project_name": "Butcherbird",
+   "kind": "basis",
+   "note": "The product is manganese concentrate, priced in US$/dmtu.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3917,
+   "project_name": "Louisiana HPMSM refinery",
+   "kind": "study_status",
+   "note": "Element 25; FS 2023: NPV8 US$1.16bn post-tax. The refinery buys Butcherbird concentrate - there is no resource.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3917,
+   "project_name": "Louisiana HPMSM refinery",
+   "kind": "caution",
+   "note": "The site position is approximate.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3918,
+   "project_name": "Wandanya",
+   "kind": "study_status",
+   "note": "Black Canyon; SCOPING study December 2026, pre-tax only.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3918,
+   "project_name": "Wandanya",
+   "kind": "basis",
+   "note": "Wandanya's separate iron resource is loaded as commodity 1111 Fe.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3919,
+   "project_name": "Hunan HPMSM plant",
+   "kind": "study_status",
+   "note": "Firebird; FS 2024 to Chinese standards - NO NPV/IRR. The plant uses bought-in ore.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3920,
+   "project_name": "Oakover",
+   "kind": "study_status",
+   "note": "Firebird; updated scoping study 2023: pre-tax NPV8 A$741M.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 250,
+   "project_name": "Chvaletice",
+   "kind": "study_status",
+   "note": "Euro Manganese; the May 2026 PEA loaded EARLIER (doc 384) is still its latest study.",
+   "source_document_id": 384,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 757,
+   "project_name": "Australian Vanadium Project",
+   "kind": "basis",
+   "note": "AVL; BFS 2022, NPV at a 7.5% discount rate.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 757,
+   "project_name": "Australian Vanadium Project",
+   "kind": "caution",
+   "note": "The 20.6% IRR is a GEARED equity IRR; the project IRR is 13.7%.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3922,
+   "project_name": "Murchison",
+   "kind": "study_status",
+   "note": "Technology Metals (TMT) integration study 2022: pre-tax NPV8 A$942M.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3922,
+   "project_name": "Murchison",
+   "kind": "caution",
+   "note": "TMT has since merged into AVL.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 760,
+   "project_name": "Richmond-Julia Creek",
+   "kind": "basis",
+   "note": "RVT; figures are from the independent technical report in its 2022 IPO PROSPECTUS, summarising the 2021 updated PFS: NPV10 A$613M, tax basis not labelled.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3923,
+   "project_name": "Julia Creek",
+   "kind": "study_status",
+   "note": "QEM; scoping study 2024.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3923,
+   "project_name": "Julia Creek",
+   "kind": "caution",
+   "note": "About half the revenue is oil-shale fuel, a contingent resource; later testwork challenged it.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 762,
+   "project_name": "Victory Bore",
+   "kind": "study_status",
+   "note": "Surefire; PFS 2023, pre-tax only, with offshore processing.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3921,
+   "project_name": "Steelpoortdrift",
+   "kind": "study_status",
+   "note": "Vanadium Resources; DFS 2022 (doc 969).",
+   "source_document_id": 969,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3921,
+   "project_name": "Steelpoortdrift",
+   "kind": "caution",
+   "note": "The V-Iron SCOPING study of October 2026 (doc 981) is a different process route from the 2022 DFS (doc 969) - keep them apart.",
+   "source_document_id": 981,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3925,
+   "project_name": "Maracas Menchen",
+   "kind": "study_status",
+   "note": "Largo; PRODUCING. Latest study is the 2024 NI 43-101 life-of-mine plan.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3925,
+   "project_name": "Maracas Menchen",
+   "kind": "caution",
+   "note": "The NPV7 US$1.1bn covers Largo's whole plan including a proposed TiO2 pigment plant. The location is approximate.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3924,
+   "project_name": "Mustavaara",
+   "kind": "study_status",
+   "note": "Strategic Resources; PEA 2021.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3924,
+   "project_name": "Mustavaara",
+   "kind": "basis",
+   "note": "Vanadium is given only in magnetite concentrate, so its rows have NO grade.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3926,
+   "project_name": "Stibnite",
+   "kind": "study_status",
+   "note": "Perpetua; S-K 1300 PFS-level report, March 2026. Gold-antimony deposit: Au rows (1116, g/t Au) are loaded alongside Sb.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3926,
+   "project_name": "Stibnite",
+   "kind": "price_case",
+   "note": "NPV5 US$3.46bn at US$3,250/oz Au and US$10/lb Sb.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3926,
+   "project_name": "Stibnite",
+   "kind": "caution",
+   "note": "Antimony RECOVERED to concentrate is 106 Mlb over the mine life (69 Mlb in years 1-4); payable antimony is 90.5 Mlb. The report's Table 19-10 'total production' of 148.7 Mlb (10.4 Mlb/yr) is Sb CONTAINED in mill feed, not recovered: say so if you quote it.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 710,
+   "project_name": "Hillgrove",
+   "kind": "study_status",
+   "note": "Larvotto; DFS May 2025: NPV8 A$280M post-tax base case. Now producing.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3927,
+   "project_name": "Costerfield",
+   "kind": "study_status",
+   "note": "Alkane (formerly Mandalay); PRODUCING. The September 2026 technical report has NO NPV (producing-issuer exemption) - prices and costs only.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3928,
+   "project_name": "Auld Creek",
+   "kind": "study_status",
+   "note": "Rua Gold, New Zealand; PEA June 2026: NPV5 about US$42M, tax basis unlabelled.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 3928,
+   "project_name": "Auld Creek",
+   "kind": "superseded",
+   "note": "The June 2026 PEA is SUPERSEDED by a November 2026 PFS with a NEGATIVE NPV (about -US$30M) that is not in the library; say so.",
+   "source_document_id": null,
+   "paragraph": "p5_pgm_mvs"
+  },
+  {
+   "project_id": 751,
+   "project_name": "Mt Carbine",
+   "kind": "study_status",
+   "note": "Producing tungsten mine with no study economics in the library - its documents and resource rows are there, but no NPV, IRR or capex (no fs_ facts).",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 749,
+   "project_name": "Dolphin",
+   "kind": "study_status",
+   "note": "Producing tungsten mine with no study economics in the library - its documents and resource rows are there, but no NPV, IRR or capex (no fs_ facts).",
+   "source_document_id": null,
+   "paragraph": "p1_crma_canada_tungsten"
+  }
+ ]
+}
