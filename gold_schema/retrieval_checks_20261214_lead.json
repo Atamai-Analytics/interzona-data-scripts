@@ -1,0 +1,14 @@
+[
+ {"q": "Cannington silver lead mine ore reserve South32 2026", "expect": [1031]},
+ {"q": "McArthur River zinc lead mineral resources Glencore", "expect": [1032]},
+ {"q": "George Fisher Lady Loretta Mount Isa zinc lead reserves", "expect": [1033]},
+ {"q": "Federation zinc lead gold mine Aurelia ore reserve", "expect": [1034]},
+ {"q": "Peak Mines Cobar Aurelia zinc lead resources", "expect": [1035]},
+ {"q": "Lucky Friday silver lead mine technical report NPV Hecla", "expect": [1036, 1047]},
+ {"q": "Greens Creek mine reserves Hecla Alaska", "expect": [1037, 1046]},
+ {"q": "Galena Complex silver lead Americas Gold and Silver technical report", "expect": [1038]},
+ {"q": "Woodlawn restart study NPV Develop copper zinc", "expect": [1039]},
+ {"q": "Rampura Agucha reserves Hindustan Zinc", "expect": [1040]},
+ {"q": "Sindesar Khurd zinc lead silver resources", "expect": [1042]},
+ {"q": "Hecla 10-K 2025 Lucky Friday proven probable reserves silver lead", "expect": [1047]}
+]
