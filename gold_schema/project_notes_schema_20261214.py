@@ -38,11 +38,24 @@ NPV_POST = ["fs_npv_posttax_8pct", "fs_npv_posttax_10pct", "fs_npv_posttax_7_5pc
 NPV_PRE = ["fs_npv_pretax_8pct", "fs_npv_pretax", "fs_npv_pretax_5pct"]
 NPV_UNL = ["fs_npv", "fs_npv_10pct", "fs_npv_7pct", "fs_npv_5pct"]
 def pick(types, alias):
+    # 14 Dec 2026: prefer the figure the study calls its BASE CASE (e.g. South Crofty NPV6%), then the fixed rate order. "base case is 6%" on a
+    # sensitivity row does not count; a US$-equivalent restatement ranks below the study's own currency. When the label has no rate, the rate
+    # in the fact text (NPV6%, 'at a 6% discount rate') is shown.
     order = " ".join(f"WHEN '{t}' THEN {i}" for i, t in enumerate(types))
     tl = ",".join(f"'{t}'" for t in types)
-    return f"""(SELECT x.fact_type || ': ' || x.fact_value_numeric || ' ' || coalesce(x.fact_value_unit,'') FROM docs.extracted_facts x
+    base = ("(x.fact_value_text ~* 'base[- ]?case' AND x.fact_value_text !~* 'base[- ]?case (is|was|uses|of|at|discount rate is) [0-9]'"
+            " AND x.fact_value_text !~* '(not|other than|instead of) the base'"
+            " AND x.fact_value_text !~* '(no|names no|without an?|not a) (single |clear |stated )?base[- ]?case')")
+    rate = ("coalesce(substring(x.fact_value_text from '(?i)([0-9]+(?:\\.[0-9]+)?) ?% (?:real |nominal |post-tax |pre-tax |after-tax )*discount'),"
+            " substring(x.fact_value_text from '(?i)NPV ?\\(?([0-9]+(?:\\.[0-9]+)?) ?%'))")
+    return f"""(SELECT x.fact_type || ': ' || x.fact_value_numeric || ' ' || coalesce(x.fact_value_unit,'')
+                      || CASE WHEN x.fact_type !~ 'pct$' AND {rate} IS NOT NULL THEN ' at ' || {rate} || '%' ELSE '' END
+                      || CASE WHEN {base} THEN ' (study base case)' ELSE '' END
+               FROM docs.extracted_facts x
                WHERE x.document_id = s.document_id AND x.fact_type IN ({tl}) AND x.fact_value_numeric IS NOT NULL
-               ORDER BY CASE x.fact_type {order} END LIMIT 1) AS {alias}"""
+               ORDER BY CASE WHEN {base} THEN 0 ELSE 1 END,
+                        CASE WHEN x.fact_value_text ~* '(US\\$|dollar) equivalent|equivalent of|converted' THEN 1 ELSE 0 END,
+                        CASE x.fact_type {order} END LIMIT 1) AS {alias}"""
 def one(t, alias):
     return f"""(SELECT x.fact_value_numeric || ' ' || coalesce(x.fact_value_unit,'') FROM docs.extracted_facts x
                WHERE x.document_id = s.document_id AND x.fact_type = '{t}' AND x.fact_value_numeric IS NOT NULL LIMIT 1) AS {alias}"""
