@@ -2303,6 +2303,14 @@
    "note": "Producing tungsten mine with no study economics in the library - its documents and resource rows are there, but no NPV, IRR or capex (no fs_ facts).",
    "source_document_id": null,
    "paragraph": "p1_crma_canada_tungsten"
+  },
+  {
+   "project_id": 3888,
+   "project_name": "Bokoni",
+   "kind": "caution",
+   "note": "The full DFS is not public: the library holds only ARM's JSE announcement summarising it (doc 934) - say so. Steady-state output is stated as a RANGE, about 350-400 koz 6E a year; give the range.",
+   "source_document_id": 934,
+   "paragraph": "added 14 Dec 2026 after eval"
   }
  ]
 }
