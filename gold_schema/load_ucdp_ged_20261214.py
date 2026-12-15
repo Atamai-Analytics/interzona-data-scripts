@@ -16,8 +16,11 @@ and can be revised or dropped in the next annual GED release).
 Not loaded: source_article / source_headline / source_original text (news-report wording, not needed).
 
 Usage: python load_ucdp_ged_20261214.py [--dry] | --derive (rebuild core.conflict_proximity only) | --undo
+       python load_ucdp_ged_20261214.py --add-candidate <GEDEvent_vYY_0_M.csv> [--dry]
+         (monthly refresh: adds one new monthly Candidate file to core.ucdp_events - its rows replace any with the same event id - and
+          rebuilds core.conflict_proximity; called by monthly_refresh.py)
 """
-import csv, datetime, io, os, sys
+import csv, datetime, io, os, re, sys
 import psycopg2
 
 TAG = "ucdp_ged_20261214"
@@ -142,11 +145,64 @@ def build_proximity(c):
     print("proximity (rows, any 100km/10y, any 50km/3y):", c.fetchall())
 
 
+def iso3_map(c, countries):
+    iso = {}
+    for name in countries:
+        if name in MANUAL_ISO3:
+            iso[name] = MANUAL_ISO3[name]; continue
+        c.execute("SELECT coalesce(core.iso3_of(%s), core.iso3_of(trim(regexp_replace(%s, '\\s*\\(.*\\)', ''))))", (name, name))
+        iso[name] = (c.fetchone()[0] or "").strip() or None
+    missing = [n for n, v in iso.items() if not v]
+    assert not missing, missing
+    return iso
+
+
+def add_candidate(path):
+    """Adds one monthly UCDP Candidate file (GEDEvent_vYY_0_M.csv): its events replace rows with the same event id, then proximity is rebuilt."""
+    m = re.search(r"GEDEvent_v(\d\d)_0_(\d{1,2})\.csv$", os.path.basename(path), re.I)
+    assert m, f"not a monthly Candidate file name: {path}"
+    label = f"Candidate {m[1]}.0.{int(m[2])}"
+    rows = list(csv.DictReader(open(path, encoding="utf-8")))
+    need = {"id", "relid", "year", "type_of_violence", "where_prec", "latitude", "longitude", "country", "date_start", "date_end", "best"}
+    assert rows and need <= set(rows[0]), f"unexpected columns in {path}"
+    g = connect(); c = g.cursor()
+    c.execute("SELECT count(*) FROM core.ucdp_events WHERE dataset = %s", (label,))
+    if c.fetchone()[0]:
+        print(f"{label} already loaded - nothing to do"); return
+    iso = iso3_map(c, sorted({r["country"] for r in rows}))
+    nul = lambda x: None if x in ("", None) else x
+    vals = [(int(r["id"]), label, True, r["relid"], r["year"], r["type_of_violence"], TYPE[r["type_of_violence"]], nul(r["conflict_new_id"]),
+             r["conflict_name"], r["dyad_name"], r["side_a"], r["side_b"], r["code_status"], r["where_prec"], nul(r["where_coordinates"]),
+             nul(r["adm_1"]), nul(r["adm_2"]), float(r["latitude"]), float(r["longitude"]), r["country"], iso[r["country"]], r["country_id"],
+             r["region"], nul(r["event_clarity"]), nul(r["date_prec"]), r["date_start"][:10], r["date_end"][:10],
+             nul(r["deaths_a"]), nul(r["deaths_b"]), nul(r["deaths_civilians"]), nul(r["deaths_unknown"]), r["best"], nul(r["high"]), nul(r["low"])) for r in rows]
+    c.execute("SELECT count(*) FROM core.ucdp_events WHERE event_id = ANY(%s)", ([v[0] for v in vals],)); replaced = c.fetchone()[0]
+    c.execute("DELETE FROM core.ucdp_events WHERE event_id = ANY(%s)", ([v[0] for v in vals],))
+    from psycopg2.extras import execute_values
+    for i in range(0, len(vals), 1000):
+        execute_values(c, """INSERT INTO core.ucdp_events (event_id, dataset, is_candidate, relid, year, type_of_violence, violence_type, conflict_new_id,
+            conflict_name, dyad_name, side_a, side_b, code_status, where_prec, where_coordinates, adm_1, adm_2, lat, lon, country, iso3, gw_country_id,
+            region, event_clarity, date_prec, date_start, date_end, deaths_a, deaths_b, deaths_civilians, deaths_unknown, best, high, low) VALUES %s""",
+            vals[i:i + 1000])
+    c.execute("UPDATE core.ucdp_events SET geog = ST_SetSRID(ST_MakePoint(lon, lat), 4326)::geography WHERE dataset = %s AND geog IS NULL", (label,))
+    print(f"{label}: {len(vals):,} events ({replaced:,} replaced earlier rows with the same id)")
+    if "--dry" in sys.argv:
+        g.rollback(); print("DRY RUN - rolled back"); return
+    build_proximity(c)
+    c.execute("SELECT string_agg(DISTINCT replace(dataset, 'Candidate ', ''), ', ' ORDER BY replace(dataset, 'Candidate ', '')) FROM core.ucdp_events WHERE is_candidate")
+    rel = c.fetchone()[0]
+    c.execute("""UPDATE core.data_sources SET dataset_name = %s, evidence_date = current_date WHERE source_system = 'UCDP_CANDIDATE_2026'""",
+              (f"UCDP Candidate Events Dataset (preliminary monthly/quarterly releases {rel})",))
+    g.commit(); print("COMMITTED add-candidate", label)
+
+
 def main():
     if "--undo" in sys.argv:
         return undo()
     if "--derive" in sys.argv:
         g = connect(); c = g.cursor(); build_proximity(c); g.commit(); print("COMMITTED derive", TAG); return
+    if "--add-candidate" in sys.argv:
+        return add_candidate(sys.argv[sys.argv.index("--add-candidate") + 1])
 
     best = read_events()
     countries = sorted({v[3]["country"] for v in best.values()})

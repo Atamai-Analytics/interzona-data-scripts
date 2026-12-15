@@ -7,6 +7,10 @@ What it does, in order, and writes a short report to D:\\CriticalMineralsDB\\Doc
      WB_CMO_Historical_Monthly_<YYYY-MM>.xlsx in D:\\CriticalMineralsDB\\Documents\\Market data\\prices before running.
   2. Price ranges: re-publishes markets.price_outlook (critical-minerals-ai/evals/forecast/publish_outlook.py --if-new) when new months loaded.
   3. Coverage: rebuilds core.country_coverage (build_country_coverage.py) so the world coverage map matches the data.
+  3b. Conflict events: downloads any newly published UCDP Candidate monthly file (GEDEvent_vYY_0_M.csv from
+     https://ucdp.uu.se/downloads/candidateged/, CC BY 4.0) into D:\\CriticalMineralsDB\\Global\\UCDP_candidate_monthly and adds it with
+     load_ucdp_ged_20261214.py --add-candidate (rebuilds core.conflict_proximity). UCDP publishes month M some weeks into M+1, so the
+     6th-of-month run usually picks up the month before last. The annual GED release (usually June) needs a full reload by hand.
   4. Review queue: the 25 project / occurrence statuses most worth re-checking this month (moving statuses, highest-profile first,
      least recently touched first). Mark one as checked by updating its status or modified_date; it then drops to the back of the queue.
   5. Follow-ups: outreach rows whose next-action date has passed (Documents\\Outreach\\Outreach_Tracker_*.xlsx).
@@ -112,6 +116,54 @@ if RUN:
     if code != 0: todo.append("Coverage rebuild failed - see the error above.")
 else:
     report.append("- Not rebuilt (dry run).")
+
+# ---- 3b. conflict events (UCDP Candidate monthly files) -----------------------------------------------------------------------------
+report.append("\n## 3b. Conflict events (UCDP Candidate monthly files)")
+UCDP_URL = "https://ucdp.uu.se/downloads/candidateged/GEDEvent_v{yy:02d}_0_{m}.csv"
+UCDP_DIR = r"D:\CriticalMineralsDB\Global\UCDP_candidate_monthly"
+try:
+    import urllib.request, urllib.error
+    cur.execute("SELECT DISTINCT dataset FROM core.ucdp_events WHERE is_candidate")
+    got = sorted((int(m[1]), int(m[2])) for d, in cur.fetchall() if (m := re.match(r"Candidate (\d\d)\.0\.(\d+)$", d)))
+    admin.commit()  # end the read transaction before the child loader changes these tables
+    yy, mm = got[-1] if got else (26, 10)
+    report.append(f"- Latest monthly Candidate release loaded: {yy:02d}.0.{mm} (20{yy:02d}-{mm:02d}).")
+    last_month = TODAY.replace(day=1) - datetime.timedelta(days=1)
+    loaded_any = False
+    while True:
+        yy, mm = (yy + 1, 1) if mm == 12 else (yy, mm + 1)
+        if (2000 + yy, mm) > (last_month.year, last_month.month):
+            break
+        url = UCDP_URL.format(yy=yy, m=mm)
+        dest = os.path.join(UCDP_DIR, os.path.basename(url))
+        if not os.path.exists(dest):
+            req = urllib.request.Request(url, headers={"User-Agent": "interzona-monthly-refresh"}, method="GET" if RUN else "HEAD")
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    data = r.read() if RUN else b""
+            except urllib.error.HTTPError as e:
+                if e.code != 404: raise
+                report.append(f"- {os.path.basename(url)} (20{yy:02d}-{mm:02d}) not published yet.")
+                month_end = (datetime.date(2000 + yy, mm, 1) + datetime.timedelta(days=32)).replace(day=1)
+                if (TODAY - month_end).days > 75:
+                    todo.append(f"UCDP Candidate file for 20{yy:02d}-{mm:02d} still missing after 75 days - check https://ucdp.uu.se/downloads/ for a new file name.")
+                break
+            if not RUN:
+                report.append(f"- {os.path.basename(url)} (20{yy:02d}-{mm:02d}) is published - would download and load."); continue
+            os.makedirs(UCDP_DIR, exist_ok=True)
+            open(dest, "wb").write(data)
+        if not RUN:
+            report.append(f"- {os.path.basename(dest)} already downloaded - would load."); continue
+        code, out = run([PY, "load_ucdp_ged_20261214.py", "--add-candidate", dest], HERE, timeout=3600)
+        tail = [l for l in out.splitlines() if l.strip()][-3:]
+        report.append(f"- {os.path.basename(dest)}: exit {code}: " + " | ".join(tail))
+        if code != 0:
+            todo.append(f"UCDP Candidate load failed for {os.path.basename(dest)} - see section 3b."); break
+        loaded_any = True
+    if loaded_any:
+        cur.execute("SELECT max(as_of)::text FROM core.conflict_proximity"); report.append(f"- Conflict figures now run to {cur.fetchone()[0]}.")
+except Exception as e:
+    report.append(f"- ERROR: {e}"); todo.append("UCDP Candidate step failed - see section 3b.")
 
 # ---- 4. review queue ----------------------------------------------------------------------------------------------------------------
 report.append("\n## 4. Status review queue (25 to re-check this month)")
