@@ -9,7 +9,7 @@ What it does, in order, and writes a short report to D:\\CriticalMineralsDB\\Doc
   3. Coverage: rebuilds core.country_coverage (build_country_coverage.py) so the world coverage map matches the data.
   3b. Conflict events: downloads any newly published UCDP Candidate monthly file (GEDEvent_vYY_0_M.csv from
      https://ucdp.uu.se/downloads/candidateged/, CC BY 4.0) into D:\\CriticalMineralsDB\\Global\\UCDP_candidate_monthly and adds it with
-     load_ucdp_ged_20261214.py --add-candidate (rebuilds core.conflict_proximity). UCDP publishes month M some weeks into M+1, so the
+     load_ucdp_ged_20261214.py --add-candidate (rebuilds core.conflict_proximity), then build_conflict_exposure.py. UCDP publishes month M some weeks into M+1, so the
      6th-of-month run usually picks up the month before last. The annual GED release (usually June) needs a full reload by hand.
   4. Review queue: the 25 project / occurrence statuses most worth re-checking this month (moving statuses, highest-profile first,
      least recently touched first). Mark one as checked by updating its status or modified_date; it then drops to the back of the queue.
@@ -162,6 +162,11 @@ try:
         loaded_any = True
     if loaded_any:
         cur.execute("SELECT max(as_of)::text FROM core.conflict_proximity"); report.append(f"- Conflict figures now run to {cur.fetchone()[0]}.")
+        admin.commit()
+        code, out = run([PY, "build_conflict_exposure.py"], HERE, timeout=1800)  # mineral shares near conflict (supply_risk)
+        report.append(f"- Rebuilt mineral conflict exposure: exit {code}: " + " | ".join([l for l in out.splitlines() if l.strip()][-1:]))
+        if code != 0:
+            todo.append("build_conflict_exposure.py failed after the UCDP load - see section 3b.")
 except Exception as e:
     report.append(f"- ERROR: {e}"); todo.append("UCDP Candidate step failed - see section 3b.")
 
