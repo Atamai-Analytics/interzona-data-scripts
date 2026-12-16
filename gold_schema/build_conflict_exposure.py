@@ -58,7 +58,7 @@ INACTIVE = r"^(inactive|c&m|cm|c|care.*|suspended|s|closed|in development|develo
 VAGUE_SQL = ("(coalesce(cp.location_precision,'') IN ('REGIONAL','UNRELIABLE') OR cp.site_id IS NULL"
              " OR o.name ~* '^(mines?|plants?|refiner(y|ies)|smelters?) in .*\\m(province|region|regional state|state|oblast|governorate|department|county)\\M')")
 # Known source errors left out of the sums (not fixed in the source table).
-EXCLUDE = "NOT (fc.commodity_name = 'Silver' AND fc.annual_capacity >= 1e6)"  # Red Dog silver line: 6,500,000 t (USGS US facilities 2026)
+EXCLUDE = "TRUE"  # was the Red Dog silver line (6,500,000 'mt' = troy ounces); fixed in the table by fix_red_dog_silver_20261215.py
 
 DDL = """
 CREATE TABLE IF NOT EXISTS markets.mineral_conflict_exposure (
