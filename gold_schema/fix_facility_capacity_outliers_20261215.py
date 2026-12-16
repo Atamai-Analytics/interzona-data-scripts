@@ -73,6 +73,7 @@ c = g.cursor()
 c.execute("""CREATE TABLE IF NOT EXISTS core.facility_capacity_fixes (
     fix_id serial PRIMARY KEY, facility_capacity_id int NOT NULL, source_row_id text, old_capacity numeric, old_basis text, old_notes text,
     new_capacity numeric, new_basis text, new_notes text, reason text, tag text, fixed_at timestamptz DEFAULT now())""")
+c.execute("ALTER TABLE core.facility_capacity_fixes ADD COLUMN IF NOT EXISTS source_system text")  # loaders re-apply fixes by source_system + source_row_id (capacity_checks.py)
 if undo:
     c.execute("""UPDATE core.facility_capacity f SET annual_capacity = x.old_capacity, capacity_basis = x.old_basis, capacity_notes = x.old_notes
                  FROM core.facility_capacity_fixes x WHERE x.tag = %s AND x.facility_capacity_id = f.facility_capacity_id""", (TAG,))
@@ -90,8 +91,8 @@ else:
         old = f"was {ov:,.0f} {ob or 'no basis'}" if ov is not None else "was empty"
         nn = ((on + "; ") if on else "") + f"Interzona fix 15 Dec 2026: {reason} ({old})"
         c.execute("UPDATE core.facility_capacity SET annual_capacity = %s, capacity_basis = %s, capacity_notes = %s WHERE facility_capacity_id = %s", (nv, nb, nn, fid))
-        c.execute("""INSERT INTO core.facility_capacity_fixes (facility_capacity_id, source_row_id, old_capacity, old_basis, old_notes, new_capacity, new_basis, new_notes, reason, tag)
-                     VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""", (fid, rid, ov, ob, on, nv, nb, nn, reason, TAG))
+        c.execute("""INSERT INTO core.facility_capacity_fixes (facility_capacity_id, source_system, source_row_id, old_capacity, old_basis, old_notes, new_capacity, new_basis, new_notes, reason, tag)
+                     SELECT %s, source_system, %s,%s,%s,%s,%s,%s,%s,%s,%s FROM core.facility_capacity WHERE facility_capacity_id = %s""", (fid, rid, ov, ob, on, nv, nb, nn, reason, TAG, fid))
         print(f"{fid}\t{rid}\t{com}\t{ov}\t{ob}\t->\t{nv}\t{nb}")
     print("fixed", len([f for f in FIXES if f[0] not in done]), "| already fixed", len(done))
 if dry: g.rollback(); print("dry run - rolled back")

@@ -14,6 +14,7 @@ import os, re, sys, time, csv, collections
 import pandas as pd
 import psycopg2
 from psycopg2.extras import execute_values
+from capacity_checks import reapply_logged_fixes
 
 DRY = "--dry" in sys.argv
 TAG = "migration_usgs_facilities_20261015"
@@ -174,6 +175,7 @@ for fid, oid in occ_of.items():
 execute_values(c, """INSERT INTO core.facility_capacity (occurrence_id, commodity_id, commodity_name, commodity_group, feature_type, facility_stage, phase, product_form, product_descriptor, annual_capacity,
                      capacity_unit, capacity_basis, capacity_notes, shared_with_rows, facility_status, multiple_commodities, multiple_products, data_year, source_system, source_row_id, footnote, source_urls, created_by)
                      VALUES %s""", cap, page_size=1000)
+log("logged capacity fixes re-applied", reapply_logged_fixes(c, SRC))
 log("capacity rows", len(cap))
 
 # ---------------------------------------------------------------- ownership

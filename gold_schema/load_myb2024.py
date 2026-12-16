@@ -12,6 +12,7 @@ Usage: python -P load_myb2024.py [--dry]
 import collections, csv, difflib, os, re, sys, time, unicodedata
 import pandas as pd, psycopg2
 from psycopg2.extras import execute_values
+from capacity_checks import reapply_logged_fixes
 
 DRY = "--dry" in sys.argv
 SRC, TAG = "USGS_MYB2024", "migration_usgs_myb2024_20261111"
@@ -207,6 +208,7 @@ execute_values(c, "INSERT INTO core.external_ids (entity_type, entity_id, source
 execute_values(c, """INSERT INTO core.facility_capacity (occurrence_id, commodity_id, commodity_name, commodity_group, feature_type, facility_stage, phase, product_form,
                      product_descriptor, annual_capacity, capacity_unit, capacity_basis, capacity_notes, shared_with_rows, facility_status, multiple_commodities,
                      multiple_products, data_year, source_system, source_row_id, footnote, source_urls, created_by) VALUES %s""", cap, page_size=1000)
+log("logged capacity fixes re-applied", reapply_logged_fixes(c, SRC))
 c.execute("SELECT company_id, name, short_name FROM core.companies WHERE is_active")
 SUFFIX = r"\b(inc|incorporated|corp|corporation|ltd|limited|llc|plc|company|co|holdings|group|the|lp|sa|nv|ag|pty|spa|s a)\b"
 nz = lambda v: re.sub(r"\s+", " ", re.sub(SUFFIX, " ", re.sub(r"[^a-z0-9 ]+", " ", (v or "").lower()))).strip()

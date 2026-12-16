@@ -18,6 +18,7 @@ Idempotent per source id. Usage: python -P load_usgs_regional_gis.py <CHINA|SWAS
 """
 import os, re, sys, time, csv, collections, difflib, warnings
 import pandas as pd, pyogrio, psycopg2
+from capacity_checks import thousand_label, reapply_logged_fixes
 from psycopg2.extras import execute_values
 warnings.filterwarnings("ignore")
 
@@ -351,6 +352,8 @@ for (name, lat, lon), grp in fdf.groupby(["name", "lat", "lon"], sort=False):
     for r in grp.itertuples():
         uk = (r.unit or "").strip().lower()
         unit, mult = UNIT.get(uk, (r.unit, 1))
+        mult, tl_note = thousand_label(r.comm, r.cap, unit, mult, f"{r.prod or ''} {r.desc or ''}")
+        if tl_note: r = r._replace(notes=f"{r.notes + '; ' if r.notes else ''}{tl_note}")
         capv = r.cap * mult if r.cap is not None else None
         notsand = "sand" not in (r.comm or "").lower()
         implausible = capv is not None and unit == "mt" and (capv >= 1e9 or (notsand and capv >= 1.5e8) or
@@ -360,7 +363,7 @@ for (name, lat, lon), grp in fdf.groupby(["name", "lat", "lon"], sort=False):
             capv = None
         long_unit = isinstance(unit, str) and len(unit) > 20
         if long_unit: unit = unit[:20]
-        nt = "; ".join(x for x in [r.notes and f"notes: {r.notes}", f"published unit: {r.unit}" if (mult != 1 or long_unit) else None,
+        nt = "; ".join(x for x in [r.notes and f"notes: {r.notes}", f"published unit: {r.unit}" if (mult != 1 or long_unit or tl_note) else None,
                                    f"descriptor: {r.desc}" if r.desc else None] if x) or None
         shared = [x.strip() for x in (r.shared or "").split(",") if x.strip()]
         cids = commodity_ids(r.comm) if r.comm else []
@@ -411,6 +414,7 @@ execute_values(c, "INSERT INTO core.external_ids (entity_type, entity_id, source
 execute_values(c, """INSERT INTO core.facility_capacity (occurrence_id, commodity_id, commodity_name, commodity_group, feature_type, facility_stage, phase, product_form,
                      product_descriptor, annual_capacity, capacity_unit, capacity_basis, capacity_notes, shared_with_rows, facility_status, multiple_commodities,
                      multiple_products, data_year, source_system, source_row_id, footnote, source_urls, created_by) VALUES %s""", cap, page_size=1000)
+log("logged capacity fixes re-applied", reapply_logged_fixes(c, SRC))
 c.execute("SELECT company_id, name, short_name FROM core.companies WHERE is_active")
 SUFFIX = r"\b(inc|incorporated|corp|corporation|ltd|limited|llc|plc|company|co|holdings|group|the|lp|sa|nv|ag|pty|spa|s a)\b"
 nz = lambda v: re.sub(r"\s+", " ", re.sub(SUFFIX, " ", re.sub(r"[^a-z0-9 ]+", " ", (v or "").lower()))).strip()

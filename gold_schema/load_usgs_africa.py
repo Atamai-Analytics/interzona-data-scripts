@@ -20,6 +20,7 @@ Idempotent per source id (external ids already present are skipped).  Usage: pyt
 """
 import os, re, sys, time, csv, collections, difflib, warnings
 import pyogrio, psycopg2
+from capacity_checks import thousand_label, reapply_logged_fixes
 from psycopg2.extras import execute_values
 warnings.filterwarnings("ignore")
 
@@ -229,9 +230,10 @@ for (name, lat, lon), grp in f.groupby(["FeatureNam", "Latitude", "Longitude"], 
     for _, r in grp.iterrows():
         unit, mult = UNIT.get(s(r.DsgAttr08) or "", (s(r.DsgAttr08), 1))
         val = r.DsgAttr07 if r.DsgAttr07 is not None and r.DsgAttr07 == r.DsgAttr07 and r.DsgAttr07 >= 0 else None
+        mult, tl_note = thousand_label(s(r.DsgAttr02), float(val) if val is not None else None, unit, mult, s(r.DsgAttr03))
         notes = s(r.DsgAttr09) or ""
         nt = "; ".join(x for x in ["estimated" if "e" in notes else None, "capacity shared with other facilities" if "c" in notes else None,
-                                   f"published unit: {r.DsgAttr08}" if mult != 1 else None] if x) or None
+                                   f"published unit: {r.DsgAttr08}" if (mult != 1 or tl_note) else None, tl_note] if x) or None
         shared = [x.strip() for x in (s(r.DsgAttr10) or "").split(",") if x.strip()]
         cids = commodity_ids(r.DsgAttr02) if s(r.DsgAttr02) else []
         rowno[r.FeatureUID] = rowno.get(r.FeatureUID, 0) + 1; rid = f"{r.FeatureUID}-{rowno[r.FeatureUID]}"
@@ -251,6 +253,7 @@ for (name, lat, lon), grp in f.groupby(["FeatureNam", "Latitude", "Longitude"], 
 execute_values(c, """INSERT INTO core.facility_capacity (occurrence_id, commodity_id, commodity_name, commodity_group, feature_type, facility_stage, phase, product_form,
                      product_descriptor, annual_capacity, capacity_unit, capacity_basis, capacity_notes, shared_with_rows, facility_status, multiple_commodities,
                      multiple_products, data_year, source_system, source_row_id, footnote, source_urls, created_by) VALUES %s""", cap, page_size=1000)
+log("logged capacity fixes re-applied", reapply_logged_fixes(c, SRC))
 log("facilities", {k: v for k, v in stats.items() if "facilit" in k}, "| capacity rows", len(cap))
 
 # ------------------------------------------------------------------ 3. exploration (WMED)

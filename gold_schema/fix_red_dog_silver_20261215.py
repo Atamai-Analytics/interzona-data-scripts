@@ -28,6 +28,13 @@ if undo:
 else:
     c.execute("UPDATE core.facility_capacity SET annual_capacity = %s, capacity_notes = %s WHERE facility_capacity_id = %s AND annual_capacity = %s", (NEW, NOTE, ID, OLD))
 print("rows changed:", c.rowcount)
+# log it with the other capacity fixes so loaders re-apply it (capacity_checks.reapply_logged_fixes)
+c.execute("DELETE FROM core.facility_capacity_fixes WHERE tag = 'fix_red_dog_silver_20261215'")
+if not undo:
+    c.execute("""INSERT INTO core.facility_capacity_fixes (facility_capacity_id, source_system, source_row_id, old_capacity, old_basis, old_notes, new_capacity, new_basis, new_notes, reason, tag)
+                 SELECT facility_capacity_id, source_system, source_row_id, %s, capacity_basis, NULL, annual_capacity, capacity_basis, capacity_notes,
+                        '6,500,000 mt is 6.5 million troy ounces (Red Dog 2024 silver output) -> 202.2 t', 'fix_red_dog_silver_20261215'
+                 FROM core.facility_capacity WHERE facility_capacity_id = %s""", (OLD, ID))
 c.execute("SELECT annual_capacity, capacity_unit, capacity_notes FROM core.facility_capacity WHERE facility_capacity_id = %s", (ID,)); print("after:", c.fetchone())
 if dry: g.rollback(); print("dry run - rolled back")
 else: g.commit()
