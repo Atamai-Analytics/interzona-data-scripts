@@ -17,6 +17,8 @@ Tables (new):
 - core.occurrence_water_risk occurrence -> string_id + pfaf_id (point in polygon).
 
 Rollback: python water_risk_aqueduct_20261201.py --undo
+Occurrences whose position_accuracy is REGIONAL or UNRELIABLE (country/province placeholders, see
+fix_placeholder_positions_20261218.py) are never linked: their point is not the site.
 Usage: python water_risk_aqueduct_20261201.py [--dry | --undo | --link-only]
 """
 import io, json, os, re, sys, time
@@ -204,7 +206,8 @@ c.execute("TRUNCATE core.occurrence_water_risk")
 c.execute("""INSERT INTO core.occurrence_water_risk (occurrence_id, string_id, pfaf_id)
              SELECT DISTINCT ON (o.occurrence_id) o.occurrence_id, u.string_id, u.pfaf_id
              FROM core.occurrences o JOIN core.water_risk_units u ON ST_Intersects(u.geom, o.geom)
-             WHERE o.is_active AND o.geom IS NOT NULL ORDER BY o.occurrence_id, u.area_km2""")
+             WHERE o.is_active AND o.geom IS NOT NULL AND coalesce(o.position_accuracy, '') NOT IN ('REGIONAL', 'UNRELIABLE')
+             ORDER BY o.occurrence_id, u.area_km2""")
 print("occurrences linked", c.rowcount, round(time.time() - t0), "s")
 c.execute("CREATE INDEX IF NOT EXISTS occurrence_water_risk_sid_idx ON core.occurrence_water_risk (string_id)")
 g.commit()

@@ -15,6 +15,8 @@ Tables
   (distance_m 0 = inside), from both layers.
 
 Rollback: python mine_footprints_20261129.py --undo  (drops both tables and the two data_sources rows).
+Occurrences whose position_accuracy is REGIONAL or UNRELIABLE (country/province placeholders, see
+fix_placeholder_positions_20261218.py) are never linked: their point is not the site.
 Usage: python mine_footprints_20261129.py [--dry | --undo | --link-only]
 """
 import io, os, sys, time
@@ -175,7 +177,7 @@ for ss, extra in [("XU_SURFACE_MINING_2025", ""),
                   SELECT o.occurrence_id, f.footprint_id, round(ST_Distance(o.geog, f.geom::geography)::numeric, 0)
                   FROM core.occurrences o JOIN core.mine_footprints f
                     ON f.source_system = %s AND ST_DWithin(f.geom::geography, o.geog, 1000)
-                  WHERE o.is_active AND o.geog IS NOT NULL {extra}""", (ss,))
+                  WHERE o.is_active AND o.geog IS NOT NULL AND coalesce(o.position_accuracy, '') NOT IN ('REGIONAL', 'UNRELIABLE') {extra}""", (ss,))
     print(ss, "links", c.rowcount, round(time.time() - t0), "s")
 c.execute("CREATE INDEX IF NOT EXISTS occurrence_footprints_fp_idx ON core.occurrence_footprints (footprint_id)")
 g.commit()

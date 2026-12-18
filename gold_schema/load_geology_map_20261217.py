@@ -24,6 +24,8 @@ Tables (new):
 - core.occurrence_geology_map occurrence_id -> unit_id + polygon_id (point in polygon; smallest polygon if overlapping).
 Numeric ages for GA and EGDI come from ICS age names via geologic_timescale.py; SGMC and Alaska carry their own MIN_MA / MAX_MA.
 
+Occurrences whose position_accuracy is REGIONAL or UNRELIABLE (country/province placeholders, see
+fix_placeholder_positions_20261218.py) are never linked: their point is not the site.
 Usage: python load_geology_map_20261217.py [--dry] [--only GA,EGDI,SGMC,AK,CA] | --link-only | --undo | --undo-source CA
 With --only CA (a source added after the first full load) occurrences already linked keep their link; only unlinked ones are linked
 to the new source (a full --link-only re-link would give the same answer, as the smallest polygon wins, but takes much longer).
@@ -421,7 +423,7 @@ def link_missing(g, c, sss):
     c.execute("""INSERT INTO core.occurrence_geology_map (occurrence_id, unit_id, polygon_id)
                  SELECT DISTINCT ON (o.occurrence_id) o.occurrence_id, p.unit_id, p.polygon_id
                  FROM core.occurrences o JOIN core.geology_map_polygons p ON ST_Intersects(p.geom, o.geom) AND p.source_system = ANY(%s)
-                 WHERE o.is_active AND o.geom IS NOT NULL
+                 WHERE o.is_active AND o.geom IS NOT NULL AND coalesce(o.position_accuracy, '') NOT IN ('REGIONAL', 'UNRELIABLE')
                    AND NOT EXISTS (SELECT 1 FROM core.occurrence_geology_map m WHERE m.occurrence_id = o.occurrence_id)
                  ORDER BY o.occurrence_id, ST_Area(p.geom)""", (sss,))
     print("occurrences newly linked", c.rowcount, round(time.time() - t0), "s")
@@ -434,7 +436,8 @@ def link(g, c):
     c.execute("""INSERT INTO core.occurrence_geology_map (occurrence_id, unit_id, polygon_id)
                  SELECT DISTINCT ON (o.occurrence_id) o.occurrence_id, p.unit_id, p.polygon_id
                  FROM core.occurrences o JOIN core.geology_map_polygons p ON ST_Intersects(p.geom, o.geom)
-                 WHERE o.is_active AND o.geom IS NOT NULL ORDER BY o.occurrence_id, ST_Area(p.geom)""")
+                 WHERE o.is_active AND o.geom IS NOT NULL AND coalesce(o.position_accuracy, '') NOT IN ('REGIONAL', 'UNRELIABLE')
+                 ORDER BY o.occurrence_id, ST_Area(p.geom)""")
     print("occurrences linked", c.rowcount, round(time.time() - t0), "s")
     c.execute("CREATE INDEX IF NOT EXISTS occurrence_geology_map_unit_idx ON core.occurrence_geology_map (unit_id)")
     c.execute("GRANT SELECT ON core.geology_map_units, core.geology_map_polygons, core.occurrence_geology_map TO cm_app_readonly")
