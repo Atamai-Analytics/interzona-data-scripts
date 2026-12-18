@@ -11,6 +11,10 @@ D:/CriticalMineralsDB/Global/Geology):
                           doi:10.5066/F7WH2N65), CC0. SGMC_Geology polygons + Units / Age / Lithology tables.
 - USGS_AK_SIM3340         USGS Geologic Map of Alaska (Wilson, Hults, Mull and Karl 2015, SIM 3340, doi:10.3133/sim3340), public domain.
                           AKStategeol_poly (detailed) + nsaunits (source-map unit descriptions) + nsaage / nsalith (state-unit ages, lithology).
+- GSC_CANADA_5M           Geological Survey of Canada, Geological Map of Canada 1:5 000 000 (Wheeler et al. 1996, Map 1860A,
+                          doi:10.4095/208175), Open Government Licence - Canada (open.canada.ca record 4c9f59d6-667f-8285-a75d-25ac73d61e9b;
+                          licence checked + loaded 18 Dec 2026 on user OK "Load Canada"). Roxcan polygons (EPSG:3978); no unit names, so the
+                          name is built from age + rock type + geological province; offshore polygons skipped. Coarse: only fills occurrences no finer map covers.
 
 Tables (new):
 - core.geology_map_units     one row per map unit: source_system, unit_key, region, source_area (state / contributing survey), unit_label,
@@ -20,7 +24,9 @@ Tables (new):
 - core.occurrence_geology_map occurrence_id -> unit_id + polygon_id (point in polygon; smallest polygon if overlapping).
 Numeric ages for GA and EGDI come from ICS age names via geologic_timescale.py; SGMC and Alaska carry their own MIN_MA / MAX_MA.
 
-Usage: python load_geology_map_20261217.py [--dry] [--only GA,EGDI,SGMC,AK] | --link-only | --undo
+Usage: python load_geology_map_20261217.py [--dry] [--only GA,EGDI,SGMC,AK,CA] | --link-only | --undo | --undo-source CA
+With --only CA (a source added after the first full load) occurrences already linked keep their link; only unlinked ones are linked
+to the new source (a full --link-only re-link would give the same answer, as the smallest polygon wins, but takes much longer).
 """
 import io, os, re, sys, time, json
 import pandas as pd
@@ -33,7 +39,9 @@ from geologic_timescale import age_range, pretty
 DRY = "--dry" in sys.argv
 UNDO = "--undo" in sys.argv
 LINK_ONLY = "--link-only" in sys.argv
-ONLY = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else ["GA", "EGDI", "SGMC", "AK"]
+ONLY = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else ["GA", "EGDI", "SGMC", "AK", "CA"]
+UNDO_SOURCE = sys.argv[sys.argv.index("--undo-source") + 1] if "--undo-source" in sys.argv else None
+ADDED_LATER = {"CA"}  # loaded after the first full run: link only occurrences without a link
 HERE = os.path.dirname(os.path.abspath(__file__))
 TAG = "load_geology_map_20261217"
 G = "D:/CriticalMineralsDB/Global/Geology/"
@@ -41,6 +49,7 @@ GA_SHP = G + "GA_Australia_1M/unz/shapefiles/GeologicUnitPolygons1M.shp"
 EGDI_GPKG = G + "EGDI_Europe_1M/GeologicUnitView.gpkg"
 SGMC_GDB = G + "USGS_SGMC/unz/USGS_SGMC_Geodatabase/USGS_StateGeologicMapCompilation_ver1.1.gdb"
 AK_GDB = G + "USGS_Alaska_SIM3340/unz/sim3340_gdb/AKgeol_web_gdb/geologic_data/AKStategeol.gdb"
+CA_GDB = G + "GSC_Canada_5M/unz/geological_map_canada_wheeler.gdb"
 CHUNK = 40000
 
 DDL = """
@@ -102,6 +111,13 @@ SOURCES = {
                attrib="Surface geology: Wilson, Hults, Mull and Karl (2015), Geologic Map of Alaska, USGS SIM 3340 (doi:10.3133/sim3340); not endorsed by USGS.",
                status="Cleared: USGS public domain; metadata access/use constraints none",
                ev=G + "USGS_Alaska_SIM3340"),
+    "CA": dict(ss="GSC_CANADA_5M", publisher="Natural Resources Canada (Geological Survey of Canada)",
+               name="Geological Map of Canada 1:5 000 000, Map 1860A (core.geology_map_units / core.geology_map_polygons, region Canada)",
+               licence="Open Government Licence - Canada", url="https://open.canada.ca/data/dataset/4c9f59d6-667f-8285-a75d-25ac73d61e9b",
+               attrib="Surface geology: Contains information licensed under the Open Government Licence - Canada. Wheeler, J.O. et al. (1996), Geological Map of Canada, Geological Survey of Canada Map 1860A, scale 1:5 000 000 (doi:10.4095/208175); simplified attributes.",
+               status="Cleared: Open Government Licence - Canada on the open.canada.ca record (checked 18 Dec 2026)",
+               ev=G + "GSC_Canada_5M", date="2026-12-18",
+               caveat="National map at 1:5 000 000 (1996): a deposit point is matched to a broad mapped unit (rock type and age across a belt), which is often not its host rock; used only where no finer map covers the point; lithology_group is a simplified class derived by this platform."),
 }
 
 
@@ -310,7 +326,57 @@ def ak_source():
     return units, polys
 
 
-MAKERS = {"GA": ga_source, "EGDI": egdi_source, "SGMC": sgmc_source, "AK": ak_source}
+def ca_age(*names):
+    """GSC age text like 'undivided Mesoarchean-Neoarchean', 'middle Paleoproterozoic', 'lower Cretaceous' -> (max, min) Ma."""
+    for nm in names:
+        t = clean(nm)
+        if not t: continue
+        t = re.sub(r"^undivided\s+", "", t)
+        parts = [x.strip() for x in t.split("-") if x.strip()]
+        rs = []
+        for i, part in enumerate(parts):
+            r = age_range(part) or age_range(re.sub(r"^(lower|middle|upper|early|late)\s+", "", part))
+            rs.append(r)
+        if rs and all(rs): return rs[0][0], rs[-1][1]
+    return None
+
+
+CA_GROUP = {"sedimentary rocks": "sedimentary", "intrusive rocks": "igneous intrusive", "volcanic rocks": "igneous volcanic",
+            "metamorphic rocks": "metamorphic", "sedimentary and volcanic rocks": "mixed / other"}
+
+
+def ca_source():
+    cols = ["UNIT", "DOMAIN", "COUNTRY", "ERA", "PERIOD", "EPOCH", "REWORKAG", "RXTP", "SUBRXTP", "AGERXTP", "METGRADE", "GEOLPROV", "COMP"]
+    units = {}
+
+    def polys():
+        for df in chunks(CA_GDB, "Roxcan", cols):
+            for r in df.itertuples(index=False):
+                if (clean(r.DOMAIN) or "").lower() not in ("onshore", "ice"): continue  # offshore / oceanic crust polygons reach Iceland and beyond: not loaded
+                unit = clean(r.UNIT); prov = clean(r.GEOLPROV); sub = clean(r.SUBRXTP); ep = clean(r.EPOCH); mg = clean(r.METGRADE)
+                key = f"{unit or ''}|{prov or ''}|{sub or ''}|{ep or ''}|{mg or ''}"
+                if key not in units:
+                    ar = ca_age(r.EPOCH, r.PERIOD, r.ERA)
+                    agerx = clean(r.AGERXTP)
+                    nm = (agerx[0].upper() + agerx[1:] if agerx else None)
+                    if nm and sub and not sub.startswith("undivided"): nm += f" ({sub})"
+                    if nm and prov: nm += f", {prov}"
+                    lith = "; ".join(x for x in [sub, f"{mg} metamorphic grade" if mg else None,
+                                                  f"reworked in the {clean(r.REWORKAG)}" if clean(r.REWORKAG) else None] if x) or None
+                    desc = "; ".join(x for x in [f"geological province: {prov}" if prov else None,
+                                                  "ice-covered area" if clean(r.DOMAIN) == "ice" else None,
+                                                  f"country on map: {clean(r.COUNTRY)}" if clean(r.COUNTRY) and clean(r.COUNTRY).lower() != "canada" else None,
+                                                  f"compiler: {clean(r.COMP)}" if clean(r.COMP) else None] if x) or None
+                    units[key] = dict(region="Canada", source_area=prov, unit_label=unit, unit_name=nm,
+                                      lithology_group=CA_GROUP.get((clean(r.RXTP) or "").lower()),
+                                      lithology=lith, age_text=ep if ep and not ep.startswith("undivided") else (clean(r.PERIOD) or clean(r.ERA)),
+                                      age_max_ma=ar[0] if ar else None, age_min_ma=ar[1] if ar else None,
+                                      description=desc, reference="Wheeler et al. 1996, GSC Map 1860A", scale_denominator=5000000)
+                yield key, r.geometry
+    return units, polys
+
+
+MAKERS = {"GA": ga_source, "EGDI": egdi_source, "SGMC": sgmc_source, "AK": ak_source, "CA": ca_source}
 UCOLS = ["region", "source_area", "unit_label", "unit_name", "lithology_group", "lithology", "age_text", "age_max_ma", "age_min_ma",
          "description", "reference", "scale_denominator"]
 
@@ -338,6 +404,28 @@ if UNDO:
     c.execute("DROP TABLE IF EXISTS core.occurrence_geology_map, core.geology_map_polygons, core.geology_map_units")
     c.execute("DELETE FROM core.data_sources WHERE created_by = %s", (TAG,))
     g.commit(); print("undone"); sys.exit()
+
+if UNDO_SOURCE:
+    g, c = connect(); ss = SOURCES[UNDO_SOURCE]["ss"]
+    c.execute("DELETE FROM core.occurrence_geology_map m USING core.geology_map_units u WHERE u.unit_id = m.unit_id AND u.source_system = %s", (ss,))
+    print("links removed", c.rowcount)
+    c.execute("DELETE FROM core.geology_map_polygons WHERE source_system = %s", (ss,)); print("polygons removed", c.rowcount)
+    c.execute("DELETE FROM core.geology_map_units WHERE source_system = %s", (ss,)); print("units removed", c.rowcount)
+    c.execute("DELETE FROM core.data_sources WHERE created_by = %s AND source_system = %s", (TAG, ss))
+    g.commit(); print("source undone", ss); sys.exit()
+
+
+def link_missing(g, c, sss):
+    """Link only occurrences that have no map unit yet to polygons of the given (newly added) sources."""
+    t0 = time.time()
+    c.execute("""INSERT INTO core.occurrence_geology_map (occurrence_id, unit_id, polygon_id)
+                 SELECT DISTINCT ON (o.occurrence_id) o.occurrence_id, p.unit_id, p.polygon_id
+                 FROM core.occurrences o JOIN core.geology_map_polygons p ON ST_Intersects(p.geom, o.geom) AND p.source_system = ANY(%s)
+                 WHERE o.is_active AND o.geom IS NOT NULL
+                   AND NOT EXISTS (SELECT 1 FROM core.occurrence_geology_map m WHERE m.occurrence_id = o.occurrence_id)
+                 ORDER BY o.occurrence_id, ST_Area(p.geom)""", (sss,))
+    print("occurrences newly linked", c.rowcount, round(time.time() - t0), "s")
+    g.commit()
 
 
 def link(g, c):
@@ -404,10 +492,10 @@ for s in ONLY:
     np_ = c.rowcount
     c.execute("""INSERT INTO core.data_sources (source_system, publisher, dataset_name, licence, licence_url, attribution_required,
                  attribution_text, is_loaded, licence_status, caveats, evidence_location, evidence_date, is_active, created_by, created_date)
-                 VALUES (%s, %s, %s, %s, %s, true, %s, true, %s,
-                 'Regional map at about 1:1M scale: a deposit point is matched to the mapped unit it falls in, which may not be its host rock (small intrusions and contacts are not resolved); lithology_group is a simplified class derived by this platform.',
-                 %s, '2026-12-17', true, %s, now())""",
-              (ss, meta["publisher"], meta["name"], meta["licence"], meta["url"], meta["attrib"], meta["status"], meta["ev"], TAG))
+                 VALUES (%s, %s, %s, %s, %s, true, %s, true, %s, %s, %s, %s, true, %s, now())""",
+              (ss, meta["publisher"], meta["name"], meta["licence"], meta["url"], meta["attrib"], meta["status"],
+               meta.get("caveat", "Regional map at about 1:1M scale: a deposit point is matched to the mapped unit it falls in, which may not be its host rock (small intrusions and contacts are not resolved); lithology_group is a simplified class derived by this platform."),
+               meta["ev"], meta.get("date", "2026-12-17"), TAG))
     g.commit()
     print(f"== {s}: {len(units)} units, {np_} polygons (skipped {skipped} empty), {round(time.time() - t0)} s", flush=True)
 
@@ -420,5 +508,9 @@ c.execute("CREATE INDEX IF NOT EXISTS geology_map_polygons_unit_idx ON core.geol
 c.execute("CREATE INDEX IF NOT EXISTS geology_map_units_group_idx ON core.geology_map_units (lithology_group)")
 g.commit()
 c.execute("ANALYZE core.geology_map_polygons"); g.commit()
-link(g, c)
+if set(ONLY) <= ADDED_LATER:
+    link_missing(g, c, [SOURCES[s]["ss"] for s in ONLY])
+    c.execute("GRANT SELECT ON core.geology_map_units, core.geology_map_polygons, core.occurrence_geology_map TO cm_app_readonly"); g.commit()
+else:
+    link(g, c)
 print("done")
