@@ -52,6 +52,10 @@ SUMMARIES = [
     ("ey_trade_policy_critical_minerals_2026_summary.txt",
      "EY (Blake Harden, Evan Giesemann, Samantha Schwarz; Washington Council Ernst & Young) - Trade policy and the 2026 redesign of critical mineral supply chains (web article, 2026, after May) - Interzona summary (own words)",
      "EY 2026 - trade policy and critical mineral supply chains", "POLICY", None, "https://www.ey.com/en_us"),
+    # loaded later the same day on the user's go-ahead; the copy we hold is a pre-release draft
+    ("lynai_mines_end_to_end_exploration_draft_2026_summary.txt",
+     "LynAI Mines (GeoVision AI Mining; X.-C. Wang) - End-to-end AI exploration chain, two gold projects and MiningClaw public beta (press release dated 17 Dec 2026; REVIEW DRAFT, NOT CLEARED FOR RELEASE - pre-publication copy, may differ from any published version) - Interzona summary (own words)",
+     "LynAI Mines 17 Dec 2026 press release (review draft)", "TECHNOLOGY", "2026-12-17", "https://miningclaw.lynaimining.com"),
 ]
 
 ENV = {k.strip(): v.strip().strip('"').strip("'") for k, v in (l.split("=", 1) for l in (HERE.parent / ".env").read_text(encoding="utf-8").splitlines() if "=" in l and not l.startswith("#"))}
