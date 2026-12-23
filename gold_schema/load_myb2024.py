@@ -122,6 +122,9 @@ def stage_of(r):
 
 
 ext, cap, own, logrows, stats = [], [], [], [], collections.Counter()
+from myb2024_state_check import StateAreas, reviewed
+REVIEW = reviewed()   # positions checked by hand (Dec 2026) win over any placement
+AREAS = StateAreas({(r.iso2, r.adm1) for r in pl[pl.method == "TOWN"].itertuples() if isinstance(r.adm1, str)})
 for fid, grp in f.groupby("USGS Facility ID", sort=False):
     r0 = grp.iloc[0]
     if (r0["Country (Short Form) or Locality"] or "").strip().lower() == "united states": continue
@@ -132,6 +135,17 @@ for fid, grp in f.groupby("USGS Facility ID", sort=False):
     p = pl.loc[fid]; method = p["method"]; name = r0["Facility Name"]; country = r0["Country (Short Form) or Locality"]
     comms = list(dict.fromkeys(x for x in grp["Level 2 (Commodity)"] if x))
     oid = int(p["occurrence_id"]) if method in ("OCC", "REG") else None
+    acc = "TOWN_CENTROID"
+    if method == "TOWN":
+        p = p.copy(); rv = REVIEW.get(fid)
+        if rv:
+            p["lat"], p["lon"] = rv[1], rv[2]
+            if rv[0] != "KEEP": acc = None if rv[0] == "SITE" else rv[0]; p["detail"] = f"position reviewed 23 Dec 2026, {rv[0]}"
+        else:
+            chk = AREAS.check(p["iso2"], p["adm1"] if isinstance(p["adm1"], str) else None, float(p["lat"]), float(p["lon"]))
+            if chk == "outside":
+                stats["town outside the published state (not loaded)"] += 1; log("OUTSIDE STATE", fid, name, "|", p["location"], "|", p["detail"]); continue
+            if chk in ("unresolved", "remote"): p["detail"] += "; published state not checked"
     near = dist = None
     if oid is None:
         town = re.sub(r"\b(State|Province|District|Region|County)\b", "", str(p["location"]).split(",")[0]).strip()
@@ -155,16 +169,16 @@ for fid, grp in f.groupby("USGS Facility ID", sort=False):
             f"Commodities (as published): {', '.join(comms)}",
             f"Facility status (as published, 2024): {status_pub}" + (" - assumed (not verified) by USGS" if status_pub.lower().startswith("assumed") else ""),
             f"Location (as published): {r0['Location Description']}" if r0["Location Description"] else None,
-            f"POSITION IS APPROXIMATE: placed at the GeoNames town point ({p['detail']}); the facility is somewhere near that town",
+            f"POSITION IS APPROXIMATE: placed at the GeoNames town point ({p['detail']}); the facility is somewhere near that town" if acc == "TOWN_CENTROID" else f"POSITION: {p['detail']}",
             f"Operator: {r0['Major Operating Company']}" if r0["Major Operating Company"] else None,
             f"Nearest existing occurrence: {near} ({dist} m), name differs - not merged" if near else None,
             f"Source: U.S. Geological Survey (CC0); position: GeoNames (CC BY 4.0). Load tag {TAG}"] if x)
         if not DRY:
             c.execute("""INSERT INTO core.occurrences (name, is_deposit, jurisdiction_id, geom, status, size_category, workings_type, comments, is_active,
-                         created_by, created_date, position_accuracy) VALUES (%s,%s,%s,ST_SetSRID(ST_MakePoint(%s,%s),4326),%s,'UNKNOWN',%s,%s,true,%s,now(),'TOWN_CENTROID')
+                         created_by, created_date, position_accuracy) VALUES (%s,%s,%s,ST_SetSRID(ST_MakePoint(%s,%s),4326),%s,'UNKNOWN',%s,%s,true,%s,now(),%s)
                          RETURNING occurrence_id""",
                       (name[:300], is_dep, JI.get(p["iso2"]), float(p["lon"]), float(p["lat"]), STATUS.get(status_pub.lower(), "UNKNOWN"),
-                       None if is_dep else "Processing plant", com, TAG))
+                       None if is_dep else "Processing plant", com, TAG, acc))
             oid = c.fetchone()[0]
             for i, cm in enumerate(comms):
                 ci = cid_of(cm)

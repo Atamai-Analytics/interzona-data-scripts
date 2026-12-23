@@ -3,12 +3,15 @@ For each USGS facility (one id, many commodity rows) decide, in this order:
   1 OCC    an existing occurrence in the same country with the same (normalised) name - generic names ('Plant in X', 'Mines in X') never match
   2 REG    the facility matched to a point of the USGS regional GIS compilations (myb2024_match_coords.py) whose loaded occurrence we can find
   3 TOWN   the first place name in 'Location Description' found in GeoNames cities500 (CC BY 4.0) in that country (and province, when given);
-           the most populous of several same-name places in the province; position_accuracy TOWN_CENTROID
+           the most populous of several same-name places in the province; position_accuracy TOWN_CENTROID. Since 23 Dec 2026 a town outside
+           the published state is never used, even when it is the only hit (myb2024_state_check.py)
   4 NONE   only a province or nothing usable -> not placed (not loaded)
-Writes D:/CriticalMineralsDB/World/usgs_facilities_20261110/myb2024_placement.csv and prints rates. Usage: python -P myb2024_place.py
+Writes D:/CriticalMineralsDB/World/usgs_facilities_20261110/myb2024_placement.csv and prints rates. Usage: python -P myb2024_place.py [--dry]  (--dry writes myb2024_placement_DRY.csv)
 """
-import collections, csv, difflib, os, re, unicodedata
+import collections, csv, difflib, os, re, sys, unicodedata
 import pandas as pd, psycopg2
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from myb2024_state_check import StateAreas
 
 W = "D:/CriticalMineralsDB/World/usgs_facilities_20261110"
 GN = "D:/CriticalMineralsDB/World/geonames_20261111"
@@ -60,11 +63,12 @@ with open(f"{GN}/extracted/cities500.txt", encoding="utf-8") as fh:
     for line in fh:
         p = line.rstrip("\n").split("\t")
         names = {p[1], p[2]} | (set(p[3].split(",")) if p[3] else set())
-        rec = (float(p[4]), float(p[5]), p[8], p[10], int(p[14] or 0), p[1])   # lat, lon, cc, admin1, population, name
+        rec = (float(p[4]), float(p[5]), p[8], p[10], int(p[14] or 0), p[1], p[11], p[12])   # lat, lon, cc, admin1, population, name, admin2, admin3
         for nm in names:
             k = norm(nm)
             if len(k) >= 3: towns[(p[8], k)].append(rec)
 
+areas = StateAreas({(iso(r.country), r.adm1) for r in fac.itertuples()})
 PROV = r"\b(province|provinces|state|oblast|region|regions|department|prefecture|county|district|municipality|governorate|territory|republic|" \
        r"krai|kray|okrug|autonomous|division|canton|voivodeship|wilaya|emirate|parish|area|city|of|the|near|about|approximately|km|kilometers|" \
        r"north|south|east|west|northeast|northwest|southeast|southwest|northern|southern|eastern|western|central)\b"
@@ -81,7 +85,10 @@ def place_town(loc, cc, adm1):
         for key in (norm(part), norm(cand)):
             hits = towns.get((cc, key)) if key and len(key) >= 3 else None
             if not hits: continue
-            if want_adm:
+            if want_adm and areas.codes(cc, adm1):
+                hits = [h for h in hits if areas.within(cc, adm1, h[3], h[6], h[7])] or [h for h in hits if areas.check(cc, adm1, h[0], h[1]) == "near"]
+                if not hits: continue                                 # the name exists only in other states
+            elif want_adm:
                 inprov = [h for h in hits if want_adm in adm1name.get(f"{cc}.{h[3]}", set()) or any(want_adm in a or a in want_adm for a in adm1name.get(f"{cc}.{h[3]}", set()) if a)]
                 if inprov: hits = inprov
                 elif len({h[3] for h in hits}) > 1: continue          # same name in several provinces, none is the stated one: ambiguous
@@ -123,7 +130,7 @@ for r in fac.itertuples():
     how[method or ("NONE (no country code)" if not cc else "NONE")] += 1
     out.append([r.fid, r.name, r.country, cc, r.adm1, r.loc, r.ftype, method or "", oid, lat, lon, detail])
 pd.DataFrame(out, columns=["fid", "name", "country", "iso2", "adm1", "location", "feature_type", "method", "occurrence_id", "lat", "lon", "detail"]) \
-  .to_csv(f"{W}/myb2024_placement.csv", index=False, encoding="utf-8")
+  .to_csv(f"{W}/myb2024_placement{'_DRY' if '--dry' in sys.argv else ''}.csv", index=False, encoding="utf-8")
 print(dict(how), "of", len(fac))
 df = pd.DataFrame(out, columns=["fid", "name", "country", "iso2", "adm1", "location", "ftype", "method", "oid", "lat", "lon", "detail"])
 print("unplaced by country (top 20):", df[df.method == ""].country.value_counts().head(20).to_dict())

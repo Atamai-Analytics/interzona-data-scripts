@@ -16,13 +16,16 @@ Writes method TOWN, lat/lon and a detail line into myb2024_placement.csv (backup
 CSV myb2024_gazetteer_matches_20261113.csv. Load afterwards with load_myb2024.py (it loads only facilities not yet loaded).
 Usage: python -P myb2024_place_gazetteer_20261113.py [--dry]
 """
-import collections, csv, difflib, math, re, shutil, sys, unicodedata
+import collections, csv, difflib, math, os, re, shutil, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from myb2024_state_check import StateAreas
 
 DRY = "--dry" in sys.argv
 GN = "D:/CriticalMineralsDB/World/geonames_20261113"
 W = "D:/CriticalMineralsDB/World/usgs_facilities_20261110"
 PL = f"{W}/myb2024_placement.csv"
 MAXSPREAD_KM = 25
+# 23 Dec 2026: a province that is no admin1 (UK counties are admin2) is now looked up in the official admin1-3 areas before the whole country is searched
 # features too large (or too linear) for one point to stand for a facility: peninsulas, ranges, plains, deserts, valleys, salt flats,
 # regions/areas, rivers (GeoNames gives the mouth), island groups; also churches (matched a municipality name: Sunndal -> 'Hov' church)
 TOO_BIG = {"T.PEN", "T.MTS", "T.HLLS", "T.PLN", "T.PLAT", "T.DSRT", "T.VAL", "T.UPLD", "T.ISLS", "T.RDGE", "T.MSTS", "L.AREA", "L.RGN",
@@ -98,7 +101,7 @@ with open(f"{GN}/allCountries.txt", encoding="utf-8") as fh:
         for nm in names:
             k = (p[8], norm(nm))
             if k in want:
-                rec = rec or (p[6], p[7], p[10], int(p[14] or 0), p[1], float(p[4]), float(p[5]), p[0])
+                rec = rec or (p[6], p[7], p[10], int(p[14] or 0), p[1], float(p[4]), float(p[5]), p[0], p[11], p[12])
                 if rec not in cand[k]: cand[k].append(rec)
 print("gazetteer lines read", n, "| keys with hits", len(cand))
 
@@ -109,6 +112,7 @@ def rank(c):
     return (2, 0)
 
 
+areas = StateAreas({(r["iso2"], r["adm1"]) for r, _, _ in todo})
 out, placed = [], 0
 for r, first, keys in todo:
     hits = []
@@ -122,6 +126,8 @@ for r, first, keys in todo:
         ok_codes = {code for code, nms in a_codes.items() if a_want and max([difflib.SequenceMatcher(None, a_want, x).ratio() for x in nms if x] + [0]) >= 0.75}
         if ok_codes:
             pool = [h for h in hits if h[2] in ok_codes]; scope = "province"
+        elif areas.codes(r["iso2"], r["adm1"]):
+            pool = [h for h in hits if areas.within(r["iso2"], r["adm1"], h[2], h[8], h[9])]; scope = "province"
         else:
             pool = hits; scope = "country (province name not matched)"
         if not pool:
