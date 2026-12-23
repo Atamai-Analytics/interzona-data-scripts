@@ -11,13 +11,15 @@ What it does, in order, and writes a short report to D:\\CriticalMineralsDB\\Doc
      https://ucdp.uu.se/downloads/candidateged/, CC BY 4.0) into D:\\CriticalMineralsDB\\Global\\UCDP_candidate_monthly and adds it with
      load_ucdp_ged_20261214.py --add-candidate (rebuilds core.conflict_proximity), then build_conflict_exposure.py. UCDP publishes month M some weeks into M+1, so the
      6th-of-month run usually picks up the month before last. The annual GED release (usually June) needs a full reload by hand.
+  3c. Knowledge graph: rebuilds markets.kg_nodes / kg_edges and the document side tables (build_knowledge_graph.py) so new projects, owners
+     and documents appear at /tools/graph. The builder refuses to write if the graph would shrink by more than 10%.
   4. Review queue: the 25 project / occurrence statuses most worth re-checking this month (moving statuses, highest-profile first,
      least recently touched first). Mark one as checked by updating its status or modified_date; it then drops to the back of the queue.
   5. Follow-ups: outreach rows whose next-action date has passed (Documents\\Outreach\\Outreach_Tracker_*.xlsx).
   6. Optional (--gate): runs the 40-question pre-deploy gate against the live app.
 Usage:
   python monthly_refresh.py            dry run: report what would change, write nothing to the database (report still written)
-  python monthly_refresh.py --run      apply steps 1-3 and write the report
+  python monthly_refresh.py --run      apply steps 1-3c and write the report
   python monthly_refresh.py --run --gate   also run the gate (about 10 minutes, uses model credits)
 """
 import datetime, glob, os, re, subprocess, sys, io
@@ -169,6 +171,13 @@ try:
             todo.append("build_conflict_exposure.py failed after the UCDP load - see section 3b.")
 except Exception as e:
     report.append(f"- ERROR: {e}"); todo.append("UCDP Candidate step failed - see section 3b.")
+
+# ---- 3c. knowledge graph -------------------------------------------------------------------------------------------------------------
+report.append("\n## 3c. Knowledge graph")
+admin.commit()
+code, out = run([PY, "build_knowledge_graph.py"] + ([] if RUN else ["--dry"]), HERE, timeout=900)
+report.append(f"- build_knowledge_graph.py exit {code}: " + " | ".join([l for l in out.splitlines() if l.strip()][-6:]))
+if code != 0: todo.append("Knowledge graph rebuild failed or was refused - see section 3c.")
 
 # ---- 4. review queue ----------------------------------------------------------------------------------------------------------------
 report.append("\n## 4. Status review queue (25 to re-check this month)")

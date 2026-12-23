@@ -16,9 +16,18 @@ Edges (markets.kg_edges, src -> dst):
   restricts_exports   country -> mineral      OECD export-restriction inventory, controls in force in 2024 (same list as supply_risk)
   main_supplier_of    country -> country      top supplier with 40%+ of a major importer's imports of a mineral stage (CEPII BACI 2022-24,
                                               markets.country_exposure), US$100m+ a year
-Stratellar (licensed) is NOT used. Usage: python build_knowledge_graph.py [--dry]
+Side tables (added 2026-12-23), read together with the two above by app versions that know documents and "part of":
+Nodes (markets.kg_nodes_ext): document:<document_id> (active library documents; a node only when it links to something).
+Edges (markets.kg_edges_ext, edge_id from 1,000,001):
+  covers              document -> project/site/company/country/mineral   the document's own subject fields, and the records that cite it
+                                              (resource figures, extracted facts, ownership, notes, financial statements); weight = number of citing records
+  part_of             site -> project         a component (smelter, plant, pit) of a catalogued project, from data/kg_site_matches.json
+Same place listed twice: data/kg_site_matches.json (same_as = the site becomes the project's node; review = undecided, left separate).
+Owner names without a company id are matched to core.companies by exact name (legal suffixes ignored) when only one company fits.
+Stratellar (licensed) is NOT used, and library documents about it are left out. A rebuild with under 90% of the previous nodes or edges is
+refused unless --force. Usage: python build_knowledge_graph.py [--dry] [--force]
 """
-import os, sys, re, collections
+import os, sys, re, json, collections
 import psycopg2
 from psycopg2.extras import execute_values
 
@@ -62,6 +71,22 @@ def mlabel(k):
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")[:60]
+
+
+LEGAL = r"\b(ltd|limited|inc|incorporated|corp|corporation|plc|llc|sa|ag|nv|co|company|pty|group|holdings|the|se|asa|ab|oyj)\b"
+
+
+def namekey(s):
+    """Company name without bracketed remarks, punctuation and legal suffixes."""
+    s = re.sub(r"[^\w]+", " ", re.sub(r"\(.*?\)", " ", s.lower()))
+    return re.sub(r"\s+", " ", re.sub(LEGAL, " ", s)).strip()
+
+
+def doc_label(title):
+    """Short label for a document node: the title without our summary wording, cut at a word."""
+    t = re.sub(r"^Interzona summary \(own words\):\s*", "", title)
+    t = re.sub(r"\s*-\s*Interzona summary \(own words.*$", "", t).strip()
+    return t if len(t) <= 110 else t[:108].rsplit(" ", 1)[0].rstrip(" ,;:-(") + "\u2026"
 
 
 def main():
@@ -114,6 +139,8 @@ def main():
                    LEFT JOIN docs.documents d ON d.document_id = p.source_document_id WHERE p.is_active""")
     projects = {}
     occ_project = {}  # a USGS site that is a catalogued project becomes that project's node
+    with open(os.path.join(HERE, "data", "kg_site_matches.json"), encoding="utf-8") as f:
+        matches = json.load(f)["matches"]
     for pid, name, cid, jid, status, atype, cn, doc, occ in cur.fetchall():
         if occ:
             occ_project[occ] = f"project:{pid}"
@@ -123,12 +150,23 @@ def main():
             edges.append((projects[pid][0], "located_in", country(jiso[jid]), None, None, None, doc or "Project records"))
         if cn and cn not in SKIP_COMMODITY:
             edges.append((projects[pid][0], "produces", mineral(mkey(cn)), None, mkey(cn), "primary commodity", doc or "Project records"))
+    for m in matches:
+        if m["relation"] == "same_as" and m["project_id"] in projects:
+            occ_project.setdefault(m["occurrence_id"], projects[m["project_id"]][0])
+    byname = collections.defaultdict(set)
+    for cid in companies:
+        byname[namekey(nodes[companies[cid]][1])].add(cid)
+    renamed = 0
     cur.execute("""SELECT o.project_id, o.company_id, o.owner_name, o.share_pct::float, o.as_of_year, d.title FROM core.project_ownership o
                    LEFT JOIN docs.documents d ON d.document_id = o.source_document_id WHERE o.is_active""")
     owned = set()
     for pid, cid, oname, share, yr, doc in cur.fetchall():
         if pid not in projects:
             continue
+        if cid not in companies and oname:
+            fit = byname.get(namekey(oname), set()) if len(namekey(oname)) >= 3 else set()
+            if len(fit) == 1:
+                cid = next(iter(fit)); renamed += 1
         src = companies.get(cid) or node(f"company:x_{slug(oname or 'unknown')}", "company", oname or "Unknown owner", "named owner, not in the company table")
         det = f"{share:g}%" if share is not None else "share not given"
         if yr:
@@ -149,6 +187,7 @@ def main():
     # ---- USGS-listed sites linked to companies ---------------------------------------------------------------------------------------------
     cur.execute("""SELECT w.company_id, w.occurrence_id, o.name, o.commodities, core.iso3_of(o.country_name), w.share_pct::float, w.as_of_year, w.ownership_role, w.source_system
                    FROM core.occurrence_ownership w JOIN core.occurrences o USING (occurrence_id) WHERE w.is_active AND w.company_id IS NOT NULL""")
+    has_mineral = {e[0] for e in edges if e[1] == "produces"}  # projects with a primary commodity
     for cid, oid, name, comms, iso, share, yr, role, srcsys in cur.fetchall():
         if cid not in companies:
             continue
@@ -158,7 +197,8 @@ def main():
         if iso:
             edges.append((s, "located_in", country(iso), None, None, None, "USGS"))
         cs = comms if isinstance(comms, list) else []
-        if cs and cs[0] not in SKIP_COMMODITY:
+        # USGS lists minerals alphabetically, so the first is not the main one: a site shown as a project keeps the project's primary mineral
+        if cs and cs[0] not in SKIP_COMMODITY and s not in has_mineral:
             edges.append((s, "produces", mineral(mkey(cs[0])), None, mkey(cs[0]), ", ".join(cs[:4]), "USGS"))
 
     # ---- start-up funding -------------------------------------------------------------------------------------------------------------------
@@ -208,6 +248,53 @@ def main():
             continue
         edges.append((country(sup), "main_supplier_of", country(imp), round(share, 1), k, f"{share:.0f}% of {cname.get(imp, imp)}'s {mlabel(k).lower()} {stage} imports (US${usd:,.0f}m a year, 2022-24)", "CEPII BACI (version 202601), Etalab Open Licence 2.0"))
 
+    # ---- library documents and site components (side tables) ------------------------------------------------------------------------------
+    ext_nodes, ext_edges = {}, []
+    linked = {e[0] for e in edges} | {e[2] for e in edges}
+    for m in matches:
+        s, p = f"site:{m['occurrence_id']}", f"project:{m['project_id']}"
+        if m["relation"] == "part_of" and s in linked and p in linked:
+            ext_edges.append([s, "part_of", p, None, None, None, "Matched by Interzona on name, owner and location (USGS site list, project records)"])
+    cur.execute("""SELECT d.document_id, d.title, d.document_type, d.publication_date, d.project_id, d.company_id, d.occurrence_id, d.jurisdiction_id, cm.commodity_name
+                   FROM docs.documents d LEFT JOIN core.commodities cm USING (commodity_id)
+                   WHERE d.is_active AND d.title NOT ILIKE '%%stratellar%%' AND coalesce(d.created_by, '') NOT ILIKE '%%stratellar%%'""")
+    docs = {r[0]: r for r in cur.fetchall()}
+    cites = collections.defaultdict(collections.Counter)  # (document, target) -> what cites it
+
+    def occ_node(oid):
+        return occ_project.get(oid) or f"site:{oid}"
+
+    def cite(sql, what, target):
+        cur.execute(sql)
+        for did, ref, n in cur.fetchall():
+            t = target(ref)
+            if did in docs and t in linked:
+                cites[(did, t)][what] += n
+
+    proj, comp = (lambda i: f"project:{i}"), (lambda i: f"company:{i}")
+    cite("SELECT source_document_id, occurrence_id, count(*) FROM core.resource_estimates WHERE is_active AND source_document_id IS NOT NULL AND occurrence_id IS NOT NULL GROUP BY 1, 2", "resource figure", occ_node)
+    cite("SELECT document_id, project_id, count(*) FROM docs.extracted_facts WHERE project_id IS NOT NULL GROUP BY 1, 2", "extracted fact", proj)
+    cite("SELECT document_id, company_id, count(*) FROM docs.extracted_facts WHERE company_id IS NOT NULL AND project_id IS NULL GROUP BY 1, 2", "extracted fact", comp)
+    cite("SELECT document_id, occurrence_id, count(*) FROM docs.extracted_facts WHERE occurrence_id IS NOT NULL AND project_id IS NULL GROUP BY 1, 2", "extracted fact", occ_node)
+    cite("SELECT source_document_id, project_id, count(*) FROM core.project_ownership WHERE is_active AND source_document_id IS NOT NULL GROUP BY 1, 2", "ownership record", proj)
+    cite("SELECT source_document_id, project_id, count(*) FROM core.project_notes WHERE is_active AND source_document_id IS NOT NULL GROUP BY 1, 2", "project note", proj)
+    cite("SELECT source_document_id, project_id, 1 FROM core.projects WHERE is_active AND source_document_id IS NOT NULL", "project record", proj)
+    cite("SELECT source_document_id, company_id, count(*) FROM financials.statement_items WHERE is_active AND source_document_id IS NOT NULL GROUP BY 1, 2", "financial figure", comp)
+    for did, title, dtype, pub, pid, cid, oid, jid, cn in docs.values():
+        subject = {t for t in [pid and proj(pid), cid and comp(cid), oid and occ_node(oid), jid in jiso and f"country:{jiso[jid]}",
+                               cn and cn not in SKIP_COMMODITY and f"mineral:{mkey(cn)}"] if t and t in linked}
+        targets = subject | {t for (d, t) in cites if d == did}
+        if not targets:
+            continue
+        own = "own-words summary by Interzona" if "own words" in title.lower() else None
+        det = ", ".join(x for x in [dtype if not (own and dtype == "Summary") else None, own, str(pub) if pub else None, f"library document {did}"] if x)
+        ext_nodes[f"document:{did}"] = ("document", doc_label(title), det)
+        for t in sorted(targets):
+            c = cites.get((did, t), {})
+            words = ["subject of the document"] if t in subject else []
+            words += [f"source of {n} {w}{'s' if n > 1 else ''}" for w, n in sorted(c.items(), key=lambda x: -x[1])]
+            ext_edges.append([f"document:{did}", "covers", t, sum(c.values()) or None, None, "; ".join(words), "Interzona document library"])
+
     # one edge per (src, rel, dst): details and sources joined, the largest weight kept
     merged = {}
     for e in edges:
@@ -231,8 +318,20 @@ def main():
     by_type = collections.Counter(v[0] for v in nodes.values())
     print(len(nodes), "nodes", dict(by_type))
     print(len(edges), "edges", dict(by_rel))
+    print(renamed, "owner names matched to a company record;", sum(m["relation"] == "same_as" for m in matches), "sites merged into projects")
+    print("side tables:", len(ext_nodes), "documents;", dict(collections.Counter(f"{e[1]} {e[2].split(':')[0]}" for e in ext_edges)))
+    bad = [e for e in ext_edges if e[0] not in ext_nodes and e[0] not in nodes or e[2] not in nodes]
+    assert not bad, bad[:3]
     if dry:
         print("dry run: nothing written"); return
+    for tab, n in (("kg_nodes", len(nodes)), ("kg_edges", len(edges)), ("kg_nodes_ext", len(ext_nodes)), ("kg_edges_ext", len(ext_edges))):
+        cur.execute("SELECT to_regclass(%s)", (f"markets.{tab}",))
+        if cur.fetchone()[0]:
+            cur.execute(f"SELECT count(*) FROM markets.{tab}")
+            was = cur.fetchone()[0]
+            if n < 0.9 * was and "--force" not in sys.argv:
+                sys.exit(f"REFUSED: {tab} would drop from {was} to {n}. Nothing written; check the inputs or use --force.")
+    cur.execute("DROP TABLE IF EXISTS markets.kg_edges_ext; DROP TABLE IF EXISTS markets.kg_nodes_ext")
     cur.execute("DROP TABLE IF EXISTS markets.kg_edges; DROP TABLE IF EXISTS markets.kg_nodes")
     cur.execute("CREATE TABLE markets.kg_nodes (id text PRIMARY KEY, type text NOT NULL, label text NOT NULL, detail text)")
     cur.execute("""CREATE TABLE markets.kg_edges (edge_id serial PRIMARY KEY, src text NOT NULL REFERENCES markets.kg_nodes(id), rel text NOT NULL, dst text NOT NULL REFERENCES markets.kg_nodes(id),
@@ -240,7 +339,12 @@ def main():
     execute_values(cur, "INSERT INTO markets.kg_nodes VALUES %s", [(k, *v) for k, v in nodes.items()], page_size=1000)
     execute_values(cur, "INSERT INTO markets.kg_edges (src, rel, dst, weight, mineral, detail, source) VALUES %s", edges, page_size=1000)
     cur.execute("CREATE INDEX ON markets.kg_edges (src); CREATE INDEX ON markets.kg_edges (dst)")
-    cur.execute("GRANT SELECT ON markets.kg_nodes, markets.kg_edges TO cm_app_readonly")
+    cur.execute("CREATE TABLE markets.kg_nodes_ext (LIKE markets.kg_nodes INCLUDING ALL)")
+    cur.execute("CREATE TABLE markets.kg_edges_ext (edge_id integer PRIMARY KEY, src text NOT NULL, rel text NOT NULL, dst text NOT NULL REFERENCES markets.kg_nodes(id), weight numeric, mineral text, detail text, source text)")
+    execute_values(cur, "INSERT INTO markets.kg_nodes_ext VALUES %s", [(k, *v) for k, v in ext_nodes.items()], page_size=1000)
+    execute_values(cur, "INSERT INTO markets.kg_edges_ext VALUES %s", [(1000001 + i, *e) for i, e in enumerate(ext_edges)], page_size=1000)
+    cur.execute("CREATE INDEX ON markets.kg_edges_ext (src); CREATE INDEX ON markets.kg_edges_ext (dst)")
+    cur.execute("GRANT SELECT ON markets.kg_nodes, markets.kg_edges, markets.kg_nodes_ext, markets.kg_edges_ext TO cm_app_readonly")
     g.commit()
     print("written")
 

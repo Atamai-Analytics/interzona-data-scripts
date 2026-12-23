@@ -1,0 +1,1079 @@
+{
+ "about": "USGS-listed sites that are the same place as a catalogued project (same_as: the site is shown as the project), a component of one (part_of: linked, kept separate) or undecided (review: kept separate, not linked). Read by build_knowledge_graph.py. Checked by hand 2026-12-23 on country, name, owner, mineral and distance; distances are unreliable where USGS gives a town position.",
+ "matches": [
+  {
+   "occurrence_id": 548876,
+   "project_id": 3335,
+   "relation": "same_as",
+   "site": "Alouette",
+   "project": "Alouette",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 8.6
+  },
+  {
+   "occurrence_id": 1228336,
+   "project_id": 38,
+   "relation": "same_as",
+   "site": "Antapaccay Mine",
+   "project": "Antapaccay",
+   "country": "PER",
+   "owner_match": true,
+   "km": 5.6
+  },
+  {
+   "occurrence_id": 1244860,
+   "project_id": 91,
+   "relation": "same_as",
+   "site": "Arvida smelter",
+   "project": "Arvida smelter",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 6.3
+  },
+  {
+   "occurrence_id": 487295,
+   "project_id": 3337,
+   "relation": "same_as",
+   "site": "Baie Comeau",
+   "project": "Baie-Comeau",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 6.4
+  },
+  {
+   "occurrence_id": 1248014,
+   "project_id": 95,
+   "relation": "same_as",
+   "site": "Bell Bay aluminum smelter",
+   "project": "Bell Bay smelter",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 30.4
+  },
+  {
+   "occurrence_id": 1244459,
+   "project_id": 96,
+   "relation": "same_as",
+   "site": "Boyne Island aluminum smelter",
+   "project": "Boyne Island smelter",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1244535,
+   "project_id": 82,
+   "relation": "same_as",
+   "site": "Cannington underground silver-lead-zinc mine",
+   "project": "Cannington",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 135.6
+  },
+  {
+   "occurrence_id": 1227404,
+   "project_id": 36,
+   "relation": "same_as",
+   "site": "Collahuasi Mine",
+   "project": "Collahuasi",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 9.3
+  },
+  {
+   "occurrence_id": 1244859,
+   "project_id": 3341,
+   "relation": "same_as",
+   "site": "Deschambault smelter",
+   "project": "Deschambault",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 1244532,
+   "project_id": 3982,
+   "relation": "same_as",
+   "site": "Dugald River Mine",
+   "project": "Dugald River Zinc Mine (MMG, Queensland)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 62.6
+  },
+  {
+   "occurrence_id": 446688,
+   "project_id": 107,
+   "relation": "same_as",
+   "site": "Escondida",
+   "project": "Escondida",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 1.4
+  },
+  {
+   "occurrence_id": 1244467,
+   "project_id": 101,
+   "relation": "same_as",
+   "site": "Gove open pit bauxite mine",
+   "project": "Gove",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 13.3
+  },
+  {
+   "occurrence_id": 1248310,
+   "project_id": 3770,
+   "relation": "same_as",
+   "site": "Hengjaya Mine",
+   "project": "Hengjaya Nickel Mine (Nickel Industries 80%, Indonesia)",
+   "country": "IDN",
+   "owner_match": true,
+   "km": 149.3
+  },
+  {
+   "occurrence_id": 466617,
+   "project_id": 3516,
+   "relation": "same_as",
+   "site": "Highland Valley Copper Complex",
+   "project": "Highland Valley",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 4.0
+  },
+  {
+   "occurrence_id": 1244881,
+   "project_id": 3516,
+   "relation": "same_as",
+   "site": "Highland Valley Mine",
+   "project": "Highland Valley",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 55.3
+  },
+  {
+   "occurrence_id": 1198879,
+   "project_id": 76,
+   "relation": "same_as",
+   "site": "Hillside Smelter",
+   "project": "Hillside Aluminium",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1248041,
+   "project_id": 124,
+   "relation": "same_as",
+   "site": "Jacinth-Ambrosia Mine",
+   "project": "Jacinth-Ambrosia",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 786584,
+   "project_id": 3843,
+   "relation": "same_as",
+   "site": "Kathleen Valley",
+   "project": "Kathleen Valley Lithium Operation (Liontown, WA)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 10.5
+  },
+  {
+   "occurrence_id": 1224679,
+   "project_id": 50,
+   "relation": "same_as",
+   "site": "Koniambo Mine",
+   "project": "Koniambo",
+   "country": "NCL",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 576492,
+   "project_id": 3325,
+   "relation": "same_as",
+   "site": "Lac Tio Deposit",
+   "project": "Lac Tio",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 0.3
+  },
+  {
+   "occurrence_id": 1199719,
+   "project_id": 137,
+   "relation": "same_as",
+   "site": "Langer Heinrich",
+   "project": "Langer Heinrich",
+   "country": "NAM",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 495177,
+   "project_id": 3338,
+   "relation": "same_as",
+   "site": "Laterriere",
+   "project": "Laterrière",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 14.8
+  },
+  {
+   "occurrence_id": 488355,
+   "project_id": 39,
+   "relation": "same_as",
+   "site": "Lomas Bayas",
+   "project": "Lomas Bayas",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 0.6
+  },
+  {
+   "occurrence_id": 1228040,
+   "project_id": 23,
+   "relation": "same_as",
+   "site": "Lynas Malaysia Plant",
+   "project": "Lynas Malaysia",
+   "country": "MYS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1244536,
+   "project_id": 52,
+   "relation": "same_as",
+   "site": "McArthur River open pit mine",
+   "project": "McArthur River",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 2505.3
+  },
+  {
+   "occurrence_id": 1198695,
+   "project_id": 80,
+   "relation": "same_as",
+   "site": "Mozal Smelter",
+   "project": "Mozal Aluminium",
+   "country": "MOZ",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 816388,
+   "project_id": 21,
+   "relation": "same_as",
+   "site": "Mount Weld",
+   "project": "Mt Weld",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 0.3
+  },
+  {
+   "occurrence_id": 1244483,
+   "project_id": 49,
+   "relation": "same_as",
+   "site": "Murrin Murrin open pit nickel-cobalt mine",
+   "project": "Murrin Murrin",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 578531,
+   "project_id": 131,
+   "relation": "same_as",
+   "site": "Nichols Ranch Mine",
+   "project": "Nichols Ranch",
+   "country": "USA",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1244458,
+   "project_id": 87,
+   "relation": "same_as",
+   "site": "Queensland alumina refinery",
+   "project": "Queensland Alumina (QAL)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 339129,
+   "project_id": 3761,
+   "relation": "same_as",
+   "site": "Ravensthorpe",
+   "project": "Ravensthorpe Nickel Operations (First Quantum)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 17.3
+  },
+  {
+   "occurrence_id": 1244493,
+   "project_id": 3983,
+   "relation": "same_as",
+   "site": "Rosebery underground zinc-lead-silver-copper-gold mine",
+   "project": "Rosebery Zinc-Lead Mine (MMG, Tasmania)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 0.9
+  },
+  {
+   "occurrence_id": 1198450,
+   "project_id": 104,
+   "relation": "same_as",
+   "site": "Sangaredi Mine",
+   "project": "Sangaredi",
+   "country": "GIN",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1227915,
+   "project_id": 81,
+   "relation": "same_as",
+   "site": "Sierra Gorda Mine",
+   "project": "Sierra Gorda",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 33.2
+  },
+  {
+   "occurrence_id": 1246681,
+   "project_id": 100,
+   "relation": "same_as",
+   "site": "Smelter in Sohar",
+   "project": "Sohar smelter",
+   "country": "OMN",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 507739,
+   "project_id": 3428,
+   "relation": "same_as",
+   "site": "Thompson Mine",
+   "project": "Thompson (T-1 and T-3)",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 1.2
+  },
+  {
+   "occurrence_id": 1224785,
+   "project_id": 98,
+   "relation": "same_as",
+   "site": "Tiwai Point Smelter",
+   "project": "Tiwai Point smelter (NZAS)",
+   "country": "NZL",
+   "owner_match": true,
+   "km": 28.8
+  },
+  {
+   "occurrence_id": 1244915,
+   "project_id": 3524,
+   "relation": "same_as",
+   "site": "Trail Operations",
+   "project": "Trail",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 0.8
+  },
+  {
+   "occurrence_id": 578754,
+   "project_id": 128,
+   "relation": "same_as",
+   "site": "White Mesa Plant",
+   "project": "White Mesa Mill",
+   "country": "USA",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1248013,
+   "project_id": 89,
+   "relation": "same_as",
+   "site": "Yarwun alumina refinery",
+   "project": "Yarwun",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1248126,
+   "project_id": 40,
+   "relation": "same_as",
+   "site": "Altonorte Metallurgical Complex",
+   "project": "Altonorte",
+   "country": "CHL",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1248111,
+   "project_id": 3456,
+   "relation": "same_as",
+   "site": "Mine in Colonsay deposit",
+   "project": "Colonsay",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 9.8
+  },
+  {
+   "occurrence_id": 1244930,
+   "project_id": 3454,
+   "relation": "same_as",
+   "site": "Mine in Lanigan deposit",
+   "project": "Lanigan",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 11.8
+  },
+  {
+   "occurrence_id": 1248114,
+   "project_id": 3458,
+   "relation": "same_as",
+   "site": "Mine in Patience Lake deposit",
+   "project": "Patience Lake",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 4.2
+  },
+  {
+   "occurrence_id": 1248113,
+   "project_id": 3449,
+   "relation": "same_as",
+   "site": "Mine in Rocanville deposit",
+   "project": "Rocanville",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 14.8
+  },
+  {
+   "occurrence_id": 1248115,
+   "project_id": 3461,
+   "relation": "same_as",
+   "site": "Mine in Vanscoy deposit",
+   "project": "Vanscoy",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 7.4
+  },
+  {
+   "occurrence_id": 1248112,
+   "project_id": 3453,
+   "relation": "same_as",
+   "site": "Mine in Bell Plaine deposit",
+   "project": "Belle Plaine",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 4.9
+  },
+  {
+   "occurrence_id": 578301,
+   "project_id": 7,
+   "relation": "same_as",
+   "site": "Crow Butte Recovery Facility",
+   "project": "Crow Butte",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 578676,
+   "project_id": 6,
+   "relation": "same_as",
+   "site": "Smith Ranch-Highland Recovery Plant",
+   "project": "Smith Ranch-Highland",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 1244557,
+   "project_id": 116,
+   "relation": "same_as",
+   "site": "Dampier Salt, solar evaporation salt pans",
+   "project": "Dampier Salt",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 578435,
+   "project_id": 130,
+   "relation": "same_as",
+   "site": "La Sal Complex (Energy Queen, Redd Block, Beaver, La Sal, and Pandora mines)",
+   "project": "La Sal",
+   "country": "USA",
+   "owner_match": true,
+   "km": 42.4
+  },
+  {
+   "occurrence_id": 1244537,
+   "project_id": 726,
+   "relation": "same_as",
+   "site": "Pilgangoora lithium-tantalum mine",
+   "project": "Pilgangoora Operation",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 89.6
+  },
+  {
+   "occurrence_id": 396493,
+   "project_id": 117,
+   "relation": "same_as",
+   "site": "Richards Bay Deposit",
+   "project": "Richards Bay Minerals (RBM)",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": 2.5
+  },
+  {
+   "occurrence_id": 1244528,
+   "project_id": 113,
+   "relation": "same_as",
+   "site": "West Angelas open pit iron ore mine",
+   "project": "Robe River - West Angelas",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 101.4
+  },
+  {
+   "occurrence_id": 578221,
+   "project_id": 105,
+   "relation": "same_as",
+   "site": "Boron Mine",
+   "project": "Boron (Rio Tinto Borates)",
+   "country": "USA",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 575456,
+   "project_id": 45,
+   "relation": "same_as",
+   "site": "Mutanda Ya Mukonkota",
+   "project": "Mutanda",
+   "country": "COD",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 578337,
+   "project_id": 35,
+   "relation": "same_as",
+   "site": "Elk Creek Mine",
+   "project": "Elk Creek",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 1244774,
+   "project_id": 88,
+   "relation": "same_as",
+   "site": "Sao Luis (Alumar) refinery",
+   "project": "Sao Luis (Alumar)",
+   "country": "BRA",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1244882,
+   "project_id": 3348,
+   "relation": "same_as",
+   "site": "Horne smelter",
+   "project": "Horne",
+   "country": "CAN",
+   "owner_match": false,
+   "km": 0.3
+  },
+  {
+   "occurrence_id": 528951,
+   "project_id": 3274,
+   "relation": "same_as",
+   "site": "Voisey's Bay",
+   "project": "Voisey’s Bay",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 28.2
+  },
+  {
+   "occurrence_id": 509397,
+   "project_id": 46,
+   "relation": "same_as",
+   "site": "Mount Isa Copper",
+   "project": "Mount Isa Mines",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 20.7
+  },
+  {
+   "occurrence_id": 1244491,
+   "project_id": 46,
+   "relation": "same_as",
+   "site": "Mount Isa underground copper-lead-zinc-silver mine",
+   "project": "Mount Isa Mines",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 20.9
+  },
+  {
+   "occurrence_id": 529438,
+   "project_id": 4013,
+   "relation": "same_as",
+   "site": "Mount Isa Lead/Zinc",
+   "project": "Mount Isa Zinc-Lead (George Fisher, Lady Loretta; Glencore, Queensland)",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 15.8
+  },
+  {
+   "occurrence_id": 1244862,
+   "project_id": 3524,
+   "relation": "part_of",
+   "site": "Trail Refinery",
+   "project": "Trail",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 0.8
+  },
+  {
+   "occurrence_id": 1244945,
+   "project_id": 3524,
+   "relation": "part_of",
+   "site": "Trail smelter",
+   "project": "Trail",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 0.8
+  },
+  {
+   "occurrence_id": 1248919,
+   "project_id": 3847,
+   "relation": "part_of",
+   "site": "Acadia plant",
+   "project": "Arcadia Lithium Mine (Huayou; DFS by Prospect Resources)",
+   "country": "ZWE",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 1248117,
+   "project_id": 3453,
+   "relation": "part_of",
+   "site": "Mine in Belle Plaine",
+   "project": "Belle Plaine",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 4.9
+  },
+  {
+   "occurrence_id": 578619,
+   "project_id": 3855,
+   "relation": "part_of",
+   "site": "Rhyolite Ridge Plant",
+   "project": "Rhyolite Ridge Lithium-Boron Project (ioneer, Nevada)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 1198866,
+   "project_id": 117,
+   "relation": "part_of",
+   "site": "Smelter at Richards Bay",
+   "project": "Richards Bay Minerals (RBM)",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": 31.0
+  },
+  {
+   "occurrence_id": 522609,
+   "project_id": 3884,
+   "relation": "part_of",
+   "site": "(Facility) Marikana Smelter",
+   "project": "Marikana PGM Operation (Sibanye-Stillwater, ex-Lonmin; incl. K4 and E4 projects)",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": 96.6
+  },
+  {
+   "occurrence_id": 1199134,
+   "project_id": 3710,
+   "relation": "part_of",
+   "site": "Kansanshi Smelter",
+   "project": "Kansanshi Operations incl. S3 Expansion (First Quantum)",
+   "country": "ZMB",
+   "owner_match": true,
+   "km": 2.8
+  },
+  {
+   "occurrence_id": 1227408,
+   "project_id": 36,
+   "relation": "part_of",
+   "site": "Collahuasi open pit mine and concentration plant",
+   "project": "Collahuasi",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 8.6
+  },
+  {
+   "occurrence_id": 1227410,
+   "project_id": 36,
+   "relation": "part_of",
+   "site": "Collahuasi plants",
+   "project": "Collahuasi",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 9.3
+  },
+  {
+   "occurrence_id": 1227413,
+   "project_id": 36,
+   "relation": "part_of",
+   "site": "Collahuasi SX-EW plant",
+   "project": "Collahuasi",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 8.9
+  },
+  {
+   "occurrence_id": 1227499,
+   "project_id": 107,
+   "relation": "part_of",
+   "site": "Escondida oxide plant for cathode production (SX-EW)",
+   "project": "Escondida",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 1.8
+  },
+  {
+   "occurrence_id": 1227501,
+   "project_id": 107,
+   "relation": "part_of",
+   "site": "Escondida sulfide-leach plant for cathode production",
+   "project": "Escondida",
+   "country": "CHL",
+   "owner_match": true,
+   "km": 9.2
+  },
+  {
+   "occurrence_id": 578220,
+   "project_id": 105,
+   "relation": "part_of",
+   "site": "Boron Facility",
+   "project": "Boron (Rio Tinto Borates)",
+   "country": "USA",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 578425,
+   "project_id": 106,
+   "relation": "part_of",
+   "site": "Kennecott Refinery",
+   "project": "Kennecott (Bingham Canyon)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 33.8
+  },
+  {
+   "occurrence_id": 578426,
+   "project_id": 106,
+   "relation": "part_of",
+   "site": "Kennecott Smelter",
+   "project": "Kennecott (Bingham Canyon)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 33.8
+  },
+  {
+   "occurrence_id": 1224683,
+   "project_id": 50,
+   "relation": "part_of",
+   "site": "Koniambo Plant",
+   "project": "Koniambo",
+   "country": "NCL",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 1198201,
+   "project_id": 45,
+   "relation": "part_of",
+   "site": "Plant at Mutanda Mine",
+   "project": "Mutanda",
+   "country": "COD",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 578338,
+   "project_id": 35,
+   "relation": "part_of",
+   "site": "Elk Creek Plant",
+   "project": "Elk Creek",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 578349,
+   "project_id": 3682,
+   "relation": "part_of",
+   "site": "Florence Plant",
+   "project": "Florence Copper (Taseko Mines)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 578697,
+   "project_id": 3926,
+   "relation": "part_of",
+   "site": "Stibnite Plant",
+   "project": "Stibnite Gold-Antimony Project (Perpetua Resources, Idaho)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 12.6
+  },
+  {
+   "occurrence_id": 578716,
+   "project_id": 3854,
+   "relation": "part_of",
+   "site": "Thacker Pass Recovery Plant",
+   "project": "Thacker Pass Lithium Project (Lithium Americas, Nevada)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 0.0
+  },
+  {
+   "occurrence_id": 578331,
+   "project_id": 3886,
+   "relation": "part_of",
+   "site": "East Boulder Mine",
+   "project": "Stillwater and East Boulder PGM Mines (Sibanye-Stillwater, Montana)",
+   "country": "USA",
+   "owner_match": true,
+   "km": 50.0
+  },
+  {
+   "occurrence_id": 1244464,
+   "project_id": 102,
+   "relation": "part_of",
+   "site": "East Weipa Mine",
+   "project": "Weipa",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 4.5
+  },
+  {
+   "occurrence_id": 1094819,
+   "project_id": 111,
+   "relation": "part_of",
+   "site": "Hope Downs 4",
+   "project": "Hope Downs",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null
+  },
+  {
+   "occurrence_id": 487663,
+   "project_id": 3406,
+   "relation": "part_of",
+   "site": "(Facility) Copper Cliff Copper Refinery",
+   "project": "Copper Cliff Complex ",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 4.9
+  },
+  {
+   "occurrence_id": 1244465,
+   "project_id": 75,
+   "relation": "part_of",
+   "site": "Boddington-Worsley open pit bauxite mine",
+   "project": "Worsley Alumina",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 54.4
+  },
+  {
+   "occurrence_id": 509402,
+   "project_id": 3885,
+   "relation": "part_of",
+   "site": "Kroondal",
+   "project": "Rustenburg PGM Operation incl. former Kroondal (Sibanye-Stillwater)",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": 6.5
+  },
+  {
+   "occurrence_id": 1198964,
+   "project_id": 3885,
+   "relation": "part_of",
+   "site": "Rustenburg Plant",
+   "project": "Rustenburg PGM Operation incl. former Kroondal (Sibanye-Stillwater)",
+   "country": "ZAF",
+   "owner_match": true,
+   "km": 11.9
+  },
+  {
+   "occurrence_id": 1244929,
+   "project_id": 3450,
+   "relation": "review",
+   "site": "Mine in Esterhazy deposit",
+   "project": "Esterhazy (K-3)",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 16.9,
+   "note": "Esterhazy potash: the project is the K-3 mine only"
+  },
+  {
+   "occurrence_id": 1244932,
+   "project_id": 3450,
+   "relation": "review",
+   "site": "Mine in Esterhazy",
+   "project": "Esterhazy (K-3)",
+   "country": "CAN",
+   "owner_match": true,
+   "km": 16.9,
+   "note": "Salt listing at Esterhazy"
+  },
+  {
+   "occurrence_id": 1244566,
+   "project_id": 751,
+   "relation": "review",
+   "site": "Mount Carbine tungsten mine",
+   "project": "Mount Carbine Tungsten Mine Expansion",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 80.8,
+   "note": "The project is the expansion of this mine"
+  },
+  {
+   "occurrence_id": 1227213,
+   "project_id": 88,
+   "relation": "review",
+   "site": "São Luiz alumina plant",
+   "project": "Sao Luis (Alumar)",
+   "country": "BRA",
+   "owner_match": false,
+   "km": null,
+   "note": "Same city and product, no owner match"
+  },
+  {
+   "occurrence_id": 1244775,
+   "project_id": 88,
+   "relation": "review",
+   "site": "Sao Luis (Alumar) smelter",
+   "project": "Sao Luis (Alumar)",
+   "country": "BRA",
+   "owner_match": false,
+   "km": null,
+   "note": "Aluminium smelter; the project is the alumina refinery"
+  },
+  {
+   "occurrence_id": 1227163,
+   "project_id": 103,
+   "relation": "review",
+   "site": "Porto Trombetas",
+   "project": "Porto Trombetas (MRN)",
+   "country": "BRA",
+   "owner_match": false,
+   "km": 57.6,
+   "note": "Same name and mineral, 58 km apart, no owner match"
+  },
+  {
+   "occurrence_id": 1244924,
+   "project_id": 3395,
+   "relation": "review",
+   "site": "Fraser Mine",
+   "project": "Fraser",
+   "country": "CAN",
+   "owner_match": false,
+   "km": 33.0,
+   "note": "Same name and mineral, 33 km apart (town position), no owner match"
+  },
+  {
+   "occurrence_id": 1244893,
+   "project_id": 3605,
+   "relation": "review",
+   "site": "Porcupine Mine",
+   "project": "Porcupine Complex (Pamour)",
+   "country": "CAN",
+   "owner_match": false,
+   "km": 16.8,
+   "note": "Porcupine Mine against Porcupine Complex (Pamour), no owner match"
+  },
+  {
+   "occurrence_id": 507936,
+   "project_id": 3405,
+   "relation": "review",
+   "site": "(Facility) Sudbury Smelter",
+   "project": "Sudbury",
+   "country": "CAN",
+   "owner_match": false,
+   "km": 18.7,
+   "note": "Sudbury Smelter against a cobalt refinery"
+  },
+  {
+   "occurrence_id": 446725,
+   "project_id": 54,
+   "relation": "review",
+   "site": "Nordenham Plant  Ti",
+   "project": "Nordenham zinc smelter",
+   "country": "DEU",
+   "owner_match": true,
+   "km": null,
+   "note": "USGS lists lead and cadmium; the project is the zinc smelter"
+  },
+  {
+   "occurrence_id": 324522,
+   "project_id": 779,
+   "relation": "review",
+   "site": "Kemerton",
+   "project": "Kemerton Lithium Hydroxide Processing Plant",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null,
+   "note": "Site also lists quartz; the project is the lithium hydroxide plant"
+  },
+  {
+   "occurrence_id": 786579,
+   "project_id": 22,
+   "relation": "review",
+   "site": "Kalgoorlie",
+   "project": "Kalgoorlie rare earths processing facility",
+   "country": "AUS",
+   "owner_match": true,
+   "km": null,
+   "note": "Site is a general Kalgoorlie listing; the project is the rare-earth plant"
+  },
+  {
+   "occurrence_id": 1244569,
+   "project_id": 793,
+   "relation": "review",
+   "site": "Windimurra vanadium mine",
+   "project": "Windimurra Vanadium Project",
+   "country": "AUS",
+   "owner_match": true,
+   "km": 2906.9,
+   "note": "Two project records share this name (763 and 793)"
+  },
+  {
+   "occurrence_id": 1246863,
+   "project_id": 281,
+   "relation": "review",
+   "site": "Neves-Corvo Mine",
+   "project": "Neves Corvo - 3RD SILO, LOMBADOR, Semblana",
+   "country": "PRT",
+   "owner_match": false,
+   "km": 15.3,
+   "note": "Same mine, but the recorded owners differ"
+  }
+ ]
+}
