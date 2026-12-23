@@ -22,7 +22,8 @@ Edges (markets.kg_edges_ext, edge_id from 1,000,001):
   covers              document -> project/site/company/country/mineral   the document's own subject fields, and the records that cite it
                                               (resource figures, extracted facts, ownership, notes, financial statements); weight = number of citing records
   part_of             site -> project         a component (smelter, plant, pit) of a catalogued project, from data/kg_site_matches.json
-Same place listed twice: data/kg_site_matches.json (same_as = the site becomes the project's node; review = undecided, left separate).
+Same place listed twice: data/kg_site_matches.json (same_as = the site becomes the project's node; review = undecided, left separate;
+connector false = a general listing naming unrelated operators: kg_nodes.connector = false, never a stepping stone in a chain).
 Owner names without a company id are matched to core.companies by exact name (legal suffixes ignored) when only one company fits.
 Stratellar (licensed) is NOT used, and library documents about it are left out. A rebuild with under 90% of the previous nodes or edges is
 refused unless --force. Usage: python build_knowledge_graph.py [--dry] [--force]
@@ -333,15 +334,18 @@ def main():
                 sys.exit(f"REFUSED: {tab} would drop from {was} to {n}. Nothing written; check the inputs or use --force.")
     cur.execute("DROP TABLE IF EXISTS markets.kg_edges_ext; DROP TABLE IF EXISTS markets.kg_nodes_ext")
     cur.execute("DROP TABLE IF EXISTS markets.kg_edges; DROP TABLE IF EXISTS markets.kg_nodes")
-    cur.execute("CREATE TABLE markets.kg_nodes (id text PRIMARY KEY, type text NOT NULL, label text NOT NULL, detail text)")
+    cur.execute("CREATE TABLE markets.kg_nodes (id text PRIMARY KEY, type text NOT NULL, label text NOT NULL, detail text, connector boolean NOT NULL DEFAULT true)")
     cur.execute("""CREATE TABLE markets.kg_edges (edge_id serial PRIMARY KEY, src text NOT NULL REFERENCES markets.kg_nodes(id), rel text NOT NULL, dst text NOT NULL REFERENCES markets.kg_nodes(id),
                    weight numeric, mineral text, detail text, source text)""")
-    execute_values(cur, "INSERT INTO markets.kg_nodes VALUES %s", [(k, *v) for k, v in nodes.items()], page_size=1000)
+    execute_values(cur, "INSERT INTO markets.kg_nodes (id, type, label, detail) VALUES %s", [(k, *v) for k, v in nodes.items()], page_size=1000)
     execute_values(cur, "INSERT INTO markets.kg_edges (src, rel, dst, weight, mineral, detail, source) VALUES %s", edges, page_size=1000)
     cur.execute("CREATE INDEX ON markets.kg_edges (src); CREATE INDEX ON markets.kg_edges (dst)")
+    blocked = [f"site:{m['occurrence_id']}" for m in matches if m.get("connector") is False]
+    cur.execute("UPDATE markets.kg_nodes SET connector = false WHERE id = ANY (%s)", (blocked,))
+    print(cur.rowcount, "of", len(blocked), "general listings barred from connecting companies")
     cur.execute("CREATE TABLE markets.kg_nodes_ext (LIKE markets.kg_nodes INCLUDING ALL)")
     cur.execute("CREATE TABLE markets.kg_edges_ext (edge_id integer PRIMARY KEY, src text NOT NULL, rel text NOT NULL, dst text NOT NULL REFERENCES markets.kg_nodes(id), weight numeric, mineral text, detail text, source text)")
-    execute_values(cur, "INSERT INTO markets.kg_nodes_ext VALUES %s", [(k, *v) for k, v in ext_nodes.items()], page_size=1000)
+    execute_values(cur, "INSERT INTO markets.kg_nodes_ext (id, type, label, detail) VALUES %s", [(k, *v) for k, v in ext_nodes.items()], page_size=1000)
     execute_values(cur, "INSERT INTO markets.kg_edges_ext VALUES %s", [(1000001 + i, *e) for i, e in enumerate(ext_edges)], page_size=1000)
     cur.execute("CREATE INDEX ON markets.kg_edges_ext (src); CREATE INDEX ON markets.kg_edges_ext (dst)")
     cur.execute("GRANT SELECT ON markets.kg_nodes, markets.kg_edges, markets.kg_nodes_ext, markets.kg_edges_ext TO cm_app_readonly")
