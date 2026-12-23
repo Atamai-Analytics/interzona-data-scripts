@@ -1,5 +1,5 @@
 {
- "about": "USGS-listed sites that are the same place as a catalogued project (same_as: the site is shown as the project), a component of one (part_of: linked, kept separate) or undecided (review: kept separate, not linked). Read by build_knowledge_graph.py. Checked by hand 2026-12-23 on country, name, owner, mineral and distance; distances are unreliable where USGS gives a town position.",
+ "about": "USGS-listed sites that are the same place as a catalogued project (same_as: the site is shown as the project), a component of one (part_of: linked, kept separate), a different place (separate: decided, not linked) or undecided (review: kept separate, not linked). Read by build_knowledge_graph.py. Checked by hand 2026-12-23 on country, name, owner, mineral and distance; distances are unreliable where USGS gives a town position.",
  "matches": [
   {
    "occurrence_id": 548876,
@@ -1045,13 +1045,13 @@
   {
    "occurrence_id": 786579,
    "project_id": 22,
-   "relation": "review",
+   "relation": "separate",
    "site": "Kalgoorlie",
    "project": "Kalgoorlie rare earths processing facility",
    "country": "AUS",
    "owner_match": true,
    "km": null,
-   "note": "Site is a general Kalgoorlie listing; the project is the rare-earth plant"
+   "note": "Decided 2026-12-23: general Kalgoorlie listing (Au, Ni, REE; Lynas and BHP both named as operators), not the Lynas rare-earth plant. Keep as its own site."
   },
   {
    "occurrence_id": 1244569,
