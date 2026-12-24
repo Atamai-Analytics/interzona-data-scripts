@@ -924,123 +924,124 @@
   {
    "occurrence_id": 1244929,
    "project_id": 3450,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Mine in Esterhazy deposit",
    "project": "Esterhazy (K-3)",
    "country": "CAN",
    "owner_match": true,
    "km": 16.9,
-   "note": "Esterhazy potash: the project is the K-3 mine only"
+   "note": "Decided 2026-12-24: Mosaic's Esterhazy potash mine; K-3 is its producing shaft since K-1 and K-2 closed."
   },
   {
    "occurrence_id": 1244932,
    "project_id": 3450,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Mine in Esterhazy",
    "project": "Esterhazy (K-3)",
    "country": "CAN",
    "owner_match": true,
    "km": 16.9,
-   "note": "Salt listing at Esterhazy"
+   "note": "Decided 2026-12-24: Salt listing of the same Mosaic Esterhazy mine (the project lists potash and salt)."
   },
   {
    "occurrence_id": 1244566,
    "project_id": 751,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Mount Carbine tungsten mine",
    "project": "Mount Carbine Tungsten Mine Expansion",
    "country": "AUS",
    "owner_match": true,
    "km": 80.8,
-   "note": "The project is the expansion of this mine"
+   "note": "Decided 2026-12-24: The project is the expansion of this EQ Resources mine, same position."
   },
   {
    "occurrence_id": 1227213,
    "project_id": 88,
-   "relation": "review",
+   "relation": "same_as",
    "site": "São Luiz alumina plant",
    "project": "Sao Luis (Alumar)",
    "country": "BRA",
    "owner_match": false,
    "km": null,
-   "note": "Same city and product, no owner match"
+   "note": "Decided 2026-12-24: The Alumar alumina refinery at Sao Luis; Rio Tinto 10% in both."
   },
   {
    "occurrence_id": 1244775,
    "project_id": 88,
-   "relation": "review",
+   "relation": "separate",
    "site": "Sao Luis (Alumar) smelter",
    "project": "Sao Luis (Alumar)",
    "country": "BRA",
    "owner_match": false,
    "km": null,
-   "note": "Aluminium smelter; the project is the alumina refinery"
+   "note": "Decided 2026-12-24: The aluminium smelter (South32 / Alcoa): a different plant and owners from the alumina refinery."
   },
   {
    "occurrence_id": 1227163,
    "project_id": 103,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Porto Trombetas",
    "project": "Porto Trombetas (MRN)",
    "country": "BRA",
    "owner_match": false,
    "km": 57.6,
-   "note": "Same name and mineral, 58 km apart, no owner match"
+   "note": "Decided 2026-12-24: Mineracao Rio do Norte's Porto Trombetas bauxite mine; Rio Tinto 22% in both."
   },
   {
    "occurrence_id": 1244924,
    "project_id": 3395,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Fraser Mine",
    "project": "Fraser",
    "country": "CAN",
    "owner_match": false,
    "km": 33.0,
-   "note": "Same name and mineral, 33 km apart (town position), no owner match"
+   "note": "Decided 2026-12-24: Glencore's Fraser nickel mine, Sudbury; the distance was a town position."
   },
   {
    "occurrence_id": 1244893,
    "project_id": 3605,
-   "relation": "review",
+   "relation": "separate",
    "site": "Porcupine Mine",
    "project": "Porcupine Complex (Pamour)",
    "country": "CAN",
    "owner_match": false,
    "km": 16.8,
-   "note": "Porcupine Mine against Porcupine Complex (Pamour), no owner match"
+   "note": "Decided 2026-12-24: USGS lists Newmont's operating Porcupine mine in 2024; the project is Discovery Silver's planned Pamour development."
   },
   {
    "occurrence_id": 507936,
    "project_id": 3405,
-   "relation": "review",
+   "relation": "separate",
    "site": "(Facility) Sudbury Smelter",
    "project": "Sudbury",
    "country": "CAN",
    "owner_match": false,
    "km": 18.7,
-   "note": "Sudbury Smelter against a cobalt refinery"
+   "note": "Decided 2026-12-24: General Sudbury listing (Glencore, KGHM and Vale all named as operators), not one plant.",
+   "connector": false
   },
   {
-   "occurrence_id": 446725,
+   "occurrence_id": 570061,
    "project_id": 54,
-   "relation": "review",
-   "site": "Nordenham Plant  Ti",
+   "relation": "same_as",
+   "site": "Nordenhamzn",
    "project": "Nordenham zinc smelter",
    "country": "DEU",
    "owner_match": true,
    "km": null,
-   "note": "USGS lists lead and cadmium; the project is the zinc smelter"
+   "note": "Decided 2026-12-24: Glencore's Nordenham zinc smelter. The USGS 2024 rows had been attached to the Kronos titanium plant (446725) and were moved to 570061."
   },
   {
    "occurrence_id": 324522,
    "project_id": 779,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Kemerton",
    "project": "Kemerton Lithium Hydroxide Processing Plant",
    "country": "AUS",
    "owner_match": true,
    "km": null,
-   "note": "Site also lists quartz; the project is the lithium hydroxide plant"
+   "note": "Decided 2026-12-24: the Kemerton lithium hydroxide refinery; the silica-sand rows were moved to occurrence 785128."
   },
   {
    "occurrence_id": 786579,
@@ -1056,25 +1057,25 @@
   },
   {
    "occurrence_id": 1244569,
-   "project_id": 793,
-   "relation": "review",
+   "project_id": 763,
+   "relation": "same_as",
    "site": "Windimurra vanadium mine",
    "project": "Windimurra Vanadium Project",
    "country": "AUS",
    "owner_match": true,
    "km": 2906.9,
-   "note": "Two project records share this name (763 and 793)"
+   "note": "Decided 2026-12-24: Atlantic Vanadium's Windimurra mine; linked to the mine-and-plant record 763 (793 is the same project's processing record)."
   },
   {
    "occurrence_id": 1246863,
    "project_id": 281,
-   "relation": "review",
+   "relation": "same_as",
    "site": "Neves-Corvo Mine",
    "project": "Neves Corvo - 3RD SILO, LOMBADOR, Semblana",
    "country": "PRT",
    "owner_match": false,
    "km": 15.3,
-   "note": "Same mine, but the recorded owners differ"
+   "note": "Decided 2026-12-24: Somincor's Neves-Corvo mine; the project is its extension."
   }
  ]
 }

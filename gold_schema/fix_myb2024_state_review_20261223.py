@@ -17,6 +17,7 @@ TAG = "fix_myb2024_state_review_20261223"
 HERE = os.path.dirname(os.path.abspath(__file__))
 BAK = "core.occurrences_position_bak_20261223b"
 LINKS = {"core.occurrence_geology_map": "core.myb2024_review_geology_20261223", "core.occurrence_water_risk": "core.myb2024_review_water_20261223", "core.occurrence_footprints": "core.myb2024_review_footprints_20261223"}
+DATE = "23 Dec 2026"
 DRY, UNDO = "--dry" in sys.argv, "--undo" in sys.argv
 ROWS = [r for r in csv.DictReader(open(os.path.join(HERE, "data", "myb2024_state_decisions_20261223.csv"), encoding="utf-8")) if r["decision"] != "KEEP"]
 IDS = [int(r["occurrence_id"]) for r in ROWS]
@@ -34,7 +35,7 @@ def apply(c):
     for r in ROWS:
         d, ref = r["decision"], r["ref_occurrence"]
         what = {"SITE": f"Now the site position of occurrence {ref}: ", "TOWN_CENTROID": "Now the town point: ", "AREA_CENTROID": "Now an area point, not the site: ", "REGIONAL": "Now a province point only: "}[d]
-        note = f"POSITION CORRECTED (23 Dec 2026): was at {r['old_town']}, {r['old_state']} ({r['old_lat']}, {r['old_lon']}), which {r.get('problem') or 'does not match the published location'}. {what}{r['reason']}."
+        note = f"POSITION CORRECTED ({DATE}): was at {r['old_town']}, {r['old_state']} ({r['old_lat']}, {r['old_lon']}), which {r.get('problem') or 'does not match the published location'}. {what}{r['reason']}."
         c.execute("""UPDATE core.occurrences SET geom = ST_SetSRID(ST_MakePoint(%s, %s), 4326), position_accuracy = %s, comments = concat_ws(E'\\n', nullif(comments, ''), %s), modified_by = %s, modified_date = now()
                      WHERE occurrence_id = %s AND is_active AND position_accuracy = 'TOWN_CENTROID' AND abs(lat - %s) < 0.0001 AND abs(lon - %s) < 0.0001""",
                   (float(r["new_lon"]), float(r["new_lat"]), None if d == "SITE" else d, note, TAG, r["occurrence_id"], float(r["old_lat"]), float(r["old_lon"])))
