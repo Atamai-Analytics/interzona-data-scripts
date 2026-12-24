@@ -22,6 +22,13 @@ Edges (markets.kg_edges_ext, edge_id from 1,000,001):
   covers              document -> project/site/company/country/mineral   the document's own subject fields, and the records that cite it
                                               (resource figures, extracted facts, ownership, notes, financial statements); weight = number of citing records
   part_of             site -> project         a component (smelter, plant, pit) of a catalogued project, from data/kg_site_matches.json
+Ports (markets.kg_nodes_ports, markets.kg_edges_ports, edge_id from 2,000,001; from load_lac_ports_20261223.py, Latin America and the Caribbean, about 2010-2016):
+  port:<port_id> nodes, plus the feeding sites and destination countries that are not in kg_nodes
+  ships_through       project/site -> port        mine, plant or project named as feed source
+  ships_to            port -> country             named destinations only (not regions)
+                      mineral on ships_through / ships_to = comma-separated keys: the app joins mine -> port -> country only where one is shared
+  exports             port -> mineral             tonnages in detail, no weight: gross, contained and refined tonnages do not add up
+  located_in          port/new site -> country;   owns  company -> port, where the owner is one of our companies (PORT_OWNERS)
 Same place listed twice: data/kg_site_matches.json (same_as = the site becomes the project's node; review = undecided, left separate;
 connector false = a general listing naming unrelated operators: kg_nodes.connector = false, never a stepping stone in a chain).
 Owner names without a company id are matched to core.companies by exact name (legal suffixes ignored) when only one company fits.
@@ -54,6 +61,9 @@ SYMBOL = {"Al": "aluminium", "Alumina": "aluminium", "Bauxite": "aluminium", "Al
 LABEL = {"pgm": "Platinum group metals", "rare_earths": "Rare earths", "iron_ore": "Iron ore", "mineral_sands": "Mineral sands", "silica_sand": "Silica sand", "phosphate": "Phosphate rock",
          "graphite": "Graphite", "aluminium": "Aluminium", "titanium": "Titanium"}
 SKIP_COMMODITY = {"Tio2 Pigment"}
+PORT_OWNERS = {"Companhia Vale do Rio Doce (VALE S.A.)": "Vale S.A.", "CODELCO Chile / Complejo Portuario Mejillones": "Corporación Nacional del Cobre de Chile (Codelco)",
+               "Codelco Chile": "Corporación Nacional del Cobre de Chile (Codelco)", "Glencore plc": "Glencore plc"}
+PORT_LABEL = {"No formal name - Transhipment offshore terminal": "Guyana offshore transhipment terminal"}
 
 
 def mkey(name):
@@ -315,6 +325,57 @@ def main():
     edges = [(k[0], k[1], k[2], m[0], k[3], "; ".join(m[2]) or None, "; ".join(m[3]) or None) for k, m in merged.items()]
     used = {e[0] for e in edges} | {e[2] for e in edges}
     nodes = {k: v for k, v in nodes.items() if k in used}
+    # ---- ports (side tables) ----------------------------------------------------------------------------------------------------------------
+    port_nodes, port_edges = {}, []
+    cur.execute("SELECT to_regclass('markets.port_export_sources')")
+    if cur.fetchone()[0]:
+        PSRC, WHEN = "USGS mineral exporting ports of Latin America and the Caribbean (Baker and others, 2016)", "about 2010-2016"
+        base = set(nodes)  # country() and node() below may add to nodes; anything new belongs in the side table
+
+        def side(i):
+            if i not in base:
+                port_nodes[i] = nodes[i]
+            return i
+
+        cur.execute("SELECT port_id, name, country_iso3, admin1, owner_operator FROM core.export_ports ORDER BY port_id")
+        byname = {v[1]: k for k, v in nodes.items() if v[0] == "company"}
+        for pid, name, iso, adm, owner in cur.fetchall():
+            port_nodes[f"port:{pid}"] = ("port", PORT_LABEL.get(name, f"{name} (port)"), "; ".join(x for x in [adm, f"owner or operator: {owner}" if owner else None] if x))
+            port_edges.append((f"port:{pid}", "located_in", side(country(iso)), None, None, None, PSRC))
+            if owner in PORT_OWNERS:
+                port_edges.append((byname[PORT_OWNERS[owner]], "owns", f"port:{pid}", None, None, f"port owner or operator, {WHEN}", PSRC))
+        cur.execute("SELECT export_id, port_id, mineral, commodity, product_form, tonnage_kt::float, tonnage_basis, destination_iso3 FROM markets.port_exports ORDER BY export_id")
+        prod, dest, what, goods = collections.defaultdict(list), collections.defaultdict(list), {}, collections.defaultdict(set)
+        for eid, pid, mk, com, form, kt, basis, isos in cur.fetchall():
+            txt = com if not form or form.lower() == com.lower() else f"{com.strip()} ({form[0].lower() + form[1:]})"
+            what[eid] = (pid, mk or slug(com), txt)
+            if mk and f"mineral:{mk}" in base:
+                prod[pid, mk].append(txt + (f" {kt:,g} thousand t a year{', ' + basis if basis else ''}" if kt is not None else ""))
+            for iso in isos:
+                dest[pid, iso].append(com.strip().lower()); goods[pid, iso].add(mk or slug(com))
+        port_edges += [(f"port:{p}", "exports", f"mineral:{k}", None, k, f"{'; '.join(v)}; {WHEN}", PSRC) for (p, k), v in prod.items()]
+        port_edges += [(f"port:{p}", "ships_to", side(country(i)), None, ",".join(sorted(goods[p, i])), f"{', '.join(dict.fromkeys(v))}; {WHEN}", PSRC) for (p, i), v in dest.items()]
+        cur.execute("""SELECT s.export_id, s.occurrence_id, s.project_id, s.link_basis, o.name, core.iso3_of(o.country_name), o.commodities FROM markets.port_export_sources s LEFT JOIN core.occurrences o USING (occurrence_id)
+                       WHERE s.link_basis <> 'not_linked' ORDER BY s.link_id""")
+        feeds = collections.defaultdict(lambda: ([], set(), set()))
+        for eid, oid, prj, basis, name, iso, comms in cur.fetchall():
+            if prj:
+                n = f"project:{prj}"
+            else:
+                n = occ_node(oid)
+                if n not in base and n not in port_nodes:
+                    port_nodes[n] = ("site", name, None)
+                    port_edges.append((n, "located_in", side(country(iso)), None, None, None, "USGS"))
+            f = feeds[n, what[eid][0]]
+            f[0].append(what[eid][2]); f[1].add(basis); f[2].add(what[eid][1])
+        note = {"group": "one of the operations of the company or group USGS names", "inferred": "inferred by Interzona: USGS says only local or domestic ore"}
+        for (n, pid), (txt, bases, mk) in feeds.items():
+            port_edges.append((n, "ships_through", f"port:{pid}", None, ",".join(sorted(mk)), "; ".join([", ".join(dict.fromkeys(txt)), WHEN] + ([] if "named" in bases else [note[b] for b in sorted(bases)])), PSRC))
+        for i in set(nodes) - base:
+            del nodes[i]
+        bad = [e for e in port_edges for x in (e[0], e[2]) if x not in nodes and x not in port_nodes]
+        assert not bad, bad[:3]
+        print("ports:", dict(collections.Counter(v[0] for v in port_nodes.values())), dict(collections.Counter(e[1] for e in port_edges)))
     by_rel = collections.Counter(e[1] for e in edges)
     by_type = collections.Counter(v[0] for v in nodes.values())
     print(len(nodes), "nodes", dict(by_type))
@@ -325,7 +386,7 @@ def main():
     assert not bad, bad[:3]
     if dry:
         print("dry run: nothing written"); return
-    for tab, n in (("kg_nodes", len(nodes)), ("kg_edges", len(edges)), ("kg_nodes_ext", len(ext_nodes)), ("kg_edges_ext", len(ext_edges))):
+    for tab, n in (("kg_nodes", len(nodes)), ("kg_edges", len(edges)), ("kg_nodes_ext", len(ext_nodes)), ("kg_edges_ext", len(ext_edges)), ("kg_nodes_ports", len(port_nodes)), ("kg_edges_ports", len(port_edges))):
         cur.execute("SELECT to_regclass(%s)", (f"markets.{tab}",))
         if cur.fetchone()[0]:
             cur.execute(f"SELECT count(*) FROM markets.{tab}")
@@ -348,7 +409,12 @@ def main():
     execute_values(cur, "INSERT INTO markets.kg_nodes_ext (id, type, label, detail) VALUES %s", [(k, *v) for k, v in ext_nodes.items()], page_size=1000)
     execute_values(cur, "INSERT INTO markets.kg_edges_ext VALUES %s", [(1000001 + i, *e) for i, e in enumerate(ext_edges)], page_size=1000)
     cur.execute("CREATE INDEX ON markets.kg_edges_ext (src); CREATE INDEX ON markets.kg_edges_ext (dst)")
-    cur.execute("GRANT SELECT ON markets.kg_nodes, markets.kg_edges, markets.kg_nodes_ext, markets.kg_edges_ext TO cm_app_readonly")
+    cur.execute("DROP TABLE IF EXISTS markets.kg_nodes_ports, markets.kg_edges_ports")
+    cur.execute("CREATE TABLE markets.kg_nodes_ports (LIKE markets.kg_nodes INCLUDING ALL)")
+    cur.execute("CREATE TABLE markets.kg_edges_ports (LIKE markets.kg_edges_ext INCLUDING ALL)")
+    execute_values(cur, "INSERT INTO markets.kg_nodes_ports (id, type, label, detail) VALUES %s", [(k, *v) for k, v in port_nodes.items()], page_size=1000) if port_nodes else None
+    execute_values(cur, "INSERT INTO markets.kg_edges_ports VALUES %s", [(2000001 + i, *e) for i, e in enumerate(port_edges)], page_size=1000) if port_edges else None
+    cur.execute("GRANT SELECT ON markets.kg_nodes, markets.kg_edges, markets.kg_nodes_ext, markets.kg_edges_ext, markets.kg_nodes_ports, markets.kg_edges_ports TO cm_app_readonly")
     g.commit()
     print("written")
 
