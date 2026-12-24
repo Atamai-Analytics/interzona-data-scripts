@@ -337,7 +337,7 @@ for (name, lat, lon), grp in fdf.groupby(["name", "lat", "lon"], sort=False):
                                      f"Commodities (as published): {', '.join(comms)}",
                                      f"Products: {', '.join(sorted(set(x for x in grp['prod'] if x)))}" if any(x for x in grp['prod'] if x) else None,
                                      f"Facility status (as published, {r0.year}): {stat}" + (" - assumed (not verified) by USGS" if stat.lower().startswith("assumed") or stat == "A" else ""),
-                                     f"Location: {r0.loc}" if r0.loc else None, f"Province/region: {r0.adm1}" if r0.adm1 else None,
+                                     f"Location: {r0['loc']}" if r0["loc"] else None, f"Province/region: {r0.adm1}" if r0.adm1 else None,
                                      "POSITION IS APPROXIMATE (USGS location accuracy 'A')" if r0.conf.startswith("A") else None,
                                      f"Operator: {r0.operator}" if r0.operator else None, f"Owners: {'; '.join(r0.owners)}" if r0.owners else None,
                                      f"Nearest existing occurrence: {near} ({dist} m), name differs - not merged" if near else None,
