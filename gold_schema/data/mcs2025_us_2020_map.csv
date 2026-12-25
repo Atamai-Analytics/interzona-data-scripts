@@ -1,0 +1,952 @@
+file,column_no,column_name,chapter,commodity,statistic,detail,unit,value_2020
+mcs2025-abras_salient.csv,3,USprod_Al2O3_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Production,"Production: Fused aluminum oxide, crude",metric tons,10000
+mcs2025-abras_salient.csv,4,USprod_SiC_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Production,Production: Silicon carbide,metric tons,35000
+mcs2025-abras_salient.csv,5,USprod_Met_Abras_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Production,Production: Metallic abrasives,metric tons,176000
+mcs2025-abras_salient.csv,6,Shipments_Met_Abras_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Shipment,"Shipments, metallic abrasives",metric tons,194000
+mcs2025-abras_salient.csv,7,Imports_Al2O3_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Import,Imports for consumption: Fused aluminum oxide,metric tons,121000
+mcs2025-abras_salient.csv,8,Imports_SiC_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Import,Imports for consumption: Silicon carbide,metric tons,88400
+mcs2025-abras_salient.csv,9,Imports_Met_Abras_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Import,Imports for consumption: Metallic abrasives,metric tons,25800
+mcs2025-abras_salient.csv,10,Exports_Al2O3_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Export,Exports: Fused aluminum oxide,metric tons,11400
+mcs2025-abras_salient.csv,11,Exports_SiC_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Export,Exports: Silicon carbide,metric tons,8310
+mcs2025-abras_salient.csv,12,Exports_Met_Abras_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Export,Exports: Metallic abrasives,metric tons,18000
+mcs2025-abras_salient.csv,13,Consump_Al2O3_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Consumption,"Consumption, apparent: Fused aluminum oxide",metric tons,109000
+mcs2025-abras_salient.csv,14,Consump_SiC_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Consumption,"Consumption, apparent: Silicon carbide",metric tons,115000
+mcs2025-abras_salient.csv,15,Consump_Met_Abras_t,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Consumption,"Consumption, apparent: Metallic abrasives",metric tons,202000
+mcs2025-abras_salient.csv,16,Price_Al2O3_dt,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Price,"Price, average unit value of imports, dollars per metric ton: Fused aluminum oxide, crude",dollars per metric ton,666
+mcs2025-abras_salient.csv,17,Price_Al2O3_HiPur_dt,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Price,"Price, average unit value of imports, dollars per metric ton: Fused aluminum oxide, ground and refined",dollars per metric ton,1180
+mcs2025-abras_salient.csv,18,Price_SiC_dt,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Price,"Price, average unit value of imports, dollars per metric ton: Silicon carbide, crude",dollars per metric ton,628
+mcs2025-abras_salient.csv,19,Price_Met_Abras_dt,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Price,"Price, average unit value of imports, dollars per metric ton: Metallic abrasives",dollars per metric ton,1130
+mcs2025-abras_salient.csv,20,NIR_Al2O3_pct,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Net import reliance,Net import reliance as a percentage of apparent consumption: Fused aluminum oxide,percent,>95
+mcs2025-abras_salient.csv,21,NIR_SiC_pct,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Net import reliance,Net import reliance as a percentage of apparent consumption: Silicon carbide,percent,70
+mcs2025-abras_salient.csv,22,NIR_Met_Abras_pct,ABRASIVES (MANUFACTURED),Abrasives (Manufactured),Net import reliance,Net import reliance as a percentage of apparent consumption: Metallic abrasives,percent,4
+mcs2025-alumi_salient.csv,3,USprod_Primary_kt,ALUMINUM,Aluminum,Production,Production: Primary,thousand metric tons,1010
+mcs2025-alumi_salient.csv,4,USprod_Secondary-old_kt,ALUMINUM,Aluminum,Production,Production: Secondary (from old scrap),thousand metric tons,1420
+mcs2025-alumi_salient.csv,5,USprod_Secondary-new_kt,ALUMINUM,Aluminum,Production,Production: Secondary (from new scrap),thousand metric tons,1630
+mcs2025-alumi_salient.csv,6,Imports_Crude_kt,ALUMINUM,Aluminum,Import,Imports for consumption: Crude and semi-fabricated products,thousand metric tons,4260
+mcs2025-alumi_salient.csv,7,Imports_Scrap_kt,ALUMINUM,Aluminum,Import,Imports for consumption: Scrap,thousand metric tons,542
+mcs2025-alumi_salient.csv,8,Exports_Crude_kt,ALUMINUM,Aluminum,Export,Exports: Crude and semi-fabricated products,thousand metric tons,906
+mcs2025-alumi_salient.csv,9,Exports_Scrap_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,1840
+mcs2025-alumi_salient.csv,10,Consump_Apprnt_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,3930
+mcs2025-alumi_salient.csv,11,Supply_Apprnt_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,5560
+mcs2025-alumi_salient.csv,12,Price_Ingot_ctslb,ALUMINUM,Aluminum,Price,"Price, ingot, average U.S. market (spot), cents per pound",cents per pound,89.7
+mcs2025-alumi_salient.csv,13,Stocks_industry_kt,ALUMINUM,Aluminum,Stock,"Stocks, yearend: Aluminum industry",thousand metric tons,1490
+mcs2025-alumi_salient.csv,14,Stocks_LME_kt,ALUMINUM,Aluminum,Stock,"Stocks, yearend: London Metal Exchange (LME), U.S. warehouses",thousand metric tons,235
+mcs2025-alumi_salient.csv,15,Employment_num,ALUMINUM,Aluminum,Employment,"Employment, number",number,30100
+mcs2025-alumi_salient.csv,16,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,38
+mcs2025-antim_salient.csv,3,USprod_Mine_t,ANTIMONY,Antimony,Production,Production: Mine (recoverable antimony),metric tons,0
+mcs2025-antim_salient.csv,4,USprod_Smelter-primary_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,254
+mcs2025-antim_salient.csv,5,USprod_Smelter-secondary_t,ANTIMONY,Antimony,Production,"Production, Smelter: Secondary",metric tons,3520
+mcs2025-antim_salient.csv,6,Imports_Ore_t,ANTIMONY,Antimony,Import,Imports for consumption: Ore and concentrates,metric tons,105
+mcs2025-antim_salient.csv,7,Imports_Oxide_t,ANTIMONY,Antimony,Import,Imports for consumption: Oxide,metric tons,15000
+mcs2025-antim_salient.csv,8,Imports_Unwrought_t,ANTIMONY,Antimony,Import,"Imports for consumption: Unwrought, powder",metric tons,5200
+mcs2025-antim_salient.csv,9,Imports_Articles_t,ANTIMONY,Antimony,Import,Imports for consumption: Antimony articles,metric tons,318
+mcs2025-antim_salient.csv,10,Imports_Scrap_t,ANTIMONY,Antimony,Import,Imports for consumption: Waste and scrap,metric tons,6
+mcs2025-antim_salient.csv,11,Exports_Ore_t,ANTIMONY,Antimony,Export,Exports: Ore and concentrates,metric tons,10
+mcs2025-antim_salient.csv,12,Exports_Oxide_t,ANTIMONY,Antimony,Export,Exports: Oxide,metric tons,1230
+mcs2025-antim_salient.csv,13,Exports_Unwrought_t,ANTIMONY,Antimony,Export,"Exports: Unwrought, powder",metric tons,269
+mcs2025-antim_salient.csv,14,Exports_Articles_t,ANTIMONY,Antimony,Export,Exports: Antimony articles,metric tons,97
+mcs2025-antim_salient.csv,15,Exports_Scrap_t,ANTIMONY,Antimony,Export,Exports: Waste and scrap,metric tons,11
+mcs2025-antim_salient.csv,16,Consump_t,ANTIMONY,Antimony,Consumption,"Consumption, apparent",metric tons,22400
+mcs2025-antim_salient.csv,17,Price_Metal_dlb,ANTIMONY,Antimony,Price,"Price, metal, average, dollars per pound",dollars per pound,2.67
+mcs2025-antim_salient.csv,18,NIR_pct,ANTIMONY,Antimony,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,83
+mcs2025-arsen_salient.csv,3,Imports_Metal_t,ARSENIC,Arsenic,Import,Imports for consumption: Arsenic metal,metric tons,522
+mcs2025-arsen_salient.csv,4,Imports_Compounds_t,ARSENIC,Arsenic,Import,Imports for consumption: Compounds,metric tons,7690
+mcs2025-arsen_salient.csv,5,Imports_Total_t,ARSENIC,Arsenic,Import,Imports for consumption: Total,metric tons,8220
+mcs2025-arsen_salient.csv,6,Exports_All_Gross_t,ARSENIC,Arsenic,Export,"Exports, arsenic metal",metric tons,29
+mcs2025-arsen_salient.csv,7,Consump_Est_All_t,ARSENIC,Arsenic,Consumption,"Consumption, estimated, all forms of arsenic",metric tons,8220
+mcs2025-arsen_salient.csv,8,Price_Mtl_US_dkg,ARSENIC,Arsenic,Price,"Price, metal, annual average, U.S. warehouse, dollars per pound",dollars per pound,1.08
+mcs2025-arsen_salient.csv,9,NIR_All_pct,ARSENIC,Arsenic,Net import reliance,"Net import reliance as a percentage of estimated consumption, all forms of arsenic",percent,100
+mcs2025-asbes_salient.csv,3,Imports_t,ASBESTOS,Asbestos,Import,Imports for consumption,metric tons,305
+mcs2025-asbes_salient.csv,4,Exports_t,ASBESTOS,Asbestos,Export,Exports,metric tons,0
+mcs2025-asbes_salient.csv,5,Consump_Est_t,ASBESTOS,Asbestos,Consumption,"Consumption, estimated",metric tons,450
+mcs2025-asbes_salient.csv,6,Price_Customs_dt,ASBESTOS,Asbestos,Price,"Price, average U.S. customs unit value of imports, dollars per ton",dollars per ton,2110
+mcs2025-asbes_salient.csv,7,NIR_pct,ASBESTOS,Asbestos,Net import reliance,Net import reliance as a percentage of estimated consumption,percent,100
+mcs2025-barit_salient.csv,3,USprod_sold-used_kt,BARITE,Barite,Production,"Production: Sold or used, mine",thousand metric tons,W
+mcs2025-barit_salient.csv,4,USprod_processed_kt,BARITE,Barite,Production,Production: Ground and crushed,thousand metric tons,1410
+mcs2025-barit_salient.csv,5,Imports_consumption_kt,BARITE,Barite,Import,Imports: For consumption,thousand metric tons,1480
+mcs2025-barit_salient.csv,6,Imports_general_kt,BARITE,Barite,Import,Imports: General,thousand metric tons,869
+mcs2025-barit_salient.csv,7,Exports_kt,BARITE,Barite,Export,Exports,thousand metric tons,48
+mcs2025-barit_salient.csv,8,Consump_kt,BARITE,Barite,Consumption,"Consumption, apparent (crude and ground)",thousand metric tons,W
+mcs2025-barit_salient.csv,9,Price_dt,BARITE,Barite,Price,"Price, average unit value, ground, ex-works, dollars per metric ton",dollars per metric ton,183
+mcs2025-barit_salient.csv,10,Employment_num,BARITE,Barite,Employment,"Employment, mine and mill, number",number,360
+mcs2025-barit_salient.csv,11,NIR_pct,BARITE,Barite,Net import reliance,Net import relianceas a percentage of apparent consumption,percent,>75
+mcs2025-bauxi_salient.csv,3,Bauxite_Mine_kt,BAUXITE AND ALUMINA,Bauxite,Production,"Production, mine",thousand metric dry tons,W
+mcs2025-bauxi_salient.csv,4,Bauxite_Imports_kt,BAUXITE AND ALUMINA,Bauxite,Import,Imports for consumption,thousand metric dry tons,3760
+mcs2025-bauxi_salient.csv,5,Bauxite_Exports_kt,BAUXITE AND ALUMINA,Bauxite,Export,Exports,thousand metric dry tons,16
+mcs2025-bauxi_salient.csv,6,Bauxite_Stocks_kt,BAUXITE AND ALUMINA,Bauxite,Stock,"Stocks, industry, yearend",thousand metric dry tons,250
+mcs2025-bauxi_salient.csv,7,Bauxite_Consump_Apprnt_kt,BAUXITE AND ALUMINA,Bauxite,Consumption,Consumption: Apparent,thousand metric dry tons,W
+mcs2025-bauxi_salient.csv,8,Bauxite_Consump_Rprtd_kt,BAUXITE AND ALUMINA,Bauxite,Consumption,Consumption: Reported,thousand metric dry tons,3330
+mcs2025-bauxi_salient.csv,9,Bauxite_Price_dt,BAUXITE AND ALUMINA,Bauxite,Price,"Price, average unit value of imports, free alongside ship (f.a.s.), dollars per metric ton",dollars per metric ton,30
+mcs2025-bauxi_salient.csv,10,Bauxite_NIR_pct,BAUXITE AND ALUMINA,Bauxite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>75
+mcs2025-bauxi_salient.csv,11,Alumina_Refinery_kt,BAUXITE AND ALUMINA,Alumina,Production,"Production, refinery",thousand metric dry tons,1300
+mcs2025-bauxi_salient.csv,12,Alumina_Imports_kt,BAUXITE AND ALUMINA,Alumina,Import,Imports for consumption,thousand metric dry tons,1340
+mcs2025-bauxi_salient.csv,13,Alumina_Exports_kt,BAUXITE AND ALUMINA,Alumina,Export,Exports,thousand metric dry tons,153
+mcs2025-bauxi_salient.csv,14,Alumina_Stocks_kt,BAUXITE AND ALUMINA,Alumina,Stock,"Stocks, industry, yearend",thousand metric dry tons,234
+mcs2025-bauxi_salient.csv,15,Alumina_Apparent_kt,BAUXITE AND ALUMINA,Alumina,Consumption,"Consumption, apparent",thousand metric dry tons,2530
+mcs2025-bauxi_salient.csv,16,Alumina_Price_kt,BAUXITE AND ALUMINA,Alumina,Price,"Price, average unit value of imports, f.a.s., dollars per metric ton",dollars per metric ton,394
+mcs2025-bauxi_salient.csv,17,Alumina_NIR_pct,BAUXITE AND ALUMINA,Alumina,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,49
+mcs2025-beryl_salient.csv,3,USprod_Shipments_t,BERYLLIUM,Beryllium,Production,"Production, mine shipments",metric tons,165
+mcs2025-beryl_salient.csv,4,Imports_t,BERYLLIUM,Beryllium,Import,Imports for consumption,metric tons,48
+mcs2025-beryl_salient.csv,5,Exports_t,BERYLLIUM,Beryllium,Export,Exports,metric tons,25
+mcs2025-beryl_salient.csv,6,Shipments_Gov_t,BERYLLIUM,Beryllium,Shipment,Shipments from Government stockpile,metric tons,3
+mcs2025-beryl_salient.csv,7,Consump_Apparent_t,BERYLLIUM,Beryllium,Consumption,Consumption: Apparent,metric tons,196
+mcs2025-beryl_salient.csv,8,Consump_Reported_Ore_t,BERYLLIUM,Beryllium,Consumption,"Consumption: Reported, ore",metric tons,170
+mcs2025-beryl_salient.csv,9,Price_Alloy_dkg,BERYLLIUM,Beryllium,Price,"Price, annual average unit value, beryllium-copper master alloy, dollars per kilogram of contained beryllium",dollars per kilogram,620
+mcs2025-beryl_salient.csv,10,Stocks_Ore_t,BERYLLIUM,Beryllium,Stock,"Stocks, ore, industry, yearend",metric tons,30
+mcs2025-beryl_salient.csv,11,NIR_pct,BERYLLIUM,Beryllium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,16
+mcs2025-bismu_salient.csv,3,USprod_Refinery_t,BISMUTH,Bismuth,Production,Production: Refinery,metric tons,0
+mcs2025-bismu_salient.csv,4,USprod_Secondary_t,BISMUTH,Bismuth,Production,Production: Secondary (scrap),metric tons,80
+mcs2025-bismu_salient.csv,5,Imports_Mtl_Alloy_and_Scrap_4N_t,BISMUTH,Bismuth,Import,"Imports for consumption, metal, alloys, and scrap: Containing more than 99.99% bismuth, by weight",metric tons,NA
+mcs2025-bismu_salient.csv,6,Imports_Mtl_Alloy_and_Scrap_Other_t,BISMUTH,Bismuth,Import,"Imports for consumption, metal, alloys, and scrap: Other",metric tons,NA
+mcs2025-bismu_salient.csv,7,Imports_Mtl_Alloy_and_Scrap_Total_t,BISMUTH,Bismuth,Import,"Imports for consumption, metal, alloys, and scrap: Total",metric tons,1650
+mcs2025-bismu_salient.csv,8,Exports_Mtl_Alloy_and_Scrap_4N_t,BISMUTH,Bismuth,Export,"Exports, metal, alloys, and scrap: Containing more than 99.99% bismuth, by weight",metric tons,NA
+mcs2025-bismu_salient.csv,9,Exports_Mtl_Alloy_and_Scrap_Other_t,BISMUTH,Bismuth,Export,"Exports, metal, alloys, and scrap: Other",metric tons,NA
+mcs2025-bismu_salient.csv,10,Exports_Mtl_Alloy_and_Scrap_Total_t,BISMUTH,Bismuth,Export,"Exports, metal, alloys, and scrap: Total",metric tons,699
+mcs2025-bismu_salient.csv,11,Consump_Apprnt_t,BISMUTH,Bismuth,Consumption,Consumption: Apparent,metric tons,1210
+mcs2025-bismu_salient.csv,12,Consump_Reported_t,BISMUTH,Bismuth,Consumption,Consumption: Reported,metric tons,513
+mcs2025-bismu_salient.csv,13,Price_Average_dlb,BISMUTH,Bismuth,Price,"Price, average, dollars per pound",dollars per pound,2.73
+mcs2025-bismu_salient.csv,14,Stocks_Yearend_t,BISMUTH,Bismuth,Stock,"Stocks, yearend, consumer, bismuth metal",metric tons,271
+mcs2025-bismu_salient.csv,15,NIR_Consump_pct,BISMUTH,Bismuth,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,93
+mcs2025-boron_salient.csv,3,USprod_kt,BORON,Boron,Production,Production,thousand metric tons,W
+mcs2025-boron_salient.csv,4,Imports_Refined_kt,BORON,Boron,Import,Imports for consumption: Refined borax,thousand metric tons,174
+mcs2025-boron_salient.csv,5,Imports_H3BO3_kt,BORON,Boron,Import,Imports for consumption: Boric acid,thousand metric tons,39
+mcs2025-boron_salient.csv,6,Imports_Colemanite_kt,BORON,Boron,Import,Imports for consumption: Colemanite (calcium borates),thousand metric tons,18
+mcs2025-boron_salient.csv,7,Imports_Ulexite_kt,BORON,Boron,Import,Imports for consumption: Ulexite (sodium borates),thousand metric tons,41
+mcs2025-boron_salient.csv,8,Exports_H3BO3_kt,BORON,Boron,Export,Exports: Boric acid,thousand metric tons,257
+mcs2025-boron_salient.csv,9,Exports_Refined_kt,BORON,Boron,Export,Exports: Refined borax,thousand metric tons,594
+mcs2025-boron_salient.csv,10,Consump_kt,BORON,Boron,Consumption,"Consumption, apparent",thousand metric tons,W
+mcs2025-boron_salient.csv,11,Price_CIF_dt,BORON,Boron,Price,"Price, average unit value of combined imports, cost, insurance, and freight, dollars per metric ton",dollars per metric ton,380
+mcs2025-boron_salient.csv,12,Employment_num,BORON,Boron,Employment,"Employment, number",number,1330
+mcs2025-boron_salient.csv,13,NIR_pct,BORON,Boron,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-bromi_salient.csv,3,USprod_t,BROMINE,Bromine,Production,Production,metric tons,W
+mcs2025-bromi_salient.csv,4,Imports_t,BROMINE,Bromine,Import,"Imports for consumption, elemental bromine and compounds",metric tons,30700
+mcs2025-bromi_salient.csv,5,Exports_t,BROMINE,Bromine,Export,"Exports, elemental bromine and compounds",metric tons,36600
+mcs2025-bromi_salient.csv,6,Consump_t,BROMINE,Bromine,Consumption,"Consumption, apparent",metric tons,W
+mcs2025-bromi_salient.csv,7,Price_Imports_dkg,BROMINE,Bromine,Price,"Price, average unit value of imports (cost, insurance, and freight), dollars per kilogram, bromine content",dollars per kilogram,2.67
+mcs2025-bromi_salient.csv,8,Employment_num,BROMINE,Bromine,Employment,"Employment, number",number,1100
+mcs2025-bromi_salient.csv,9,NIR_pct,BROMINE,Bromine,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-cadmi_salient.csv,3,USprod_Primary_mtl_t,CADMIUM,Cadmium,Production,"Production: Primary, refined",metric tons,211
+mcs2025-cadmi_salient.csv,4,USprod_Secondary_mtl_t,CADMIUM,Cadmium,Production,Production: Secondary,metric tons,W
+mcs2025-cadmi_salient.csv,5,Imports_Unwrought_t,CADMIUM,Cadmium,Import,Imports for consumption: Unwrought cadmium and powders,metric tons,282
+mcs2025-cadmi_salient.csv,6,Imports_Wrought_t,CADMIUM,Cadmium,Import,Imports for consumption: Wrought cadmium and other articles,metric tons,3
+mcs2025-cadmi_salient.csv,7,Imports_Scrap_t,CADMIUM,Cadmium,Import,Imports for consumption: Cadmium waste and scrap,metric tons,90
+mcs2025-cadmi_salient.csv,8,Imports_Oxide_t,CADMIUM,Cadmium,Import,Imports for consumption: Cadmium oxide,metric tons,28
+mcs2025-cadmi_salient.csv,9,Imports_Sulfide_t,CADMIUM,Cadmium,Import,Imports for consumption: Cadmium sulfide,metric tons,4
+mcs2025-cadmi_salient.csv,10,Imports_Pigment_t,CADMIUM,Cadmium,Import,Imports for consumption: Cadmium pigments and preparations based on cadmium compounds,metric tons,69
+mcs2025-cadmi_salient.csv,11,Exports_Unwrought_t,CADMIUM,Cadmium,Export,Exports: Unwrought cadmium and powders,metric tons,4
+mcs2025-cadmi_salient.csv,12,Exports_Wrought_t,CADMIUM,Cadmium,Export,Exports: Wrought cadmium and other articles,metric tons,482
+mcs2025-cadmi_salient.csv,13,Exports_Scrap_t,CADMIUM,Cadmium,Export,Exports: Cadmium waste and scrap,metric tons,Less than 1/2 unit.
+mcs2025-cadmi_salient.csv,14,Exports_Pigment_t,CADMIUM,Cadmium,Export,Exports: Cadmium pigments and preparations based on cadmium compounds,metric tons,2120
+mcs2025-cadmi_salient.csv,15,Consump_Apparent_t,CADMIUM,Cadmium,Consumption,"Consumption of metal, apparent",metric tons,W
+mcs2025-cadmi_salient.csv,16,Price_Refined_dkg,CADMIUM,Cadmium,Price,"Price, metal, annual average, dollars per kilogram",dollars per kilogram,2.29
+mcs2025-cadmi_salient.csv,17,NIR_Metal_pct,CADMIUM,Cadmium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,<75
+mcs2025-cemen_salient.csv,3,USprod_Cement_kt,CEMENT,Cement,Production,"Production: Portland, blended, and masonry cement",thousand metric tons,89300
+mcs2025-cemen_salient.csv,4,USprod_Clinker_kt,CEMENT,Cement,Production,Production: Clinker,thousand metric tons,78951
+mcs2025-cemen_salient.csv,5,Shipments_kt,CEMENT,Cement,Shipment,"Shipments to final customers, includes exports",thousand metric tons,104580
+mcs2025-cemen_salient.csv,6,Imports_Hydraulic_kt,CEMENT,Cement,Import,Imports for consumption: Hydraulic cement,thousand metric tons,15531
+mcs2025-cemen_salient.csv,7,Imports_Clinker_kt,CEMENT,Cement,Import,Imports for consumption: Clinker,thousand metric tons,1204
+mcs2025-cemen_salient.csv,8,Exports_Hyraulic-plus-clinker_kt,CEMENT,Cement,Export,"Exports, hydraulic cement and clinker",thousand metric tons,884
+mcs2025-cemen_salient.csv,9,Consump_kt,CEMENT,Cement,Consumption,"Consumption, apparent",thousand metric tons,105000
+mcs2025-cemen_salient.csv,10,Price_Avg_dt,CEMENT,Cement,Price,"Price, average mill unit value, dollars per metric ton",dollars per metric ton,125
+mcs2025-cemen_salient.csv,11,Stocks_Cement_kt,CEMENT,Cement,Stock,"Stocks, cement, yearend",thousand metric tons,7180
+mcs2025-cemen_salient.csv,12,Employment_num,CEMENT,Cement,Employment,"Employment, mine and mill, number",number,12200
+mcs2025-cemen_salient.csv,13,NIR_pct,CEMENT,Cement,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,15
+mcs2025-chrom_salient.csv,3,USprod_Mine_kt,CHROMIUM,Chromium,Production,Production: Mine,thousand metric tons,0
+mcs2025-chrom_salient.csv,4,USprod_Recycling_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,119
+mcs2025-chrom_salient.csv,5,Imports_kt,CHROMIUM,Chromium,Import,Imports for consumption,thousand metric tons,448
+mcs2025-chrom_salient.csv,6,Exports_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,138
+mcs2025-chrom_salient.csv,7,Shipments_Gov_kt,CHROMIUM,Chromium,Shipment,Shipments from Government stockpile,thousand metric tons,5
+mcs2025-chrom_salient.csv,8,Consump_Reported_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,387
+mcs2025-chrom_salient.csv,9,Consump_Apparent_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,433
+mcs2025-chrom_salient.csv,10,Price_Ore_dt,CHROMIUM,Chromium,Price,"Price: Chromite ore (gross weight), dollars per metric ton",dollars per metric ton,158
+mcs2025-chrom_salient.csv,11,Price_Ferrochromium_dlb,CHROMIUM,Chromium,Price,"Price: Ferrochromium (chromium content), dollars per pound",dollars per pound,0.89
+mcs2025-chrom_salient.csv,12,Price_Metal_dlb,CHROMIUM,Chromium,Price,"Price: Chromium metal (gross weight), dollars per pound",dollars per pound,3.1
+mcs2025-chrom_salient.csv,13,Stocks_kt,CHROMIUM,Chromium,Stock,"Stocks, consumer, yearend",thousand metric tons,6
+mcs2025-chrom_salient.csv,14,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,73
+mcs2025-clays_salient.csv,3,USprod_Ball_kt,CLAYS,Clays,Production,Production (sold or used): Ball clay,thousand metric tons,985
+mcs2025-clays_salient.csv,4,USprod_Bentonite_kt,CLAYS,Clays,Production,Production (sold or used): Bentonite,thousand metric tons,4250
+mcs2025-clays_salient.csv,5,USprod_Common_kt,CLAYS,Clays,Production,Production (sold or used): Common clay,thousand metric tons,12900
+mcs2025-clays_salient.csv,6,USprod_Fire_kt,CLAYS,Clays,Production,Production (sold or used): Fire clay,thousand metric tons,635
+mcs2025-clays_salient.csv,7,USprod_Fullers_kt,CLAYS,Clays,Production,Production (sold or used): Fuller’s earth,thousand metric tons,2120
+mcs2025-clays_salient.csv,8,USprod_Kaolin_kt,CLAYS,Clays,Production,Production (sold or used): Kaolin,thousand metric tons,4640
+mcs2025-clays_salient.csv,9,USprod_Total_kt,CLAYS,Clays,Production,Production (sold or used): Total,thousand metric tons,25500
+mcs2025-clays_salient.csv,10,Imports_Artificial_kt,CLAYS,Clays,Import,Imports for consumption: Artificially activated clays and earths,thousand metric tons,31
+mcs2025-clays_salient.csv,11,Imports_Kaolin_kt,CLAYS,Clays,Import,Imports for consumption: Kaolin,thousand metric tons,224
+mcs2025-clays_salient.csv,12,Imports_Other_kt,CLAYS,Clays,Import,Imports for consumption: Other,thousand metric tons,28
+mcs2025-clays_salient.csv,13,Imports_Total_kt,CLAYS,Clays,Import,Imports for consumption: Total,thousand metric tons,284
+mcs2025-clays_salient.csv,14,Exports_Artificial_kt,CLAYS,Clays,Export,Exports: Artificially activated clays and earths,thousand metric tons,127
+mcs2025-clays_salient.csv,15,Exports_Ball_kt,CLAYS,Clays,Export,Exports: Ball clay,thousand metric tons,68
+mcs2025-clays_salient.csv,16,Exports_Bentonite_kt,CLAYS,Clays,Export,Exports: Bentonite,thousand metric tons,728
+mcs2025-clays_salient.csv,17,Exports_Clays_NEC_kt,CLAYS,Clays,Export,"Exports: Clays, not elsewhere classified",thousand metric tons,185
+mcs2025-clays_salient.csv,18,Exports_Fire_kt,CLAYS,Clays,Export,Exports: Fire clay,thousand metric tons,190
+mcs2025-clays_salient.csv,19,Exports_Fullers_kt,CLAYS,Clays,Export,Exports: Fuller’s earth,thousand metric tons,77
+mcs2025-clays_salient.csv,20,Exports_Kaolin_kt,CLAYS,Clays,Export,Exports: Kaolin,thousand metric tons,1990
+mcs2025-clays_salient.csv,21,Exports_Total_kt,CLAYS,Clays,Export,Exports: Total,thousand metric tons,3360
+mcs2025-clays_salient.csv,22,Consump_Apprnt_kt,CLAYS,Clays,Consumption,"Consumption, apparent",thousand metric tons,22400
+mcs2025-clays_salient.csv,23,Price_Ball_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Ball clay",dollars per metric ton,46
+mcs2025-clays_salient.csv,24,Price_Bentonite_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Bentonite",dollars per metric ton,97
+mcs2025-clays_salient.csv,25,Price_Common_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Common clay",dollars per metric ton,17
+mcs2025-clays_salient.csv,26,Price_Fire_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Fire clay",dollars per metric ton,12
+mcs2025-clays_salient.csv,27,Price_Fullers_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Fuller’s earth",dollars per metric ton,90
+mcs2025-clays_salient.csv,28,Price_Kaolin_dt,CLAYS,Clays,Price,"Price, average unit value, ex-works, dollars per metric ton: Kaolin",dollars per metric ton,159
+mcs2025-clays_salient.csv,29,Employment_Mine_num,CLAYS,Clays,Employment,"Employment (excludes office workers), number: Mine (may not include contract workers)",number,1060
+mcs2025-clays_salient.csv,30,Employment_Mill_num,CLAYS,Clays,Employment,"Employment (excludes office workers), number: Mill",number,4260
+mcs2025-clays_salient.csv,31,NIR_pct,CLAYS,Clays,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-cobal_salient.csv,3,USprod_Mine_t,COBALT,Cobalt,Production,Production: Mine,metric tons,600
+mcs2025-cobal_salient.csv,4,USprod_Secondary_t,COBALT,Cobalt,Production,Production: Secondary,metric tons,2010
+mcs2025-cobal_salient.csv,5,Imports_t,COBALT,Cobalt,Import,Imports for consumption,metric tons,9740
+mcs2025-cobal_salient.csv,6,Exports_t,COBALT,Cobalt,Export,Exports,metric tons,3430
+mcs2025-cobal_salient.csv,7,Consump_Estimated_t,COBALT,Cobalt,Consumption,Consumption (includes secondary): Estimated,metric tons,7260
+mcs2025-cobal_salient.csv,8,Consump_Apparent_t,COBALT,Cobalt,Consumption,Consumption (includes secondary): Apparent,metric tons,8480
+mcs2025-cobal_salient.csv,9,Price_Spot_dlb,COBALT,Cobalt,Price,"Price, average, dollars per pound: U.S. spot, cathode",dollars per pound,15.7
+mcs2025-cobal_salient.csv,10,Price_LME_dlb,COBALT,Cobalt,Price,"Price, average, dollars per pound: London Metal Exchange (LME), cash",dollars per pound,14.21
+mcs2025-cobal_salient.csv,11,Stocks_Industry_t,COBALT,Cobalt,Stock,"Stocks, yearend: Industry",metric tons,952
+mcs2025-cobal_salient.csv,12,Stocks_LME_t,COBALT,Cobalt,Stock,"Stocks, yearend: LME, U.S. warehouse",metric tons,82
+mcs2025-cobal_salient.csv,13,NIR_t,COBALT,Cobalt,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,76
+mcs2025-coppe_salient.csv,3,USprod_Mine_kt,COPPER,Copper,Production,"Production: Mine, recoverable",thousand metric tons,1200
+mcs2025-coppe_salient.csv,4,USprod_Refinery-primary_kt,COPPER,Copper,Production,"Production, Refinery: Primary (from ore)",thousand metric tons,872
+mcs2025-coppe_salient.csv,5,USprod_Refinery-secondary_kt,COPPER,Copper,Production,"Production, Refinery: Secondary (from scrap)",thousand metric tons,43
+mcs2025-coppe_salient.csv,6,USprod_Post-consumer_kt,COPPER,Copper,Production,Copper recovered from old (post-consumer) scrap,thousand metric tons,161
+mcs2025-coppe_salient.csv,7,Imports_Ores_kt,COPPER,Copper,Import,Imports for consumption: Ore and concentrate,thousand metric tons,2
+mcs2025-coppe_salient.csv,8,Imports_Refined_kt,COPPER,Copper,Import,Imports for consumption: Refined,thousand metric tons,676
+mcs2025-coppe_salient.csv,9,Exports_Ores_kt,COPPER,Copper,Export,Exports: Ore and concentrate,thousand metric tons,383
+mcs2025-coppe_salient.csv,10,Exports_Refined_kt,COPPER,Copper,Export,Exports: Refined,thousand metric tons,41
+mcs2025-coppe_salient.csv,11,Consump_Reported_kt,COPPER,Copper,Consumption,"Consumption: Reported, refined copper",thousand metric tons,1680
+mcs2025-coppe_salient.csv,12,Consump_Apparent_kt,COPPER,Copper,Consumption,"Consumption: Apparent, primary refined copper and copper from old scrap",thousand metric tons,1660
+mcs2025-coppe_salient.csv,13,Price_US_ctslb,COPPER,Copper,Price,"Price, annual average, cents per pound: U.S. producer, cathode (COMEX + premium)",cents per pound,286.7
+mcs2025-coppe_salient.csv,14,Price_COMEX_ctslb,COPPER,Copper,Price,"Price, annual average, cents per pound: COMEX, high-grade, first position",cents per pound,279.9
+mcs2025-coppe_salient.csv,15,Price_LME_ctslb,COPPER,Copper,Price,"Price, annual average, cents per pound: London Metal Exchange, grade A, cash",cents per pound,279.8
+mcs2025-coppe_salient.csv,16,Stocks_t,COPPER,Copper,Stock,"Stocks, refined, held by U.S. producers, consumers, and metal exchanges, yearend",thousand metric tons,118
+mcs2025-coppe_salient.csv,17,Employment_um,COPPER,Copper,Employment,"Employment, mine and plant, number",number,11000
+mcs2025-coppe_salient.csv,18,NIR_ct,COPPER,Copper,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,38
+mcs2025-diamo_salient.csv,3,Bort_USprod_Manufactured_mct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Production,Production: Manufactured diamond,million carats,130
+mcs2025-diamo_salient.csv,4,Bort_USprod_Secondary_mct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Production,Production: Secondary,million carats,35
+mcs2025-diamo_salient.csv,5,Bort_Imports_mct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Import,Imports for consumption,million carats,190
+mcs2025-diamo_salient.csv,6,Bort_Exports_mct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Export,Exports,million carats,90
+mcs2025-diamo_salient.csv,7,Bort_Consump_mct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Consumption,"Consumption, apparent",million carats,264
+mcs2025-diamo_salient.csv,8,Bort_Price_Imports_mct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,0
+mcs2025-diamo_salient.csv,9,Bort_NIR_pct,DIAMOND (INDUSTRIAL),"Diamond (Bort, grit, and dust and powder; natural and synthetic)",Net import reliance,Net import reliance as a percentage of apparent consumption,percent,38
+mcs2025-diamo_salient.csv,10,Stones_USprod_Manufactured_mct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Production,Production: Manufactured diamond,million carats,0
+mcs2025-diamo_salient.csv,11,Stones_USprod_Secondary_mct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Production,Production: Secondary,million carats,0.1
+mcs2025-diamo_salient.csv,12,Stones_Imports_mct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Import,Imports for consumption,million carats,0.51
+mcs2025-diamo_salient.csv,13,Stones_Exports_mct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,0.02
+mcs2025-diamo_salient.csv,14,Stones_Consump_mct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Consumption,"Consumption, apparent",million carats,0.59
+mcs2025-diamo_salient.csv,15,Stones_Price_Imports_mct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Price,"Price, unit value of imports, dollars per carat",dollars per carat,8.4
+mcs2025-diamo_salient.csv,16,Stones_NIR_pct,DIAMOND (INDUSTRIAL),"Diamond (Stones, natural and synthetic)",Net import reliance,Net import reliance as a percentage of apparent consumption,percent,83
+mcs2025-diato_salient.csv,3,USprod_kt,DIATOMITE,Diatomite,Production,Production,thousand metric tons,822
+mcs2025-diato_salient.csv,4,Imports_kt,DIATOMITE,Diatomite,Import,Imports for consumption,thousand metric tons,14
+mcs2025-diato_salient.csv,5,Exports_kt,DIATOMITE,Diatomite,Export,Exports,thousand metric tons,66
+mcs2025-diato_salient.csv,6,Consump_kt,DIATOMITE,Diatomite,Consumption,"Consumption, apparent",thousand metric tons,769
+mcs2025-diato_salient.csv,7,Price_dt,DIATOMITE,Diatomite,Price,"Price, average value, f.o.b. plant, dollars per metric ton",dollars per metric ton,326
+mcs2025-diato_salient.csv,8,Employment_num,DIATOMITE,Diatomite,Employment,"Employment, mine and plant, number",number,370
+mcs2025-diato_salient.csv,9,NIR_pct,DIATOMITE,Diatomite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-felds_salient.csv,3,USprod_Feldspar_kt,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Production,"Production, feldspar, marketable",thousand metric tons,480
+mcs2025-felds_salient.csv,4,Imports_Feldspar_kt,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Import,Imports for consumption: Feldspar,thousand metric tons,43
+mcs2025-felds_salient.csv,5,Imports_Nepheline_syenite_kt,FELDSPAR AND NEPHELINE SYENITE,Nepheline Syenite,Import,Imports for consumption: Nepheline syenite,thousand metric tons,503
+mcs2025-felds_salient.csv,6,Exports_Feldspar_kt,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Export,Exports: Feldspar,thousand metric tons,3
+mcs2025-felds_salient.csv,7,Exports_Nepheline_syenite_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,13
+mcs2025-felds_salient.csv,8,Consump_Feldspar_kt,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Consumption,"Consumption, apparent: Feldspar",thousand metric tons,520
+mcs2025-felds_salient.csv,9,Consump_Nepheline_syenite_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,489
+mcs2025-felds_salient.csv,10,Price_Feldspar_dt,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Price,"Price, average unit value, dollars per metric ton: Feldspar only, marketable production",dollars per metric ton,104
+mcs2025-felds_salient.csv,11,Price_Nepheline_syenite_dt,FELDSPAR AND NEPHELINE SYENITE,Nepheline Syenite,Price,"Price, average unit value, dollars per metric ton: Nepheline syenite, imports",dollars per metric ton,163
+mcs2025-felds_salient.csv,12,Employment_num,FELDSPAR AND NEPHELINE SYENITE,Feldspar And Nepheline Syenite,Employment,"Employment, mine, preparation plant, and office, number",number,220
+mcs2025-felds_salient.csv,13,NIR_Feldspar_pct,FELDSPAR AND NEPHELINE SYENITE,Feldspar,Net import reliance,Net import reliance as a percentage of apparent consumption: Feldspar,percent,9
+mcs2025-felds_salient.csv,14,NIR_Nepheline_syenite_pct,FELDSPAR AND NEPHELINE SYENITE,Nepheline Syenite,Net import reliance,Net import reliance as a percentage of apparent consumption: Nepheline syenite,percent,>95
+mcs2025-fluor_salient.csv,3,USprod_Metallurgical_kt,FLUORSPAR,Fluorspar,Production,"Production: Finished, metallurgical grade",thousand metric tons,NA
+mcs2025-fluor_salient.csv,4,USprod_H2SiF6_kt,FLUORSPAR,Fluorspar,Production,Production: Fluorosilicic acid from phosphate rock,thousand metric tons,22
+mcs2025-fluor_salient.csv,5,Imports_Acid_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Acid grade,thousand metric tons,427
+mcs2025-fluor_salient.csv,6,Imports_Metallurgical_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Metallurgical grade,thousand metric tons,65
+mcs2025-fluor_salient.csv,7,Imports_Total_Fl_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Total fluorspar imports,thousand metric tons,492
+mcs2025-fluor_salient.csv,8,Imports_HF_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Hydrofluoric acid,thousand metric tons,103
+mcs2025-fluor_salient.csv,9,Imports_AlF3_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Aluminum fluoride,thousand metric tons,21
+mcs2025-fluor_salient.csv,10,Imports_Cryolite_kt,FLUORSPAR,Fluorspar,Import,Imports for consumption: Cryolite,thousand metric tons,26
+mcs2025-fluor_salient.csv,11,Exports_All_grades_kt,FLUORSPAR,Fluorspar,Export,"Exports, fluorspar, all grades",thousand metric tons,9
+mcs2025-fluor_salient.csv,12,Consump_Apprnt_kt,FLUORSPAR,Fluorspar,Consumption,"Consumption, apparent",thousand metric tons,483
+mcs2025-fluor_salient.csv,13,Price_Acid_dt,FLUORSPAR,Fluorspar,Price,"Price, average unit value of imports, cost, insurance, and freight, dollars per metric ton: Acid grade",dollars per metric ton,309
+mcs2025-fluor_salient.csv,14,Price_Metallurgical_dt,FLUORSPAR,Fluorspar,Price,"Price, average unit value of imports, cost, insurance, and freight, dollars per metric ton: Metallurgical grade",dollars per metric ton,149
+mcs2025-fluor_salient.csv,15,Employment_Mine_num,FLUORSPAR,Fluorspar,Employment,"Employment, mine, number",number,16
+mcs2025-fluor_salient.csv,16,NIR_pct,FLUORSPAR,Fluorspar,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-galli_salient.csv,3,USprod_Primary_kg,GALLIUM,Gallium,Production,"Production, primary",kilograms,0
+mcs2025-galli_salient.csv,4,Imports_Metal_kg,GALLIUM,Gallium,Import,Imports for consumption: Metal,kilograms,4430
+mcs2025-galli_salient.csv,5,Imports_GaAs_kg,GALLIUM,Gallium,Import,Imports for consumption: Gallium arsenide wafers (gross weight),kilograms,208000
+mcs2025-galli_salient.csv,6,Exports_kg,GALLIUM,Gallium,Export,Exports,kilograms,NA
+mcs2025-galli_salient.csv,7,Consump_kg,GALLIUM,Gallium,Consumption,"Consumption, reported",kilograms,15700
+mcs2025-galli_salient.csv,8,Price_High-purity_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,596
+mcs2025-galli_salient.csv,9,Price_Low-purity_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,163
+mcs2025-galli_salient.csv,10,Stocks_kg,GALLIUM,Gallium,Stock,"Stocks, consumer, yearend",kilograms,2920
+mcs2025-galli_salient.csv,11,NIR_pct,GALLIUM,Gallium,Net import reliance,Net import reliance as a percentage of reported consumption,percent,100
+mcs2025-garne_salient.csv,3,USprod_Crude_t,GARNET (INDUSTRIAL),Garnet (Industrial),Production,Production: Crude,metric tons,101000
+mcs2025-garne_salient.csv,4,USprod_Refined_t,GARNET (INDUSTRIAL),Garnet (Industrial),Production,"Production: Refined, sold or used",metric tons,177000
+mcs2025-garne_salient.csv,5,Imports_t,GARNET (INDUSTRIAL),Garnet (Industrial),Import,Imports for consumption,metric tons,116000
+mcs2025-garne_salient.csv,6,Exports_t,GARNET (INDUSTRIAL),Garnet (Industrial),Export,Exports,metric tons,18200
+mcs2025-garne_salient.csv,7,Consump_t,GARNET (INDUSTRIAL),Garnet (Industrial),Consumption,"Consumption, apparent",metric tons,198000
+mcs2025-garne_salient.csv,8,Price_Import_dt,GARNET (INDUSTRIAL),Garnet (Industrial),Price,"Price, average import unit value, dollars per metric ton",dollars per metric ton,250
+mcs2025-garne_salient.csv,9,Employment_Mine_Mill_num,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,130
+mcs2025-garne_salient.csv,10,NIR_pct,GARNET (INDUSTRIAL),Garnet (Industrial),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,49
+mcs2025-gemst_salient.csv,3,USprod_Natural_mdol,GEMSTONES,Gemstones,Production,Production: Natural,million dollars,9.82
+mcs2025-gemst_salient.csv,4,USprod_Synthetic_mdol,GEMSTONES,Gemstones,Production,Production: Laboratory-created (synthetic),million dollars,55.00
+mcs2025-gemst_salient.csv,5,Imports_mdol,GEMSTONES,Gemstones,Import,Imports for consumption,million dollars,16300
+mcs2025-gemst_salient.csv,6,Exports_mdol,GEMSTONES,Gemstones,Export,"Exports, excluding reexports",million dollars,1330
+mcs2025-gemst_salient.csv,7,Consump_mdol,GEMSTONES,Gemstones,Consumption,"Consumption, apparent",million dollars,15000
+mcs2025-gemst_salient.csv,8,Employment_Mine_num,GEMSTONES,Gemstones,Employment,"Employment, mine, number",number,1100
+mcs2025-gemst_salient.csv,9,NIR_pct,GEMSTONES,Gemstones,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,99
+mcs2025-germa_salient.csv,3,USprod_Primary_kg,GERMANIUM,Germanium,Production,"Production, refinery: Primary",kilograms,0
+mcs2025-germa_salient.csv,4,USprod_Secondary_kg,GERMANIUM,Germanium,Production,"Production, refinery: Secondary",kilograms,NA
+mcs2025-germa_salient.csv,5,Imports_Metal_kg,GERMANIUM,Germanium,Import,Imports for consumption: Germanium metal,kilograms,14000
+mcs2025-germa_salient.csv,6,Imports_GeO2_kg,GERMANIUM,Germanium,Import,Imports for consumption: Germanium dioxide,kilograms,12000
+mcs2025-germa_salient.csv,7,Imports_GeCl4_kg,GERMANIUM,Germanium,Import,Imports for consumption: Germanium tetrachloride,kilograms,NA
+mcs2025-germa_salient.csv,8,Exports_Metal_kg,GERMANIUM,Germanium,Export,Exports: Germanium metal,kilograms,4000
+mcs2025-germa_salient.csv,9,Exports_GeO2_kg,GERMANIUM,Germanium,Export,Exports: Germanium dioxide,kilograms,810
+mcs2025-germa_salient.csv,10,Exports_GeCl4_kg,GERMANIUM,Germanium,Export,Exports: Germanium tetrachloride,kilograms,NA
+mcs2025-germa_salient.csv,11,Shipments_Gov_kg,GERMANIUM,Germanium,Shipment,Shipments from Government stockpile,kilograms,0
+mcs2025-germa_salient.csv,12,Consump_g,GERMANIUM,Germanium,Consumption,"Consumption, estimated",kilograms,30000
+mcs2025-germa_salient.csv,13,Price_Metal_dkg,GERMANIUM,Germanium,Price,"Price, annual average, dollars per kilogram: Germanium metal",dollars per kilogram,1046
+mcs2025-germa_salient.csv,14,Price_GeO2_dkg,GERMANIUM,Germanium,Price,"Price, annual average, dollars per kilogram: Germanium dioxide",dollars per kilogram,724
+mcs2025-germa_salient.csv,15,NIR_ct,GERMANIUM,Germanium,Net import reliance,Net import reliance as a percentage of estimated consumption,percent,>50
+mcs2025-gold_salient.csv,3,USprod_Mine_t,GOLD,Gold,Production,Production: Mine,metric tons,193
+mcs2025-gold_salient.csv,4,USprod_Refinery_Primary_t,GOLD,Gold,Production,Refinery: Primary,metric tons,181
+mcs2025-gold_salient.csv,5,USprod_Refinery_Secondary_t,GOLD,Gold,Production,Refinery: Secondary (new and old scrap),metric tons,92
+mcs2025-gold_salient.csv,6,Imports_t,GOLD,Gold,Import,Imports for consumption,metric tons,545
+mcs2025-gold_salient.csv,7,Exports_t,GOLD,Gold,Export,Exports,metric tons,297
+mcs2025-gold_salient.csv,8,Consump_t,GOLD,Gold,Consumption,"Consumption, reported",metric tons,187
+mcs2025-gold_salient.csv,9,Stocks_Treasury_t,GOLD,Gold,Stock,"Stocks, Treasury, yearend",metric tons,8130
+mcs2025-gold_salient.csv,10,Price_dtoz,GOLD,Gold,Price,"Price, dollars per troy ounce",dollars per troy ounce,1774
+mcs2025-gold_salient.csv,11,Employment_num,GOLD,Gold,Employment,"Employment, mine and mill, number",number,11500
+mcs2025-gold_salient.csv,12,NIR_pct,GOLD,Gold,Net import reliance,Net import reliance as a percentage of reported consumption,percent,NA
+mcs2025-graph_salient.csv,3,USprod_t,GRAPHITE (NATURAL),Graphite (Natural),Production,"Production, mine",metric tons,0
+mcs2025-graph_salient.csv,4,Imports_t,GRAPHITE (NATURAL),Graphite (Natural),Import,Imports for consumption,metric tons,36000
+mcs2025-graph_salient.csv,5,Exports_t,GRAPHITE (NATURAL),Graphite (Natural),Export,Exports,metric tons,5920
+mcs2025-graph_salient.csv,6,Consump_t,GRAPHITE (NATURAL),Graphite (Natural),Consumption,"Consumption, apparent",metric tons,30000
+mcs2025-graph_salient.csv,7,Price_Flake_dt,GRAPHITE (NATURAL),Graphite (Natural),Price,"Price, average unit value of imports, dollars per metric ton at foreign ports: Flake",dollars per metric ton,1340
+mcs2025-graph_salient.csv,8,Price_Lump_dt,GRAPHITE (NATURAL),Graphite (Natural),Price,"Price, average unit value of imports, dollars per metric ton at foreign ports: Lump and chip (Sri Lanka)",dollars per metric ton,2940
+mcs2025-graph_salient.csv,9,Price_Amorphous_dt,GRAPHITE (NATURAL),Graphite (Natural),Price,"Price, average unit value of imports, dollars per metric ton at foreign ports: Amorphous",dollars per metric ton,567
+mcs2025-graph_salient.csv,10,NIR_pct,GRAPHITE (NATURAL),Graphite (Natural),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-gypsu_salient.csv,3,USprod_Crude_kt,GYPSUM,Gypsum,Production,Production: Crude,thousand metric tons,21300
+mcs2025-gypsu_salient.csv,4,USprod_Synthetic_kt,GYPSUM,Gypsum,Production,Production: Synthetic,thousand metric tons,14100
+mcs2025-gypsu_salient.csv,5,USprod_Calcined_kt,GYPSUM,Gypsum,Production,Production: Calcined,thousand metric tons,17900
+mcs2025-gypsu_salient.csv,6,Products_msqft,GYPSUM,Gypsum,Sold,"Wallboard products sold, million square feet",thousand metric tons,26200
+mcs2025-gypsu_salient.csv,7,Imports_Crude_kt,GYPSUM,Gypsum,Import,"Imports, crude, including anhydrite",thousand metric tons,6030
+mcs2025-gypsu_salient.csv,8,Exports_Crude_kt,GYPSUM,Gypsum,Export,"Exports, crude, not ground or calcined",thousand metric tons,32
+mcs2025-gypsu_salient.csv,9,Consump_kt,GYPSUM,Gypsum,Consumption,"Consumption, apparent",thousand metric tons,41400
+mcs2025-gypsu_salient.csv,10,Price_Mine_dt,GYPSUM,Gypsum,Price,"Price, annual average, dollars per metric ton: Crude, free on board (f.o.b.) mine",dollars per metric ton,8.6
+mcs2025-gypsu_salient.csv,11,Price_Plant_dt,GYPSUM,Gypsum,Price,"Price, annual average, dollars per metric ton: Calcined, f.o.b. plant",dollars per metric ton,35
+mcs2025-gypsu_salient.csv,12,Employment_num,GYPSUM,Gypsum,Employment,"Employment, mine and calcining plant, number",number,4500
+mcs2025-gypsu_salient.csv,13,NIR_pct,GYPSUM,Gypsum,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,14
+mcs2025-heliu_salient.csv,3,Extracted_mcm,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,72
+mcs2025-heliu_salient.csv,4,Withdrawn_mcm,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,10
+mcs2025-heliu_salient.csv,5,Grade-A-Salescm,HELIUM AND RARE GASES,Helium,Sold or used,Sold or Used: Grade-A and gaseous helium,million cubic meters,82
+mcs2025-heliu_salient.csv,6,Imports_mcm,HELIUM AND RARE GASES,Helium,Import,Imports for consumption: Helium,million cubic meters,7
+mcs2025-heliu_salient.csv,7,Exports_mcm,HELIUM AND RARE GASES,Helium,Export,Exports: Helium,million cubic meters,35
+mcs2025-heliu_salient.csv,8,Consump_mcm,HELIUM AND RARE GASES,Helium,Consumption,"Consumption, apparent: Grade-A and gaseous helium",million cubic meters,53
+mcs2025-heliu_salient.csv,9,NIR_pct,HELIUM AND RARE GASES,Helium,Net import reliance,Net import reliance as a percentage of apparent consumption: Helium,percent,E
+mcs2025-indiu_salient.csv,3,USprod_Refinery_t,INDIUM,Indium,Production,"Production, refinery",metric tons,0
+mcs2025-indiu_salient.csv,4,Imports_t,INDIUM,Indium,Import,Imports for consumption,metric tons,115
+mcs2025-indiu_salient.csv,5,Exports_t,INDIUM,Indium,Export,Exports,metric tons,NA
+mcs2025-indiu_salient.csv,6,Consump_t,INDIUM,Indium,Consumption,"Consumption, estimated",metric tons,115
+mcs2025-indiu_salient.csv,7,CASE STATEMENT ERRORNY_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,395
+mcs2025-indiu_salient.csv,8,CASE STATEMENT ERRORFOB_t,INDIUM,Indium,Price,"Price, annual average, dollars per kilogram: U.S. warehouse, free on board",dollars per kilogram,161
+mcs2025-indiu_salient.csv,9,CASE STATEMENT ERRORRotterdam_t,INDIUM,Indium,Price,"Price, annual average, dollars per kilogram: Rotterdam, duties unpaid",dollars per kilogram,158
+mcs2025-indiu_salient.csv,10,NIR_pct,INDIUM,Indium,Net import reliance,Net import reliance as a percentage of estimated consumption,percent,100
+mcs2025-iodin_salient.csv,3,USprod_t,IODINE,Iodine,Production,Production,metric tons,W
+mcs2025-iodin_salient.csv,4,Imports_t,IODINE,Iodine,Import,Imports for consumption,metric tons,4570
+mcs2025-iodin_salient.csv,5,Exports_t,IODINE,Iodine,Export,Exports,metric tons,1130
+mcs2025-iodin_salient.csv,6,Consump_t,IODINE,Iodine,Consumption,Consumption: Apparent,metric tons,W
+mcs2025-iodin_salient.csv,7,Consump_t,IODINE,Iodine,Consumption,Consumption: Reported,metric tons,3750
+mcs2025-iodin_salient.csv,8,Price_Crude_CIF_dkg,IODINE,Iodine,Price,"Price, crude iodine, average unit value of imports (cost, insurance, and freight), dollars per kilogram",dollars per kilogram,31.57
+mcs2025-iodin_salient.csv,9,Employment_num,IODINE,Iodine,Employment,"Employment, number",number,60
+mcs2025-iodin_salient.csv,10,NIR_pct,IODINE,Iodine,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>50
+mcs2025-feore_salient.csv,3,USprod_Ore_kt,IRON ORE,Iron Ore,Production,Production: Iron ore,thousand metric tons,37200
+mcs2025-feore_salient.csv,4,USprod_Metallics_kt,IRON ORE,Iron Ore,Production,Production: Iron metallics,thousand metric tons,3350
+mcs2025-feore_salient.csv,5,Shipments_kt,IRON ORE,Iron Ore,Shipment,Shipments,thousand metric tons,37400
+mcs2025-feore_salient.csv,6,Imports_kt,IRON ORE,Iron Ore,Import,Imports for consumption,thousand metric tons,3240
+mcs2025-feore_salient.csv,7,Exports_kt,IRON ORE,Iron Ore,Export,Exports,thousand metric tons,10400
+mcs2025-feore_salient.csv,8,Consump_Reported_kt,IRON ORE,Iron Ore,Consumption,"Consumption, apparent",thousand metric tons,30300
+mcs2025-feore_salient.csv,9,Price_Apparent_dt,IRON ORE,Iron Ore,Price,"Price, average unit value reported by mines, dollars per metric ton",dollars per metric ton,82.25
+mcs2025-feore_salient.csv,10,Stocks_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,3230
+mcs2025-feore_salient.csv,11,Employment_num,IRON ORE,Iron Ore,Employment,"Employment, mine, concentrating and pelletizing plants, number",number,4390
+mcs2025-feore_salient.csv,12,NIR_pct,IRON ORE,Iron Ore,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-fepig_salient.csv,3,Usprod_t,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Production,"Mine production, crude",metric tons,W
+mcs2025-fepig_salient.csv,4,SoldFinished_t,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Sold or used,"Sold or used, finished natural and synthetic IOPs",metric tons,18300
+mcs2025-fepig_salient.csv,5,Imports_t,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Import,Imports for consumption,metric tons,172000
+mcs2025-fepig_salient.csv,6,Exports_t,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Export,"Exports, pigment grade",metric tons,15700
+mcs2025-fepig_salient.csv,7,Consump_t,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Consumption,"Consumption, apparent",metric tons,174000
+mcs2025-fepig_salient.csv,8,Price_dkg,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Price,"Price, average unit value, dollars per kilogram",dollars per kilogram,0.72
+mcs2025-fepig_salient.csv,9,Employment_num,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Employment,"Employment, mine and mill, number",number,47
+mcs2025-fepig_salient.csv,10,NIR_pct,IRON OXIDE PIGMENTS,Iron Oxide Pigments,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,89
+mcs2025-feste_salient.csv,3,USprod_Pig_iron_mmt,IRON AND STEEL,Iron And Steel,Production,Pig iron production,million metric tons,18.3
+mcs2025-feste_salient.csv,4,USprod_Steel_mmt,IRON AND STEEL,Iron And Steel,Production,Raw steel production,million metric tons,72.7
+mcs2025-feste_salient.csv,5,Furnace_BOF_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,29
+mcs2025-feste_salient.csv,6,Furnace_EAF_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,71
+mcs2025-feste_salient.csv,7,Continuous_Cast_pct,IRON AND STEEL,Iron And Steel,Production,"Continuously cast steel, percent",percent,99.8
+mcs2025-feste_salient.csv,8,Shipments_Products_mmt,IRON AND STEEL,Iron And Steel,Shipment,"Shipments, steel mill products",million metric tons,73.5
+mcs2025-feste_salient.csv,9,Imports_Finished_mmt,IRON AND STEEL,Iron And Steel,Import,"Imports, steel mill products: Finished",million metric tons,14.6
+mcs2025-feste_salient.csv,10,Imports_Semifinished_mmt,IRON AND STEEL,Iron And Steel,Import,"Imports, steel mill products: Semifinished",million metric tons,5.3
+mcs2025-feste_salient.csv,11,Imports_Total_mmt,IRON AND STEEL,Iron And Steel,Import,"Imports, steel mill products: Total",million metric tons,20
+mcs2025-feste_salient.csv,12,Exports_Finished_mmt,IRON AND STEEL,Iron And Steel,Export,"Exports, steel mill products: Finished",million metric tons,6
+mcs2025-feste_salient.csv,13,Exports_SemiFinished_mmt,IRON AND STEEL,Iron And Steel,Export,"Exports, steel mill products: Semifinished",million metric tons,0.1
+mcs2025-feste_salient.csv,14,Exports_Total_mmt,IRON AND STEEL,Iron And Steel,Export,"Exports, steel mill products: Total",million metric tons,6.1
+mcs2025-feste_salient.csv,15,Stocks_Semifinished_mmt,IRON AND STEEL,Iron And Steel,Stock,"Stocks, service centers, yearend",million metric tons,5.8
+mcs2025-feste_salient.csv,16,Consump_Total_mmt,IRON AND STEEL,Iron And Steel,Consumption,"Consumption, apparent (steel mill products)",million metric tons,82.9
+mcs2025-feste_salient.csv,17,Prod_Price_index,IRON AND STEEL,Iron And Steel,Price,"Producer price index, steel mill products (1982=100)",index,184
+mcs2025-feste_salient.csv,18,Employment_mill_num,IRON AND STEEL,Iron And Steel,Employment,"Employment, average, number: Iron and steel mills",number,83200
+mcs2025-feste_salient.csv,19,Employment_manufacturing_num,IRON AND STEEL,Iron And Steel,Employment,"Employment, average, number: Steel product manufacturing",number,54900
+mcs2025-feste_salient.csv,20,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,12
+mcs2025-fescr_salient.csv,3,USprod_Home_mmt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,8.1
+mcs2025-fescr_salient.csv,4,USprod_net_receipts_mmt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,61
+mcs2025-fescr_salient.csv,5,Imports_mmt,IRON AND STEEL SCRAP,Iron And Steel Scrap,Import,Imports for consumption,million metric tons,4.6
+mcs2025-fescr_salient.csv,6,Exports_mmt,IRON AND STEEL SCRAP,Iron And Steel Scrap,Export,Exports,million metric tons,17
+mcs2025-fescr_salient.csv,7,Consump_Reported_mmt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,56
+mcs2025-fescr_salient.csv,8,Consump_Apparent_mmt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,56
+mcs2025-fescr_salient.csv,9,Price_Num_1_heavy_dt,IRON AND STEEL SCRAP,Iron And Steel Scrap,Price,"Price, average, delivered, No. 1 heavy melting composite price, dollars per metric ton",dollars per metric ton,231.34
+mcs2025-fescr_salient.csv,10,Stocks_mmt,IRON AND STEEL SCRAP,Iron And Steel Scrap,Stock,"Stocks, consumer, yearend",million metric tons,3.8
+mcs2025-fescr_salient.csv,11,Employment_Foundries_num,IRON AND STEEL SCRAP,Iron And Steel Scrap,Employment,"Employment, foundries, number",number,106000
+mcs2025-fescr_salient.csv,12,NIR_pct,IRON AND STEEL SCRAP,Iron And Steel Scrap,Net import reliance,Net import reliance as a percentage of reported consumption,percent,E
+mcs2025-fesla_salient.csv,3,USprod_sales_mmt,IRON AND STEEL SLAG,Iron And Steel Slag,Production,Production (sales),million metric tons,15
+mcs2025-fesla_salient.csv,4,Imports_mmt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,2.1
+mcs2025-fesla_salient.csv,5,Exports_mmt,IRON AND STEEL SLAG,Iron And Steel Slag,Export,Exports,million metric tons,"Less than 50,000 tons"
+mcs2025-fesla_salient.csv,6,Consump_mmt,IRON AND STEEL SLAG,Iron And Steel Slag,Consumption,"Consumption, apparent",million metric tons,15
+mcs2025-fesla_salient.csv,7,Price_dt,IRON AND STEEL SLAG,Iron And Steel Slag,Price,"Price, average unit value, free on board plant, dollars per metric ton",dollars per metric ton,29
+mcs2025-fesla_salient.csv,8,Employment_num,IRON AND STEEL SLAG,Iron And Steel Slag,Employment,"Employment, number",number,1500
+mcs2025-fesla_salient.csv,9,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,15
+mcs2025-kyani_salient.csv,3,USprod_Kyanite_t,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Production,"Production: Kyanite, mine",metric tons,67100
+mcs2025-kyani_salient.csv,4,USprod_SynMullite_t,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Production,Production: Synthetic mullite,metric tons,W
+mcs2025-kyani_salient.csv,5,Imports_All_t,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Import,Imports for consumption (all kyanite minerals),metric tons,714
+mcs2025-kyani_salient.csv,6,Exports_Kyanite_t,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Export,Exports (kyanite),metric tons,37400
+mcs2025-kyani_salient.csv,7,Consump_t,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Consumption,"Consumption, apparent",metric tons,30500
+mcs2025-kyani_salient.csv,8,Price_FOB_dt,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Price,"Price, average unit value of exports (free alongside ship), dollars per metric ton",dollars per metric ton,369
+mcs2025-kyani_salient.csv,9,Employment_Kyanite_num,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Employment,"Employment, number: Kyanite, mine, office, and plant",number,140
+mcs2025-kyani_salient.csv,10,Employment_SynMullite_num,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Employment,"Employment, number: Synthetic mullite, office and plant",number,200
+mcs2025-kyani_salient.csv,11,NIR_pct,KYANITE AND RELATED MINERALS,Kyanite And Related Minerals,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-lead_salient.csv,3,USprod_Mine_kt,LEAD,Lead,Production,"Production: Mine, lead in concentrates",thousand metric tons,306
+mcs2025-lead_salient.csv,4,USprod_Refinery_Primary_kt,LEAD,Lead,Production,"Production: Mine, recoverable lead",thousand metric tons,297
+mcs2025-lead_salient.csv,5,USprod_Refinery_Secondary_kt,LEAD,Lead,Production,Production: Primary refinery,thousand metric tons,0
+mcs2025-lead_salient.csv,6,USprod_Concentrates_kt,LEAD,Lead,Production,"Production: Secondary refinery, old scrap",thousand metric tons,1090
+mcs2025-lead_salient.csv,7,Imports_Metal_kt,LEAD,Lead,Import,Imports for consumption: Lead in concentrates,thousand metric tons,Less than 1/2 unit.
+mcs2025-lead_salient.csv,8,Imports_Concentrates_kt,LEAD,Lead,Import,"Imports for consumption: Refined metal, unwrought",thousand metric tons,382
+mcs2025-lead_salient.csv,9,Exports_Metal_kt,LEAD,Lead,Export,Exports: Lead in concentrates,thousand metric tons,265
+mcs2025-lead_salient.csv,10,Exports_kt,LEAD,Lead,Export,"Exports: Refined metal, unwrought (gross weight)",thousand metric tons,17
+mcs2025-lead_salient.csv,11,Consump_North_American_kt,LEAD,Lead,Consumption,"Consumption, apparent",thousand metric tons,1450
+mcs2025-lead_salient.csv,12,Price_LME_ctslb,LEAD,Lead,Price,"Price, average, North American, cents per pound",cents per pound,91.3
+mcs2025-lead_salient.csv,13,NIR_Metal_pct,LEAD,Lead,Net import reliance,"Net import reliance as a percentage of apparent consumption, refined metal",percent,25
+mcs2025-lime_salient.csv,3,USprod_kt,LIME,Lime,Production,Production,thousand metric tons,15800
+mcs2025-lime_salient.csv,4,Imports_kt,LIME,Lime,Import,Imports for consumption,thousand metric tons,308
+mcs2025-lime_salient.csv,5,Exports_kt,LIME,Lime,Export,Exports,thousand metric tons,266
+mcs2025-lime_salient.csv,6,Consump_kt,LIME,Lime,Consumption,"Consumption, apparent",thousand metric tons,15900
+mcs2025-lime_salient.csv,7,Price_Quicklime_dt,LIME,Lime,Price,"Price, average value, dollars per metric ton at plant: Quicklime",dollars per metric ton,131.4
+mcs2025-lime_salient.csv,8,Price_Hydrated_dt,LIME,Lime,Price,"Price, average value, dollars per metric ton at plant: Hydrated",dollars per metric ton,156.0
+mcs2025-lime_salient.csv,9,NIR_pct,LIME,Lime,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,<1
+mcs2025-lithium_salient.csv,3,USprod_t,LITHIUM,Lithium,Production,Production,metric tons,W
+mcs2025-lithium_salient.csv,4,Imports_t,LITHIUM,Lithium,Import,Imports for consumption,metric tons,2460
+mcs2025-lithium_salient.csv,5,Exports_t,LITHIUM,Lithium,Export,Exports,metric tons,1200
+mcs2025-lithium_salient.csv,6,Consump_t,LITHIUM,Lithium,Consumption,"Consumption, apparent",metric tons,W
+mcs2025-lithium_salient.csv,7,Price_dt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,10100
+mcs2025-lithium_salient.csv,8,Employment_num,LITHIUM,Lithium,Employment,"Employment, mine and mill, number",number,70
+mcs2025-lithium_salient.csv,9,NIR_pct,LITHIUM,Lithium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>50
+mcs2025-mgcomp_salient.csv,3,USprod_kt,MAGNESIUM COMPOUNDS,Magnesium Compounds,Production,Production,thousand metric tons,363
+mcs2025-mgcomp_salient.csv,4,Shipments_kt,MAGNESIUM COMPOUNDS,Magnesium Compounds,Shipment,Shipments (gross weight),thousand metric tons,547
+mcs2025-mgcomp_salient.csv,5,Imports_kt,MAGNESIUM COMPOUNDS,Magnesium Compounds,Import,Imports for consumption,thousand metric tons,480
+mcs2025-mgcomp_salient.csv,6,Exports_kt,MAGNESIUM COMPOUNDS,Magnesium Compounds,Export,Exports,thousand metric tons,66
+mcs2025-mgcomp_salient.csv,7,Consump_kt,MAGNESIUM COMPOUNDS,Magnesium Compounds,Consumption,"Consumption, apparent",thousand metric tons,777
+mcs2025-mgcomp_salient.csv,8,Employment_Plant_num,MAGNESIUM COMPOUNDS,Magnesium Compounds,Employment,"Employment, plant, number",number,260
+mcs2025-mgcomp_salient.csv,9,NIR_pct,MAGNESIUM COMPOUNDS,Magnesium Compounds,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,53
+mcs2025-mgmet_salient.csv,3,USprod_Primary_kt,MAGNESIUM METAL,Magnesium Metal,Production,Production: Primary,thousand metric tons,W
+mcs2025-mgmet_salient.csv,4,USprod_Secondary_kt,MAGNESIUM METAL,Magnesium Metal,Production,Production: Secondary (new and old scrap),thousand metric tons,95
+mcs2025-mgmet_salient.csv,5,Imports_kt,MAGNESIUM METAL,Magnesium Metal,Import,Imports for consumption,thousand metric tons,65
+mcs2025-mgmet_salient.csv,6,Exports_kt,MAGNESIUM METAL,Magnesium Metal,Export,Exports,thousand metric tons,15
+mcs2025-mgmet_salient.csv,7,Consump_Reported_kt,MAGNESIUM METAL,Magnesium Metal,Consumption,"Consumption: Reported, primary",thousand metric tons,54
+mcs2025-mgmet_salient.csv,8,Consump_Apparent_kt,MAGNESIUM METAL,Magnesium Metal,Consumption,Consumption: Apparent,thousand metric tons,W
+mcs2025-mgmet_salient.csv,9,Price_European_dlb,MAGNESIUM METAL,Magnesium Metal,Price,"Price, annual average: U.S. spot Western, dollars per pound",dollars per pound,2.48
+mcs2025-mgmet_salient.csv,10,Price_dt,MAGNESIUM METAL,Magnesium Metal,Price,"Price, annual average: European free market, dollars per metric ton",dollars per metric ton,2149
+mcs2025-mgmet_salient.csv,11,Stocks_kt,MAGNESIUM METAL,Magnesium Metal,Stock,"Stocks, producer, yearend",thousand metric tons,W
+mcs2025-mgmet_salient.csv,12,Employment_num,MAGNESIUM METAL,Magnesium Metal,Employment,"Employment, number",number,400
+mcs2025-mgmet_salient.csv,13,NIR_pct,MAGNESIUM METAL,Magnesium Metal,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>25
+mcs2025-manga_salient.csv,3,USprod_kt,MANGANESE,Manganese,Production,"Production, mine",thousand metric tons,0
+mcs2025-manga_salient.csv,4,Imports_Ore_kt,MANGANESE,Manganese,Import,Imports for consumption: Manganese ores and concentrates,thousand metric tons,367
+mcs2025-manga_salient.csv,5,Imports_Ferro_kt,MANGANESE,Manganese,Import,Imports for consumption: Ferromanganese,thousand metric tons,223
+mcs2025-manga_salient.csv,6,Imports_Silico_kt,MANGANESE,Manganese,Import,Imports for consumption: Silicomanganese,thousand metric tons,269
+mcs2025-manga_salient.csv,7,Exports_Ore_kt,MANGANESE,Manganese,Export,Exports: Manganese ores and concentrates,thousand metric tons,1
+mcs2025-manga_salient.csv,8,Exports_Ferro_kt,MANGANESE,Manganese,Export,Exports: Ferromanganese,thousand metric tons,5
+mcs2025-manga_salient.csv,9,Exports_Silico_kt,MANGANESE,Manganese,Export,Exports: Silicomanganese,thousand metric tons,2
+mcs2025-manga_salient.csv,10,Shipments_Ore_kt,MANGANESE,Manganese,Shipment,Shipments from Government stockpile: Manganese ore,thousand metric tons,0
+mcs2025-manga_salient.csv,11,Shipments_Ferro_Metal_kt,MANGANESE,Manganese,Shipment,"Shipments from Government stockpile: Ferromanganese and manganese metal, electrolytic",thousand metric tons,54
+mcs2025-manga_salient.csv,12,Consump_Reported_ore_kt,MANGANESE,Manganese,Consumption,"Consumption, reported: Manganese ore",thousand metric tons,378
+mcs2025-manga_salient.csv,13,Consump_Reported_ferro_kt,MANGANESE,Manganese,Consumption,"Consumption, reported: Ferromanganese",thousand metric tons,325
+mcs2025-manga_salient.csv,14,Consump_Reported_silco_kt,MANGANESE,Manganese,Consumption,"Consumption, reported: Silicomanganese",thousand metric tons,229
+mcs2025-manga_salient.csv,15,Consump_Apparent_kt,MANGANESE,Manganese,Consumption,"Consumption, apparent, manganese content",thousand metric tons,621
+mcs2025-manga_salient.csv,16,Price_CN_CIF_dt,MANGANESE,Manganese,Price,"Price, average, manganese content, cost, insurance, and freight, China, dollars per metric ton unit",dollars per metric ton,4.58
+mcs2025-manga_salient.csv,17,Stocks_Ore_kt,MANGANESE,Manganese,Stock,"Stocks, producer and consumer, yearend: Manganese ore",thousand metric tons,143
+mcs2025-manga_salient.csv,18,Stocks_Ferro_kt,MANGANESE,Manganese,Stock,"Stocks, producer and consumer, yearend: Ferromanganese",thousand metric tons,35
+mcs2025-manga_salient.csv,19,Stocks_Silico_kt,MANGANESE,Manganese,Stock,"Stocks, producer and consumer, yearend: Silicomanganese",thousand metric tons,31
+mcs2025-manga_salient.csv,20,NIR_pct,MANGANESE,Manganese,Net import reliance,"Net import reliance as a percentage of apparent consumption, manganese content",percent,100
+mcs2025-mercu_salient.csv,3,USprod_Mine_t,MERCURY,Mercury,Production,Production,metric tons,NA
+mcs2025-mercu_salient.csv,4,Imports_Secondary_t,MERCURY,Mercury,Import,"Imports for consumption, metal (gross weight)",metric tons,3
+mcs2025-mercu_salient.csv,5,Exports_Metal_t,MERCURY,Mercury,Export,"Exports, metal (gross weight)",metric tons,0
+mcs2025-mercu_salient.csv,6,Consump_Metal_t,MERCURY,Mercury,Consumption,"Consumption, reported",metric tons,NA
+mcs2025-mercu_salient.csv,7,Price_Imports_df,MERCURY,Mercury,Price,"Price, average unit value of imports, dollars per kilogram",dollars per kilogram,26
+mcs2025-mercu_salient.csv,8,NIR_pct,MERCURY,Mercury,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,NA
+mcs2025-mica_salient.csv,3,USprod_Flake_t,MICA (NATURAL),Mica (Natural),Production,Scrap and flake: Production: Sold or used,metric tons,34600
+mcs2025-mica_salient.csv,4,USprod_Flake_t,MICA (NATURAL),Mica (Natural),Production,Scrap and flake: Production: Ground,metric tons,59900
+mcs2025-mica_salient.csv,5,Imports_Flake_t,MICA (NATURAL),Mica (Natural),Import,Scrap and flake: Imports,metric tons,20400
+mcs2025-mica_salient.csv,6,Exports_Flake_t,MICA (NATURAL),Mica (Natural),Export,Scrap and flake: Exports,metric tons,3980
+mcs2025-mica_salient.csv,7,Consump_Flake_t,MICA (NATURAL),Mica (Natural),Consumption,"Scrap and flake: Consumption, apparent",metric tons,50000
+mcs2025-mica_salient.csv,8,Price_Flake_dt,MICA (NATURAL),Mica (Natural),Price,"Price, average, dollars per metric ton: Scrap and flake",dollars per metric ton,120
+mcs2025-mica_salient.csv,9,Price_Ground_dry_dt,MICA (NATURAL),Mica (Natural),Price,"Price, average, dollars per metric ton: Ground: Dry",dollars per metric ton,303
+mcs2025-mica_salient.csv,10,Price_Ground_wet_dt,MICA (NATURAL),Mica (Natural),Price,"Price, average, dollars per metric ton: Ground: Wet",dollars per metric ton,337
+mcs2025-mica_salient.csv,11,NIR_Flake_pct,MICA (NATURAL),Mica (Natural),Net import reliance,Scrap and flake: Net import reliance as a percentage of apparent consumption,percent,31
+mcs2025-mica_salient.csv,12,USprod_Sheet_t,MICA (NATURAL),Mica (Natural),Sold or used,Sheet: Sold or used,metric tons,W
+mcs2025-mica_salient.csv,13,Imports_Sheet_t,MICA (NATURAL),Mica (Natural),Import,Sheet: Imports,metric tons,2840
+mcs2025-mica_salient.csv,14,Exports_Sheet_t,MICA (NATURAL),Mica (Natural),Export,Sheet: Exports,metric tons,528
+mcs2025-mica_salient.csv,15,Consump_Sheet_t,MICA (NATURAL),Mica (Natural),Consumption,"Sheet: Consumption, apparent",metric tons,2310
+mcs2025-mica_salient.csv,16,Price_Sheet-Block_dt,MICA (NATURAL),Mica (Natural),Price,"Price, average value, muscovite and phlogopite mica, dollars per kilogram: Block",dollars per kilogram,W
+mcs2025-mica_salient.csv,17,Price_Sheet-Splittings_dt,MICA (NATURAL),Mica (Natural),Price,"Price, average value, muscovite and phlogopite mica, dollars per kilogram: Splittings",dollars per kilogram,1.57
+mcs2025-mica_salient.csv,18,NIR_Sheet_pct,MICA (NATURAL),Mica (Natural),Net import reliance,Sheet: Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-molyb_salient.csv,3,USprod_t,MOLYBDENUM,Molybdenum,Production,"Production, mine",metric tons,51100
+mcs2025-molyb_salient.csv,4,Imports_ore_concentrates_t,MOLYBDENUM,Molybdenum,Import,Imports for consumption total: Ore and concentrates,metric tons,15100
+mcs2025-molyb_salient.csv,5,Imports_products_t,MOLYBDENUM,Molybdenum,Import,Imports for consumption total: Primary products,metric tons,9570
+mcs2025-molyb_salient.csv,6,Exports_ore_concentrates_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,59500
+mcs2025-molyb_salient.csv,7,Exports_products_t,MOLYBDENUM,Molybdenum,Export,Exports: Primary products,metric tons,3110
+mcs2025-molyb_salient.csv,8,Consump_Reported_t,MOLYBDENUM,Molybdenum,Consumption,Consumption: Reported,metric tons,15800
+mcs2025-molyb_salient.csv,9,Consump_Apparent_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,13100
+mcs2025-molyb_salient.csv,10,Price_dkg,MOLYBDENUM,Molybdenum,Price,"Price, average, dollars per kilogram",dollars per kilogram,19.19
+mcs2025-molyb_salient.csv,11,Stocks_t,MOLYBDENUM,Molybdenum,Stock,"Stocks, consumer materials",metric tons,2010
+mcs2025-molyb_salient.csv,12,NIR_pct,MOLYBDENUM,Molybdenum,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-nicke_salient.csv,3,USprod_Mine_t,NICKEL,Nickel,Production,Production: Mine,metric tons,16700
+mcs2025-nicke_salient.csv,4,USprod_Refinery_t,NICKEL,Nickel,Production,"Production: Refinery, byproduct",metric tons,W
+mcs2025-nicke_salient.csv,5,USprod_Secondary_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,111000
+mcs2025-nicke_salient.csv,6,Imports_Ores_t,NICKEL,Nickel,Import,Imports: Ores and concentrates,metric tons,95
+mcs2025-nicke_salient.csv,7,Imports_Primary_t,NICKEL,Nickel,Import,Imports: Primary,metric tons,105000
+mcs2025-nicke_salient.csv,8,Imports_Seconday_t,NICKEL,Nickel,Import,Imports: Secondary,metric tons,31800
+mcs2025-nicke_salient.csv,9,Exports_Ores_t,NICKEL,Nickel,Export,Exports: Ores and concentrates,metric tons,13400
+mcs2025-nicke_salient.csv,10,Exports_Primary_t,NICKEL,Nickel,Export,Exports: Primary,metric tons,11300
+mcs2025-nicke_salient.csv,11,Exports_Seconday_t,NICKEL,Nickel,Export,Exports: Secondary,metric tons,46300
+mcs2025-nicke_salient.csv,12,Consump_Reported_Primary_t,NICKEL,Nickel,Consumption,"Consumption: Reported, primary",metric tons,96900
+mcs2025-nicke_salient.csv,13,Consump_Reported_Secondary_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,110000
+mcs2025-nicke_salient.csv,14,Consump_Apparent_Primary_t,NICKEL,Nickel,Consumption,"Consumption: Apparent, primary",metric tons,94100
+mcs2025-nicke_salient.csv,15,Consump_Apparent_Total_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,205000
+mcs2025-nicke_salient.csv,16,Price_dt,NICKEL,Nickel,Price,"Price, average annual, London Metal Exchange (LME), cash: Dollars per metric ton",dollars per metric ton,13772
+mcs2025-nicke_salient.csv,17,Price_dlb,NICKEL,Nickel,Price,"Price, average annual, London Metal Exchange (LME), cash: Dollars per pound",dollars per pound,6.25
+mcs2025-nicke_salient.csv,18,Stocks_Consumer_t,NICKEL,Nickel,Stock,"Stocks, yearend: Consumer",metric tons,26900
+mcs2025-nicke_salient.csv,19,Stocks_LME_t,NICKEL,Nickel,Stock,"Stocks, yearend: LME U.S. warehouses",metric tons,1734
+mcs2025-nicke_salient.csv,20,NIR_ct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,46
+mcs2025-niobi_salient.csv,3,USprod_Mine_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Production,"Production, mine",metric tons,0
+mcs2025-niobi_salient.csv,4,Imports_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Import,Imports for consumption,metric tons,7170
+mcs2025-niobi_salient.csv,5,Exports_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Export,Exports,metric tons,787
+mcs2025-niobi_salient.csv,6,Shipments_Gov_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Shipment,Shipments from Government stockpile,metric tons,−88
+mcs2025-niobi_salient.csv,7,Consump_Apparent_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Consumption,Consumption: Apparent,metric tons,6300
+mcs2025-niobi_salient.csv,8,Consump_Reported_t,NIOBIUM (COLUMBIUM),Niobium (Columbium),Consumption,Consumption: Reported,metric tons,6190
+mcs2025-niobi_salient.csv,9,Price_dkg,NIOBIUM (COLUMBIUM),Niobium (Columbium),Price,"Price, average unit value, ferroniobium, dollars per kilogram",dollars per kilogram,21
+mcs2025-niobi_salient.csv,10,NIR_pct,NIOBIUM (COLUMBIUM),Niobium (Columbium),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-nitro_salient.csv,3,USprod_kt,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Production,Production,thousand metric tons,14000
+mcs2025-nitro_salient.csv,4,Imports_kt,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Import,Imports for consumption,thousand metric tons,1990
+mcs2025-nitro_salient.csv,5,Exports_kt,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Export,Exports,thousand metric tons,369
+mcs2025-nitro_salient.csv,6,Consump_kt,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Consumption,"Consumption, apparent",thousand metric tons,15700
+mcs2025-nitro_salient.csv,7,Stocks_Producer_kt,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Stock,"Stocks, producer, yearend",thousand metric tons,310
+mcs2025-nitro_salient.csv,8,Price_dst,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Price,"Price, average, free on board Gulf Coast, dollars per short ton",dollars per short ton,213
+mcs2025-nitro_salient.csv,9,Employment_num,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Employment,"Employment, plant, number",number,1600
+mcs2025-nitro_salient.csv,10,NIR_pct,NITROGEN (FIXED)—AMMONIA,Nitrogen (Fixed)—Ammonia,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,11
+mcs2025-peat_salient.csv,3,USprod_Production_kt,PEAT,Peat,Production,Production,thousand metric tons,354
+mcs2025-peat_salient.csv,4,USprod_Sales_kt,PEAT,Peat,Sales,Sales by producers,thousand metric tons,386
+mcs2025-peat_salient.csv,5,Imports_kt,PEAT,Peat,Import,Imports for consumption,thousand metric tons,1390
+mcs2025-peat_salient.csv,6,Exports_kt,PEAT,Peat,Export,Exports,thousand metric tons,46
+mcs2025-peat_salient.csv,7,Consump_kt,PEAT,Peat,Consumption,"Consumption, apparent",thousand metric tons,1690
+mcs2025-peat_salient.csv,8,Price_dt,PEAT,Peat,Price,"Price, average unit value, f.o.b. mine, dollars per metric ton",dollars per metric ton,26.07
+mcs2025-peat_salient.csv,9,Stocks_Producer_kt,PEAT,Peat,Stock,"Stocks, producer, yearend",thousand metric tons,288
+mcs2025-peat_salient.csv,10,Employment_num,PEAT,Peat,Employment,"Employment, mine and plant, number",number,510
+mcs2025-peat_salient.csv,11,NIR_pct,PEAT,Peat,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,79
+mcs2025-perli_salient.csv,3,Prod_Crude_kt,PERLITE,Perlite,Production,"Mine production, crude ore",thousand metric tons,853
+mcs2025-perli_salient.csv,4,Prod_Processed_kt,PERLITE,Perlite,Sold or used,"Sold or used, processed crude perlite",thousand metric tons,501
+mcs2025-perli_salient.csv,5,Imports_kt,PERLITE,Perlite,Import,Imports for consumption,thousand metric tons,160
+mcs2025-perli_salient.csv,6,Exports_kt,PERLITE,Perlite,Export,Exports,thousand metric tons,25
+mcs2025-perli_salient.csv,7,Consump_kt,PERLITE,Perlite,Consumption,"Consumption, apparent",thousand metric tons,640
+mcs2025-perli_salient.csv,8,Price_FOB_dt,PERLITE,Perlite,Price,"Price, average value, free on board mine, dollars per metric ton",dollars per metric ton,61
+mcs2025-perli_salient.csv,9,Employment_num,PERLITE,Perlite,Employment,"Employment, mine and mill, number",number,140
+mcs2025-perli_salient.csv,10,NIR_pct,PERLITE,Perlite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,21
+mcs2025-phosp_salient.csv,3,USprod_Marketable_kt,PHOSPHATE ROCK,Phosphate Rock,Production,"Production, marketable",thousand metric tons,23500
+mcs2025-phosp_salient.csv,4,Sold_Used_kt,PHOSPHATE ROCK,Phosphate Rock,Sold or used,Sold or used by producers,thousand metric tons,22600
+mcs2025-phosp_salient.csv,5,Imports_kt,PHOSPHATE ROCK,Phosphate Rock,Import,Imports for consumption,thousand metric tons,2520
+mcs2025-phosp_salient.csv,6,Consump_kt,PHOSPHATE ROCK,Phosphate Rock,Consumption,"Consumption, apparent",thousand metric tons,25100
+mcs2025-phosp_salient.csv,7,Price_dt,PHOSPHATE ROCK,Phosphate Rock,Price,"Price, average value, f.o.b. mine, dollars per metric ton",dollars per metric ton,76
+mcs2025-phosp_salient.csv,8,Stocks_kt,PHOSPHATE ROCK,Phosphate Rock,Stock,"Stocks, producer, yearend",thousand metric tons,11000
+mcs2025-phosp_salient.csv,9,Employment_num,PHOSPHATE ROCK,Phosphate Rock,Employment,"Employment, mine and beneficiation plant, number",number,1800
+mcs2025-phosp_salient.csv,10,NIR_pct,PHOSPHATE ROCK,Phosphate Rock,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,6
+mcs2025-plati_salient.csv,3,USprod_Palladium_kg,PLATINUM-GROUP METALS,Palladium,Production,Mine production: Palladium,kilograms,14600
+mcs2025-plati_salient.csv,4,USprod_Platinum_kg,PLATINUM-GROUP METALS,Platinum,Production,Mine production: Platinum,kilograms,4200
+mcs2025-plati_salient.csv,5,Imports_Palladium_kg,PLATINUM-GROUP METALS,Palladium,Import,Imports for consumption: Palladium,kilograms,76400
+mcs2025-plati_salient.csv,6,Imports_Platinum_kg,PLATINUM-GROUP METALS,Platinum,Import,Imports for consumption: Platinum,kilograms,64900
+mcs2025-plati_salient.csv,7,Imports_PGM_Scrap_kg,PLATINUM-GROUP METALS,Platinum-Group Metals,Import,Imports for consumption: PGM waste and scrap,kilograms,185000
+mcs2025-plati_salient.csv,8,Imports_Iridium_kg,PLATINUM-GROUP METALS,Iridium,Import,Imports for consumption: Iridium,kilograms,1620
+mcs2025-plati_salient.csv,9,Imports_Osmium_kg,PLATINUM-GROUP METALS,Osmium,Import,Imports for consumption: Osmium,kilograms,1
+mcs2025-plati_salient.csv,10,Imports_Rhodium_kg,PLATINUM-GROUP METALS,Rhodium,Import,Imports for consumption: Rhodium,kilograms,20700
+mcs2025-plati_salient.csv,11,Imports_Ruthenium_kg,PLATINUM-GROUP METALS,Ruthenium,Import,Imports for consumption: Ruthenium,kilograms,13900
+mcs2025-plati_salient.csv,12,Exports_Palladium_kg,PLATINUM-GROUP METALS,Palladium,Export,Exports: Palladium,kilograms,48600
+mcs2025-plati_salient.csv,13,Exports_Platinum_kg,PLATINUM-GROUP METALS,Platinum,Export,Exports: Platinum,kilograms,28900
+mcs2025-plati_salient.csv,14,Exports_PGM_Scrap_kg,PLATINUM-GROUP METALS,Platinum-Group Metals,Export,Exports: PGM waste and scrap,kilograms,33200
+mcs2025-plati_salient.csv,15,Exports_Rhodium_kg,PLATINUM-GROUP METALS,Rhodium,Export,Exports: Rhodium,kilograms,1480
+mcs2025-plati_salient.csv,16,Exports_Other PGMs_kg,PLATINUM-GROUP METALS,Platinum-Group Metals,Export,Exports: Other PGMs,kilograms,1440
+mcs2025-plati_salient.csv,17,Consump_Palladium_kg,PLATINUM-GROUP METALS,Palladium,Consumption,"Consumption, apparent: Palladium",kilograms,82300
+mcs2025-plati_salient.csv,18,Consump_Platinum_kg,PLATINUM-GROUP METALS,Platinum,Consumption,"Consumption, apparent: Platinum",kilograms,47300
+mcs2025-plati_salient.csv,19,Price_Palladium_dto,PLATINUM-GROUP METALS,Palladium,Price,"Price, dollars per troy ounce: Palladium",dollars per troy ounce,2205.27
+mcs2025-plati_salient.csv,20,Price_Platinum_dto,PLATINUM-GROUP METALS,Platinum,Price,"Price, dollars per troy ounce: Platinum",dollars per troy ounce,886.02
+mcs2025-plati_salient.csv,21,Price_Iridium_dto,PLATINUM-GROUP METALS,Iridium,Price,"Price, dollars per troy ounce: Iridium",dollars per troy ounce,1633.51
+mcs2025-plati_salient.csv,22,Price_Rhodium_dto,PLATINUM-GROUP METALS,Rhodium,Price,"Price, dollars per troy ounce: Rhodium",dollars per troy ounce,11205.06
+mcs2025-plati_salient.csv,23,Price_Ruthenium_dto,PLATINUM-GROUP METALS,Ruthenium,Price,"Price, dollars per troy ounce: Ruthenium",dollars per troy ounce,271.83
+mcs2025-plati_salient.csv,24,Employment_num,PLATINUM-GROUP METALS,Platinum-Group Metals,Employment,"Employment, mine, number",number,1480
+mcs2025-plati_salient.csv,25,NIR_Palladium_pct,PLATINUM-GROUP METALS,Palladium,Net import reliance,Net import reliance as a percentage of apparent consumption: Palladium,percent,34
+mcs2025-plati_salient.csv,26,NIR_Platinum_pct,PLATINUM-GROUP METALS,Platinum,Net import reliance,Net import reliance as a percentage of apparent consumption: Platinum,percent,76
+mcs2025-potas_salient.csv,3,USprod_Marketable_kt,POTASH,Potash,Production,"Production, marketable",thousand metric tons,460
+mcs2025-potas_salient.csv,4,Sales_Marketable_kt,POTASH,Potash,Sales,"Sales by producers, marketable",thousand metric tons,500
+mcs2025-potas_salient.csv,5,Imports_kt,POTASH,Potash,Import,Imports for consumption,thousand metric tons,5370
+mcs2025-potas_salient.csv,6,Exports_kt,POTASH,Potash,Export,Exports,thousand metric tons,147
+mcs2025-potas_salient.csv,7,Consump_kt,POTASH,Potash,Consumption,"Consumption, apparent",thousand metric tons,5700
+mcs2025-potas_salient.csv,8,Price_All_dt,POTASH,Potash,Price,"Price, average, f.o.b. mine, dollars per metric ton of K2O equivalent: All products",dollars per metric ton,850
+mcs2025-potas_salient.csv,9,Price_Muriate_dt,POTASH,Potash,Price,"Price, average, f.o.b. mine, dollars per metric ton of K2O equivalent: MOP",dollars per metric ton,450
+mcs2025-potas_salient.csv,10,Employment_Mine_Mll_num,POTASH,Potash,Employment,"Employment, mine and mill, number",number,900
+mcs2025-potas_salient.csv,11,NIR_pct,POTASH,Potash,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,92
+mcs2025-pumic_salient.csv,3,USprod_kt,PUMICE AND PUMICITE,Pumice And Pumicite,Production,"Production, mine",thousand metric tons,578
+mcs2025-pumic_salient.csv,4,Imports_kt,PUMICE AND PUMICITE,Pumice And Pumicite,Import,Imports for consumption,thousand metric tons,90
+mcs2025-pumic_salient.csv,5,Exports_kt,PUMICE AND PUMICITE,Pumice And Pumicite,Export,Exports,thousand metric tons,8
+mcs2025-pumic_salient.csv,6,Consump_kt,PUMICE AND PUMICITE,Pumice And Pumicite,Consumption,"Consumption, apparent",thousand metric tons,660
+mcs2025-pumic_salient.csv,7,Price_dt,PUMICE AND PUMICITE,Pumice And Pumicite,Price,"Price, average unit value, f.o.b. mine or mill, dollars per metric ton",dollars per metric ton,31
+mcs2025-pumic_salient.csv,8,Employment_num,PUMICE AND PUMICITE,Pumice And Pumicite,Employment,"Employment, mine and mill, number",number,140
+mcs2025-pumic_salient.csv,9,NIR_pct,PUMICE AND PUMICITE,Pumice And Pumicite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,12
+mcs2025-quart_salient.csv,3,HPQProduction_t,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Ground high-purity quartz,Sold or used,Sold or used,metric tons,100000
+mcs2025-quart_salient.csv,4,HPQImports_t,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Ground high-purity quartz,Import,Imports,metric tons,NA
+mcs2025-quart_salient.csv,5,HPQExports_t,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Ground high-purity quartz,Export,Exports,metric tons,NA
+mcs2025-quart_salient.csv,6,HPQPrice_dt,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Ground high-purity quartz,Price,"Price, range of value, dollars per metric ton",dollars per metric ton,"500–15,000"
+mcs2025-quart_salient.csv,7,HPQNIR_pct,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Ground high-purity quartz,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,NA
+mcs2025-quart_salient.csv,8,CrystalProduction_t,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Industrial cultured quartz crystal,Sold or used,Sold or used,metric tons,W
+mcs2025-quart_salient.csv,9,"CrystalImports, piezoelectric_t",QUARTZ (High-purity and Industrial Cultured CRYSTAL),Industrial cultured quartz crystal,Import,"Imports, piezoelectric",metric tons,114
+mcs2025-quart_salient.csv,10,"CrystalExports, piezoelectric_t",QUARTZ (High-purity and Industrial Cultured CRYSTAL),Industrial cultured quartz crystal,Export,"Exports, piezoelectric",metric tons,37
+mcs2025-quart_salient.csv,11,CrystalPrice_cultured_dkg,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Industrial cultured quartz crystal,Price,"Price, as-grown cultured quartz, dollars per kilogram",dollars per kilogram,100
+mcs2025-quart_salient.csv,12,CrystalPrice_lumbered_dkg,QUARTZ (High-purity and Industrial Cultured CRYSTAL),Industrial cultured quartz crystal,Price,"Price, lumbered quartz, dollars per kilogram",dollars per kilogram,400
+mcs2025-quart_salient.csv,13,CrystalNIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,NA
+mcs2025-rareee_salient.csv,3,USprod_Concentrate_t,RARE EARTHS,Rare Earths,Production,Production: Mineral concentrates,metric tons,39000
+mcs2025-rareee_salient.csv,4,USprod_Compounds-Metals_t,RARE EARTHS,Rare Earths,Production,Production: Compounds and metals,metric tons,0
+mcs2025-rareee_salient.csv,5,Imports_Compounds_t,RARE EARTHS,Rare Earths,Import,Imports: Compounds,metric tons,6510
+mcs2025-rareee_salient.csv,6,Imports_Alloys_t,RARE EARTHS,Rare Earths,Import,"Imports: Metals: Ferrocerium, alloys",metric tons,270
+mcs2025-rareee_salient.csv,7,Imports_Metals_t,RARE EARTHS,Rare Earths,Import,Imports: Metals: Rare-earth metals and alloys,metric tons,363
+mcs2025-rareee_salient.csv,8,Exports_Ores-Compounds_t,RARE EARTHS,Rare Earths,Export,Exports: Ores and compounds,metric tons,40000
+mcs2025-rareee_salient.csv,9,Exports_Alloys_t,RARE EARTHS,Rare Earths,Export,"Exports: Metals: Ferrocerium, alloys",metric tons,626
+mcs2025-rareee_salient.csv,10,Exports_Metals_t,RARE EARTHS,Rare Earths,Export,Exports: Metals: Rare-earth metals and alloys,metric tons,25
+mcs2025-rareee_salient.csv,11,Consump_Compounds-Metals_t,RARE EARTHS,Rare Earths,Consumption,"Consumption, apparent, compounds and metals",metric tons,6490
+mcs2025-rareee_salient.csv,12,Price_CeO2_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,2
+mcs2025-rareee_salient.csv,13,Price_Dy2O3_dkg,RARE EARTHS (Heavy),Dysprosium,Price,"Price, average, dollars per kilogram: Dysprosium oxide, 99.5% minimum",dollars per kilogram,261
+mcs2025-rareee_salient.csv,14,Price_Eu2O3_dkg,RARE EARTHS,Europium,Price,"Price, average, dollars per kilogram: Europium oxide, 99.99% minimum",dollars per kilogram,31
+mcs2025-rareee_salient.csv,15,Price_La2O3_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,2
+mcs2025-rareee_salient.csv,16,Price_Mischmetal_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,5
+mcs2025-rareee_salient.csv,17,Price_Nd2O3_dkg,RARE EARTHS,Neodymium,Price,"Price, average, dollars per kilogram: Neodymium oxide, 99.5% minimum",dollars per kilogram,49
+mcs2025-rareee_salient.csv,18,Price_TbO2_dkg,RARE EARTHS (Heavy),Terbium,Price,"Price, average, dollars per kilogram: Terbium oxide, 99.99% minimum",dollars per kilogram,670
+mcs2025-rareee_salient.csv,19,Employment_,RARE EARTHS,Rare Earths,Employment,"Employment, mine and mill, annual average, number",number,185
+mcs2025-rareee_salient.csv,20,NIR_Compounds-Metals_t,RARE EARTHS,Rare Earths,Net import reliance,Net import reliance as a percentage of apparent consumption: Compounds and metals,percent,100
+mcs2025-rareee_salient.csv,21,NIR_Concentrate_t,RARE EARTHS,Rare Earths,Net import reliance,Net import reliance as a percentage of apparent consumption: Mineral concentrates,percent,E
+mcs2025-rheni_salient.csv,3,USprod_kg,RHENIUM,Rhenium,Production,Production,kilograms,8830
+mcs2025-rheni_salient.csv,4,Imports_unwrought_kg,RHENIUM,Rhenium,Import,"Imports for consumption: Rhenium, unwrought and powders",kilograms,15900
+mcs2025-rheni_salient.csv,5,Imports_NH4ReO4_kg,RHENIUM,Rhenium,Import,Imports for consumption: Ammonium perrhenate,kilograms,9320
+mcs2025-rheni_salient.csv,6,Exports_kg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,0
+mcs2025-rheni_salient.csv,7,Consump_kg,RHENIUM,Rhenium,Consumption,"Consumption, apparent",kilograms,34000
+mcs2025-rheni_salient.csv,8,Price_Metal_dkg,RHENIUM,Rhenium,Price,"Price, average value, gross weight, dollars per kilogram: Metal, 99.99% pure",dollars per kilogram,1030
+mcs2025-rheni_salient.csv,9,Price_NH4ReO4_dkg,RHENIUM,Rhenium,Price,"Price, average value, gross weight, dollars per kilogram: Ammonium perrhenate",dollars per kilogram,1090
+mcs2025-rheni_salient.csv,10,Employment_num,RHENIUM,Rhenium,Employment,"Employment, number",number,Small
+mcs2025-rheni_salient.csv,11,NIR_pct,RHENIUM,Rhenium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,74
+mcs2025-salt_salient.csv,3,USprod_Production_kt,SALT,Salt,Production,Production,thousand metric tons,42600
+mcs2025-salt_salient.csv,4,USprod_Sold_used_kt,SALT,Salt,Sold or used,Sold or used by producers,thousand metric tons,39600
+mcs2025-salt_salient.csv,5,Imports_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,15800
+mcs2025-salt_salient.csv,6,Exports_kt,SALT,Salt,Export,Exports,thousand metric tons,1250
+mcs2025-salt_salient.csv,7,Consump_Apparent_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,54200
+mcs2025-salt_salient.csv,8,Consump_Reported_kt,SALT,Salt,Consumption,Consumption: Reported,thousand metric tons,44000
+mcs2025-salt_salient.csv,9,Price_Vacuum_dt,SALT,Salt,Price,"Price, average unit value of bulk, pellets and packaged salt, free on board (f.o.b.) mine and plant, dollars per metric ton: Vacuum and open pan salt",dollars per metric ton,212
+mcs2025-salt_salient.csv,10,Price_Solar_dt,SALT,Salt,Price,"Price, average unit value of bulk, pellets and packaged salt, free on board (f.o.b.) mine and plant, dollars per metric ton: Solar salt",dollars per metric ton,123
+mcs2025-salt_salient.csv,11,Price_Rock_dt,SALT,Salt,Price,"Price, average unit value of bulk, pellets and packaged salt, free on board (f.o.b.) mine and plant, dollars per metric ton: Rock salt",dollars per metric ton,61.71
+mcs2025-salt_salient.csv,12,Price_Brine_dt,SALT,Salt,Price,"Price, average unit value of bulk, pellets and packaged salt, free on board (f.o.b.) mine and plant, dollars per metric ton: Salt in brine",dollars per metric ton,8.36
+mcs2025-salt_salient.csv,13,Employment_num,SALT,Salt,Employment,"Employment, mine and plant, number",number,4000
+mcs2025-salt_salient.csv,14,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,27
+mcs2025-sandc_salient.csv,3,USprod_mmt,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Sold or used,Sold or used by producers,million metric tons,919
+mcs2025-sandc_salient.csv,4,Imports_mmt,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Import,Imports for consumption,million metric tons,5
+mcs2025-sandc_salient.csv,5,Exports_mmt,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Export,Exports,million metric tons,Less than 1/2 unit.
+mcs2025-sandc_salient.csv,6,Consump_mmt,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Consumption,"Consumption, apparent",million metric tons,924
+mcs2025-sandc_salient.csv,7,Price_dt,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Price,"Price, average unit value, dollars per metric ton",dollars per metric ton,9.95
+mcs2025-sandc_salient.csv,8,Employment_num,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Employment,"Employment, mine and mill, number",number,37900
+mcs2025-sandc_salient.csv,9,NIR_pct,SAND AND GRAVEL (CONSTRUCTION),Sand And Gravel (Construction),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,1
+mcs2025-sandi_salient.csv,3,Sold_kt,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Sold or used,Sold or used,thousand metric tons,75800
+mcs2025-sandi_salient.csv,4,Imports_kt,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Import,Imports for consumption,thousand metric tons,417
+mcs2025-sandi_salient.csv,5,Exports_kt,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Export,Exports,thousand metric tons,4090
+mcs2025-sandi_salient.csv,6,Consump_kt,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Consumption,"Consumption, apparent",thousand metric tons,72100
+mcs2025-sandi_salient.csv,7,Price_dt,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Price,"Price, average value, dollars per metric ton",dollars per metric ton,29.50
+mcs2025-sandi_salient.csv,8,Employment_num,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Employment,"Employment, quarry and mill, number",number,4500
+mcs2025-sandi_salient.csv,9,NIR_pct,SAND AND GRAVEL (INDUSTRIAL),Sand And Gravel (Industrial),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-scand_salient.csv,3,Price_Cmpds_Acetate_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,45
+mcs2025-scand_salient.csv,4,Price_Cmpds_Chloride_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,133
+mcs2025-scand_salient.csv,5,Price_Cmpds_Fluoride_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,214
+mcs2025-scand_salient.csv,6,Price_Cmpds_Iodide_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,161
+mcs2025-scand_salient.csv,7,Price_Cmpds_Oxide_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,4
+mcs2025-scand_salient.csv,8,Price_Mtl_Dendritic_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,233
+mcs2025-scand_salient.csv,9,Price_Mtl_Ingot_dg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,134
+mcs2025-scand_salient.csv,10,Price_Mtl_Alloy_1kg_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,340
+mcs2025-scand_salient.csv,11,Price_Mtl_Alloy_1000kg_dkg,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,NA
+mcs2025-scand_salient.csv,12,NIR_ct,SCANDIUM,Scandium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-selen_salient.csv,3,USprod_crude_t,SELENIUM,Selenium,Production,"Production, crude and anode slimes",metric tons,W
+mcs2025-selen_salient.csv,4,Imports_Metal_t,SELENIUM,Selenium,Import,Imports for consumption: Selenium,metric tons,366
+mcs2025-selen_salient.csv,5,Imports_SeO2_t,SELENIUM,Selenium,Import,Imports for consumption: Selenium dioxide,metric tons,18
+mcs2025-selen_salient.csv,6,Exports_Metal_t,SELENIUM,Selenium,Export,Exports,metric tons,147
+mcs2025-selen_salient.csv,7,Consump_Metal_t,SELENIUM,Selenium,Consumption,"Consumption, apparent",metric tons,W
+mcs2025-selen_salient.csv,8,Price_US_dkg,SELENIUM,Selenium,Price,"Price, annual average, dollars per kilogram: United States",dollars per kilogram,14.58
+mcs2025-selen_salient.csv,9,Price_Europe_dkg,SELENIUM,Selenium,Price,"Price, annual average, dollars per kilogram: Europe",dollars per kilogram,14.71
+mcs2025-selen_salient.csv,10,Stocks_Producer_t,SELENIUM,Selenium,Stock,"Stocks, producer, yearend",metric tons,W
+mcs2025-selen_salient.csv,11,NIR_pct,SELENIUM,Selenium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>75
+mcs2025-simet_salient.csv,3,USprod_kt,SILICON,Silicon,Production,"Production, ferrosilicon and silicon metal",thousand metric tons,W
+mcs2025-simet_salient.csv,4,Imports_kt,SILICON,Silicon,Import,"Imports for consumption: Ferrosilicon, all grades",thousand metric tons,140
+mcs2025-simet_salient.csv,5,Imports_kt,SILICON,Silicon,Import,Imports for consumption: Silicon metal,thousand metric tons,97
+mcs2025-simet_salient.csv,6,Exports_kt,SILICON,Silicon,Export,"Exports: Ferrosilicon, all grades",thousand metric tons,4
+mcs2025-simet_salient.csv,7,Exports_kt,SILICON,Silicon,Export,Exports: Silicon metal,thousand metric tons,32
+mcs2025-simet_salient.csv,8,Consump_kt,SILICON,Silicon,Consumption,"Consumption, apparent, ferrosilicon and silicon metal",thousand metric tons,W
+mcs2025-simet_salient.csv,9,Price_ctslb,SILICON,Silicon,Price,"Price, average, cents per pound of silicon: Ferrosilicon, 50% silicon",cents per pound,103.38
+mcs2025-simet_salient.csv,10,Price_ctslb,SILICON,Silicon,Price,"Price, average, cents per pound of silicon: Ferrosilicon, 75% silicon",cents per pound,87.40
+mcs2025-simet_salient.csv,11,Price_ctslb,SILICON,Silicon,Price,"Price, average, cents per pound of silicon: Silicon metal",cents per pound,96.84
+mcs2025-simet_salient.csv,12,Stocks_kt,SILICON,Silicon,Stock,"Stocks, producer, ferrosilicon and silicon metal, yearend",thousand metric tons,W
+mcs2025-simet_salient.csv,13,NIR_pct,SILICON,Silicon,Net import reliance,"Net import reliance as a percentage of apparent consumption: Ferrosilicon, all grades",percent,>50
+mcs2025-simet_salient.csv,14,NIR_pct,SILICON,Silicon,Net import reliance,Net import reliance as a percentage of apparent consumption: Silicon metal,percent,<50
+mcs2025-simet_salient.csv,15,,SILICON,Silicon,Net import reliance,Net import reliance as a percentage of apparent consumption: Total,percent,<50
+mcs2025-silve_salient.csv,3,USprod_Mine_t,SILVER,Silver,Production,Production: Mine,metric tons,1080
+mcs2025-silve_salient.csv,4,USprod_Refinery_Primary_t,SILVER,Silver,Production,Production: Refinery: Primary,metric tons,1360
+mcs2025-silve_salient.csv,5,USprod_Refinery_Secondary_t,SILVER,Silver,Production,Production: Refinery: Secondary (new and old scrap),metric tons,582
+mcs2025-silve_salient.csv,6,Imports_t,SILVER,Silver,Import,Imports for consumption,metric tons,6730
+mcs2025-silve_salient.csv,7,Exports_t,SILVER,Silver,Export,Exports,metric tons,141
+mcs2025-silve_salient.csv,8,Consump_t,SILVER,Silver,Consumption,"Consumption, apparent",metric tons,8250
+mcs2025-silve_salient.csv,9,Price_Bullion_dtoz,SILVER,Silver,Price,"Price, bullion, average, dollars per troy ounce",dollars per troy ounce,20.58
+mcs2025-silve_salient.csv,10,Stocks_Industry_t,SILVER,Silver,Stock,"Stocks, yearend: Industry",metric tons,55
+mcs2025-silve_salient.csv,11,Stocks_Treasury_t,SILVER,Silver,Stock,"Stocks, yearend: Treasury",metric tons,498
+mcs2025-silve_salient.csv,12,Stocks_COMEX_t,SILVER,Silver,Stock,"Stocks, yearend: New York Commodities Exchange—COMEX",metric tons,12334
+mcs2025-silve_salient.csv,13,Employment_num,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,1175
+mcs2025-silve_salient.csv,14,NIR_pct,SILVER,Silver,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,80
+mcs2025-sodaa_salient.csv,3,USprod_kt,SODA ASH,Soda Ash,Production,Production,thousand metric tons,9990
+mcs2025-sodaa_salient.csv,4,Imports_kt,SODA ASH,Soda Ash,Import,Imports for consumption,thousand metric tons,98
+mcs2025-sodaa_salient.csv,5,Exports_kt,SODA ASH,Soda Ash,Export,Exports,thousand metric tons,5590
+mcs2025-sodaa_salient.csv,6,Consump_Apparent_kt,SODA ASH,Soda Ash,Consumption,Consumption: Apparent,thousand metric tons,4490
+mcs2025-sodaa_salient.csv,7,Consump_Reported_kt,SODA ASH,Soda Ash,Consumption,Consumption: Reported,thousand metric tons,4440
+mcs2025-sodaa_salient.csv,8,Price_dt,SODA ASH,Soda Ash,Price,"Price, average unit value of sales (natural source), free on board (f.o.b.) mine or plant: Dollars per metric ton",dollars per metric ton,140.70
+mcs2025-sodaa_salient.csv,9,Price_dst,SODA ASH,Soda Ash,Price,"Price, average unit value of sales (natural source), free on board (f.o.b.) mine or plant: Dollars per short ton",dollars per short ton,127.64
+mcs2025-sodaa_salient.csv,10,Stocks_Producer_kt,SODA ASH,Soda Ash,Stock,"Stocks, producer, yearend",thousand metric tons,305
+mcs2025-sodaa_salient.csv,11,Employment_num,SODA ASH,Soda Ash,Employment,"Employment, mine and plant, number",number,2400
+mcs2025-sodaa_salient.csv,12,NIR_pct,SODA ASH,Soda Ash,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-stonc_salient.csv,3,USprod_mmt,STONE (CRUSHED),Stone (Crushed),Sold or used,Sold or used by producers,million metric tons,1460
+mcs2025-stonc_salient.csv,4,Recycled_mmt,STONE (CRUSHED),Stone (Crushed),Sold or used,Recycled material,million metric tons,31
+mcs2025-stonc_salient.csv,5,Imports_mmt,STONE (CRUSHED),Stone (Crushed),Import,Imports for consumption,million metric tons,20
+mcs2025-stonc_salient.csv,6,Exports_mmt,STONE (CRUSHED),Stone (Crushed),Export,Exports,million metric tons,Less than ½ unit.
+mcs2025-stonc_salient.csv,7,Consump_mmt,STONE (CRUSHED),Stone (Crushed),Consumption,"Consumption, apparent",million metric tons,1510
+mcs2025-stonc_salient.csv,8,Price_Average_dt,STONE (CRUSHED),Stone (Crushed),Price,"Price, average unit value, dollars per metric ton",dollars per metric ton,13
+mcs2025-stonc_salient.csv,9,Employment_num,STONE (CRUSHED),Stone (Crushed),Employment,"Employment, quarry and mill, number",number,68000
+mcs2025-stonc_salient.csv,10,NIR_pct,STONE (CRUSHED),Stone (Crushed),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,1
+mcs2025-stond_salient.csv,3,USprod_Quantity_kt,STONE (DIMENSION),Stone (Dimension),Sold or used,Sold or used by producers: Quantity,thousand metric tons,2120
+mcs2025-stond_salient.csv,4,USprod_Value_mdol,STONE (DIMENSION),Stone (Dimension),Sold or used,"Sold or used by producers: Value, million dollars",million dollars,397
+mcs2025-stond_salient.csv,5,Imports_Value_mdol,STONE (DIMENSION),Stone (Dimension),Import,"Imports for consumption, value, million dollars",million dollars,1750
+mcs2025-stond_salient.csv,6,Exports_Value_mdol,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,48
+mcs2025-stond_salient.csv,7,Consump_Value_mdol,STONE (DIMENSION),Stone (Dimension),Consumption,"Consumption, apparent, value, million dollars",million dollars,2100
+mcs2025-stond_salient.csv,8,Price_Average_mdol,STONE (DIMENSION),Stone (Dimension),Price,Price,,"Variable, depending on type of product"
+mcs2025-stond_salient.csv,9,Employment_m,STONE (DIMENSION),Stone (Dimension),Employment,"Employment, quarry and mill, number",number,3800
+mcs2025-stond_salient.csv,10,NIR_t,STONE (DIMENSION),Stone (Dimension),Net import reliance,Net import reliance as a percentage of apparent consumption (based on value),percent,81
+mcs2025-stond_salient.csv,11,Granite_Quantity_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,436
+mcs2025-stond_salient.csv,12,Granite_Prod_value_mdol,STONE (DIMENSION),Granite Only,Sold or used,"Granite only: Value, sold or used by producers, million dollars",million dollars,105
+mcs2025-stond_salient.csv,13,Granite_Imports_value_mdol,STONE (DIMENSION),Granite Only,Import,"Granite only: Imports, value, million dollars",million dollars,859
+mcs2025-stond_salient.csv,14,Granite_Exports_value_mdol,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,13
+mcs2025-stond_salient.csv,15,Granite_Consumtion_value_mdol,STONE (DIMENSION),Granite Only,Consumption,"Granite only: Consumption, apparent, value, million dollars",million dollars,951
+mcs2025-stond_salient.csv,16,Granite_Price_mdol,STONE (DIMENSION),Granite Only,Price,Granite only: Price,,"Variable, depending on type of product"
+mcs2025-stond_salient.csv,17,Granite_Employment_num,STONE (DIMENSION),Granite Only,Employment,"Granite only: Employment, quarry and mill, number",number,800
+mcs2025-stond_salient.csv,18,Granite_NIR_pct,STONE (DIMENSION),Granite Only,Net import reliance,Granite only: Net import reliance as a percentage of apparent consumption (based on value),percent,89
+mcs2025-stron_salient.csv,3,USprod_t,STRONTIUM,Strontium,Production,Production,metric tons,0
+mcs2025-stron_salient.csv,4,Imports_Celestite_t,STRONTIUM,Strontium,Import,Imports for consumption: Celestite,metric tons,1060
+mcs2025-stron_salient.csv,5,Imports_Compounds_t,STRONTIUM,Strontium,Import,Imports for consumption: Strontium compounds,metric tons,4440
+mcs2025-stron_salient.csv,6,Exports_Compounds_t,STRONTIUM,Strontium,Export,"Exports, strontium compounds",metric tons,32
+mcs2025-stron_salient.csv,7,Consump_Celestite_t,STRONTIUM,Strontium,Consumption,"Consumption, apparent: Celestite",metric tons,1060
+mcs2025-stron_salient.csv,8,Consump_Compounds_t,STRONTIUM,Strontium,Consumption,"Consumption, apparent: Strontium compounds",metric tons,4410
+mcs2025-stron_salient.csv,9,Consump_Total_t,STRONTIUM,Strontium,Consumption,"Consumption, apparent: Total",metric tons,5470
+mcs2025-stron_salient.csv,10,Price_dt,STRONTIUM,Strontium,Price,"Price, average unit value of celestite imports at port of exportation, dollars per ton",dollars per ton,90
+mcs2025-stron_salient.csv,11,NIR_pct,STRONTIUM,Strontium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-sulfu_salient.csv,3,USprod_elemental_kt,SULFUR,Sulfur,Production,Production: Recovered elemental,thousand metric tons,7310
+mcs2025-sulfu_salient.csv,4,USprod_oth_forms_kt,SULFUR,Sulfur,Production,Production: Other forms,thousand metric tons,579
+mcs2025-sulfu_salient.csv,5,USprod_all_forms_kt,SULFUR,Sulfur,Production,Production: Total (rounded),thousand metric tons,7880
+mcs2025-sulfu_salient.csv,6,Shipments_all_forms_kt,SULFUR,Sulfur,Shipment,"Shipments, all forms",thousand metric tons,7900
+mcs2025-sulfu_salient.csv,7,Imports_elemental_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,2230
+mcs2025-sulfu_salient.csv,8,Imports_H2SO4_kt,SULFUR,Sulfur,Import,Imports for consumption: Sulfuric acid,thousand metric tons,1190
+mcs2025-sulfu_salient.csv,9,Exports_elemental_kt,SULFUR,Sulfur,Export,Exports: Recovered elemental,thousand metric tons,1330
+mcs2025-sulfu_salient.csv,10,Exports_H2SO4_kt,SULFUR,Sulfur,Export,Exports: Sulfuric acid,thousand metric tons,64
+mcs2025-sulfu_salient.csv,11,Consump_Apprnt_kt,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,9940
+mcs2025-sulfu_salient.csv,12,Price_elemental_dt,SULFUR,Sulfur,Price,"Price, average unit value, free on board, mine and (or) plant, dollars per metric ton of elemental sulfur",dollars per metric ton,24.9
+mcs2025-sulfu_salient.csv,13,Stocks_producer_kt,SULFUR,Sulfur,Stock,"Stocks, producer, yearend",thousand metric tons,109
+mcs2025-sulfu_salient.csv,14,Employment_num,SULFUR,Sulfur,Employment,"Employment, mine and (or) plant, number",number,2400
+mcs2025-sulfu_salient.csv,15,NIR_pct,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,21
+mcs2025-talc_salient.csv,3,USprod_Mine_kt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Production,"Production, mine",thousand metric tons,491
+mcs2025-talc_salient.csv,4,USprod_Sold_kt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Sold,Sold by producers,thousand metric tons,461
+mcs2025-talc_salient.csv,5,Imports_kt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Import,Imports for consumption,thousand metric tons,189
+mcs2025-talc_salient.csv,6,Exports_kt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Export,Exports,thousand metric tons,196
+mcs2025-talc_salient.csv,7,Consump_kt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Consumption,"Consumption, apparent",thousand metric tons,454
+mcs2025-talc_salient.csv,8,Price_dt,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Price,"Price, average, milled, dollars per metric ton",dollars per metric ton,265
+mcs2025-talc_salient.csv,9,Employment_Mine_Mill_Talc_num,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Employment,"Employment, mine and mill, number: Talc",number,187
+mcs2025-talc_salient.csv,10,Employment_Mine_Mill_Pyrophyllite_num,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Employment,"Employment, mine and mill, number: Pyrophyllite",number,31
+mcs2025-talc_salient.csv,11,NIR_pct,TALC AND PYROPHYLLITE,Talc And Pyrophyllite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-tanta_salient.csv,3,USprod_Mine_t,TANTALUM,Tantalum,Production,Production: Mine,metric tons,0
+mcs2025-tanta_salient.csv,4,USprod_Secondary_t,TANTALUM,Tantalum,Production,Production: Secondary,metric tons,NA
+mcs2025-tanta_salient.csv,5,Imports_t,TANTALUM,Tantalum,Import,Imports for consumption,metric tons,1200
+mcs2025-tanta_salient.csv,6,Exports_t,TANTALUM,Tantalum,Export,Exports,metric tons,434
+mcs2025-tanta_salient.csv,7,Shipments_Gov_t,TANTALUM,Tantalum,Shipment,Shipments from Government stockpile,metric tons,−16
+mcs2025-tanta_salient.csv,8,Consump_t,TANTALUM,Tantalum,Consumption,"Consumption, apparent",metric tons,753
+mcs2025-tanta_salient.csv,9,Price_Ta2O5_dkg,TANTALUM,Tantalum,Price,"Price, tantalite, annual average, dollars per kilogram of tantalum oxide (Ta2O5) content",dollars per kilogram,158
+mcs2025-tanta_salient.csv,10,NIR_pct,TANTALUM,Tantalum,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,100
+mcs2025-tellu_salient.csv,3,USprod_t,TELLURIUM,Tellurium,Production,"Production, copper telluride",metric tons,W
+mcs2025-tellu_salient.csv,4,Imports_t,TELLURIUM,Tellurium,Import,Imports for consumption,metric tons,12
+mcs2025-tellu_salient.csv,5,Exports_t,TELLURIUM,Tellurium,Export,Exports,metric tons,Less than ½ unit.
+mcs2025-tellu_salient.csv,6,Consump_t,TELLURIUM,Tellurium,Consumption,"Consumption, apparent",metric tons,W
+mcs2025-tellu_salient.csv,7,Price_US_dkg,TELLURIUM,Tellurium,Price,"Price, annual average, dollars per kilogram: United States",dollars per kilogram,59.37
+mcs2025-tellu_salient.csv,8,Price_Europe_dkg,TELLURIUM,Tellurium,Price,"Price, annual average, dollars per kilogram: Europe",dollars per kilogram,56.05
+mcs2025-tellu_salient.csv,9,Stocks_t,TELLURIUM,Tellurium,Stock,"Stocks, producer, yearend",metric tons,W
+mcs2025-tellu_salient.csv,10,NIR_pct,TELLURIUM,Tellurium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>75
+mcs2025-thall_salient.csv,3,USprod_Refinery_kg,THALLIUM,Thallium,Production,"Production, refinery",kilograms,0
+mcs2025-thall_salient.csv,4,Imports_Unwrought_kg,THALLIUM,Thallium,Import,Imports for consumption: Unwrought metal and metal powders,kilograms,57
+mcs2025-thall_salient.csv,5,Imports_Scrap_kg,THALLIUM,Thallium,Import,Imports for consumption: Waste and scrap,kilograms,0
+mcs2025-thall_salient.csv,6,Imports_Other_kg,THALLIUM,Thallium,Import,Imports for consumption: Other articles,kilograms,0
+mcs2025-thall_salient.csv,7,Exports_Unwrought_kg,THALLIUM,Thallium,Export,Exports: Unwrought metal and powders,kilograms,300
+mcs2025-thall_salient.csv,8,Exports_Scrap_kg,THALLIUM,Thallium,Export,Exports: Waste and scrap,kilograms,359
+mcs2025-thall_salient.csv,9,Exports_Other_kg,THALLIUM,Thallium,Export,Exports: Other articles,kilograms,580
+mcs2025-thall_salient.csv,10,Consump_kg,THALLIUM,Thallium,Consumption,"Consumption, estimated",kilograms,57
+mcs2025-thall_salient.csv,11,Price_Metal_dkg,THALLIUM,Thallium,Price,"Price, metal, dollars per kilogram,",dollars per kilogram,8200
+mcs2025-thall_salient.csv,12,NIR_pct,THALLIUM,Thallium,Net import reliance,Net import reliance as a percentage of estimated consumption,percent,NA
+mcs2025-thori_salient.csv,3,USprod_Mine_kg,THORIUM,Thorium,Production,"Production, mine (monazite)",kilograms,960000
+mcs2025-thori_salient.csv,4,Imports_Ore_kg,THORIUM,Thorium,Import,Imports for consumption: Ore and concentrates (monazite),kilograms,3000
+mcs2025-thori_salient.csv,5,Imports_Compounds_kg,THORIUM,Thorium,Import,"Imports for consumption: Compounds (oxide, nitrate, and so forth)",kilograms,1920
+mcs2025-thori_salient.csv,6,Exports_Ore_kg,THORIUM,Thorium,Export,Exports: Ore and concentrates (monazite),kilograms,958000
+mcs2025-thori_salient.csv,7,Exports_Compounds_kg,THORIUM,Thorium,Export,"Exports: Compounds (oxide, nitrate, and so forth)",kilograms,60300
+mcs2025-thori_salient.csv,8,Consump_Ore_kg,THORIUM,Thorium,Consumption,"Consumption, apparent: Ore and concentrates (monazite)",kilograms,3000
+mcs2025-thori_salient.csv,9,Consump_Compounds_kg,THORIUM,Thorium,Consumption,"Consumption, apparent: Compounds (oxide, nitrate, and so forth)",kilograms,NA
+mcs2025-thori_salient.csv,10,Price_India_dkg,THORIUM,Thorium,Price,"Price, average unit value of imports, compounds, dollars per kilogram: India",dollars per kilogram,NA
+mcs2025-thori_salient.csv,11,Price_France_dkg,THORIUM,Thorium,Price,"Price, average unit value of imports, compounds, dollars per kilogram: France",dollars per kilogram,29
+mcs2025-thori_salient.csv,12,NIR_pct,THORIUM,Thorium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,NA
+mcs2025-tin_salient.csv,3,USprod_OldScrap_t,TIN,Tin,Production,"Production, secondary: Old scrap",metric tons,9320
+mcs2025-tin_salient.csv,4,USprod_NewScrap_t,TIN,Tin,Production,"Production, secondary: New scrap",metric tons,8000
+mcs2025-tin_salient.csv,5,Imports_Refined_t,TIN,Tin,Import,Imports for consumption: Refined,metric tons,31600
+mcs2025-tin_salient.csv,6,Imports_Alloys_t,TIN,Tin,Import,"Imports for consumption: Tin alloys, gross weight",metric tons,840
+mcs2025-tin_salient.csv,7,Imports_Scrap_t,TIN,Tin,Import,"Imports for consumption: Tin waste and scrap, gross weight",metric tons,20700
+mcs2025-tin_salient.csv,8,Exports_Refined_t,TIN,Tin,Export,Exports: Refined,metric tons,519
+mcs2025-tin_salient.csv,9,Exports_Alloys_t,TIN,Tin,Export,"Exports: Tin alloys, gross weight",metric tons,1130
+mcs2025-tin_salient.csv,10,Exports_Scrap_t,TIN,Tin,Export,"Exports: Tin waste and scrap, gross weight",metric tons,1200
+mcs2025-tin_salient.csv,11,Shipments_Gov_t,TIN,Tin,Shipment,"Shipments from Government stockpile, gross weight",metric tons,-7
+mcs2025-tin_salient.csv,12,Consump_t,TIN,Tin,Consumption,"Consumption, apparent, refined",metric tons,40300
+mcs2025-tin_salient.csv,13,Price_NY_ctslb,TIN,Tin,Price,"Price, average, cents per pound: New York dealer",cents per pound,799
+mcs2025-tin_salient.csv,14,Price_LME_ctslb,TIN,Tin,Price,"Price, average, cents per pound: London Metal Exchange (LME), cash",cents per pound,777
+mcs2025-tin_salient.csv,15,Stocks_Yearend_t,TIN,Tin,Stock,"Stocks, consumer and dealer, yearend",metric tons,10400
+mcs2025-tin_salient.csv,16,NIR_Refined_pct,TIN,Tin,Net import reliance,"Net import reliance as a percentage of apparent consumption, refined tin",percent,77
+mcs2025-timin_salient.csv,3,USprod_kt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Production,Production,thousand metric tons,100
+mcs2025-timin_salient.csv,4,Imports_kt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Import,Imports for consumption,thousand metric tons,807
+mcs2025-timin_salient.csv,5,Exports_kt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Export,"Exports, all forms",thousand metric tons,18
+mcs2025-timin_salient.csv,6,Consump_kt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Consumption,"Consumption, apparent",thousand metric tons,900
+mcs2025-timin_salient.csv,7,Price_dt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Price,"Price, dollars per metric ton: Rutile, bulk, minimum 95% TiO2, free on board (f.o.b.) Australia",dollars per metric ton,1170
+mcs2025-timin_salient.csv,8,Price_dt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Price,"Price, dollars per metric ton: Ilmenite and leucoxene, bulk, f.o.b. Australia",dollars per metric ton,459
+mcs2025-timin_salient.csv,9,Price_dt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Price,"Price, dollars per metric ton: Ilmenite, average unit value of imports",dollars per metric ton,215
+mcs2025-timin_salient.csv,10,Price_dt,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Price,"Price, dollars per metric ton: Slag, 80%–95% TiO2, average unit value of imports",dollars per metric ton,757
+mcs2025-timin_salient.csv,11,Employment_num,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,315
+mcs2025-timin_salient.csv,12,NIR_pct,TITANIUM MINERAL CONCENTRATES,Titanium Mineral Concentrates,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,89
+mcs2025-titan_salient.csv,3,USprod_Sponge_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Production,Production,metric tons,W
+mcs2025-titan_salient.csv,4,Imports_Sponge_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Import,Imports for consumption,metric tons,19200
+mcs2025-titan_salient.csv,5,Exports_Sponge_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Export,Exports,metric tons,711
+mcs2025-titan_salient.csv,6,Consump_Sponge_Apparent_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Consumption,"Consumption, apparent",metric tons,W
+mcs2025-titan_salient.csv,7,Consump_Sponge_Reported_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Consumption,"Consumption, reported",metric tons,W
+mcs2025-titan_salient.csv,8,Price_Sponge_dkg,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Price,"Price, dollars per kilogram",dollars per kilogram,10.60
+mcs2025-titan_salient.csv,9,Stocks_Sponge_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Stock,"Stocks, industry, yearend",metric tons,W
+mcs2025-titan_salient.csv,10,Employment_Sponge_t,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Employment,"Employment, number",number,150
+mcs2025-titan_salient.csv,11,NIR_Sponge_pct,TITANIUM AND TITANIUM DIOXIDE,Titanium sponge metal,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>50
+mcs2025-titan_salient.csv,12,USprod_Dioxide_t,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Production,Production,metric tons,1000000
+mcs2025-titan_salient.csv,13,Imports_Dioxide_t,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Import,Imports for consumption,metric tons,262000
+mcs2025-titan_salient.csv,14,Exports_Dioxide_t,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Export,Exports,metric tons,386000
+mcs2025-titan_salient.csv,15,Consump_Dioxide_t,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Consumption,"Consumption, apparent",metric tons,880000
+mcs2025-titan_salient.csv,16,Price_Dioxide_dt,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Price,"Price, dollars per metric ton",dollars per metric ton,2710
+mcs2025-titan_salient.csv,17,Employment_Dioxide_t,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Employment,"Employment, number",number,3100
+mcs2025-titan_salient.csv,18,NIR_Dioxide_pct,TITANIUM AND TITANIUM DIOXIDE,TiO2 pigment,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-tungs_salient.csv,3,USprod_Mine_t,TUNGSTEN,Tungsten,Production,Production: Mine,metric tons,0
+mcs2025-tungs_salient.csv,4,USprod_Secondary_t,TUNGSTEN,Tungsten,Production,Production: Secondary,metric tons,W
+mcs2025-tungs_salient.csv,5,Imports_Concentrate_t,TUNGSTEN,Tungsten,Import,Imports for consumption: Ores and concentrates,metric tons,2020
+mcs2025-tungs_salient.csv,6,Imports_Other_t,TUNGSTEN,Tungsten,Import,Imports for consumption: Other forms,metric tons,8660
+mcs2025-tungs_salient.csv,7,Exports_Concentrate_t,TUNGSTEN,Tungsten,Export,Exports: Ores and concentrates,metric tons,480
+mcs2025-tungs_salient.csv,8,Exports_Other_t,TUNGSTEN,Tungsten,Export,Exports: Other forms,metric tons,2470
+mcs2025-tungs_salient.csv,9,Shipments_Concentrate_t,TUNGSTEN,Tungsten,Shipment,Shipments from Government stockpile: Concentrate,metric tons,728
+mcs2025-tungs_salient.csv,10,Shipments_Other_t,TUNGSTEN,Tungsten,Shipment,Shipments from Government stockpile: Other forms,metric tons,34
+mcs2025-tungs_salient.csv,11,Consump_Reported_t,TUNGSTEN,Tungsten,Consumption,"Consumption: Reported, concentrate",metric tons,W
+mcs2025-tungs_salient.csv,12,Consump_Apparent_t,TUNGSTEN,Tungsten,Consumption,"Consumption: Apparent, all forms",metric tons,W
+mcs2025-tungs_salient.csv,13,Price_WO3_dt,TUNGSTEN,Tungsten,Price,"Price, concentrate, average in-warehouse Rotterdam, dollars per dry metric ton unit of tungsten trioxide",dollars per dry metric ton unit,172
+mcs2025-tungs_salient.csv,14,Stocks_,TUNGSTEN,Tungsten,Stock,"Stocks, industry, concentrate and other forms, yearend",metric tons,W
+mcs2025-tungs_salient.csv,15,NIR_ct,TUNGSTEN,Tungsten,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,>50
+mcs2025-vanad_salient.csv,3,USprod_Primary_t,VANADIUM,Vanadium,Production,Production from primary ore and concentrate,metric tons,17
+mcs2025-vanad_salient.csv,4,USprod_Secondary_t,VANADIUM,Vanadium,Production,"Production from ash, residues, and spent catalysts",metric tons,2900
+mcs2025-vanad_salient.csv,5,Imports_Al-V_t,VANADIUM,Vanadium,Import,Imports for consumption: Aluminum-vanadium master alloy,metric tons,101
+mcs2025-vanad_salient.csv,6,Imports_Residue_t,VANADIUM,Vanadium,Import,Imports for consumption: Ash and residues,metric tons,1550
+mcs2025-vanad_salient.csv,7,Imports_FeV_t,VANADIUM,Vanadium,Import,Imports for consumption: Ferrovanadium,metric tons,1360
+mcs2025-vanad_salient.csv,8,Imports_Oxide_t,VANADIUM,Vanadium,Import,"Imports for consumption: Oxides and hydroxides, other",metric tons,67
+mcs2025-vanad_salient.csv,9,Imports_Chem_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,382
+mcs2025-vanad_salient.csv,10,Imports_Metal_t,VANADIUM,Vanadium,Import,Imports for consumption: Vanadium metal,metric tons,Less than ½ unit.
+mcs2025-vanad_salient.csv,11,Imports_Ore_t,VANADIUM,Vanadium,Import,Imports for consumption: Vanadium ores and concentrates,metric tons,2
+mcs2025-vanad_salient.csv,12,Imports_V2O5_t,VANADIUM,Vanadium,Import,Imports for consumption: Vanadium pentoxide,metric tons,1670
+mcs2025-vanad_salient.csv,13,Exports_Al-V_t,VANADIUM,Vanadium,Export,Exports: Aluminum-vanadium master alloy,metric tons,14
+mcs2025-vanad_salient.csv,14,Exports_Residue_t,VANADIUM,Vanadium,Export,Exports: Ash and residues,metric tons,503
+mcs2025-vanad_salient.csv,15,Exports_FeV_t,VANADIUM,Vanadium,Export,Exports: Ferrovanadium,metric tons,210
+mcs2025-vanad_salient.csv,16,Exports_Oxide_t,VANADIUM,Vanadium,Export,"Exports: Oxides and hydroxides, other",metric tons,51
+mcs2025-vanad_salient.csv,17,Exports_Metal_t,VANADIUM,Vanadium,Export,Exports: Vanadium metal,metric tons,1
+mcs2025-vanad_salient.csv,18,Exports_Ore_t,VANADIUM,Vanadium,Export,Exports: Vanadium ores and concentrates,metric tons,92
+mcs2025-vanad_salient.csv,19,Exports_V2O5_t,VANADIUM,Vanadium,Export,Exports: Vanadium pentoxide,metric tons,50
+mcs2025-vanad_salient.csv,20,Consump_Apprnt_t,VANADIUM,Vanadium,Consumption,Consumption: Apparent,metric tons,7110
+mcs2025-vanad_salient.csv,21,Consump_Rprtd_t,VANADIUM,Vanadium,Consumption,Consumption: Reported,metric tons,7920
+mcs2025-vanad_salient.csv,22,Price_V2O5_dlb,VANADIUM,Vanadium,Price,"Price, average, vanadium pentoxide, dollars per pound",dollars per pound,6.47
+mcs2025-vanad_salient.csv,23,Stocks_t,VANADIUM,Vanadium,Stock,"Stocks, yearend",metric tons,269
+mcs2025-vanad_salient.csv,24,NIR_pct,VANADIUM,Vanadium,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,59
+mcs2025-vermi_salient.csv,3,USprod_kt,VERMICULITE,Vermiculite,Production,Production,thousand metric tons,100
+mcs2025-vermi_salient.csv,4,Imports_kt,VERMICULITE,Vermiculite,Import,Imports for consumption,thousand metric tons,40
+mcs2025-vermi_salient.csv,5,Exports_kt,VERMICULITE,Vermiculite,Export,Exports,thousand metric tons,8
+mcs2025-vermi_salient.csv,6,Consump_Apparent_kt,VERMICULITE,Vermiculite,Consumption,"Consumption: Apparent, concentrate",thousand metric tons,130
+mcs2025-vermi_salient.csv,7,Consump_Reported_kt,VERMICULITE,Vermiculite,Consumption,"Consumption: Reported, exfoliated",thousand metric tons,74
+mcs2025-vermi_salient.csv,8,Price_Range_dt,VERMICULITE,Vermiculite,Price,"Price, range of value, concentrate, ex-plant, dollars per metric ton",dollars per metric ton,NA
+mcs2025-vermi_salient.csv,9,Employment_num,VERMICULITE,Vermiculite,Employment,"Employment, number",number,70
+mcs2025-vermi_salient.csv,10,NIR_pct,VERMICULITE,Vermiculite,Net import reliance,Net import reliance as a percentage of apparent consumption,percent,20
+mcs2025-yttri_salient.csv,3,USprod_Mine_t,YTTRIUM,Yttrium,Production,"Production, mine",metric tons,NA
+mcs2025-yttri_salient.csv,4,Imports_All_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,650
+mcs2025-yttri_salient.csv,5,Exports_Compounds_t,YTTRIUM,Yttrium,Export,"Exports, compounds",metric tons,1
+mcs2025-yttri_salient.csv,6,Consump_t,YTTRIUM,Yttrium,Consumption,"Consumption, apparent",metric tons,600
+mcs2025-yttri_salient.csv,7,Price_Y2O3_dkg,YTTRIUM,Yttrium,Price,"Price, average, dollars per kilogram: Y2O3, minimum 99.999% purity",dollars per kilogram,3
+mcs2025-yttri_salient.csv,8,Price_Metal_dkg,YTTRIUM,Yttrium,Price,"Price, average, dollars per kilogram: Yttrium metal, minimum 99.9% purity",dollars per kilogram,34
+mcs2025-yttri_salient.csv,9,NIR_pct,YTTRIUM,Yttrium,Net import reliance,Net import relianceas a percentage of apparent consumption,percent,100
+mcs2025-zeoli_salient.csv,3,USprod_Mine_t,ZEOLITES (NATURAL),Zeolites (Natural),Production,"Production, mine",metric tons,86700
+mcs2025-zeoli_salient.csv,4,Sales_Mill_t,ZEOLITES (NATURAL),Zeolites (Natural),Sales,"Sales, mill",metric tons,75300
+mcs2025-zeoli_salient.csv,5,Imports_t,ZEOLITES (NATURAL),Zeolites (Natural),Import,Imports for consumption,metric tons,"<1,000"
+mcs2025-zeoli_salient.csv,6,Exports_t,ZEOLITES (NATURAL),Zeolites (Natural),Export,Exports,metric tons,"<1,000"
+mcs2025-zeoli_salient.csv,7,Consump_t,ZEOLITES (NATURAL),Zeolites (Natural),Consumption,"Consumption, apparent",metric tons,75300
+mcs2025-zeoli_salient.csv,8,Price_Range_dt,ZEOLITES (NATURAL),Zeolites (Natural),Price,"Price, range of value, dollars per metric ton",dollars per metric ton,50–300
+mcs2025-zeoli_salient.csv,9,Employment_num,ZEOLITES (NATURAL),Zeolites (Natural),Employment,"Employment, mine and mill, number",number,120
+mcs2025-zeoli_salient.csv,10,NIR_pct,ZEOLITES (NATURAL),Zeolites (Natural),Net import reliance,Net import reliance as a percentage of apparent consumption,percent,E
+mcs2025-zinc_salient.csv,3,USprod_Ores_kt,ZINC,Zinc,Production,"Production: Mine, zinc in concentrates",thousand metric tons,723
+mcs2025-zinc_salient.csv,4,USprod_Refined_kt,ZINC,Zinc,Production,"Production: Refined zinc,",thousand metric tons,180
+mcs2025-zinc_salient.csv,5,Imports_Ores_kt,ZINC,Zinc,Import,Imports for consumption: Ores and concentrates,thousand metric tons,3
+mcs2025-zinc_salient.csv,6,Imports_Refined_kt,ZINC,Zinc,Import,Imports for consumption: Refined zinc,thousand metric tons,700
+mcs2025-zinc_salient.csv,7,Exports_Ores_kt,ZINC,Zinc,Export,Exports: Ores and concentrates,thousand metric tons,546
+mcs2025-zinc_salient.csv,8,Exports_Refined_kt,ZINC,Zinc,Export,Exports: Refined zinc,thousand metric tons,2
+mcs2025-zinc_salient.csv,9,Shipments_Gov_kt,ZINC,Zinc,Shipment,Shipments from Government stockpile,thousand metric tons,0
+mcs2025-zinc_salient.csv,10,Consump_Refined_kt,ZINC,Zinc,Consumption,"Consumption, apparent, refined zinc",thousand metric tons,878
+mcs2025-zinc_salient.csv,11,Price_ctslb,ZINC,Zinc,Price,"Price, average, cents per pound: North American",cents per pound,110.8
+mcs2025-zinc_salient.csv,12,Price_LME_ctslb,ZINC,Zinc,Price,"Price, average, cents per pound: London Metal Exchange (LME), cash",cents per pound,102.7
+mcs2025-zinc_salient.csv,13,Stocks_Refined_kt,ZINC,Zinc,Stock,"Stocks, reported producer and consumer, refined zinc, yearend",thousand metric tons,120
+mcs2025-zinc_salient.csv,14,Employment_Mine_Mill_num,ZINC,Zinc,Employment,"Employment, number: Mine and mill",number,2360
+mcs2025-zinc_salient.csv,15,Employment_Smelter_num,ZINC,Zinc,Employment,"Employment, number: Smelter, primary",number,220
+mcs2025-zinc_salient.csv,16,NIR_Ores_pct,ZINC,Zinc,Net import reliance,Net import reliance as a percentage of apparent consumption: Ores and concentrates,percent,E
+mcs2025-zinc_salient.csv,17,NIR_Refined_pct,ZINC,Zinc,Net import reliance,Net import reliance as a percentage of apparent consumption: Refined zinc,percent,79
+mcs2025-zirco_salient.csv,3,USprod_ZrO2_t,ZIRCONIUM AND HAFNIUM,Zirconium,Production,"Production, zirconium ores and concentrates [zirconium oxide (ZrO2) content]",metric tons,"<100,000"
+mcs2025-zirco_salient.csv,4,Imports_ZrO2_t,ZIRCONIUM AND HAFNIUM,Zirconium,Import,Imports: Zirconium ores and concentrates (ZrO2 content),metric tons,15600
+mcs2025-zirco_salient.csv,5,Imports_Zr_unwrought_t,ZIRCONIUM AND HAFNIUM,Zirconium,Import,"Imports: Zirconium, unwrought, powder, and waste and scrap",metric tons,2030
+mcs2025-zirco_salient.csv,6,Imports_Zr_wrought_t,ZIRCONIUM AND HAFNIUM,Zirconium,Import,"Imports: Zirconium, wrought",metric tons,302
+mcs2025-zirco_salient.csv,7,Imports_Hf_unwrought_t,ZIRCONIUM AND HAFNIUM,Hafnium,Import,"Imports: Hafnium, unwrought",metric tons,16
+mcs2025-zirco_salient.csv,8,Imports_Hf_wrought_t,ZIRCONIUM AND HAFNIUM,Hafnium,Import,"Imports: Hafnium, wrought",metric tons,NA
+mcs2025-zirco_salient.csv,9,Exports_Zr_ore_t,ZIRCONIUM AND HAFNIUM,Zirconium,Export,Exports: Zirconium ores and concentrates (ZrO2 content),metric tons,12200
+mcs2025-zirco_salient.csv,10,Exports_Zr_unwrought_t,ZIRCONIUM AND HAFNIUM,Zirconium,Export,"Exports: Zirconium, unwrought, powder, and waste and scrap",metric tons,664
+mcs2025-zirco_salient.csv,11,Exports_Zr_wrought_t,ZIRCONIUM AND HAFNIUM,Zirconium,Export,"Exports: Zirconium, wrought",metric tons,838
+mcs2025-zirco_salient.csv,12,Exports_Hf_unwrought_t,ZIRCONIUM AND HAFNIUM,Hafnium,Export,"Exports: Hafnium, unwrought",metric tons,0
+mcs2025-zirco_salient.csv,13,Exports_Hf_wrought_t,ZIRCONIUM AND HAFNIUM,Hafnium,Export,"Exports: Hafnium, wrought",metric tons,NA
+mcs2025-zirco_salient.csv,14,Consump_ZrO2_content_t,ZIRCONIUM AND HAFNIUM,Zirconium,Consumption,"Consumption, apparent, zirconium ores and concentrates (ZrO2 content)",metric tons,"<100,000"
+mcs2025-zirco_salient.csv,15,Price_Zircon_premium_CIF_CN_t,,,NOT LOADED: 2021-2023 differ from the 2026 edition or no such series,,,1490
+mcs2025-zirco_salient.csv,16,Price_Zircon_imported_t,ZIRCONIUM AND HAFNIUM,Zirconium And Hafnium,Price,"Price: Zircon, dollars per metric ton (gross weight): Imported",dollars per metric ton,1400
+mcs2025-zirco_salient.csv,17,Price_Zircon_sponge_CN_t,ZIRCONIUM AND HAFNIUM,Zirconium,Price,"Price: Zirconium, sponge, ex-works China, dollars per kilogram",dollars per kilogram,25
+mcs2025-zirco_salient.csv,18,Price_Hf_unwrought_t,ZIRCONIUM AND HAFNIUM,Hafnium,Price,"Price: Hafnium, unwrought, dollars per kilogram",dollars per kilogram,778
+mcs2025-zirco_salient.csv,19,NIR_Zr_ore_pct,ZIRCONIUM AND HAFNIUM,Zirconium,Net import reliance,Net import reliance as a percentage of apparent consumption: Zirconium ores and concentrates,percent,<25
+mcs2025-zirco_salient.csv,20,NIR_Hf_pct,ZIRCONIUM AND HAFNIUM,Hafnium,Net import reliance,Net import reliance as a percentage of apparent consumption: Hafnium,percent,NA
