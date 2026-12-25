@@ -37,7 +37,7 @@ def undo():
 def load():
     for f, title, label, domain, pdate, url in SUMMARIES:
         cmd = [sys.executable, "-X", "utf8", str(HERE / "load_text_summary.py"), f"{SUMDIR}/{f}", "--title", title, "--label", label, "--by", TAG,
-               "--domain", domain, "--pdate", pdate, "--url", url] + (["--dry"] if DRY else [])
+               "--domain", domain, "--pdate", pdate, "--url", url, "--target", "160"] + (["--dry"] if DRY else [])
         r = subprocess.run(cmd, cwd=HERE, capture_output=True, text=True, encoding="utf-8")
         print(f, "->", (r.stdout + r.stderr).strip().splitlines()[-1])
 
