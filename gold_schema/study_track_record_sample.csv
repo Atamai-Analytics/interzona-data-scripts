@@ -1,0 +1,57 @@
+project_id,project,country,metals,stage,study_date,company,filing_date,filing_url,note
+01,Rosemont,United States,Cu-Mo-Ag,SCOPING,2006-06,Augusta Resource CORP,2007-03-01,https://www.sec.gov/Archives/edgar/data/1353123/000106299307000742/exhibit99-1.htm,
+01,Rosemont,United States,Cu-Mo-Ag,FS,2007-08,Augusta Resource CORP,2007-08-29,https://www.sec.gov/Archives/edgar/data/1353123/000106299307003375/exhibit99-1.htm,
+02,El Boleo,Mexico,Cu-Co-Zn,SCOPING,2005-09,BAJA MINING CORP.,2007-04-27,https://www.sec.gov/Archives/edgar/data/1331092/000117625607000257/baja6kagmapr26.htm,first PEA 13 Sep 2005; updated Feb 2007
+02,El Boleo,Mexico,Cu-Co-Zn,FS,2007-07,BAJA MINING CORP.,2007-07-13,https://www.sec.gov/Archives/edgar/data/1331092/000117625607000420/bajareportjuly12.htm,
+03,Canariaco Norte,Peru,Cu,SCOPING,2006-06,CANDENTE RESOURCE CORP,2007-01-19,https://www.sec.gov/Archives/edgar/data/1163583/000121716007000021/candente6kjune2006.htm,
+04,Carmacks,Canada,Cu-Au,SCOPING,2014-05,Copper North Mining Corp.,2014-05-30,https://www.sec.gov/Archives/edgar/data/1533121/000106299314003447/exhibit99-1.htm,PEA issued after an earlier FS
+04,Carmacks,Canada,Cu-Au,FS,2007-04,Western Copper CORP,2007-04-27,https://www.sec.gov/Archives/edgar/data/1364125/000106299307001519/exhibit99-1.htm,
+05,Panantza-San Carlos,Ecuador,Cu-Mo,SCOPING,2007-11,Corriente Resources Inc.,2007-11-19,https://www.sec.gov/Archives/edgar/data/1345564/000120445907001794/ctq111907f6k.htm,
+06,Ann Mason,United States,Cu-Mo,SCOPING,2012-10,ENTREE GOLD INC,2013-04-03,https://www.sec.gov/Archives/edgar/data/1271554/000110262413000424/exh99_1.htm,
+07,Campo Morado G-9,Mexico,Zn-Cu,SCOPING,2007-12,Farallon Resources Ltd.,2008-01-09,https://www.sec.gov/Archives/edgar/data/1342645/000134264508000002/fan6k_122807.htm,copper second by value on study prices
+08,Oyu Tolgoi,Mongolia,Cu-Au,SCOPING,2005-09,IVANHOE MINES LTD,2005-10-05,https://www.sec.gov/Archives/edgar/data/1158041/000094523405000698/o18119e6vk.htm,
+08,Oyu Tolgoi,Mongolia,Cu-Au,FS,2012-03,IVANHOE MINES LTD,2012-05-16,https://www.sec.gov/Archives/edgar/data/1158041/000119312512235333/d352780d6k.htm,study filed after construction had begun
+09,El Creston,Mexico,Mo-Cu,SCOPING,2010-12,MERCATOR MINERALS LTD,2012-05-11,https://www.sec.gov/Archives/edgar/data/1286798/000091228212000415/ex99_2.htm,
+10,Los Azules,Argentina,Cu,SCOPING,2009-02,MINERA ANDES INC /WA,2009-02-13,https://www.sec.gov/Archives/edgar/data/1030219/000117625609000127/mineraandes6kmcrfeb12.htm,
+11,Bisha,Eritrea,Cu-Zn-Au,SCOPING,2006-01,NEVSUN RESOURCES LTD,2006-01-05,https://www.sec.gov/Archives/edgar/data/919991/000113717106000011/materialchange.htm,
+11,Bisha,Eritrea,Cu-Zn-Au,FS,2006-10,NEVSUN RESOURCES LTD,2006-11-01,https://www.sec.gov/Archives/edgar/data/919991/000113717106002015/newsrelease1012.htm,
+12,Pebble,United States,Cu-Au-Mo,SCOPING,2011-02,NORTHERN DYNASTY MINERALS LTD,2011-02-24,https://www.sec.gov/Archives/edgar/data/1164771/000106299311000722/exhibit99-1.htm,
+13,Galore Creek,Canada,Cu-Au,SCOPING,2005-10,NOVAGOLD RESOURCES INC,2005-10-27,https://www.sec.gov/Archives/edgar/data/1173420/000106299305002550/exhibit99-1.htm,update of a 2004 PEA
+13,Galore Creek,Canada,Cu-Au,FS,2006-10,NOVAGOLD RESOURCES INC,2006-10-25,https://www.sec.gov/Archives/edgar/data/1173420/000106299306003253/exhibit99-1.htm,
+14,Arctic (Ambler),United States,Cu-Zn,SCOPING,2012-03,NovaCopper Inc.,2012-04-25,https://www.sec.gov/Archives/edgar/data/1543418/000106299312001418/exhibit99-1.htm,update of an earlier PEA
+15,El Galeno,Peru,Cu-Au-Mo,SCOPING,2006,Northern Peru Copper Corp,2007-03-20,https://www.sec.gov/Archives/edgar/data/1348648/000110465907020514/a07-8431_1ex99d1.htm,
+15,El Galeno,Peru,Cu-Au-Mo,PFS,2007-01,Northern Peru Copper Corp,2007-01-24,https://www.sec.gov/Archives/edgar/data/1348648/000113717107000110/newsrelease.htm,
+16,Kemess Underground,Canada,Au-Cu,SCOPING,2011-08,Northgate Minerals CORP,2011-08-03,https://www.sec.gov/Archives/edgar/data/72931/000127956911000902/ex991.htm,new underground mine beside a closed pit
+16,Kemess Underground,Canada,Au-Cu,FS,2013-03,AuRico Gold Inc.,2013-04-02,https://www.sec.gov/Archives/edgar/data/1078217/000106299313001626/exhibit99-4.htm,new underground mine beside a closed pit
+17,MacArthur,United States,Cu,SCOPING,2012-05,QUATERRA RESOURCES INC,2012-05-23,https://www.sec.gov/Archives/edgar/data/1339688/000106299312001890/exhibit99-2.htm,
+18,KSM,Canada,Au-Cu,SCOPING,2008-12,SEABRIDGE GOLD INC,2010-01-25,https://www.sec.gov/Archives/edgar/data/1231346/000119380510000217/e606342_ex99-1.htm,
+18,KSM,Canada,Au-Cu,PFS,2010-03,SEABRIDGE GOLD INC,2010-04-01,https://www.sec.gov/Archives/edgar/data/1231346/000091066210000145/ex99_1.txt,
+19,Snowfield,Canada,Au-Cu,SCOPING,2010-06,SILVER STANDARD RESOURCES INC,2010-06-02,https://www.sec.gov/Archives/edgar/data/921638/000092163810000051/mcr-0601.htm,
+20,La Joya,Mexico,Ag-Cu,SCOPING,2013-10,SILVERCREST MINES INC,2013-10-21,https://www.sec.gov/Archives/edgar/data/1275166/000110262413001258/exh99_1.htm,
+21,Ferguson Lake,Canada,Ni-Cu-Co,SCOPING,2008-03,STARFIELD RESOURCES INC,2008-03-20,https://www.sec.gov/Archives/edgar/data/1074795/000127956908000358/ex991.htm,
+22,Suhanko,Finland,Pd-Cu-Pt,SCOPING,2007-10,NORTH AMERICAN PALLADIUM LTD,2007-11-01,https://www.sec.gov/Archives/edgar/data/887701/000110465907078725/a07-27933_2ex1.htm,
+23,Caspiche,Chile,Au-Cu,PFS,2012-01,EXETER RESOURCE CORP,2012-01-23,https://www.sec.gov/Archives/edgar/data/1306900/000091228212000047/ex99_1.htm,
+24,Getty Copper,Canada,Cu-Mo,PFS,2009-06,GETTY COPPER INC,2009-07-29,https://www.sec.gov/Archives/edgar/data/1052204/000117625609000681/exhibit99-2.htm,
+25,Liberty,United States,Mo-Cu,PFS,2008-04,"General Moly, Inc",2008-04-29,https://www.sec.gov/Archives/edgar/data/1275229/000114420408024813/v112136_ex99-1.htm,
+26,Toromocho,Peru,Cu-Mo,PFS,2006-02,Peru Copper Inc.,2006-02-10,https://www.sec.gov/Archives/edgar/data/1307111/000119312506026650/dex3.htm,
+27,Prosperity,Canada,Cu-Au,PFS,2007-01,TASEKO MINES LTD,2007-01-23,https://www.sec.gov/Archives/edgar/data/878518/000087851807000003/tko6k_011107.htm,
+27,Prosperity,Canada,Cu-Au,FS,2007-09,TASEKO MINES LTD,2007-09-27,https://www.sec.gov/Archives/edgar/data/878518/000087851807000025/tko6k_092407.htm,
+28,Casino,Canada,Cu-Au-Mo,PFS,2008-06,Western Copper CORP,2008-06-24,https://www.sec.gov/Archives/edgar/data/1364125/000106299308002907/exhibit99-1.htm,
+28,Casino,Canada,Cu-Au-Mo,FS,2013-01,Western Copper & Gold Corp,2013-01-07,https://www.sec.gov/Archives/edgar/data/1364125/000106299313000116/exhibit99-1.htm,
+29,Golpu,Papua New Guinea,Cu-Au,PFS,2014-12,HARMONY GOLD MINING CO LTD,2014-12-15,https://www.sec.gov/Archives/edgar/data/1023514/000120561314000175/harmony.htm,update of a 2012 PFS
+30,Kolwezi Tailings,DR Congo,Cu-Co,FS,2006-03,ADASTRA MINERALS INC,2006-03-10,https://www.sec.gov/Archives/edgar/data/1050602/000122096706000038/aaa6k09mar06.htm,
+31,NorthMet,United States,Cu-Ni,FS,2006-09,POLYMET MINING CORP,2006-09-26,https://www.sec.gov/Archives/edgar/data/866028/000106299306002954/exhibit99-1.htm,
+32,Xietongmen,China,Cu-Au,FS,2007-08,CONTINENTAL MINERALS CORP,2007-08-27,https://www.sec.gov/Archives/edgar/data/782879/000078287907000015/kmk6k_081507.htm,
+33,Mirador,Ecuador,Cu-Au,FS,2005-04,Corriente Resources Inc.,2006-05-05,https://www.sec.gov/Archives/edgar/data/1345564/000134100406001280/corr6k-506.txt,
+34,Las Brisas,Venezuela,Au-Cu,FS,2005-01,GOLD RESERVE INC,2005-01-28,https://www.sec.gov/Archives/edgar/data/1072725/000107272505000002/grnr0126.txt,
+35,Constancia,Peru,Cu-Mo,FS,2012-08,HudBay Minerals Inc.,2012-11-07,https://www.sec.gov/Archives/edgar/data/1322422/000110465912075403/a12-26275_1ex99d1.htm,
+36,El Pilar,Mexico,Cu,FS,2011,MERCATOR MINERALS LTD,2011-12-06,https://www.sec.gov/Archives/edgar/data/1286798/000091228211000847/ex99_9.htm,
+37,El Morro,Chile,Cu-Au,FS,2008-05,METALLICA RESOURCES INC,2008-05-20,https://www.sec.gov/Archives/edgar/data/927993/000120445908001091/mr0516086kexhi.htm,
+38,Agua Rica,Argentina,Cu-Au-Mo,FS,2006-10,NORTHERN ORION RESOURCES INC,2006-10-27,https://www.sec.gov/Archives/edgar/data/1200525/000113717106001992/orion6k102706.htm,
+39,New Afton,Canada,Cu-Au,FS,2007-04,New Gold Inc. /FI,2007-04-02,https://www.sec.gov/Archives/edgar/data/800166/000113717107000443/newsrelease.htm,
+40,Morrison,Canada,Cu-Au,FS,2009-02,Pacific Booker Minerals Inc.,2009-03-02,https://www.sec.gov/Archives/edgar/data/1319150/000121716009000058/nrfeb2709.htm,
+41,Kalukundi,DR Congo,Cu-Co,FS,2006-05,RUBICON MINERALS CORP,2006-05-24,https://www.sec.gov/Archives/edgar/data/1057791/000119907306000385/ex99_1.htm,
+42,Johnson Camp,United States,Cu,FS,2007-10,NORD RESOURCES CORP,2007-10-19,https://www.sec.gov/Archives/edgar/data/72316/000106299307004131/exhibit99-1.htm,restart
+43,Cobre Panama (Petaquilla),Panama,Cu-Au-Mo,FS,2007-01,PETAQUILLA MINERALS LTD,2007-01-11,https://www.sec.gov/Archives/edgar/data/947121/000117625607000021/petaquilla6kjan10.htm,
+44,Tenke Fungurume,DR Congo,Cu-Co,FS,2007-02,Lundin Mining CORP,2008-03-14,https://www.sec.gov/Archives/edgar/data/1377085/000120445908000516/lundinexh991.htm,
+45,Cerro Casale,Chile,Au-Cu,FS,2010-02,BARRICK GOLD CORP,2010-04-01,https://www.sec.gov/Archives/edgar/data/756894/000110465910018082/a10-4461_9ex99d1.htm,
