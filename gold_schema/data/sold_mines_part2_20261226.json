@@ -1,0 +1,365 @@
+{
+ "changes": [
+  {
+   "ownership_id": 41238,
+   "occurrence_id": 1226869,
+   "site": "Araxa Mine",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its fertiliser business, including this mine, to Mosaic on 8 January 2018. Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "ownership_id": 41274,
+   "occurrence_id": 1226911,
+   "site": "Cajati Mine",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its fertiliser business, including this mine, to Mosaic on 8 January 2018. Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "ownership_id": 41300,
+   "occurrence_id": 390170,
+   "site": "Catalao",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its fertiliser business, including this mine, to Mosaic on 8 January 2018. Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "ownership_id": 41589,
+   "occurrence_id": 402927,
+   "site": "Tapira",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its fertiliser business, including this mine, to Mosaic on 8 January 2018. Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "ownership_id": 43169,
+   "occurrence_id": 1228487,
+   "site": "Salitre",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale SA",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its fertiliser business to Mosaic on 8 January 2018. Mosaic lists a mine at Patrocínio, which we take to be this deposit. Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "ownership_id": 41476,
+   "occurrence_id": 1227131,
+   "site": "Patos de Minas Mine",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Went to Mosaic with Vale's fertiliser business in January 2018; Mosaic sold it to Fosfatados Centro on 6 October 2025. Source: https://seekingalpha.com/pr/20254872-mosaic-announces-completion-of-sale-of-phosphate-mining-unit-in-brazil-to-fosfatados-centro"
+  },
+  {
+   "ownership_id": 41575,
+   "occurrence_id": 1227238,
+   "site": "Simões Filho",
+   "company": "Vale",
+   "company_id": 461,
+   "owner_name": "Vale S.A.",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Vale sold its manganese ferroalloy business to VDL Group in January 2022; USGS lists VDL Group here for 2024. Source: https://vale.com/acquisitions-and-divestitures"
+  },
+  {
+   "ownership_id": 41035,
+   "occurrence_id": 1226658,
+   "site": "Palpala smelter",
+   "company": "Glencore",
+   "company_id": 29,
+   "owner_name": "Glencore plc",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Glencore sold its Argentine zinc business to Integra Capital in December 2021; USGS lists a different operator here for 2024. Source: https://www.lanacion.com.ar/economia/glencore-vendio-sus-operaciones-de-zinc-en-la-argentina-a-una-empresa-de-jose-luis-manzano-nid23122021/"
+  },
+  {
+   "ownership_id": 11359,
+   "occurrence_id": 1199166,
+   "site": "Sable Copper Leach and Electrowinning Plant",
+   "company": "Glencore",
+   "company_id": 29,
+   "owner_name": "Glencore Plc",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Sold to Jubilee Metals, completed 23 August 2019. Source: https://www.lse.co.uk/rns/JLP/completion-of-acquisition-in-kabwe-joint-broker-nnq9zvl1ebevxty.html"
+  },
+  {
+   "ownership_id": 41394,
+   "occurrence_id": 1227041,
+   "site": "Jaguarari",
+   "company": "Glencore",
+   "company_id": 29,
+   "owner_name": "Glencore plc",
+   "share_pct": 28.5,
+   "action": "UNLINK",
+   "note": "Ero Copper holds about 99.6% of the operator, Mineração Caraíba, so the 28.5% Glencore share is out of date. How Glencore left was not found. Source: https://www.sec.gov/Archives/edgar/data/1853860/000162828026022073/R7.htm"
+  },
+  {
+   "ownership_id": 41111,
+   "occurrence_id": 1226725,
+   "site": "Comsur Poopo Mine",
+   "company": "Glencore",
+   "company_id": 29,
+   "owner_name": "Glencore plc",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "Operated by Sinchi Wayra, which Glencore sold to Santacruz Silver on 18 March 2022. Source: https://www.sec.gov/Archives/edgar/data/1548536/000149315226001226/ex99-49.htm"
+  },
+  {
+   "ownership_id": 41079,
+   "occurrence_id": 307910,
+   "site": "El Asiento Mine",
+   "company": "Glencore",
+   "company_id": 29,
+   "owner_name": "Glencore plc",
+   "share_pct": 100.0,
+   "action": "UNLINK",
+   "note": "USGS names Sinchi Wayra as operator; Glencore sold Sinchi Wayra to Santacruz Silver on 18 March 2022. Source: https://www.sec.gov/Archives/edgar/data/1548536/000149315226001226/ex99-49.htm"
+  },
+  {
+   "ownership_id": 56676,
+   "occurrence_id": 1244925,
+   "site": "Morrison (Levac) Mine",
+   "company": "KGHM",
+   "company_id": 396,
+   "owner_name": "KGHM Polska Miedz S.A.",
+   "share_pct": null,
+   "action": "UNLINK",
+   "note": "Sold to Magna Mining with the Levack mine on 28 February 2025; the Morrison deposit is part of Levack. Source: https://metals-wire.net/commodities/magna-mining-completes-acquisition-of-sudbury-basin-base-metal-assets"
+  },
+  {
+   "ownership_id": 10844,
+   "occurrence_id": 1198941,
+   "site": "Plant at Meyerton",
+   "company": "Anglo American",
+   "company_id": 731,
+   "owner_name": "Anglo American Plc",
+   "share_pct": 40.0,
+   "action": "UNLINK",
+   "note": "Metalloys smelter: Samancor sold it to Khwelamet, completed 3 June 2025. Source: https://www.miningweekly.com/article/south32-completes-divestment-of-metalloys-smelter-2025-06-03"
+  },
+  {
+   "ownership_id": 63989,
+   "occurrence_id": 1247139,
+   "site": "Plant in Meyerton",
+   "company": "South32",
+   "company_id": 21,
+   "owner_name": "South32 Ltd.",
+   "share_pct": 60.0,
+   "action": "UNLINK",
+   "note": "Metalloys smelter: Samancor sold it to Khwelamet, completed 3 June 2025. Source: https://www.miningweekly.com/article/south32-completes-divestment-of-metalloys-smelter-2025-06-03"
+  },
+  {
+   "ownership_id": 56592,
+   "occurrence_id": 507936,
+   "site": "(Facility) Sudbury Smelter",
+   "company": "KGHM",
+   "company_id": 396,
+   "owner_name": "KGHM Polska Miedz S.A.",
+   "share_pct": null,
+   "action": "NOTE ONLY",
+   "note": "General Sudbury entry. KGHM sold its Sudbury base metal assets to Magna Mining on 28 February 2025. Source: https://metals-wire.net/commodities/magna-mining-completes-acquisition-of-sudbury-basin-base-metal-assets"
+  },
+  {
+   "ownership_id": 10880,
+   "occurrence_id": 338749,
+   "site": "Rustenburg Mine",
+   "company": "Valterra Platinum",
+   "company_id": 729,
+   "owner_name": "Anglo American Platinum Ltd. (Amplats)",
+   "share_pct": null,
+   "action": "NOTE ONLY",
+   "note": "The Rustenburg mines were sold to Sibanye on 1 November 2016; Anglo American Platinum (now Valterra) kept the smelting and refining. Source: https://www.angloamerican.com/media/press-releases/archive/2016/01-11-2016"
+  },
+  {
+   "ownership_id": 10647,
+   "occurrence_id": 1198844,
+   "site": "Booysendal North Mine",
+   "company": "Valterra Platinum",
+   "company_id": 729,
+   "owner_name": "Anglo American Platinum Ltd.",
+   "share_pct": 22.5,
+   "action": "NOTE ONLY",
+   "note": "Anglo Platinum agreed in January 2008 to sell its 22.3% of Northam and its Booysendal interest; completion not confirmed, so this share is probably out of date. Source: https://www.investegate.co.uk/announcement/rns/anglo-american--aal/platinum-transaction/1708407"
+  },
+  {
+   "ownership_id": 10963,
+   "occurrence_id": 1199001,
+   "site": "Zondereinde Mine",
+   "company": "Valterra Platinum",
+   "company_id": 729,
+   "owner_name": "Anglo American Platinum Ltd.",
+   "share_pct": 22.5,
+   "action": "NOTE ONLY",
+   "note": "Anglo Platinum agreed in January 2008 to sell its 22.3% of Northam; completion not confirmed, so this share is probably out of date. Source: https://www.investegate.co.uk/announcement/rns/anglo-american--aal/platinum-transaction/1708407"
+  },
+  {
+   "ownership_id": 11017,
+   "occurrence_id": 1199034,
+   "site": "Buzwagi Mine",
+   "company": "Barrick",
+   "company_id": 700,
+   "owner_name": "Barrick Gold Corp.",
+   "share_pct": 63.9,
+   "action": "NOTE ONLY",
+   "note": "Closed: mining ended in 2021 and the site is becoming a special economic zone. Source: https://www.barrick.com/English/news/news-details/2024/barrick-opens-academy-at-closed-buzwagi-mine/default.aspx"
+  },
+  {
+   "ownership_id": 42923,
+   "occurrence_id": 1228368,
+   "site": "Pierina Mine",
+   "company": "Barrick",
+   "company_id": 700,
+   "owner_name": "Barrick Gold Corp.",
+   "share_pct": 100.0,
+   "action": "NOTE ONLY",
+   "note": "Closed: no longer operating, processing ended in March 2023. Source: https://cyanidecode.org/sig-directory-post/pierina"
+  },
+  {
+   "ownership_id": 10948,
+   "occurrence_id": 1198995,
+   "site": "Voorspoed Mine",
+   "company": "Anglo American",
+   "company_id": 731,
+   "owner_name": "Anglo American Plc",
+   "share_pct": 85.0,
+   "action": "NOTE ONLY",
+   "note": "Closed: De Beers decided to close the mine in 2018 after finding no buyer. Source: https://www.jckonline.com/editorial-article/de-beers-close-voorspoed-mine/"
+  },
+  {
+   "ownership_id": 60893,
+   "occurrence_id": 1246258,
+   "site": "Plant in Taranto",
+   "company": "ArcelorMittal S.A.",
+   "company_id": 504,
+   "owner_name": "ArcelorMittal S.A.",
+   "share_pct": 62.0,
+   "action": "NOTE ONLY",
+   "note": "ArcelorMittal lost control in February 2024, when Italy put Acciaierie d'Italia into extraordinary administration. Being sold; no completed sale found. Source: https://www.sec.gov/Archives/edgar/data/1243429/000124342926000004/exhibit99112926.htm"
+  },
+  {
+   "ownership_id": 60896,
+   "occurrence_id": 1246259,
+   "site": "Steel plant in Taranto",
+   "company": "ArcelorMittal S.A.",
+   "company_id": 504,
+   "owner_name": "ArcelorMittal S.A.",
+   "share_pct": 62.0,
+   "action": "NOTE ONLY",
+   "note": "ArcelorMittal lost control in February 2024, when Italy put Acciaierie d'Italia into extraordinary administration. Being sold; no completed sale found. Source: https://www.sec.gov/Archives/edgar/data/1243429/000124342926000004/exhibit99112926.htm"
+  },
+  {
+   "ownership_id": 67319,
+   "occurrence_id": 1248471,
+   "site": "Mine in Traelen",
+   "company": "Mineral Commodities Ltd",
+   "company_id": 855,
+   "owner_name": "Mineral Commodities Ltd. (MRC)",
+   "share_pct": 100.0,
+   "action": "NOTE ONLY",
+   "note": "For sale: the first sale (to Norge Mineraler) fell through in November 2025; completion of a later sale is not confirmed. Source: https://www.miningnews.net/m-a/news-analysis/4522781/future-skaland"
+  }
+ ],
+ "new_owners": [
+  {
+   "occurrence_id": 1226869,
+   "company_id": 562,
+   "share_pct": 100,
+   "as_of_year": 2024,
+   "site": "Araxa Mine",
+   "note": "Bought from Vale with its fertiliser business (8 January 2018). Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "occurrence_id": 1226911,
+   "company_id": 562,
+   "share_pct": 100,
+   "as_of_year": 2024,
+   "site": "Cajati Mine",
+   "note": "Bought from Vale with its fertiliser business (8 January 2018). Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "occurrence_id": 402927,
+   "company_id": 562,
+   "share_pct": 100,
+   "as_of_year": 2024,
+   "site": "Tapira",
+   "note": "Bought from Vale with its fertiliser business (8 January 2018). Source: https://s1.q4cdn.com/823038994/files/doc_financials/2024/q4/MOS-2024-12-31-10K-Final.pdf"
+  },
+  {
+   "occurrence_id": 1244925,
+   "company_id": 520,
+   "share_pct": null,
+   "as_of_year": 2025,
+   "site": "Morrison (Levac) Mine",
+   "note": "Bought from KGHM (28 February 2025). Source: https://metals-wire.net/commodities/magna-mining-completes-acquisition-of-sudbury-basin-base-metal-assets"
+  }
+ ],
+ "status": [
+  {
+   "occurrence_id": 1228368,
+   "site": "Pierina Mine",
+   "was": "PRODUCER",
+   "now": "CLOSED"
+  },
+  {
+   "occurrence_id": 1199034,
+   "site": "Buzwagi Mine",
+   "was": "CARE_AND_MAINTENANCE",
+   "now": "CLOSED"
+  },
+  {
+   "occurrence_id": 1198995,
+   "site": "Voorspoed Mine",
+   "was": "CARE_AND_MAINTENANCE",
+   "now": "CLOSED"
+  }
+ ],
+ "no_change": [
+  [
+   "Anglo American",
+   "Mamatwan, Wessels",
+   "Still right: Anglo American holds 40% of Samancor, which gives 29.6%"
+  ],
+  [
+   "Vale",
+   "Mina do Azul",
+   "USGS still lists Vale for 2024; no sale found"
+  ],
+  [
+   "Newmont",
+   "El Sauzal",
+   "Already shown as closed"
+  ],
+  [
+   "Newmont",
+   "San Juan",
+   "Mixed USGS record (graphite and silver, two owners); nothing found"
+  ],
+  [
+   "Anglo American",
+   "Nyamulilima Hill",
+   "1998 exploration record, dated as such"
+  ],
+  [
+   "Valterra",
+   "Rustenburg (2024)",
+   "Refining, which Valterra kept"
+  ]
+ ]
+}
