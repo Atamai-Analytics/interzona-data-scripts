@@ -1,0 +1,1577 @@
+{
+ "parents": [
+  {
+   "key": "imerys",
+   "name": "Imerys S.A.",
+   "short_name": "Imerys",
+   "ticker": "NK",
+   "exchange": "Euronext Paris",
+   "hq": "France",
+   "isin": "FR0000120859",
+   "company_type": "Producer",
+   "note": "Paris, France. The 2024 sale to Flacks Group also took in some European sites that we could not identify, so a few of the kaolin sites proposed for linking (for example in Cornwall) may have gone too",
+   "source": "https://www.lw.com/en/news/2024/07/latham-advises-imerys-on-disposal-of-assets-serving-the-paper-market"
+  },
+  {
+   "key": "mitsubishi",
+   "name": "Mitsubishi Materials Corporation",
+   "short_name": "Mitsubishi Materials",
+   "ticker": "5711",
+   "exchange": "Tokyo",
+   "hq": "Japan",
+   "isin": null,
+   "company_type": "Producer",
+   "note": "Separate from Mitsubishi Corporation",
+   "source": "https://finance.yahoo.com/quote/MIMTF/profile"
+  },
+  {
+   "key": "solvay",
+   "name": "Solvay S.A.",
+   "short_name": "Solvay",
+   "ticker": "SOLB",
+   "exchange": "Euronext Brussels",
+   "hq": "Belgium",
+   "isin": "BE0003470755",
+   "company_type": "Producer",
+   "note": "Also listed on Euronext Paris. Specialty business split off as Syensqo in December 2023",
+   "source": "https://live.euronext.com/en/ipo-showcase/solvay-sa"
+  },
+  {
+   "key": "orano",
+   "name": "Orano SA",
+   "short_name": "Orano",
+   "ticker": null,
+   "exchange": null,
+   "hq": "France",
+   "isin": null,
+   "company_type": "Producer",
+   "note": "Not listed. French State 90.33% at 31 Dec 2025",
+   "source": "https://www.orano.group/finance-raa/2025/en/309/"
+  },
+  {
+   "key": "nyrstar",
+   "name": "Nyrstar",
+   "short_name": "Nyrstar",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "isin": null,
+   "company_type": "Producer",
+   "note": "The operating business, wholly owned by Trafigura. NOT the listed shell Nyrstar NV, so no ticker. Head office left blank: not confirmed",
+   "source": "https://www.nyrstar.com/resource-center/press-releases/trafigura-completes-acquisition-of-ecobat-stolberg-multi-metals-processing-plant"
+  },
+  {
+   "key": "trafigura",
+   "name": "Trafigura Group Pte. Ltd.",
+   "short_name": "Trafigura",
+   "ticker": null,
+   "exchange": null,
+   "hq": "Singapore",
+   "isin": null,
+   "company_type": null,
+   "note": "Shares not listed. USGS writes (Pvt.) Ltd.",
+   "source": "https://www.trafigura.com/media/hbkhwzqe/2026_trafigura_half_year_report.pdf"
+  },
+  {
+   "key": "savannah",
+   "name": "Savannah Resources Plc",
+   "short_name": "Savannah Resources",
+   "ticker": "SAV",
+   "exchange": "LSE AIM",
+   "hq": "United Kingdom",
+   "isin": null,
+   "company_type": "Producer",
+   "note": "Owns 100% of the Barroso lithium project",
+   "source": "https://www.investegate.co.uk/announcement/rns/savannah-resources--sav/change-of-registered-office/9135807"
+  }
+ ],
+ "subsidiaries": [
+  {
+   "company_id": 389,
+   "name": "Imerys Ceramics France",
+   "parent": "imerys",
+   "short_was": "Imerys",
+   "short_now": "Imerys Ceramics France (Imerys)"
+  },
+  {
+   "company_id": 408,
+   "name": "Mitsubishi Materials Europe B.V.",
+   "parent": "mitsubishi",
+   "short_was": "Mitsubishi Materials",
+   "short_now": "Mitsubishi Materials Europe (Mitsubishi Materials)"
+  },
+  {
+   "company_id": 418,
+   "name": "Orano Batteries",
+   "parent": "orano",
+   "short_was": "Orano",
+   "short_now": "Orano Batteries (Orano)"
+  },
+  {
+   "company_id": 554,
+   "name": "Orano Canada Inc.",
+   "parent": "orano",
+   "short_was": null,
+   "short_now": null
+  },
+  {
+   "company_id": 425,
+   "name": "Rhodia Operations",
+   "parent": "solvay",
+   "short_was": "Rhodia (Solvay)",
+   "short_now": "Rhodia (Solvay)"
+  },
+  {
+   "company_id": 434,
+   "name": "Solvay Chimica Italia S.p.A.",
+   "parent": "solvay",
+   "short_was": "Solvay",
+   "short_now": "Solvay Chimica Italia (Solvay)"
+  },
+  {
+   "company_id": 429,
+   "name": "Savannah Lithium Unipessoal Lda",
+   "parent": "savannah",
+   "short_was": "Savannah Resources",
+   "short_now": "Savannah Lithium (Savannah Resources)"
+  },
+  {
+   "company_id": 338,
+   "name": "Nyrstar Australia",
+   "parent": "nyrstar",
+   "short_was": null,
+   "short_now": null
+  },
+  {
+   "company_id": 607,
+   "name": "Trafigura Mining Group",
+   "parent": "trafigura",
+   "short_was": null,
+   "short_now": null
+  }
+ ],
+ "links": [
+  {
+   "ownership_id": 2073,
+   "parent": "imerys",
+   "owner_name": "Imerys",
+   "occurrence_id": 578685,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66918,
+   "parent": "imerys",
+   "owner_name": "Imerys Bentonite Hungaria Kft.",
+   "occurrence_id": 1248265,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 66920,
+   "parent": "imerys",
+   "owner_name": "Imerys Bentonite Hungaria Kft.",
+   "occurrence_id": 1248266,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 62382,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics New Zealand Ltd.",
+   "occurrence_id": 1224776,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 38165,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics New Zealand Ltd.",
+   "occurrence_id": 1224776,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 38167,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics New Zealand Ltd.",
+   "occurrence_id": 1224779,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 62384,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics New Zealand Ltd.",
+   "occurrence_id": 1224779,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67268,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics New Zealand Ltd.",
+   "occurrence_id": 1248444,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 63184,
+   "parent": "imerys",
+   "owner_name": "Imerys Ceramics Portugal S.A.",
+   "occurrence_id": 1246861,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 66804,
+   "parent": "imerys",
+   "owner_name": "Imerys Fused Minerals Beyrède S.A.S.",
+   "occurrence_id": 1248210,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 59495,
+   "parent": "imerys",
+   "owner_name": "Imerys Fused Minerals Zschornewitz GmbH",
+   "occurrence_id": 1245870,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55278,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244559,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55302,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244572,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66530,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248055,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55419,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244628,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55421,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244629,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55423,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244630,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 56673,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1244923,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66667,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248127,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66813,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248215,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59125,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1236189,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66830,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248221,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59031,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1228613,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59023,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1236199,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59019,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245651,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66805,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248210,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66821,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248217,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59010,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1236200,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66817,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248216,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59027,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1235188,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66834,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248222,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66867,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248244,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59384,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245807,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59388,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245809,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59278,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245758,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59496,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245870,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59386,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245808,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66908,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248259,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59693,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245950,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59686,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245948,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66903,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248258,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59695,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245951,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59706,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1245959,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66892,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248255,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66919,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248265,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66921,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248266,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 62383,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1224776,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 62385,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1224779,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67269,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248444,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 63185,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1246861,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 10624,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198833,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 64083,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198833,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 10889,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198967,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 64085,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198967,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 10917,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198984,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 64087,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247156,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65143,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247551,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67964,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248805,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67966,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248806,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67968,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248807,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67970,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248808,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65145,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247552,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65141,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247550,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65163,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247561,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67962,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248804,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65147,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1247553,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67972,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1248809,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 11525,
+   "parent": "imerys",
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1197890,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 66907,
+   "parent": "imerys",
+   "owner_name": "Imerys Industrial Minerals Greece S.A.",
+   "occurrence_id": 1248259,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 56672,
+   "parent": "imerys",
+   "owner_name": "Imerys Mica Suzorite, Inc.",
+   "occurrence_id": 1244923,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 66666,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerales Arica Ltda.",
+   "occurrence_id": 1248127,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 60935,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerali Foggia S.r.l.",
+   "occurrence_id": 1246282,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 56263,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Bulgaria AD",
+   "occurrence_id": 1244812,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 65142,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1247551,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67963,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248805,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67965,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248806,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67967,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248807,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67969,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248808,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 65144,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1247552,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 65140,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1247550,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 65162,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1247561,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67961,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248804,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 65146,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1247553,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 67971,
+   "parent": "imerys",
+   "owner_name": "Imerys Minerals Ltd.",
+   "occurrence_id": 1248809,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55301,
+   "parent": "imerys",
+   "owner_name": "Imerys S.A.",
+   "occurrence_id": 1244572,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 56264,
+   "parent": "imerys",
+   "owner_name": "Imerys S.A.",
+   "occurrence_id": 1244812,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 41883,
+   "parent": "imerys",
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1227563,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 42016,
+   "parent": "imerys",
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1227699,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 42068,
+   "parent": "imerys",
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1227757,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 42080,
+   "parent": "imerys",
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1227771,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60936,
+   "parent": "imerys",
+   "owner_name": "Imerys S.A.",
+   "occurrence_id": 1246282,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 38166,
+   "parent": "imerys",
+   "owner_name": "Imerys S.A.",
+   "occurrence_id": 1224776,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 38168,
+   "parent": "imerys",
+   "owner_name": "Imerys S.A.",
+   "occurrence_id": 1224779,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 64082,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty.) Ltd.",
+   "occurrence_id": 1198833,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 64084,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty.) Ltd.",
+   "occurrence_id": 1198967,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 64086,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty.) Ltd.",
+   "occurrence_id": 1247156,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 10623,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty) Ltd.",
+   "occurrence_id": 1198833,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 10888,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty) Ltd.",
+   "occurrence_id": 1198967,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 10916,
+   "parent": "imerys",
+   "owner_name": "Imerys South Africa (Pty) Ltd.",
+   "occurrence_id": 1198984,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 66529,
+   "parent": "imerys",
+   "owner_name": "Imerys Talc Austria GmbH",
+   "occurrence_id": 1248055,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55418,
+   "parent": "imerys",
+   "owner_name": "Imerys Talc Austria GmbH",
+   "occurrence_id": 1244628,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55420,
+   "parent": "imerys",
+   "owner_name": "Imerys Talc Austria GmbH",
+   "occurrence_id": 1244629,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55422,
+   "parent": "imerys",
+   "owner_name": "Imerys Talc Austria GmbH",
+   "occurrence_id": 1244630,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 41905,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 549754,
+   "basis": "same_company",
+   "note": "10% as published for 2014; not confirmed as current"
+  },
+  {
+   "ownership_id": 41912,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1227579,
+   "basis": "same_company",
+   "note": "10% as published for 2014; not confirmed as current"
+  },
+  {
+   "ownership_id": 39213,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1226136,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60293,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1225425,
+   "basis": "same_company",
+   "note": "Share is out of date: 33.98% since 30 June 2024 (PT Smelting), not 60.5%. Share corrected here; source https://www.ptsmelting.com/milestone"
+  },
+  {
+   "ownership_id": 35690,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1225425,
+   "basis": "same_company",
+   "note": "Share is out of date: 33.98% since 30 June 2024 (PT Smelting), not 60.5%. Share corrected here; source https://www.ptsmelting.com/milestone"
+  },
+  {
+   "ownership_id": 61034,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 488770,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 61160,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246390,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 61022,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246327,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60974,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246305,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 61037,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246333,
+   "basis": "same_company",
+   "note": "100% since March 2025. Concentrate smelting to stop by end March 2027"
+  },
+  {
+   "ownership_id": 61108,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246366,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 61051,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246337,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60986,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246308,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67057,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1248341,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60989,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246309,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60992,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246310,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 60995,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1246311,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 65789,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Corp.",
+   "occurrence_id": 1225930,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 61050,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials Electronic Chemicals Co., Ltd.",
+   "occurrence_id": 1246337,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 39090,
+   "parent": "mitsubishi",
+   "owner_name": "Mitsubishi Materials (MMC)",
+   "occurrence_id": 1225930,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55720,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar Belgium N.V.",
+   "occurrence_id": 1244740,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55596,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar Belgium N.V.",
+   "occurrence_id": 1244680,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55083,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar N.V.",
+   "occurrence_id": 1244471,
+   "basis": "same_company",
+   "note": "Strategic review of the Australian smelters reported in Nov 2026"
+  },
+  {
+   "ownership_id": 55139,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar N.V.",
+   "occurrence_id": 550507,
+   "basis": "same_company",
+   "note": "Strategic review of the Australian smelters reported in Nov 2026"
+  },
+  {
+   "ownership_id": 59050,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar N.V.",
+   "occurrence_id": 1245658,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 62244,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar N.V.",
+   "occurrence_id": 1246614,
+   "basis": "same_company",
+   "note": "Nyrstar began a strategic review of this smelter in Sept 2026"
+  },
+  {
+   "ownership_id": 59498,
+   "parent": "nyrstar",
+   "owner_name": "Nyrstar Stolberg GmbH",
+   "occurrence_id": 1245872,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 40748,
+   "parent": "orano",
+   "owner_name": "Orano SA",
+   "occurrence_id": 1228104,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 40754,
+   "parent": "orano",
+   "owner_name": "Orano SA",
+   "occurrence_id": 1228109,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 40758,
+   "parent": "orano",
+   "owner_name": "Orano SA",
+   "occurrence_id": 1228111,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 63199,
+   "parent": "savannah",
+   "owner_name": "Savannah Resources plc",
+   "occurrence_id": 1229742,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 68164,
+   "parent": "solvay",
+   "owner_name": "Solvay",
+   "occurrence_id": 1272436,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 9518,
+   "parent": "solvay",
+   "owner_name": "Solvay Alexandria Sodium Carbonate S.A.E. (Solvay S.A.)",
+   "occurrence_id": 1198291,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 9521,
+   "parent": "solvay",
+   "owner_name": "Solvay Alexandria Sodium Carbonate S.A.E. (Solvay S.A.)",
+   "occurrence_id": 1198292,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 58776,
+   "parent": "solvay",
+   "owner_name": "Solvay Alexandria Sodium Carbon S.A.E.",
+   "occurrence_id": 1198292,
+   "basis": "subsidiary",
+   "note": null
+  },
+  {
+   "ownership_id": 55677,
+   "parent": "solvay",
+   "owner_name": "Solvay S.A.",
+   "occurrence_id": 1244719,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 58777,
+   "parent": "solvay",
+   "owner_name": "Solvay S.A.",
+   "occurrence_id": 1198292,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59528,
+   "parent": "solvay",
+   "owner_name": "Solvay S.A.",
+   "occurrence_id": 1245890,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 2082,
+   "parent": "solvay",
+   "owner_name": "Solvay S.A.",
+   "occurrence_id": 578692,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55084,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1244471,
+   "basis": "same_company",
+   "note": "Strategic review of the Australian smelters reported in Nov 2026"
+  },
+  {
+   "ownership_id": 55140,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 550507,
+   "basis": "same_company",
+   "note": "Strategic review of the Australian smelters reported in Nov 2026"
+  },
+  {
+   "ownership_id": 55721,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1244740,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 55597,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1244680,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 56597,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 569539,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 58505,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 359538,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 58508,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1245460,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59051,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1245658,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 59499,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1245872,
+   "basis": "same_company",
+   "note": null
+  },
+  {
+   "ownership_id": 67448,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1248534,
+   "basis": "same_company",
+   "note": "12.9% confirmed (2023 agreement)"
+  },
+  {
+   "ownership_id": 62245,
+   "parent": "trafigura",
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1246614,
+   "basis": "same_company",
+   "note": "Nyrstar began a strategic review of this smelter in Sept 2026"
+  }
+ ],
+ "left_unlinked": [
+  {
+   "ownership_id": 41202,
+   "owner_name": "95%, Trafigura Baheer B.V.",
+   "occurrence_id": 307479,
+   "site": "San Vicente Mine",
+   "reason": "Joint-venture string; which party holds what is unclear"
+  },
+  {
+   "ownership_id": 43097,
+   "owner_name": "Corporación Venezolana de Guayana, 80%, and Showa Denko K.K., Kobe Steel Ltd., Sumitomo Chemical Co. Ltd., Mitsubishi Materials Corp., Mitsubishi Aluminum Co., and Marubeni Corp.",
+   "occurrence_id": 1228446,
+   "site": "Puerto Ordaz",
+   "reason": "Joint-venture string naming several companies"
+  },
+  {
+   "ownership_id": 10420,
+   "owner_name": "Imerys Gecko Holdings (Pty) Ltd.",
+   "occurrence_id": 1198713,
+   "site": "Okanjande Mine",
+   "reason": "Sold to Northern Graphite, 2022"
+  },
+  {
+   "ownership_id": 56066,
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1226887,
+   "site": "Barcarena",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 56068,
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1227018,
+   "site": "Ipixuna",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 10421,
+   "owner_name": "Imerys Group",
+   "occurrence_id": 1198713,
+   "site": "Okanjande Mine",
+   "reason": "Sold to Northern Graphite, 2022"
+  },
+  {
+   "ownership_id": 41249,
+   "owner_name": "Imerys Rio Capim Caulim S.A.",
+   "occurrence_id": 1226884,
+   "site": "Barcarena",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 56065,
+   "owner_name": "Imerys Rio Capim Caulim S.A.",
+   "occurrence_id": 1226887,
+   "site": "Barcarena",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 41369,
+   "owner_name": "Imerys Rio Capim Caulim S.A.",
+   "occurrence_id": 1227018,
+   "site": "Ipixuna",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 56067,
+   "owner_name": "Imerys Rio Capim Caulim S.A.",
+   "occurrence_id": 1227018,
+   "site": "Ipixuna",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 41250,
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1226884,
+   "site": "Barcarena",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 41370,
+   "owner_name": "IMERYS S.A.",
+   "occurrence_id": 1227018,
+   "site": "Ipixuna",
+   "reason": "Sold: Imerys sold its paper-market assets, including the Brazilian kaolin business, to a Flacks Group affiliate, 8 July 2024"
+  },
+  {
+   "ownership_id": 41754,
+   "owner_name": "Nyrstar NV",
+   "occurrence_id": 1227427,
+   "site": "Doña Rosa concentration plant",
+   "reason": "Part of El Toqui, sold to Laguna Gold, Nov 2016"
+  },
+  {
+   "ownership_id": 41813,
+   "owner_name": "Nyrstar NV",
+   "occurrence_id": 1227487,
+   "site": "El Toqui Mine",
+   "reason": "Sold to Laguna Gold, Nov 2016"
+  },
+  {
+   "ownership_id": 42493,
+   "owner_name": "Nyrstar NV",
+   "occurrence_id": 370541,
+   "site": "El Mochito",
+   "reason": "Sold to Morumbi Resources, Dec 2016"
+  },
+  {
+   "ownership_id": 42492,
+   "owner_name": "Nyrstar NV",
+   "occurrence_id": 370541,
+   "site": "El Mochito",
+   "reason": "Sold to Morumbi Resources, Dec 2016"
+  },
+  {
+   "ownership_id": 62403,
+   "owner_name": "Orano S.A.",
+   "occurrence_id": 1197865,
+   "site": "Arlit",
+   "reason": "Orano lost control of Somair in Dec 2024; Niger nationalised it in 2025 and gave the licence to another company in Aug 2026"
+  },
+  {
+   "ownership_id": 61333,
+   "owner_name": "Savannah Cement Co., Ltd. (SAVACEM)",
+   "occurrence_id": 1198452,
+   "site": "Athi River Plant",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 9863,
+   "owner_name": "Savannah Cement Ltd.",
+   "occurrence_id": 1198464,
+   "site": "Plant at Athi River",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 39847,
+   "owner_name": "Savannah Goldfields Ltd.",
+   "occurrence_id": 1226835,
+   "site": "New Zealand Gold Project",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 39846,
+   "owner_name": "Savannah Goldfields Ltd.",
+   "occurrence_id": 1226835,
+   "site": "New Zealand Gold Project",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 39796,
+   "owner_name": "Savannah Goldfields Ltd.",
+   "occurrence_id": 1226765,
+   "site": "Rise and Shine",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 9864,
+   "owner_name": "Savannah Heights",
+   "occurrence_id": 1198464,
+   "site": "Plant at Athi River",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 61335,
+   "owner_name": "Savannah Heights Ltd.",
+   "occurrence_id": 1198452,
+   "site": "Athi River Plant",
+   "reason": "Different company with a similar name"
+  },
+  {
+   "ownership_id": 65661,
+   "owner_name": "Showa Denko K.K., Kobe Steel Ltd., Sumitomo Chemical Co., Ltd., Mitsubishi Materials Corp., Mitsubishi Aluminum Co., and Marubeni Corp.",
+   "occurrence_id": 1228448,
+   "site": "Puerto Ordaz",
+   "reason": "Joint-venture string naming several companies"
+  },
+  {
+   "ownership_id": 59580,
+   "owner_name": "Solvay & CPC Barium Strontium GmbH & Co. KG",
+   "occurrence_id": 1245919,
+   "site": "Plant in Bad Hoenningen",
+   "reason": "Sold to Latour Capital, 2021"
+  },
+  {
+   "ownership_id": 59581,
+   "owner_name": "Solvay S.A.",
+   "occurrence_id": 1245919,
+   "site": "Plant in Bad Hoenningen",
+   "reason": "Sold to Latour Capital, 2021"
+  },
+  {
+   "ownership_id": 38130,
+   "owner_name": "Trafigura Group (Pvt.) Ltd.",
+   "occurrence_id": 1224729,
+   "site": "Goro Complex",
+   "reason": "Unclear: 19% held since 2021, a buyer was being sought in 2024, no outcome found"
+  }
+ ]
+}

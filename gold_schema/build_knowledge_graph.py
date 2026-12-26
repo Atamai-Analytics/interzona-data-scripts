@@ -245,6 +245,10 @@ def main():
         seen.add(key)
         edges.append((country(iso), "produces_share", mineral(k), round(share, 1), k, f"{share:.0f}% of world {stage.replace('_', ' ')} ({comm}, {yr})", "USGS Mineral Commodity Summaries"))
 
+    # ---- company -> subsidiary with a record of its own (parent_company_id, 26 Dec 2026) ---------------------------------------------------
+    cur.execute("SELECT parent_company_id, company_id FROM core.companies WHERE is_active AND parent_company_id IS NOT NULL ORDER BY 2")
+    edges += [(companies[a], "owns", companies[b], None, None, "parent company", "Company records (company websites and filings, 26 Dec 2026)") for a, b in cur.fetchall() if a in companies and b in companies]
+
     # ---- country -> mineral: export restrictions in force in 2024 (OECD) ----------------------------------------------------------------
     cur.execute("""SELECT m.mineral, e.country_iso3, string_agg(DISTINCT e.measure_type, '; ' ORDER BY e.measure_type)
                    FROM markets.risk_minerals m JOIN markets.export_restrictions e ON e.commodity = ANY (m.restriction_commodities)
