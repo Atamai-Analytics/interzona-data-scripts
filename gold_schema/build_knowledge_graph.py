@@ -22,7 +22,8 @@ Edges (markets.kg_edges_ext, edge_id from 1,000,001):
   covers              document -> project/site/company/country/mineral   the document's own subject fields, and the records that cite it
                                               (resource figures, extracted facts, ownership, notes, financial statements); weight = number of citing records
   part_of             site -> project         a component (smelter, plant, pit) of a catalogued project, from data/kg_site_matches.json
-Ports (markets.kg_nodes_ports, markets.kg_edges_ports, edge_id from 2,000,001; from load_lac_ports_20261223.py, Latin America and the Caribbean, about 2010-2016):
+Ports (markets.kg_nodes_ports, markets.kg_edges_ports, edge_id from 2,000,001; from load_lac_ports_20261223.py, Latin America and the Caribbean, about 2010-2016,
+and load_african_ports_20261226.py, Africa, about 2019; African products flagged likely_import are left out, and African figures are port capacity, not tonnage):
   port:<port_id> nodes, plus the feeding sites and destination countries that are not in kg_nodes
   ships_through       project/site -> port        mine, plant or project named as feed source
   ships_to            port -> country             named destinations only (not regions)
@@ -329,7 +330,9 @@ def main():
     port_nodes, port_edges = {}, []
     cur.execute("SELECT to_regclass('markets.port_export_sources')")
     if cur.fetchone()[0]:
-        PSRC, WHEN = "USGS mineral exporting ports of Latin America and the Caribbean (Baker and others, 2016)", "about 2010-2016"
+        SRCS = {"USGS_LAC_PORTS_2016": ("USGS mineral exporting ports of Latin America and the Caribbean (Baker and others, 2016)", "about 2010-2016"),
+                "USGS_AFRICA_PORTS_2021": ("USGS mineral exporting ports of Africa (Padilla and others, 2021)", "about 2019")}
+        PS = {}  # port_id -> (source, period)
         base = set(nodes)  # country() and node() below may add to nodes; anything new belongs in the side table
 
         def side(i):
@@ -337,24 +340,27 @@ def main():
                 port_nodes[i] = nodes[i]
             return i
 
-        cur.execute("SELECT port_id, name, country_iso3, admin1, owner_operator FROM core.export_ports ORDER BY port_id")
+        cur.execute("SELECT port_id, name, country_iso3, admin1, owner_operator, source_system FROM core.export_ports ORDER BY port_id")
         byname = {v[1]: k for k, v in nodes.items() if v[0] == "company"}
-        for pid, name, iso, adm, owner in cur.fetchall():
+        for pid, name, iso, adm, owner, ssys in cur.fetchall():
+            PS[pid] = PSRC, WHEN = SRCS[ssys]
             port_nodes[f"port:{pid}"] = ("port", PORT_LABEL.get(name, f"{name} (port)"), "; ".join(x for x in [adm, f"owner or operator: {owner}" if owner else None] if x))
             port_edges.append((f"port:{pid}", "located_in", side(country(iso)), None, None, None, PSRC))
             if owner in PORT_OWNERS:
                 port_edges.append((byname[PORT_OWNERS[owner]], "owns", f"port:{pid}", None, None, f"port owner or operator, {WHEN}", PSRC))
-        cur.execute("SELECT export_id, port_id, mineral, commodity, product_form, tonnage_kt::float, tonnage_basis, destination_iso3 FROM markets.port_exports ORDER BY export_id")
+        cur.execute("SELECT export_id, port_id, mineral, commodity, product_form, tonnage_kt::float, tonnage_basis, destination_iso3, capacity_value::float, capacity_unit, capacity_note, likely_import FROM markets.port_exports ORDER BY export_id")
         prod, dest, what, goods = collections.defaultdict(list), collections.defaultdict(list), {}, collections.defaultdict(set)
-        for eid, pid, mk, com, form, kt, basis, isos in cur.fetchall():
+        for eid, pid, mk, com, form, kt, basis, isos, cap, unit, cnote, imp in cur.fetchall():
             txt = com if not form or form.lower() == com.lower() else f"{com.strip()} ({form[0].lower() + form[1:]})"
             what[eid] = (pid, mk or slug(com), txt)
+            if imp:
+                continue
             if mk and f"mineral:{mk}" in base:
-                prod[pid, mk].append(txt + (f" {kt:,g} thousand t a year{', ' + basis if basis else ''}" if kt is not None else ""))
+                prod[pid, mk].append(txt + (f" {kt:,g} thousand t a year{', ' + basis if basis else ''}" if kt is not None else f", port capacity {cap:,g} {unit[0].lower() + unit[1:]}{' a year' if unit in ('Metric tons', 'Million metric tons') else ''}{' (one figure shared by several products)' if cnote else ''}" if cap is not None else ""))
             for iso in isos:
                 dest[pid, iso].append(com.strip().lower()); goods[pid, iso].add(mk or slug(com))
-        port_edges += [(f"port:{p}", "exports", f"mineral:{k}", None, k, f"{'; '.join(v)}; {WHEN}", PSRC) for (p, k), v in prod.items()]
-        port_edges += [(f"port:{p}", "ships_to", side(country(i)), None, ",".join(sorted(goods[p, i])), f"{', '.join(dict.fromkeys(v))}; {WHEN}", PSRC) for (p, i), v in dest.items()]
+        port_edges += [(f"port:{p}", "exports", f"mineral:{k}", None, k, f"{'; '.join(v)}; {PS[p][1]}", PS[p][0]) for (p, k), v in prod.items()]
+        port_edges += [(f"port:{p}", "ships_to", side(country(i)), None, ",".join(sorted(goods[p, i])), f"{', '.join(dict.fromkeys(v))}; {PS[p][1]}", PS[p][0]) for (p, i), v in dest.items()]
         cur.execute("""SELECT s.export_id, s.occurrence_id, s.project_id, s.link_basis, o.name, core.iso3_of(o.country_name), o.commodities FROM markets.port_export_sources s LEFT JOIN core.occurrences o USING (occurrence_id)
                        WHERE s.link_basis <> 'not_linked' ORDER BY s.link_id""")
         feeds = collections.defaultdict(lambda: ([], set(), set()))
@@ -368,8 +374,9 @@ def main():
                     port_edges.append((n, "located_in", side(country(iso)), None, None, None, "USGS"))
             f = feeds[n, what[eid][0]]
             f[0].append(what[eid][2]); f[1].add(basis); f[2].add(what[eid][1])
-        note = {"group": "one of the operations of the company or group USGS names", "inferred": "inferred by Interzona: USGS says only local or domestic ore"}
+        note = {"group": "one of the operations of the company, operator or area USGS names", "inferred": "inferred by Interzona: USGS names no mine for this product"}
         for (n, pid), (txt, bases, mk) in feeds.items():
+            PSRC, WHEN = PS[pid]
             port_edges.append((n, "ships_through", f"port:{pid}", None, ",".join(sorted(mk)), "; ".join([", ".join(dict.fromkeys(txt)), WHEN] + ([] if "named" in bases else [note[b] for b in sorted(bases)])), PSRC))
         for i in set(nodes) - base:
             del nodes[i]
