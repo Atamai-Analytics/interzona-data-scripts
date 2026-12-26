@@ -197,15 +197,15 @@ def main():
             edges.append((projects[pid][0], "designated", p, None, None, ", ".join(x for x in [scope, stage, f"approved {ad}" if ad else None] if x), "European Commission strategic project decisions"))
 
     # ---- USGS-listed sites linked to companies ---------------------------------------------------------------------------------------------
-    cur.execute("""SELECT w.company_id, w.occurrence_id, o.name, o.commodities, core.iso3_of(o.country_name), w.share_pct::float, w.as_of_year, w.ownership_role, w.source_system
+    cur.execute("""SELECT w.company_id, w.occurrence_id, o.name, o.commodities, core.iso3_of(o.country_name), w.share_pct::float, w.as_of_year, w.ownership_role, w.source_system, w.link_note
                    FROM core.occurrence_ownership w JOIN core.occurrences o USING (occurrence_id) WHERE w.is_active AND w.company_id IS NOT NULL""")
     has_mineral = {e[0] for e in edges if e[1] == "produces"}  # projects with a primary commodity
-    for cid, oid, name, comms, iso, share, yr, role, srcsys in cur.fetchall():
+    for cid, oid, name, comms, iso, share, yr, role, srcsys, lnote in cur.fetchall():
         if cid not in companies:
             continue
         s = occ_project.get(oid) or node(f"site:{oid}", "site", name or f"Site {oid}", None)
-        det = ", ".join(x for x in [f"{share:g}%" if share is not None else None, (role or "").lower().replace("_", " ") or None, str(yr) if yr else None] if x)
-        edges.append((companies[cid], "owns", s, share, None, det or None, f"USGS ({srcsys or 'Minerals Yearbook'})"))
+        det = ", ".join(x for x in [f"{share:g}%" if share is not None else None, (role or "").lower().replace("_", " ") or None, str(yr) if yr else None, f"note: {lnote}" if lnote else None] if x)
+        edges.append((companies[cid], "owns", s, share, None, det or None, "Company announcements of the sale" if srcsys == "COMPANY_SALES_2026" else f"USGS ({srcsys or 'Minerals Yearbook'})"))
         if iso:
             edges.append((s, "located_in", country(iso), None, None, None, "USGS"))
         cs = comms if isinstance(comms, list) else []
