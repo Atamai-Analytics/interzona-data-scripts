@@ -63,6 +63,8 @@ part = {"FINLAND_GTK_ROCK": ("analytical_results_finland_gtk_rock", "result_clas
         "AUSTRALIA_WA_WACHEM": ("analytical_results_australia_wa_wachem", "result_classifications_australia_wa_wachem"),
         "CANADA_NS_DRILL": ("analytical_results_canada_ns_drill", "result_classifications_canada_ns_drill"),
         "CANADA_NS_MODB": ("analytical_results_canada_ns_modb", "result_classifications_canada_ns_modb"),
+        "CANADA_AB_MAR": ("analytical_results_canada_ab_mar", "result_classifications_canada_ab_mar"),
+        "CANADA_AB_AGS_ROCK": ("analytical_results_canada_ab_ags_rock", "result_classifications_canada_ab_ags_rock"),
         "AUSTRALIA_NSW_GSNSW": ("analytical_results_australia_nsw_gsnsw", "result_classifications_australia_nsw_gsnsw"),
         "SAUDI_SGS_NGD": ("analytical_results_saudi_sgs_ngd", "result_classifications_saudi_sgs_ngd"),
         "ONTARIO_OMI_ASSAY": ("analytical_results_ontario_omi_assay", "result_classifications_ontario_omi_assay")}[SRC]
@@ -138,7 +140,7 @@ c.execute(f"SELECT DISTINCT code, basis FROM ({ROWS}) x ORDER BY 1, 2")
 pairs = c.fetchall()
 c.execute(f"SELECT u, count(*) FROM ({ROWS}) x WHERE v IS NULL GROUP BY u")
 _skipped = c.fetchall()
-SKIP_UNITS = {"unitless", "Mole%", "pH", "g/m³", "µg/L", "mg/L"}   # not solid concentrations (pH, ratios, dissolved water values): left out of the wide table (still in analytical_results)
+SKIP_UNITS = {"unitless", "Mole%", "pH", "g/m³", "µg/L", "mg/L", "oz/t"}   # not solid concentrations (pH, ratios, dissolved water values), or ounces per a ton the source does not define: left out of the wide table (still in analytical_results)
 assert all(u in SKIP_UNITS for u, _ in _skipped), ("unit not handled", _skipped)
 log("rows left out (non-concentration units)", _skipped)
 
