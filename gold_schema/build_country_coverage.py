@@ -110,7 +110,8 @@ g.commit()
 c.execute("SELECT sum(samples), sum(analyses), sum(occurrences), sum(drill_holes) FROM core.country_coverage"); log("totals", c.fetchone())
 c.execute("SELECT name, samples, analyses, occurrences, deposits, drill_holes, documents FROM core.country_coverage ORDER BY samples DESC LIMIT 12")
 for r in c.fetchall(): log(r)
-# the company counts live in the same table and are reset by the rebuild above
+# the company counts live in the same table and are reset by the rebuild above; close this connection first, or its open read blocks that script
+g.commit(); g.close()
 import subprocess
 r = subprocess.run([sys.executable, "-X", "utf8", os.path.join(HERE, "build_country_companies.py"), "--apply"], capture_output=True, text=True, encoding="utf-8")
 log("companies", r.stdout.strip().splitlines()[-1] if r.returncode == 0 else r.stderr[-600:]); sys.exit(r.returncode)

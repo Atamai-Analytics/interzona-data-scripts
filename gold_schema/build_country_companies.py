@@ -76,7 +76,8 @@ c.execute("DELETE FROM core.country_companies")
 execute_values(c, "INSERT INTO core.country_companies (adm0_a3, company_key, company_name, company_id, is_mining, is_exploration, minerals, sources) VALUES %s",
                [(a3, k, r["names"].most_common(1)[0][0], r["cid"], "mining" in r["roles"], "exploration" in r["roles"], sorted(r["min"]), sorted(r["src"])) for (a3, k), r in out.items()], page_size=1000)
 c.execute("GRANT SELECT ON core.country_companies TO cm_app_readonly")
-for col in ("companies", "mining_companies", "exploration_companies"): c.execute(f"ALTER TABLE core.country_coverage ADD COLUMN IF NOT EXISTS {col} bigint NOT NULL DEFAULT 0")
+c.execute("SELECT column_name FROM information_schema.columns WHERE table_schema='core' AND table_name='country_coverage'"); have = {r[0] for r in c.fetchall()}
+for col in {"companies", "mining_companies", "exploration_companies"} - have: c.execute(f"ALTER TABLE core.country_coverage ADD COLUMN IF NOT EXISTS {col} bigint NOT NULL DEFAULT 0")
 c.execute("""UPDATE core.country_coverage k SET companies = coalesce(x.n,0), mining_companies = coalesce(x.m,0), exploration_companies = coalesce(x.e,0)
              FROM core.country_coverage k2 LEFT JOIN (SELECT adm0_a3, count(*) n, count(*) FILTER (WHERE is_mining) m, count(*) FILTER (WHERE is_exploration) e FROM core.country_companies GROUP BY 1) x USING (adm0_a3)
              WHERE k2.adm0_a3 = k.adm0_a3"""); print("coverage rows updated", c.rowcount)
