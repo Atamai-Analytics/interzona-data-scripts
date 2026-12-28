@@ -1,10 +1,10 @@
 """Give newer sites their water-risk unit (WRI Aqueduct 4.0) and geology-map unit (18 Dec 2026 map layer): fills MISSING rows only, never changes one.
 Same rule as the two loaders: point in polygon, smallest polygon first; placeholder positions (REGIONAL, UNRELIABLE) are left out.
-Run it after any load of new occurrences.   --dry | --apply | --undo      Log for undo: core.site_layer_fill_log (tag = run date)"""
+Run it after any load of new occurrences.   --dry | --apply | --undo      Log for undo: core.site_layer_fill_log; give each run its own --tag=name (undo takes the same tag)"""
 import sys, time
 from load_gbase_grids_20261222 import connect
 MODE = [a for a in ("--dry", "--apply", "--undo") if a in sys.argv]; assert len(MODE) == 1, __doc__
-MODE = MODE[0]; TAG = "fill_site_layers_20261228"; con, c = connect(); con.rollback(); con.autocommit = False; c.execute("SET statement_timeout = 0")
+MODE = MODE[0]; TAG = next((a[6:] for a in sys.argv if a.startswith("--tag=")), "fill_site_layers_20261228"); con, c = connect(); con.rollback(); con.autocommit = False; c.execute("SET statement_timeout = 0")
 T = {"water": "core.occurrence_water_risk", "geology": "core.occurrence_geology_map"}
 if MODE == "--undo":
     for k, t in T.items(): c.execute(f"DELETE FROM {t} x USING core.site_layer_fill_log l WHERE l.tag=%s AND l.layer=%s AND l.occurrence_id=x.occurrence_id", (TAG, k)); print(k, "removed", c.rowcount)
