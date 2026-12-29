@@ -61,6 +61,7 @@ part = {"FINLAND_GTK_ROCK": ("analytical_results_finland_gtk_rock", "result_clas
         "ALASKA_AGDB3": ("analytical_results_alaska_agdb3", "result_classifications_alaska_agdb3"),
         "AUSTRALIA_SA_SARIG": ("analytical_results_australia_sa_sarig", "result_classifications_australia_sa_sarig"),
         "AUSTRALIA_WA_WACHEM": ("analytical_results_australia_wa_wachem", "result_classifications_australia_wa_wachem"),
+        "AUSTRALIA_WA_IGC_DRILL": ("analytical_results_australia_wa_igc_drill", "result_classifications_australia_wa_igc_drill"),
         "CANADA_NS_DRILL": ("analytical_results_canada_ns_drill", "result_classifications_canada_ns_drill"),
         "CANADA_NS_MODB": ("analytical_results_canada_ns_modb", "result_classifications_canada_ns_modb"),
         "CANADA_AB_MAR": ("analytical_results_canada_ab_mar", "result_classifications_canada_ab_mar"),
