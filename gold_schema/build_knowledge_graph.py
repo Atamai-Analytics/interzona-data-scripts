@@ -135,12 +135,16 @@ def main():
     # ---- companies ------------------------------------------------------------------------------------------------------------------------
     cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id, c.modified_by = 'gleif_companies_20261229' FROM core.companies c WHERE c.is_active""")
     companies = {}
+    # load_company_details_20261229.py re-tagged modified_by: its backup says which head offices it added (none before) and which were GLEIF's
+    prior = {r[0]: r for r in json.load(open(os.path.join(HERE, "data", "company_details_before_20261229.json"), encoding="utf-8"))}
+    web_hq = {i for i, r in prior.items() if r[1] is None}
+    gleif_hq = {i for i, r in prior.items() if r[1] is not None and r[3] == "gleif_companies_20261229"}
     for cid, name, tk, ex, ctype, stage, hq, gleif in cur.fetchall():
         det = ", ".join(x for x in [f"{ex}:{tk}" if tk and ex else tk, ctype, stage] if x)
         companies[cid] = node(f"company:{cid}", "company", name, det or None)
         if hq in jiso:
             edges.append((companies[cid], "headquartered_in", country(jiso[hq]), None, None, None,
-                          "GLEIF LEI data, 29 December 2026 (CC0), matched by company name" if gleif else "Company records (annual reports, exchange filings)"))
+                          "GLEIF LEI data, 29 December 2026 (CC0), matched by company name" if gleif or cid in gleif_hq else "Web research, 29 December 2026 (company websites, filings and directories)" if cid in web_hq else "Company records (annual reports, exchange filings)"))
     cur.execute("""SELECT x.company_id, cm.commodity_name, x.commodity_role FROM core.company_commodities x JOIN core.commodities cm USING (commodity_id) WHERE x.is_active""")
     for cid, cn, role in cur.fetchall():
         if cid in companies and cn not in SKIP_COMMODITY:
@@ -248,7 +252,7 @@ def main():
 
     # ---- company -> subsidiary with a record of its own (parent_company_id, 26 Dec 2026) ---------------------------------------------------
     cur.execute("SELECT parent_company_id, company_id FROM core.companies WHERE is_active AND parent_company_id IS NOT NULL ORDER BY 2")
-    edges += [(companies[a], "owns", companies[b], None, None, "parent company", "Company records (company websites and filings, 26 Dec 2026)") for a, b in cur.fetchall() if a in companies and b in companies]
+    edges += [(companies[a], "owns", companies[b], None, None, "parent company", "Company records (company websites, filings and news releases, Dec 2026)") for a, b in cur.fetchall() if a in companies and b in companies]
 
     # ---- country -> mineral: export restrictions in force in 2024 (OECD) ----------------------------------------------------------------
     cur.execute("""SELECT m.mineral, e.country_iso3, string_agg(DISTINCT e.measure_type, '; ' ORDER BY e.measure_type)
