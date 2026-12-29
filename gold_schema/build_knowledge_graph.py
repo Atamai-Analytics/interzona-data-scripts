@@ -133,13 +133,14 @@ def main():
     jiso = {a: b for a, b in cur.fetchall() if b}
 
     # ---- companies ------------------------------------------------------------------------------------------------------------------------
-    cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id FROM core.companies c WHERE c.is_active""")
+    cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id, c.modified_by = 'gleif_companies_20261229' FROM core.companies c WHERE c.is_active""")
     companies = {}
-    for cid, name, tk, ex, ctype, stage, hq in cur.fetchall():
+    for cid, name, tk, ex, ctype, stage, hq, gleif in cur.fetchall():
         det = ", ".join(x for x in [f"{ex}:{tk}" if tk and ex else tk, ctype, stage] if x)
         companies[cid] = node(f"company:{cid}", "company", name, det or None)
         if hq in jiso:
-            edges.append((companies[cid], "headquartered_in", country(jiso[hq]), None, None, None, "Company records (annual reports, exchange filings)"))
+            edges.append((companies[cid], "headquartered_in", country(jiso[hq]), None, None, None,
+                          "GLEIF LEI data, 29 December 2026 (CC0), matched by company name" if gleif else "Company records (annual reports, exchange filings)"))
     cur.execute("""SELECT x.company_id, cm.commodity_name, x.commodity_role FROM core.company_commodities x JOIN core.commodities cm USING (commodity_id) WHERE x.is_active""")
     for cid, cn, role in cur.fetchall():
         if cid in companies and cn not in SKIP_COMMODITY:
