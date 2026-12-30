@@ -82,9 +82,11 @@ def load():
             sus = ("calculated: sustaining 27.2 + tailings facility 24.3, the same basis as 2024 and before; " if y == 2025 else "") + b
             cob = "; includes cobalt sold under the Cobalt Swap" if grp == "moa" and y >= 2023 else ""
             nd = "net direct cash cost (NDCC) per pound of nickel sold, after cobalt and fertilizer by-product credits; " + b
-            rowsm = [("mixed_sulphides", "Mixed sulphides (contained nickel and cobalt)", "production", "tonnes", b), ("ni", "Nickel", "production", "tonnes", "finished nickel; " + b), ("co", "Cobalt", "production", "tonnes", "finished cobalt; " + b), ("fert", "Fertilizer", "production", "tonnes", b),
-                     ("s_ni", "Nickel", "sales_volume", "tonnes", "finished nickel; " + b), ("s_co", "Cobalt", "sales_volume", "tonnes", "finished cobalt; " + b + cob), ("s_fert", "Fertilizer", "sales_volume", "tonnes", b),
-                     ("p_ni", "Nickel", "average_realised_price", "C$/lb", "average realized price; " + b), ("p_co", "Cobalt", "average_realised_price", "C$/lb", "average realized price; " + b + cob), ("p_fert", "Fertilizer", "average_realised_price", "C$/t", "average realized price; " + b),
+            full, b = b, b.replace("; Fort Site 100%", "")  # the metal is all from the joint venture; Fort Site 100% applies to fertilizer and spending
+            nd = nd.replace("; Fort Site 100%", "")
+            rowsm = [("mixed_sulphides", "Mixed sulphides (contained nickel and cobalt)", "production", "tonnes", b), ("ni", "Nickel", "production", "tonnes", "finished nickel; " + b), ("co", "Cobalt", "production", "tonnes", "finished cobalt; " + b), ("fert", "Fertilizer", "production", "tonnes", full),
+                     ("s_ni", "Nickel", "sales_volume", "tonnes", "finished nickel; " + b), ("s_co", "Cobalt", "sales_volume", "tonnes", "finished cobalt; " + b + cob), ("s_fert", "Fertilizer", "sales_volume", "tonnes", full),
+                     ("p_ni", "Nickel", "average_realised_price", "C$/lb", "average realized price; " + b), ("p_co", "Cobalt", "average_realised_price", "C$/lb", "average realized price; " + b + cob), ("p_fert", "Fertilizer", "average_realised_price", "C$/t", "average realized price; " + full),
                      ("ndcc", "Nickel", "unit_cost_cash", "US$/lb", nd), ("rec", "Nickel", "recovery_rate", "%", "nickel recovery, ore to finished metal"), ("sust", "Nickel and cobalt", "capex_sustaining", "C$ million", sus)]
             for f, com, met, unit, basis in rowsm:
                 if x[f] is None: continue
