@@ -179,6 +179,9 @@ def main():
     byname = collections.defaultdict(set)
     for cid in companies:
         byname[namekey(nodes[companies[cid]][1])].add(cid)
+        old = re.search(r"\(formerly ([^,)]+)", nodes[companies[cid]][1])  # owner lists still print the old name: "Canadian Phosphate Limited (formerly Fertoz Limited)"
+        if old:
+            byname[namekey(old[1])].add(cid)
     renamed = 0
     cur.execute("""SELECT o.project_id, o.company_id, o.owner_name, o.share_pct::float, o.as_of_year, d.title FROM core.project_ownership o
                    LEFT JOIN docs.documents d ON d.document_id = o.source_document_id WHERE o.is_active""")
