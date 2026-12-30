@@ -497,12 +497,12 @@
  },
  {
   "jurisdiction": "United States",
-  "list": "DOE 2023 Critical Materials List - critical materials for energy",
-  "year": 2023,
-  "document_id": 612,
+  "list": "DOE 2023 Critical Materials List - critical materials for energy, as amended (metallurgical coal May 2025, helium October 2026)",
+  "year": 2026,
+  "document_id": 1099,
   "page": 1,
   "complete": true,
-  "derivation": "Doc 612 (Federal Register 88 FR 51792, 4 Aug 2023) chunk 0, p.1: 'Critical materials for energy: aluminum, cobalt, copper*, ... silicon*, and silicon carbide*.' 18 items.",
+  "derivation": "Doc 1099 (Federal Register 91 FR 67558, 27 Oct 2026, 'Critical Material List; Addition of Helium') restates the list in full: 20 items. Before that: doc 612 (88 FR 51792, 4 Aug 2023), 18 items; metallurgical coal was added in May 2025 and helium in October 2026.",
   "members": [
    {
     "as_published": "aluminum",
@@ -579,10 +579,18 @@
    {
     "as_published": "silicon carbide*",
     "key": "silicon_carbide"
+   },
+   {
+    "as_published": "helium",
+    "key": "helium"
+   },
+   {
+    "as_published": "metallurgical grade coal for steelmaking",
+    "key": "coking_coal"
    }
   ],
   "notes": "* = 'materials not designated as critical minerals by the Secretary of [the Interior]' (copper, electrical steel, silicon, silicon carbide). The full DOE Critical Materials List = these 18 critical materials for energy + all 50 minerals on the USGS 2022 list (separate object above). A separate 'near-critical' list is NOT stated in the notice text; doc 141 only mentions some materials being 'near critical (yellow) in the medium term' in a figure caption. Uranium met the threshold but was excluded as a fuel mineral.",
-  "member_count": 18
+  "member_count": 20
  },
  {
   "jurisdiction": "EU",
