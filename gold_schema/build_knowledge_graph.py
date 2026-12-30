@@ -142,6 +142,8 @@ def main():
     new_src = {o["name"]: o["hq_source"] or "" for o in json.load(open(os.path.join(HERE, "data", "new_parents_20261229.json"), encoding="utf-8"))["owners"]}
     cur.execute("SELECT company_id, name FROM core.companies WHERE created_by = 'new_parents_20261229'")
     for i, nm in cur.fetchall(): (gleif_hq if new_src[nm].startswith("GLEIF") else web_hq).add(i)
+    cur.execute("SELECT company_id FROM core.companies WHERE created_by = 'vedanta_group_20261229'")  # link_vedanta_group_20261229.py: all four checked against GLEIF
+    gleif_hq |= {r[0] for r in cur.fetchall()}
     cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id, c.modified_by = 'gleif_companies_20261229' FROM core.companies c WHERE c.is_active""")
     for cid, name, tk, ex, ctype, stage, hq, gleif in cur.fetchall():
         det = ", ".join(x for x in [f"{ex}:{tk}" if tk and ex else tk, ctype, stage] if x)
