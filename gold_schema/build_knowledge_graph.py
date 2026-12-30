@@ -133,12 +133,16 @@ def main():
     jiso = {a: b for a, b in cur.fetchall() if b}
 
     # ---- companies ------------------------------------------------------------------------------------------------------------------------
-    cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id, c.modified_by = 'gleif_companies_20261229' FROM core.companies c WHERE c.is_active""")
     companies = {}
     # load_company_details_20261229.py re-tagged modified_by: its backup says which head offices it added (none before) and which were GLEIF's
     prior = {r[0]: r for r in json.load(open(os.path.join(HERE, "data", "company_details_before_20261229.json"), encoding="utf-8"))}
     web_hq = {i for i, r in prior.items() if r[1] is None}
-    gleif_hq = {i for i, r in prior.items() if r[1] is not None and r[3] == "gleif_companies_20261229"}
+    gleif_hq = {r[0] for r in json.load(open(os.path.join(HERE, "data", "gleif_companies_before_20261229.json"), encoding="utf-8"))}
+    # owners added by load_new_parents_20261229.py: the list says where each country came from
+    new_src = {o["name"]: o["hq_source"] or "" for o in json.load(open(os.path.join(HERE, "data", "new_parents_20261229.json"), encoding="utf-8"))["owners"]}
+    cur.execute("SELECT company_id, name FROM core.companies WHERE created_by = 'new_parents_20261229'")
+    for i, nm in cur.fetchall(): (gleif_hq if new_src[nm].startswith("GLEIF") else web_hq).add(i)
+    cur.execute("""SELECT c.company_id, c.name, c.ticker, c.exchange, c.company_type, c.stage, c.hq_jurisdiction_id, c.modified_by = 'gleif_companies_20261229' FROM core.companies c WHERE c.is_active""")
     for cid, name, tk, ex, ctype, stage, hq, gleif in cur.fetchall():
         det = ", ".join(x for x in [f"{ex}:{tk}" if tk and ex else tk, ctype, stage] if x)
         companies[cid] = node(f"company:{cid}", "company", name, det or None)
@@ -182,6 +186,8 @@ def main():
             continue
         if cid not in companies and oname:
             fit = byname.get(namekey(oname), set()) if len(namekey(oname)) >= 3 else set()
+            if len(fit) > 1:  # Talga AB beside Talga Group Ltd: the full name decides
+                fit = {k for k in fit if nodes[companies[k]][1].lower() == oname.strip().lower()}
             if len(fit) == 1:
                 cid = next(iter(fit)); renamed += 1
         src = companies.get(cid) or node(f"company:x_{slug(oname or 'unknown')}", "company", oname or "Unknown owner", "named owner, not in the company table")

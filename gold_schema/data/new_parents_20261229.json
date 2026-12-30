@@ -1,0 +1,358 @@
+{
+ "owners": [
+  {
+   "name": "Eldorado Gold Corporation",
+   "short_name": "Eldorado Gold",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CA",
+   "lei": "5493004PWQ01YDD1IH62",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    547,
+    385
+   ]
+  },
+  {
+   "name": "Vedanta Limited",
+   "short_name": "Vedanta",
+   "ticker": null,
+   "exchange": null,
+   "hq": "IN",
+   "lei": "335800XDKX9KB5EMCO07",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    976
+   ]
+  },
+  {
+   "name": "Norsk Hydro ASA",
+   "short_name": "Norsk Hydro",
+   "ticker": null,
+   "exchange": null,
+   "hq": "NO",
+   "lei": "549300N1SDN71ZZ8BO45",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    430
+   ]
+  },
+  {
+   "name": "China Minmetals Corporation",
+   "short_name": "China Minmetals",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CN",
+   "lei": "3003002ULBI4T3DT7Z09",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    625
+   ]
+  },
+  {
+   "name": "PT Mineral Industri Indonesia (Persero)",
+   "short_name": "MIND ID",
+   "ticker": null,
+   "exchange": null,
+   "hq": "ID",
+   "lei": "254900DZRM5FOGM5Z966",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    948
+   ]
+  },
+  {
+   "name": "PT Harita Jayaraya",
+   "short_name": "Harita Jayaraya",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": null,
+   "hq_source": null,
+   "subs": [
+    711
+   ]
+  },
+  {
+   "name": "K+S Aktiengesellschaft",
+   "short_name": "K+S",
+   "ticker": null,
+   "exchange": null,
+   "hq": "DE",
+   "lei": "529900YURAYD4IJX2J91",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    564
+   ]
+  },
+  {
+   "name": "Arverne Group",
+   "short_name": "Arverne",
+   "ticker": "ARVEN",
+   "exchange": "Euronext Paris",
+   "hq": "FR",
+   "lei": "894500FOM6WHY0KFW309",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    400
+   ]
+  },
+  {
+   "name": "ČEZ, a. s.",
+   "short_name": "CEZ",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CZ",
+   "lei": "529900S5R9YHJHYKKG94",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    382
+   ]
+  },
+  {
+   "name": "Finnish Minerals Group",
+   "short_name": "Finnish Minerals Group",
+   "ticker": null,
+   "exchange": null,
+   "hq": "FI",
+   "lei": "743700Z87EC2F8X13F78",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    433,
+    439
+   ]
+  },
+  {
+   "name": "Fortum Corporation",
+   "short_name": "Fortum",
+   "ticker": null,
+   "exchange": null,
+   "hq": "FI",
+   "lei": "635400IUIZZIUJSAMF76",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    380
+   ]
+  },
+  {
+   "name": "Talga Group Ltd",
+   "short_name": "Talga",
+   "ticker": "TLG",
+   "exchange": "ASX",
+   "hq": "AU",
+   "lei": null,
+   "hq_source": "https://talgagroup.eu-central-1.linodeobjects.com/app/uploads/2026/01/27083617/3015212.pdf",
+   "subs": [
+    437
+   ]
+  },
+  {
+   "name": "Vulcan Energy Resources Limited",
+   "short_name": "Vulcan Energy",
+   "ticker": "VUL",
+   "exchange": "ASX",
+   "hq": "AU",
+   "lei": "8945006OYFHQ9HE4XE54",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    446
+   ]
+  },
+  {
+   "name": "Cerrado Gold Inc.",
+   "short_name": "Cerrado Gold",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CA",
+   "lei": "894500IFS3UGZI0IA341",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    490
+   ]
+  },
+  {
+   "name": "Contango Silver & Gold Inc.",
+   "short_name": "Contango",
+   "ticker": "CTGO",
+   "exchange": "NYSE American",
+   "hq": "US",
+   "lei": null,
+   "hq_source": "https://contangoore.com/wp-content/uploads/2026/05/CTGO-10Q-20260331.pdf",
+   "subs": [
+    599
+   ]
+  },
+  {
+   "name": "Global Panduro, S.L.U.",
+   "short_name": "Global Panduro",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": null,
+   "hq_source": null,
+   "subs": [
+    367
+   ]
+  },
+  {
+   "name": "Refratechnik Holding GmbH",
+   "short_name": "Refratechnik",
+   "ticker": null,
+   "exchange": null,
+   "hq": "DE",
+   "lei": "5299008ED5FJ2IF3HY27",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    576
+   ]
+  },
+  {
+   "name": "Investissement Québec",
+   "short_name": "Investissement Québec",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CA",
+   "lei": "549300Y05XPK1DCY9J61",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    476
+   ]
+  },
+  {
+   "name": "Breca Minería S.A.C.",
+   "short_name": "Breca Minería",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": null,
+   "hq_source": null,
+   "subs": [
+    949
+   ]
+  },
+  {
+   "name": "MACH Metals Australia Pty Ltd",
+   "short_name": "MACH Metals",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": null,
+   "hq_source": null,
+   "subs": [
+    790
+   ]
+  },
+  {
+   "name": "New JRV Topco Holdings LLC",
+   "short_name": "New JRV Topco",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": null,
+   "hq_source": null,
+   "subs": [
+    393,
+    394
+   ]
+  },
+  {
+   "name": "CD Capital Natural Resources Fund III L.P.",
+   "short_name": "CD Capital Fund III",
+   "ticker": null,
+   "exchange": null,
+   "hq": null,
+   "lei": "549300WJRUGL3F4JS358",
+   "hq_source": null,
+   "subs": [
+    436
+   ]
+  },
+  {
+   "name": "Tattarang Pty Ltd",
+   "short_name": "Tattarang",
+   "ticker": null,
+   "exchange": null,
+   "hq": "AU",
+   "lei": "25490027KVVLUAFM3C88",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    524
+   ]
+  },
+  {
+   "name": "Idemitsu Australia Pty Ltd",
+   "short_name": "Idemitsu Australia",
+   "ticker": null,
+   "exchange": null,
+   "hq": "AU",
+   "lei": "54930078SFT0HYIA5F89",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    333
+   ]
+  },
+  {
+   "name": "International Resources Holding",
+   "short_name": "IRH",
+   "ticker": null,
+   "exchange": null,
+   "hq": "AE",
+   "lei": null,
+   "hq_source": "https://www.newswire.ca/news-releases/international-resources-holding-completes-acquisition-of-majority-stake-in-alphamin-resources-corp--816729572.html",
+   "subs": [
+    940
+   ]
+  },
+  {
+   "name": "AirLife Gases Limited",
+   "short_name": "AirLife Gases",
+   "ticker": null,
+   "exchange": null,
+   "hq": "IN",
+   "lei": "335800PFEUJ39LEQOY76",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    574
+   ]
+  },
+  {
+   "name": "Yankuang Energy Group Company Limited",
+   "short_name": "Yankuang Energy",
+   "ticker": null,
+   "exchange": null,
+   "hq": "CN",
+   "lei": "3003005N7A6HYZ4Z0K39",
+   "hq_source": "GLEIF LEI record, 29 Dec 2026",
+   "subs": [
+    556
+   ]
+  }
+ ],
+ "short_names": [
+  [
+   380,
+   "Fortum",
+   "Fortum Battery Recycling"
+  ],
+  [
+   393,
+   "Jervois",
+   "Jervois Brasil"
+  ],
+  [
+   394,
+   "Jervois",
+   "Jervois Finland"
+  ],
+  [
+   437,
+   "Talga",
+   "Talga AB"
+  ],
+  [
+   446,
+   "Vulcan Energy",
+   "Vulcan Energie Ressourcen"
+  ]
+ ]
+}
