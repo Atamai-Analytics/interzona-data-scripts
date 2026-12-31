@@ -1,0 +1,74 @@
+{
+ "about": "Company sales agreed or under way but not finished. monthly_refresh.py lists every entry without an outcome (section 4b). After checking one, update stage, source and last_checked; when it is settled, put the result and date in outcome and update the project's owner and note in the database.",
+ "sales": [
+  {
+   "name": "Nachu graphite (Tanzania)",
+   "projects": [
+    3804
+   ],
+   "seller": "Ryzon Materials (formerly Magnis Energy)",
+   "buyer": "Sow Good (Nasdaq: SOWG)",
+   "stage": "Sale agreed April 2026; on 2 December 2026 one Tanzanian consent was still missing",
+   "look_for": "closing of the sale, or the deal ending",
+   "source": "https://www.globenewswire.com/news-release/2026/12/02/3413824/0/en/sow-good-provides-update-on-nachu-graphite-acquisition.html",
+   "last_checked": "2026-12-30",
+   "outcome": null
+  },
+  {
+   "name": "Karibib lithium (Namibia)",
+   "projects": [
+    3848
+   ],
+   "sites": [
+    "Rubicon",
+    "Helikon Mine"
+   ],
+   "seller": "Lepidico (in liquidation)",
+   "buyer": "African Critical Elements",
+   "stage": "Approved by Namibia's competition authority in October 2026",
+   "look_for": "closing of the sale; then the owner of the project and of the Rubicon and Helikon sites",
+   "source": "https://www.namibian.com.na/karibib-lithium-project-sale-gets-greenlight/",
+   "last_checked": "2026-12-30",
+   "outcome": null
+  },
+  {
+   "name": "Northvolt Revolt battery recycling (Sweden, NorthCYCLE)",
+   "projects": [
+    292
+   ],
+   "seller": "Northvolt bankruptcy estate",
+   "buyer": "Lyten",
+   "stage": "Purchase agreed 13 March 2026",
+   "look_for": "closing of the sale; then the owner of NorthCYCLE and of Northvolt Revolt AB",
+   "source": "https://lyten.com/2026/03/13/lyten-to-acquire-northvolt-revolt-battery-recycling-plant/",
+   "last_checked": "2026-12-30",
+   "outcome": null
+  },
+  {
+   "name": "Baffinland, Mary River iron ore (Canada)",
+   "projects": [
+    3549
+   ],
+   "seller": "Baffinland Iron Mines (creditor protection since 15 May 2026)",
+   "buyer": null,
+   "stage": "Mine running while a sale led by the court-appointed officers was being prepared (October 2026)",
+   "look_for": "a named buyer, court approval, closing, or the mine stopping",
+   "source": "https://www.cbc.ca/news/canada/north/judge-orders-court-appointed-officers-to-lead-sale-of-baffinland-s-assets-9.7384037",
+   "last_checked": "2026-12-30",
+   "outcome": null
+  },
+  {
+   "name": "Western Potash, Milestone (Canada)",
+   "projects": [
+    3440
+   ],
+   "seller": "Western Potash (creditor protection since 21 August 2026; the parent, Western Resources, is not)",
+   "buyer": null,
+   "stage": "Court-approved sale process under way",
+   "look_for": "a named buyer, court approval, closing, or the process ending without a sale",
+   "source": "https://cfcanada.fticonsulting.com/WesternPotashCorporation/",
+   "last_checked": "2026-12-30",
+   "outcome": null
+  }
+ ]
+}

@@ -15,6 +15,8 @@ What it does, in order, and writes a short report to D:\\CriticalMineralsDB\\Doc
      and documents appear at /tools/graph. The builder refuses to write if the graph would shrink by more than 10%.
   4. Review queue: the 25 project / occurrence statuses most worth re-checking this month (moving statuses, highest-profile first,
      least recently touched first). Mark one as checked by updating its status or modified_date; it then drops to the back of the queue.
+  4b. Unfinished company sales (data/sale_watch.json): lists each open sale with what to look for, a link and when it was last checked.
+     It is a reminder, not an automatic search: someone (or Claude, when asked) has to check them and update the file.
   5. Follow-ups: outreach rows whose next-action date has passed (Documents\\Outreach\\Outreach_Tracker_*.xlsx).
   6. Optional (--gate): runs the 40-question pre-deploy gate against the live app.
 Usage:
@@ -22,7 +24,7 @@ Usage:
   python monthly_refresh.py --run      apply steps 1-3c and write the report
   python monthly_refresh.py --run --gate   also run the gate (about 10 minutes, uses model credits)
 """
-import datetime, glob, os, re, subprocess, sys, io
+import datetime, glob, json, os, re, subprocess, sys, io
 import psycopg2
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
@@ -202,6 +204,20 @@ report.append("| Kind | Id | Name | Country | Status | Last touched |\n|---|---|
 for k, i, n, c, s, t, _ in rows:
     report.append(f"| {k} | {i} | {n} | {c} | {s} | {t} |")
 report.append("\nCheck each against the company's latest announcement; update the status (and comments with the source and date) where it has changed.")
+
+# ---- 4b. unfinished company sales ---------------------------------------------------------------------------------------------------
+report.append("\n## 4b. Unfinished company sales to check")
+try:
+    sales = [x for x in json.load(open(os.path.join(HERE, "data", "sale_watch.json"), encoding="utf-8"))["sales"] if not x.get("outcome")]
+    for x in sales:
+        cur.execute("SELECT p.name, p.status, coalesce(c.name, 'no owner recorded') FROM core.projects p LEFT JOIN core.companies c USING (company_id) WHERE p.project_id = ANY(%s) AND p.is_active", (x["projects"],))
+        held = "; ".join(f"{n} - {st}, owner {ow}" for n, st, ow in cur.fetchall()) or "PROJECT NOT FOUND, fix data/sale_watch.json"
+        days = (TODAY - datetime.date.fromisoformat(x["last_checked"])).days
+        report.append(f"- **{x['name']}**: {x['seller']} -> {x['buyer'] or 'no buyer named yet'}. {x['stage']}. Look for: {x['look_for']}. Last checked {x['last_checked']} ({days} days ago). In the database: {held}. [Last source]({x['source']})")
+    if sales: todo.append(f"{len(sales)} unfinished company sales to check (section 4b): {'; '.join(x['name'].split(' (')[0] for x in sales)}. Ask Claude to \"check the sale watch list\".")
+    else: report.append("- None open.")
+except Exception as e:
+    admin.rollback(); report.append(f"- ERROR: {e}"); todo.append("The sale watch list could not be read - see section 4b.")
 
 # ---- 5. follow-ups ------------------------------------------------------------------------------------------------------------------
 report.append("\n## 5. Outreach follow-ups due")
