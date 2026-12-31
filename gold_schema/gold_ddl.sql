@@ -420,8 +420,14 @@ CREATE TABLE geochem.analytes (
     created_by                                                                                                             varchar(100) NOT NULL DEFAULT current_user,
     created_date                                                                                                             timestamptz NOT NULL DEFAULT now(),
     modified_by                                                                                                              varchar(100),
-    modified_date                                                                                                             timestamptz
+    modified_date                                                                                                             timestamptz,
+    -- added 2026-12-31 by add_analyte_limits_20261231.py (values come from result_limits.py)
+    impossible_above_pct numeric,
+    unusual_above_pct numeric,
+    limit_basis varchar(300)
 );
+COMMENT ON COLUMN geochem.analytes.impossible_above_pct IS 'In percent. A result above this cannot be real (richest natural mineral + 3 % assay tolerance): kept, marked SUSPECT, not used in statistics';
+COMMENT ON COLUMN geochem.analytes.unusual_above_pct IS 'In percent. A result above this is beyond normal ore grade: still used, but listed for review (real ore, or a unit or element label error)';
 CREATE INDEX idx_analytes_element_symbol ON geochem.analytes(element_symbol);
 CREATE INDEX idx_analytes_critical ON geochem.analytes(is_critical_mineral) WHERE is_critical_mineral;
 
