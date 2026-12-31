@@ -4,13 +4,15 @@ nsw     NSW GSNSW, ALS ME-MS61 (package 200): titanium and thallium swapped. Whe
 cdogs   NRCan CDoGS method 1084 (package 2286, 'LOI_450'): 'Al' is loss on ignition (correlation 0.996 with LOI at 500 C in the same samples) -> analyte LOI.
 sarig   SARIG FA2 fire assay (package 3635): Pd and Pt labelled ppm with limit '<1' are ppb -> unit ppb, for '<' limits and values of 1 or more, except in samples whose other
         platinum-group result has a limit below 1 ppm (a real ppm method). Package 3633: Pd of 100,000 ppb or more, all round numbers -> SUSPECT (true value unknown).
+sarig2  Second SARIG group, found when checking the first. Package 3634, method AR/ICPES: Pd labelled ppm (limit '<10') is ppb; Pt of the same samples and method is in ppb.
+        Package 3633, method FA/MS: Pd of exactly 50,000 ppb (75), same round-number fault as the 700 above -> SUSPECT.
 sweden  SGU lithogeochemistry: results with a '>' sign counted as measurements -> ABOVE_UDL.
-Usage: python -X utf8 fix_label_errors_20261231.py nsw|cdogs|sarig|sweden [--apply | --undo FILE.csv]     without --apply: practice, rolled back
+Usage: python -X utf8 fix_label_errors_20261231.py nsw|cdogs|sarig|sarig2|sweden [--apply | --undo FILE.csv]     without --apply: practice, rolled back
 Afterwards: python build_chem_wide.py <SOURCE_SYSTEM>"""
 import sys, os, csv, time
 from load_gbase_grids_20261222 import connect
 W = sys.argv[1]; APPLY = "--apply" in sys.argv; HERE = os.path.dirname(os.path.abspath(__file__)); t0 = time.time()
-SRC = {"nsw": "AUSTRALIA_NSW_GSNSW", "cdogs": "CANADA_NRCAN_CDOGS", "sarig": "AUSTRALIA_SA_SARIG", "sweden": "SWEDEN_SGU_LITHOGEOCHEMISTRY"}[W]
+SRC = {"nsw": "AUSTRALIA_NSW_GSNSW", "cdogs": "CANADA_NRCAN_CDOGS", "sarig": "AUSTRALIA_SA_SARIG", "sarig2": "AUSTRALIA_SA_SARIG", "sweden": "SWEDEN_SGU_LITHOGEOCHEMISTRY"}[W]
 R, K = f"geochem.analytical_results_{SRC.lower()}", f"geochem.result_classifications_{SRC.lower()}"
 g, c = connect(); c.execute("SET statement_timeout = '110s'" if not APPLY else "SET statement_timeout = 0"); c.execute("SET lock_timeout = '15s'")
 if "--undo" in sys.argv:
@@ -50,6 +52,13 @@ elif W == "sarig":
     y = rows("r.package_id = 3633 AND r.unit_code = 'ppb' AND r.value >= 100000 AND k.use_in_statistics AND r.analyte_name = %s", (AN["Pd"][1],)); print("round values:", sum(r[4] % 100000 == 0 for r in y), "of", len(y))
     save(W, x + y); ids = [r[0] for r in x + y]; show("BEFORE", ids)
     relabel(x, NOTE + "unit label ppm in the source, values and '<1' limit are ppb", unit="ppb"); status(y, "SUSPECT", False)
+elif W == "sarig2":
+    x = rows("r.package_id = 3634 AND r.unit_code = 'ppm' AND r.result_comment LIKE 'SARIG method AR/ICPES:%%' AND r.analyte_name = %s", (AN["Pd"][1],))
+    c.execute(f"SELECT count(DISTINCT sample_id) FROM {R} WHERE is_active AND package_id = 3634 AND analyte_name = %s AND unit_code = 'ppb' AND result_comment LIKE 'SARIG method AR/ICPES:%%' AND sample_id = ANY(%s)", (AN["Pt"][1], [r[1] for r in x]))
+    n = c.fetchone()[0]; print(f"{len(x):,} Pd results, {n:,} samples with Pt in ppb by the same method"); assert len(x) == n == 8497 and min(r[4] for r in x) >= 10
+    y = rows("r.package_id = 3633 AND r.unit_code = 'ppb' AND r.value = 50000 AND r.result_comment LIKE 'SARIG method FA/MS:%%' AND k.use_in_statistics AND r.analyte_name = %s", (AN["Pd"][1],)); assert len(y) == 75, len(y)
+    save(W, x + y); ids = [r[0] for r in x + y]; show("BEFORE", ids)
+    relabel(x, NOTE + "unit label ppm in the source, values and '<10' limit are ppb (Pt of the same samples is in ppb)", unit="ppb"); status(y, "SUSPECT", False)
 else:
     x = rows("r.qualifier_code = '>' AND k.use_in_statistics"); save(W, x); ids = [r[0] for r in x]; show("BEFORE", ids); status(x, "ABOVE_UDL", False)
 show("AFTER", ids)
