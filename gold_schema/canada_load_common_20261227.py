@@ -19,9 +19,8 @@ def status(q, suspect):
 
 def limits(c):
     """physical maximum of each analyte in percent, from the analyte dictionary"""
-    c.execute("SELECT analyte_code, plausible_max_value, plausible_max_unit FROM geochem.analytes WHERE plausible_max_value IS NOT NULL")
-    f = {"%": 1, "ppm": 1e-4, "ppb": 1e-7}
-    return {a: float(v) * f[u] for a, v, u in c.fetchall() if u in f}
+    c.execute("SELECT analyte_code, impossible_above_pct FROM geochem.analytes WHERE impossible_above_pct IS NOT NULL")
+    return {a: float(v) for a, v in c.fetchall()}
 
 
 def report(c, S):
@@ -99,6 +98,8 @@ def load(c, S, note):
     c.execute(f"UPDATE geochem.analytical_results_{S.part} SET source_result_id = NULL")
     c.execute("INSERT INTO geochem.classification_batches (source_system, classified_by, first_classified_at, last_classified_at, n_rows, note) VALUES (%s,%s,now(),now(),%s,%s)",
               (S.src, "rule_" + S.tag, len(S.results), note))
+    from result_limits import screen
+    screen(c, S.src, getattr(S, "over", None))     # impossible -> SUSPECT; unusual -> printed for review
 
 
 def credit(c, tag, src, publisher, dataset, licence, url, text, stat, caveats, evidence):

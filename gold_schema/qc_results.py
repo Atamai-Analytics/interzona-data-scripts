@@ -2,8 +2,8 @@
 check on that source's drilling.intercepts.
 
 Rules (values are never changed, only the classification or is_active):
-  1. IMPOSSIBLE -> result_status SUSPECT: % above 100 (oxide total 'Sum' above 110), ppm above 1,000,000, an element at >= 99 % of the sample, or an
-     element or oxide above geochem.analytes.plausible_max_value (except Au, Ag, PGE and Zr: bonanza gold, PGE concentrates, zircon sands).
+  1. SHARED LIMITS CHECK (result_limits.screen): above geochem.analytes.impossible_above_pct -> SUSPECT; '<' or '>' results still used in statistics ->
+     BELOW_DL_QUALIFIED / ABOVE_UDL; above unusual_above_pct -> listed for review only (qc_<source>_unusual_*.csv).
   2. EXACT DUPLICATE -> is_active = false on all but the first: same sample, analyte, package, value, qualifier, report number and analysis date.
   3. VALUE BELOW ITS OWN DETECTION LIMIT -> BELOW_DL_PROBABLE (not used in statistics, dl_value = the reported limit).
   4. LOW OXIDE TOTAL -> the 'Sum' result only is SUSPECT when a whole-rock total is below 90 %.
@@ -16,8 +16,8 @@ Every rule writes the affected ids to qc_<source>_<rule>_<timestamp>.csv (rollba
   result_status = 'DETECTED', use_in_statistics = true, dl_value = NULL, dl_source = NULL for the listed ids.
 Rebuild the wide rows afterwards: python build_chem_wide.py <source>
 Usage: python qc_results.py <SOURCE_SYSTEM> [--dry] [--max U=880000,U3O8=1000000]
-  --max replaces plausible_max_value (in ppm) for the listed analytes in rules 1 and 5, for this run only - for a source whose samples are ore by
-  design (e.g. Athabasca drill core through uranium ore, where 1 % U is not an error but the dictionary's regional-survey ceiling would call it one).
+  --max raises the 'unusual' limit (in ppm) for the listed analytes, for this run only - for a source whose samples are ore by design (e.g. Athabasca
+  drill core through uranium ore).
 """
 import os, sys, csv, datetime
 import psycopg2
@@ -43,9 +43,8 @@ if "--max" in sys.argv:
     for part in sys.argv[sys.argv.index("--max") + 1].split(","):
         k, v = part.split("="); OVERRIDE[k.strip()] = float(v)
     print("plausible-max overrides for this run (ppm):", OVERRIDE, flush=True)
-# the ceiling in ppm: the per-run override if given, else the dictionary value
-CEIL = ("CASE a.analyte_code " + " ".join(f"WHEN '{k}' THEN {v}" for k, v in OVERRIDE.items())
-        + " ELSE a.plausible_max_value * " + PPM.format(u="a.plausible_max_unit") + " END") if OVERRIDE else "a.plausible_max_value * " + PPM.format(u="a.plausible_max_unit")
+# the ceiling in ppm for rule 5
+CEIL = "a.impossible_above_pct * 10000"
 
 
 def save(rule, sql):
@@ -57,16 +56,13 @@ def save(rule, sql):
     return [r[0] for r in rows], path
 
 
-# 1. impossible
-ids, path = save("impossible", f"""
-SELECT r.result_id, a.analyte_code, r.unit_code, r.value FROM {R} r JOIN geochem.analytes a USING (analyte_id) JOIN {K} k USING (result_id)
-WHERE r.is_active AND k.result_status = 'DETECTED' AND (
-  (r.unit_code = '%' AND r.value > CASE WHEN a.analyte_code = 'Sum' THEN 110 ELSE 100 END) OR (r.unit_code = 'ppm' AND r.value > 1000000)
-  OR (a.is_element AND r.value * {PPM.format(u='r.unit_code')} >= 990000)
-  OR ((a.is_element OR a.is_oxide) AND a.plausible_max_value IS NOT NULL AND a.analyte_code NOT IN {PRECIOUS[:-1]},'Zr')
-      AND r.value * {PPM.format(u='r.unit_code')} > {CEIL}))""")
-c.execute("UPDATE geochem.result_classifications SET result_status = 'SUSPECT', use_in_statistics = false WHERE source_system = %s AND result_id = ANY(%s)", (SRC, ids))
-print("1 impossible -> SUSPECT:", c.rowcount, path, flush=True)
+# 1. impossible, unusual and signed results: the shared check
+sys.path.insert(0, HERE)
+from result_limits import screen
+found = screen(c, SRC, {k: v / 1e4 for k, v in OVERRIDE.items()})
+for rule, head, rows in (("signed", ["result_id"], [(x,) for x in found["signed"]]), ("impossible", ["result_id"], [(x,) for x in found["impossible"]]),
+                         ("unusual", ["result_id", "analyte", "unit", "package_id", "value"], found["unusual"])):
+    with open(os.path.join(HERE, f"qc_{P}_{rule}_{STAMP}.csv"), "w", newline="", encoding="utf-8") as f: w = csv.writer(f); w.writerow(head); w.writerows(rows)
 
 # 2. exact duplicates
 ids, path = save("duplicate", f"""
@@ -96,9 +92,9 @@ ids, path = save("intercept_impossible", f"""
 SELECT i.intercept_id, a.analyte_code, i.unit_code, i.grade FROM drilling.intercepts i JOIN geochem.analytes a USING (analyte_id)
 WHERE i.source_system = '{SRC}' AND i.is_active AND i.grade IS NOT NULL AND (
   (i.unit_code = '%' AND i.grade > 100) OR (i.unit_code = 'ppm' AND i.grade > 1000000)
-  OR (a.is_element AND i.grade * {PPM.format(u='i.unit_code')} >= 990000)
+  OR (a.is_element AND a.analyte_code NOT IN ('C','S') AND i.grade * {PPM.format(u='i.unit_code')} >= 990000)
   OR (a.analyte_code IN {PRECIOUS} AND i.grade * {PPM.format(u='i.unit_code')} > 50000)
-  OR ((a.is_element OR a.is_oxide) AND a.plausible_max_value IS NOT NULL AND a.analyte_code NOT IN {PRECIOUS[:-1]},'Zr')
+  OR ((a.is_element OR a.is_oxide) AND a.impossible_above_pct IS NOT NULL AND a.analyte_code NOT IN {PRECIOUS}
       AND i.grade * {PPM.format(u='i.unit_code')} > {CEIL}))""")
 c.execute("""UPDATE drilling.intercepts SET is_active = false,
                comments = concat_ws('; ', comments, 'QC: grade physically implausible (likely a unit or element error in the source); not used')
