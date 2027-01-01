@@ -11,6 +11,9 @@ What it does, in order, and writes a short report to D:\\CriticalMineralsDB\\Doc
      https://ucdp.uu.se/downloads/candidateged/, CC BY 4.0) into D:\\CriticalMineralsDB\\Global\\UCDP_candidate_monthly and adds it with
      load_ucdp_ged_20261214.py --add-candidate (rebuilds core.conflict_proximity), then build_conflict_exposure.py. UCDP publishes month M some weeks into M+1, so the
      6th-of-month run usually picks up the month before last. The annual GED release (usually June) needs a full reload by hand.
+  3d. US imports: asks the Census Bureau for a new month of critical-mineral imports and, if it is out, reloads the previous and current year
+     (update_us_imports.py; needs CENSUS_API_KEY in .env). The Census publishes month M about five weeks after it ends, so the 6th-of-month run may
+     pick it up a month late.
   3c. Knowledge graph: rebuilds markets.kg_nodes / kg_edges and the document side tables (build_knowledge_graph.py) so new projects, owners
      and documents appear at /tools/graph. The builder refuses to write if the graph would shrink by more than 10%.
   4. Review queue: the 25 project / occurrence statuses most worth re-checking this month (moving statuses, highest-profile first,
@@ -180,6 +183,16 @@ admin.commit()
 code, out = run([PY, "build_knowledge_graph.py"] + ([] if RUN else ["--dry"]), HERE, timeout=900)
 report.append(f"- build_knowledge_graph.py exit {code}: " + " | ".join([l for l in out.splitlines() if l.strip()][-6:]))
 if code != 0: todo.append("Knowledge graph rebuild failed or was refused - see section 3c.")
+
+# ---- 3d. US imports (Census Bureau) ---------------------------------------------------------------------------------------------------
+report.append("\n## 3d. US imports of critical minerals (Census Bureau)")
+try:
+    code, out = run([PY, "update_us_imports.py"] + (["--run"] if RUN else []), HERE, timeout=3600)
+    report.append(f"- update_us_imports.py exit {code}: " + " | ".join([l for l in out.splitlines() if l.strip() and not re.search(r": \d+ rows$", l)][-6:]))
+    if "CHECK:" in out or "check, unusual value" in out: todo.append("Look at the US import warnings in section 3d.")
+    if code != 0: todo.append("US import update failed or was refused - see section 3d. Nothing was changed; if the Census site was down, run update_us_imports.py --run later.")
+except Exception as e:
+    report.append(f"- ERROR: {e}"); todo.append("US import update did not finish - see section 3d.")
 
 # ---- 4. review queue ----------------------------------------------------------------------------------------------------------------
 report.append("\n## 4. Status review queue (25 to re-check this month)")
