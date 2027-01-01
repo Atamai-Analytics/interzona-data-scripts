@@ -1,0 +1,3787 @@
+{
+ "companies": {
+  "laramide": [
+   "Laramide Resources Ltd.",
+   "Laramide",
+   "LAM",
+   "TSX / ASX",
+   796,
+   "Explorer/Developer"
+  ],
+  "isoenergy": [
+   "IsoEnergy Ltd.",
+   "IsoEnergy",
+   "ISO",
+   "TSX",
+   796,
+   "Explorer/Developer"
+  ],
+  "alligator": [
+   "Alligator Energy Ltd",
+   "Alligator Energy",
+   "AGE",
+   "ASX",
+   771,
+   "Explorer/Developer"
+  ],
+  "bannerman": [
+   "Bannerman Energy Ltd",
+   "Bannerman",
+   "BMN",
+   "ASX",
+   771,
+   "Explorer/Developer"
+  ],
+  "globalatomic": [
+   "Global Atomic Corporation",
+   "Global Atomic",
+   "GLO",
+   "TSX",
+   796,
+   "Explorer/Developer"
+  ],
+  "urenergy": [
+   "Ur-Energy Inc.",
+   "Ur-Energy",
+   "URG",
+   "NYSE American / TSX (URE)",
+   990,
+   "Producer"
+  ]
+ },
+ "ownfix": [
+  [
+   3547,
+   550,
+   100
+  ],
+  [
+   3548,
+   554,
+   74.83
+  ],
+  [
+   3549,
+   553,
+   25.17
+  ],
+  [
+   3553,
+   553,
+   95
+  ],
+  [
+   3556,
+   559,
+   100
+  ]
+ ],
+ "docs": [
+  {
+   "file": "McArthurRiver_TR_NI43101_20260930.pdf",
+   "title": "Cameco - McArthur River Operation (NI 43-101 technical report, 2026) - Interzona summary (own words)",
+   "dtype": "NI 43-101 technical report (summary)",
+   "srctype": "NI 43-101 technical report (operating mine)",
+   "pdate": "2026-11-04",
+   "text": "McArthur River is an operating underground uranium mine in northern Saskatchewan, Canada, about 620 km north of Saskatoon (p11). Cameco runs it and holds 69.805%; Orano Canada has the other 30.195% (p11). Mining started in 1999. It was stopped in 2018 because uranium prices were weak and restarted in November 2022 (p10). About 386 million lb of U3O8 has been mined so far (p10).\n\nThe ore lies 500 to 640 m deep beside water-bearing sandstone at high pressure (p12), so the ground is frozen and grouted before mining. Two methods are in use, raisebore mining and blasthole stoping, and most ore now comes from the second (p15). Zone 1 began producing in June 2026 and Zone 4 South is due in late 2029 (p15).\n\nProven and probable reserves are 2.53 million t at 6.21% U3O8, holding 345.8 million lb on a 100% basis, of which Cameco's share is 241.4 million lb (p14). Zone B (101.5 million lb) and Zone 4 (66.2 million lb) are the biggest proven zones (p85). Resources outside the reserves are small: 7.0 million lb measured and indicated and 0.8 million lb inferred (p13).\n\nThe mine has no mill or tailings site. Ore slurry and low-grade rock go 80 km by road to the Key Lake mill (p11), where they are blended to about 5% U3O8 and turned into packaged concentrate (p16). Key Lake has different ownership, Cameco 83.333% and Orano 16.667%, and treats Orano's ore for a fee (p16). Its tailings pit has room for all current reserves (p17). The mill is being upgraded through 2027, with a new calciner, crystallizer and extra leaching capacity (p16).\n\nOutput should rise from 14.3 million lb in 2026 to 22 million lb a year from 2030, with 354.5 million lb packaged by 2042 (p106). That is about 17 more years (p136). Both sites are licensed for 25 million lb a year (p15).\n\nRemaining capital from January 2026 is C$2.11 billion for the whole venture, or C$1.47 billion for Cameco (p132). Key Lake takes C$727.3 million of the total, including C$293.7 million to raise mill capacity (p133). Operating cost averages C$24.03/lb, up from C$14.97/lb in the 2018 study (p132), because of ageing plant, more staff and dearer labour and materials.\n\nFor Cameco's share only, the remaining mine life is worth C$5.86 billion before income tax at an 8% discount rate (p134). Assumed realized prices climb from US$66/lb in 2026 to US$79/lb in 2042 (p124). The pre-tax return of 11.9% counts all past investment (p134). Payback was reached in 2010 (p136). Value depends mostly on price and output and much less on costs (p136).\n\nThe main risks are water inflow, late moves into new mining zones, ageing equipment, labour and power supply (p19). Key Lake has not yet shown it can run for a full year near its licensed rate (p141). The authors also say the mining recovery assumptions may be high (p20). Cameco has not formally approved production plans beyond 2026 (p10).",
+   "occ": 607267,
+   "prj": 1,
+   "comp": 26,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 3.5,
+     "tu": "kt",
+     "grade": 0.84,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 1",
+     "note": "McArthur River - Zone 1; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 48.5,
+     "tu": "kt",
+     "grade": 2.57,
+     "gu": "% U3O8",
+     "cont": 2.8,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 2",
+     "note": "McArthur River - Zone 2; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 1.5,
+     "tu": "kt",
+     "grade": 0.94,
+     "gu": "% U3O8",
+     "cont": null,
+     "cu": null,
+     "zone": "McArthur River - Zone 3",
+     "note": "McArthur River - Zone 3; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 3.5,
+     "tu": "kt",
+     "grade": 1.1,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 4",
+     "note": "McArthur River - Zone 4; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 10.5,
+     "tu": "kt",
+     "grade": 0.87,
+     "gu": "% U3O8",
+     "cont": 0.2,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 4 South",
+     "note": "McArthur River - Zone 4 South; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 9.3,
+     "tu": "kt",
+     "grade": 0.96,
+     "gu": "% U3O8",
+     "cont": 0.2,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone B",
+     "note": "McArthur River - Zone B; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 19.7,
+     "tu": "kt",
+     "grade": 1.45,
+     "gu": "% U3O8",
+     "cont": 0.6,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - McA North 1",
+     "note": "McArthur River - McA North 1; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 2.6,
+     "tu": "kt",
+     "grade": 1.86,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 2",
+     "note": "McArthur River - Zone 2; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 7.1,
+     "tu": "kt",
+     "grade": 0.84,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone A",
+     "note": "McArthur River - Zone A; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 5.8,
+     "tu": "kt",
+     "grade": 8.44,
+     "gu": "% U3O8",
+     "cont": 1.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - McA North 1",
+     "note": "McArthur River - McA North 1; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 49.9,
+     "tu": "kt",
+     "grade": 1.6,
+     "gu": "% U3O8",
+     "cont": 1.8,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - McA North 2",
+     "note": "McArthur River - McA North 2; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 1.5,
+     "tu": "kt",
+     "grade": 3.05,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 1",
+     "note": "McArthur River - Zone 1; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 21.3,
+     "tu": "kt",
+     "grade": 1.22,
+     "gu": "% U3O8",
+     "cont": 0.6,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 2",
+     "note": "McArthur River - Zone 2; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 3.1,
+     "tu": "kt",
+     "grade": 1.01,
+     "gu": "% U3O8",
+     "cont": 0.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 3",
+     "note": "McArthur River - Zone 3; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 0.9,
+     "tu": "kt",
+     "grade": 1.17,
+     "gu": "% U3O8",
+     "cont": null,
+     "cu": null,
+     "zone": "McArthur River - McA North 2",
+     "note": "McArthur River - McA North 2; cut-off 0.50% U3O8 minimum grade, 1.0 m minimum thickness; US$75/lb; basis 100%; resources exclusive of reserves (p81)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 448.1,
+     "tu": "kt",
+     "grade": 0.39,
+     "gu": "% U3O8",
+     "cont": 3.8,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Stockpiles",
+     "note": "McArthur River - Stockpiles; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 232.2,
+     "tu": "kt",
+     "grade": 8.58,
+     "gu": "% U3O8",
+     "cont": 43.9,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 1",
+     "note": "McArthur River - Zone 1; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 25.5,
+     "tu": "kt",
+     "grade": 3.72,
+     "gu": "% U3O8",
+     "cont": 2.1,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 2",
+     "note": "McArthur River - Zone 2; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 117.7,
+     "tu": "kt",
+     "grade": 8.19,
+     "gu": "% U3O8",
+     "cont": 21.3,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 3",
+     "note": "McArthur River - Zone 3; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 209.3,
+     "tu": "kt",
+     "grade": 14.34,
+     "gu": "% U3O8",
+     "cont": 66.2,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 4",
+     "note": "McArthur River - Zone 4; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 601.3,
+     "tu": "kt",
+     "grade": 4.34,
+     "gu": "% U3O8",
+     "cont": 57.5,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 4 South",
+     "note": "McArthur River - Zone 4 South; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 455.9,
+     "tu": "kt",
+     "grade": 10.1,
+     "gu": "% U3O8",
+     "cont": 101.5,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone B",
+     "note": "McArthur River - Zone B; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 22.4,
+     "tu": "kt",
+     "grade": 5.01,
+     "gu": "% U3O8",
+     "cont": 2.5,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 1",
+     "note": "McArthur River - Zone 1; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 12.0,
+     "tu": "kt",
+     "grade": 1.79,
+     "gu": "% U3O8",
+     "cont": 0.5,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone 3",
+     "note": "McArthur River - Zone 3; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2026-09-30",
+     "t": 403.5,
+     "tu": "kt",
+     "grade": 5.23,
+     "gu": "% U3O8",
+     "cont": 46.6,
+     "cu": "Mlb U3O8",
+     "zone": "McArthur River - Zone A",
+     "note": "McArthur River - Zone A; cut-off Designed raisebore and blasthole stopes; US$70/lb at C$1.28 per US$; before 99.2% mill recovery; basis 100% (p85)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 5858.0,
+     "unit": "C$M",
+     "text": "Pre-tax NPV at 8% of Cameco's 69.805% share, for the remaining mine life from 1 January 2026 (operating mine, past spending left out); before income tax but after royalties; prices US$66/lb in 2026 rising to US$79/lb in 2042, constant 2026 dollars. (p135)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 11.9,
+     "unit": "%",
+     "text": "Pre-tax IRR to Cameco (69.805% share) counting all capital spent up to 31 December 2025 plus the remaining plan; a whole-of-life return, not a return on new spending. (p134)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 2105.2,
+     "unit": "C$M",
+     "text": "All remaining capital from 1 January 2026 to 2042 for the McArthur River mine and the Key Lake mill, 100% basis, constant 2026 dollars: sustaining work plus mine development. No start-up capital is given because the mine is operating. (p133) | Also stated: 1469.6 C$M: Cameco's share of the remaining capital for mine and mill, 2026-2042, constant 2026 dollars. (p135) | 727.3 C$M: Key Lake mill part of the remaining capital, 100% basis, 2026-2042, including C$293.7M of mill capacity upgrades. (p133) | 622.3 C$M: McArthur River underground mine development part of the remaining capital, 100% basis, 2026-2042. (p133) | 755.6 C$M: McArthur River mine capital (freezing, water, concrete, electrical and other) part of the remaining capital, 100% basis, 2026-2042; separate from mine (p133)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 17,
+     "unit": "years",
+     "text": "Approximate remaining mine life on current reserves (schedule runs 2026-2042). (p136) | Total production 354.5 Mlb U3O8: Packaged production from Key Lake over 2026-2042, 100% basis, including stockpiles and a little Key Lake low-grade material as well as reserves. | Total production 247.461 Mlb U3O8: Cameco's share of packaged production over 2026-2042 used in the cash flow (table is in thousands of pounds). | Recovery 99.2 %: Mill (metallurgical) recovery at Key Lake; the reserve pounds are stated before this loss."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 22,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average yearly output assumed from 2030 after the ramp-up, 100% basis; 2026 is planned at 14.3 Mlb and the licence limit is 25 Mlb/yr. (p136)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 24.03,
+     "unit": "C$/lb U3O8",
+     "text": "Average operating cost of mining at McArthur River and milling at Key Lake over the remaining mine life, constant 2026 dollars; capital and royalties not included. (p132)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 66,
+     "unit": "US$/lb U3O8",
+     "text": "Average realized price assumed for 2026, the first year of a year-by-year series (C$90/lb); reflects Cameco's sales contracts as well as spot forecasts, constant 2026 dollars. (p124) | Also stated: 70 US$/lb U3O8: Price used to estimate the mineral reserves (C$1.28 per US$), not the cash flow. (p14)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 79,
+     "unit": "US$/lb U3O8",
+     "text": "Average realized price assumed for 2042, the last year of the series (C$99/lb), constant 2026 dollars. (p124)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "2026 technical report: NPV C$5,858M is Cameco's 69.805% share, BEFORE tax, at 8%, for the remaining mine life only. The 11.9% IRR counts all past capital. Not comparable with new-mine study figures or with 100% after-tax values. The two stored prices are the START and END of one rising yearly series (US$66/lb in 2026 to US$79/lb in 2042), not two price cases."
+    ]
+   ],
+   "own": [],
+   "dropped": [
+    [
+     "fs_payback",
+     2010,
+     "calendar year reached"
+    ]
+   ]
+  },
+  {
+   "file": "CigarLake_TR_NI43101_20240322.pdf",
+   "title": "Cameco - Cigar Lake Operation (NI 43-101 technical report, 2024) - Interzona summary (own words)",
+   "dtype": "NI 43-101 technical report (summary)",
+   "srctype": "NI 43-101 technical report (operating mine)",
+   "pdate": "2024-03-22",
+   "text": "Cigar Lake is an operating underground uranium mine near Waterbury Lake in northern Saskatchewan, about 660 km north of Saskatoon (p11). The report calls it the highest-grade uranium mine in the world (p10). Cameco operates it with 54.547%; Orano has 40.453% and TEPCO Resources 5.000% (p11). Cameco's stake grew in 2023 when it bought a 4.522% interest from Idemitsu (p10). Commercial production began in May 2015, after floods in 2006 and 2008 had delayed building (p11).\n\nThe flat-lying ore sits 410 to 450 m underground, just below water-bearing sandstone (p12). Nobody enters the ore. The ground is frozen from surface, then high-pressure water jets cut cavities from tunnels below, and each cavity is refilled with concrete (p16). Three jet-boring machines are enough for the rest of the mine's life (p16). The slurry is trucked 69 km to the McClean Lake mill (p11), which is owned by Orano (77.5%) and Denison (22.5%) and paid under a toll milling agreement (p18).\n\nThe main news in this 2024 report is the western extension, called CLEXT. Drilling and a prefeasibility study moved 73.4 million lb there from resources into reserves (p10) and stretched the mine life to 2036 (p10). At the end of 2023, proven and probable reserves were 555,600 t at 17.03% U3O8, holding 208.6 million lb on a 100% basis; Cameco's share was 113.8 million lb (p15). Resources outside the reserves were 27.0 million lb measured and indicated and 20.0 million lb inferred (p14). Newer year-end figures may have replaced these.\n\nThe plan is 18 million lb a year for 11 years and then a two-year run-down, about 13 years in all, giving 205.9 million lb packaged at 98.7% mill recovery (p21).\n\nRemaining capital is C$1,247.3 million for the venture (p151), of which C$680 million is Cameco's (p150). The extension needs about C$895 million of that, with C$520 million spent before its first ore in 2030 (p150). Operating cost averages C$20.58/lb, compared with C$18.75/lb in the 2016 report, because labour, materials, upkeep and utilities cost more (p152).\n\nFor Cameco's share only, the remaining mine life is worth C$2.5 billion before income tax at an 8% discount rate (p154). Assumed realized prices rise from US$49/lb in 2024 to US$63/lb from 2033 (p141), well below the prices in Cameco's later McArthur River report. The pre-tax return is 8.3% because it counts all the capital already spent (p154). Payback was expected during 2024 (p156). Price and output matter most to the value; operating and capital costs matter less (p156).\n\nMain risks are weak ground, water inflow, uneven ore grade and recovery, equipment reliability and reliance on a mill that Orano runs (p23). The extension also needed provincial approval: the earlier assessment covered 6 million lb a year from that area, not the planned 18 million, and Cameco meant to file for the change in 2025 (p20). The mine licence runs to June 2031 (p19), before the planned end of mining.",
+   "occ": 606688,
+   "prj": 3,
+   "comp": 26,
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 2459.3,
+     "unit": "C$M",
+     "text": "Pre-tax NPV at 8% of Cameco's 54.547% share, for the remaining mine life from 1 January 2024 (operating mine, past spending left out); before income tax but after royalties; prices US$49/lb in 2024 rising to US$63/lb, constant 2023 dollars. (p155)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 8.3,
+     "unit": "%",
+     "text": "Pre-tax IRR to Cameco counting all capital invested to date plus the remaining plan; a whole-of-life return, not a return on new spending. (p154)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 1247.3,
+     "unit": "C$M",
+     "text": "All remaining capital 2024-2036 for the Cigar Lake mine and the McClean Lake mill, 100% basis, constant 2023 dollars: sustaining work, mine development and the western extension. (p151) | Also stated: 680.4 C$M: Cameco's 54.547% share of the remaining capital for mine and mill, 2024-2036, constant 2023 dollars. (p155) | 895 C$M: Part of the total that is for the western extension (CLEXT) over the remaining life, 100% basis; Cameco's share is C$487M. (p150) | 520 C$M: Part of the extension (CLEXT) capital needed before its first ore in 2030, 100% basis; Cameco's share is C$284M. Included in the C$895M; it is not sta (p150)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 13,
+     "unit": "years",
+     "text": "Approximate remaining mine life from 2024 on current reserves, ending in 2036. (p156) | Total production 205.9 Mlb U3O8: Packaged production from the McClean Lake mill over the remaining life, 100% basis. | Total production 112.312 Mlb U3O8: Cameco's share of packaged production 2024-2036 used in the cash flow (table is in thousands of pounds). | Recovery 98.7 %: Overall mill recovery over the remaining life (98.8% for the main zone and 98.5% for the extension)."
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 18,
+     "unit": "Mlb U3O8/yr",
+     "text": "Full yearly packaged output for 11 years (2024-2034), then a two-year run-down; 100% basis. (p21)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 20.58,
+     "unit": "C$/lb U3O8",
+     "text": "Average operating cost of mining, milling and toll milling fees over the remaining mine life, constant 2023 dollars; capital and royalties not included. (p152)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 49,
+     "unit": "US$/lb U3O8",
+     "text": "Average realized price assumed for 2024, the first year of a year-by-year series (C$64/lb); reflects Cameco's sales contracts, constant 2023 dollars. (p141) | Also stated: 54 US$/lb U3O8: Price used to estimate the mineral reserves (C$1.26 per US$), not the cash flow. (p15)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 63,
+     "unit": "US$/lb U3O8",
+     "text": "Average realized price assumed for 2033 to 2036, the end of the series (C$79/lb), constant 2023 dollars. (p141)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "2024 technical report: NPV C$2,459M is Cameco's 54.547% share, BEFORE tax, at 8%, for the remaining mine life from January 2024. The 8.3% IRR counts all past capital. Newer reserves and resources (31 December 2025) are in library doc 580. The two stored prices are the START and END of one yearly series (US$49/lb in 2024 to US$63/lb in 2033-2036), not two price cases."
+    ]
+   ],
+   "own": [],
+   "dropped": [
+    [
+     "fs_payback",
+     2024,
+     "calendar year expected"
+    ]
+   ]
+  },
+  {
+   "file": "Inkai_TR_NI43101_20241112.pdf",
+   "title": "Cameco - Inkai Operation (NI 43-101 technical report, 2024) - Interzona summary (own words)",
+   "dtype": "NI 43-101 technical report (summary)",
+   "srctype": "NI 43-101 technical report (operating mine)",
+   "pdate": "2024-11-12",
+   "text": "Inkai is an operating uranium mine in the Suzak District of the Turkestan region, southern Kazakhstan, near the town of Taikonur (p13). It is run by JV Inkai, owned 60% by Kazatomprom and 40% by Cameco (p12). From 2009 to September 2024 it packaged 95.7 million lb of U3O8 (p12).\n\nThere is no pit or underground mine. A sulphuric acid solution is pumped through wells into flat sandstone layers, where it dissolves the uranium, and the liquid is pumped back to surface (p17). The ore lies at depths of about 262 to 528 m (p14). Resin plants in three areas, named MPP, Sat1 and Sat2, capture the uranium, and the MPP plant makes the final product (p18).\n\nProven and probable reserves are 368 million t at 0.03% U3O8, holding 253.6 million lb for the whole venture, of which 101.5 million lb is Cameco's share (p17). About 85% should be recovered (p17). Resources outside the reserves are 92.7 million lb measured and indicated and 22.3 million lb inferred (p16). Some of these resources are left out of reserves only because the state contract ends in mid-2045; an extension can be requested but is not assured (p77).\n\nOutput is planned to rise from 7.7 million lb in 2024 to 10.4 million lb a year from 2026 (p108), giving 212.3 million lb by mid-2045 (p109). Acid supply has been short, and the 2025 forecast depended on getting enough of it (p21). A plant expansion with a new dryer and calciner was due for completion in 2026 (p12).\n\nAll money figures cover 100% of the venture. Remaining capital is C$1.476 billion: C$1.196 billion for wellfields, C$95 million for construction and expansion and C$186 million for sustaining work (p105). That is 106% more than the 2018 report gave for the same years, because drilling and acid cost more (p105). Operating cost averages C$12.66/lb, up from C$9.55/lb (p105).\n\nFrom January 2024 to mid-2045 the remaining mine life is worth C$4.3 billion after tax at a 12% discount rate (p107). The average price used is US$87.50/lb, against US$54.40/lb in 2018 (p12). The after-tax return is 26.9%, counting past investment (p107), and payback came in 2015 (p109). Taxes are heavy: the mineral extraction tax was 6%, rises to 9% in 2025 and moves to a new scale from 2026 (p109-110). Over the plan it takes C$3.57 billion, and corporate income tax another C$2.91 billion (p108). Value is most sensitive to the spot price, moderately to output and least to costs (p109).\n\nCameco's share of output is not simply 40%. During the ramp-up it gets 57.5% of the first 5.2 million lb a year and 22.5% of anything above that (p112). Talks with Kazatomprom about making up past shortfalls were still open at the report date (p112).\n\nThe main risks are acid supply, slow construction work (p22-23), changes in Kazakh law and tax (p22), and shipping routes affected by the war in Ukraine and sanctions on Russia (p116).",
+   "occ": 1274177,
+   "prj": 4,
+   "comp": 30,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 6007.7,
+     "tu": "kt",
+     "grade": 0.04,
+     "gu": "% U3O8",
+     "cont": 5.9,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - MPP Area",
+     "note": "Inkai - MPP Area; cut-off Grade-thickness 0.047 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 40387.5,
+     "tu": "kt",
+     "grade": 0.04,
+     "gu": "% U3O8",
+     "cont": 31.9,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat1 Area",
+     "note": "Inkai - Sat1 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 29527.9,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 20.3,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat2 Area",
+     "note": "Inkai - Sat2 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 14327.5,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 8.5,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - MPP Area",
+     "note": "Inkai - MPP Area; cut-off Grade-thickness 0.047 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 32960.4,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 19.7,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat1 Area",
+     "note": "Inkai - Sat1 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 16200.5,
+     "tu": "kt",
+     "grade": 0.02,
+     "gu": "% U3O8",
+     "cont": 6.3,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat2 Area",
+     "note": "Inkai - Sat2 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 7709.8,
+     "tu": "kt",
+     "grade": 0.02,
+     "gu": "% U3O8",
+     "cont": 4.2,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - MPP Area",
+     "note": "Inkai - MPP Area; cut-off Grade-thickness 0.047 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 12442.5,
+     "tu": "kt",
+     "grade": 0.02,
+     "gu": "% U3O8",
+     "cont": 6.6,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat1 Area",
+     "note": "Inkai - Sat1 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 13589.9,
+     "tu": "kt",
+     "grade": 0.04,
+     "gu": "% U3O8",
+     "cont": 11.5,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat2 Area",
+     "note": "Inkai - Sat2 Area; cut-off Grade-thickness 0.071 m%U3O8 per hole; US$62/lb; basis 100%; resources exclusive of reserves (p73)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 50340.9,
+     "tu": "kt",
+     "grade": 0.04,
+     "gu": "% U3O8",
+     "cont": 46.1,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - MPP Area",
+     "note": "Inkai - MPP Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 149812.3,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 105.7,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat1 Area",
+     "note": "Inkai - Sat1 Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 77079.7,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 51.8,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat2 Area",
+     "note": "Inkai - Sat2 Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 25484.7,
+     "tu": "kt",
+     "grade": 0.03,
+     "gu": "% U3O8",
+     "cont": 18.3,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - MPP Area",
+     "note": "Inkai - MPP Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 48763.1,
+     "tu": "kt",
+     "grade": 0.02,
+     "gu": "% U3O8",
+     "cont": 23.4,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat1 Area",
+     "note": "Inkai - Sat1 Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2024-09-30",
+     "t": 16603.0,
+     "tu": "kt",
+     "grade": 0.02,
+     "gu": "% U3O8",
+     "cont": 8.4,
+     "cu": "Mlb U3O8",
+     "zone": "Inkai - Sat2 Area",
+     "note": "Inkai - Sat2 Area; cut-off Grade-thickness 0.13 m%U3O8; US$54/lb; before 85% recovery; basis 100% (p77)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax",
+     "value": 4300,
+     "unit": "C$M",
+     "text": "12% discount rate; After-tax NPV at 12% for the whole joint venture (100%, not Cameco's 40%), for the remaining mine life from 1 January 2024 to mid-2045 (operating mine, past spending left out); stated as 4.3 billion Canadian dollars; after mineral extraction tax and corporate income tax; average price US$87.50/lb. (p107)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 26.9,
+     "unit": "%",
+     "text": "After-tax IRR for the joint venture (100%) counting all capital invested so far plus the remaining plan; a whole-of-life return. (p107)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 1475.9,
+     "unit": "C$M",
+     "text": "All remaining capital from 2024 to mid-2045, 100% basis, constant 2024 dollars: wellfields, expansion and sustaining work. No start-up capital is given because the mine is operating. (p106) | Also stated: 1195.5 C$M: Wellfield development part of the remaining capital, 100% basis. (p106) | 94.6 C$M: Construction and expansion part of the remaining capital, including the works for 10.4 Mlb/yr, 100% basis; not sustaining spending in the strict sense (p106) | 185.8 C$M: The line the report itself labels sustaining capital, 100% basis, 2024 to mid-2045. (p106)"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 10.4,
+     "unit": "Mlb U3O8/yr",
+     "text": "Yearly output planned after the ramp-up (from 2026 in the schedule), 100% basis; 2024 is 7.7 Mlb. (p109) | Total production 212.3 Mlb U3O8: Packaged production from 2024 until the contract ends in mid-2045, 100% basis, from reserves only. | Recovery 85 %: Share of the reserve pounds expected to be recovered as saleable product."
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 12.66,
+     "unit": "C$/lb U3O8",
+     "text": "Average operating cost over the remaining mine life (wellfields, processing, site and overhead), 100% basis, constant 2024 dollars; excludes taxes, royalties and capital. (p105)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 87.5,
+     "unit": "US$/lb U3O8",
+     "text": "Average price the report gives for the economic analysis, constant 2024 dollars. The yearly table takes a transfer price discount off the spot price before revenue. (p12) | Also stated: 90.25 US$/lb U3O8: Price the joint venture is assumed to receive in 2024 after the discount (spot US$95/lb). (p98) | 82.65 US$/lb U3O8: Price the joint venture is assumed to receive in 2029, and again in 2040-2045, after the discount (spot US$87/lb). (p98) | 54 US$/lb U3O8: Price used to estimate the mineral reserves, not the cash flow. (p17)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "2024 technical report: NPV C$4,300M is for the whole joint venture (Kazatomprom 60%, Cameco 40%), after tax, at a 12% discount rate. Do not compare it directly with values at 8%."
+    ]
+   ],
+   "own": [],
+   "dropped": [
+    [
+     "fs_payback",
+     2015,
+     "calendar year reached"
+    ]
+   ]
+  },
+  {
+   "file": "RookI_CostUpdate_20240801.htm",
+   "title": "NexGen Energy - Rook I updated capital, operating and sustaining costs (2024) - Interzona summary (own words)",
+   "dtype": "Company news release (summary)",
+   "srctype": "Company news release (cost and economics update to a feasibility study)",
+   "pdate": "2024-08-01",
+   "text": "NexGen Energy's August 2024 release brings the costs of its Rook I uranium project up to date. Rook I is in northern Saskatchewan, in the Athabasca Basin, and NexGen owns all of it (p1). The project is built around the Arrow deposit, which would be mined underground. Its special feature is that tailings would be stored underground, so most of the clean-up happens while the mine is still working. The cost of that is already inside the capital, operating and sustaining figures, about $900 million over the life of the mine, and it leaves only about C$70 million to spend on closure (p1).\n\nBuilding the mine is now put at C$2.2 billion, or US$1.58 billion (p1). The March 2021 feasibility study had said C$1.3 billion (p2). NexGen blames roughly C$310 million of the rise on inflation and about C$590 million on design changes and better information from engineering and buying (p2). Average cash operating cost over the mine life goes up to C$13.86/lb, or US$9.98/lb (p1), from C$7.58/lb (p2). Sustaining capital is C$785 million, closure included (p1).\n\nWith uranium at US$95/lb, the after-tax net present value at an 8% discount rate is C$6.32 billion, the after-tax return is 45.2% and the initial spending is recovered in about a year (p1). Cash flow after tax would average C$1.93 billion a year over the first five years (p1). Price matters far more than capital cost: at US$50/lb the value drops to C$2.10 billion and the return to 25.2%, while at US$150/lb they rise to C$11.52 billion and 61% (p1). The same table repeats the 2021 study in 2020 dollars, for example C$7.67 billion at US$95/lb; those older numbers are only there for comparison (p1).\n\nThe mine life and output are said to be unchanged from the 2021 study, with a capability of up to 30 million pounds of U3O8 a year (p2). The release does not give the mine life in years, and it says resources and reserves have not materially changed without listing them (p2).\n\nThe new numbers are the company's own assessment and not a new independent feasibility study (p1). Engineering had moved from 18% to about 45% complete, and NexGen quotes an accuracy of plus or minus 10% (p2). At the date of the release the federal environmental assessment was not finished, and large-scale construction had to wait for that approval. Funding was also still being arranged with commercial lenders, export credit agencies and other sources (p2).\n\nThe main risks are the uranium price, grade, recovery and exchange rate, which the company names as the strongest influences on value (p1), together with permitting, financing and further cost growth. Readers should also note that the value is calculated at a much higher uranium price than the US$50/lb used as the base case in 2021 (p1), so the two headline values cannot be compared directly.",
+   "occ": 611558,
+   "prj": 3446,
+   "comp": 559,
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 6320,
+     "unit": "C$M",
+     "text": "After-tax NPV at 8%, US$95/lb U3O8 (the release's headline price); stated as C$6.32 billion in the table, C$6.3 billion in the text; 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1) | Also stated: 6790 C$M: after-tax NPV at 8%, US$100/lb (stated C$6.79 billion) (p1) | 4890 C$M: after-tax NPV at 8%, US$80/lb (stated C$4.89 billion) (p1) | 2100 C$M: after-tax NPV at 8%, US$50/lb (stated C$2.10 billion) (p1)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 45.2,
+     "unit": "%",
+     "text": "After-tax IRR at US$95/lb U3O8; 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.0,
+     "unit": "years",
+     "text": "After-tax payback at US$95/lb U3O8 (text: about 12 months); 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 2200,
+     "unit": "C$M",
+     "text": "Pre-production capital, stated as C$2.2 billion (US$1.58 billion at C$/US$ 0.72), including the initial share of the underground tailings facility; 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 785,
+     "unit": "C$M",
+     "text": "Life-of-mine sustaining capital, INCLUDING about C$70 million of closure cost; 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 13.86,
+     "unit": "C$/lb U3O8",
+     "text": "Average life-of-mine cash operating cost per lb U3O8 (US$9.98/lb); 100% project basis (NexGen owns 100%), real 2023 dollars, company's internal update (p1) | Also stated: 9.98 US$/lb U3O8: Same cost in US dollars as stated: average life-of-mine cash operating cost per lb U3O8 (p1)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 95,
+     "unit": "US$/lb U3O8",
+     "text": "Long-term U3O8 price for the headline case, net of transport fees (UxC average long-term prices 2029-2040, June 2024) (p1)"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 30,
+     "unit": "Mlb U3O8/yr",
+     "text": "Maximum production CAPABILITY ('up to'), not an average; said to be unchanged from the 2021 feasibility study; 100% basis (p2)"
+    }
+   ],
+   "notes": [
+    [
+     "superseded",
+     "August 2024 update replaces the economics of the 2021 feasibility study (library doc 429): capital C$2,200M instead of C$1,300M. Resources and reserves were not updated."
+    ],
+    [
+     "price_case",
+     "The C$6,320M value uses US$95/lb. The company's own sensitivity at US$50/lb (the 2021 study price) is C$2,100M, against C$3,465M in 2021 with the old costs. Always state the price."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "WheelerRiver_CapexUpdate_20260102.pdf",
+   "title": "Denison Mines - Phoenix ISR construction readiness and initial capital cost update (2026) - Interzona summary (own words)",
+   "dtype": "Company press release (summary)",
+   "srctype": "Company press release (capital cost update to a feasibility study)",
+   "pdate": "2026-01-02",
+   "text": "In January 2026 Denison Mines reported that its Phoenix uranium mine was ready to build and gave a new construction cost. Phoenix is one of two deposits on the Wheeler River property in the eastern Athabasca Basin of northern Saskatchewan; the other, Gryphon, is not part of this update. The joint venture is held 90% by Denison, which is the operator, and 10% by JCU (p4). Since Denison also owns half of JCU, it describes its effective interest as 95% (p4, p5). All the project figures in the release are for the whole project, not Denison's share (p3).\n\nPhoenix would be mined by in-situ recovery: a solution is pumped down wells, dissolves the uranium underground and is pumped back up. Every well in the first mining phase would now be large enough to inject or recover solution. This costs more at the start, but should give more freedom in running the wellfield (p2).\n\nThe cost to build, counted from the final investment decision, is C$600 million (p3). The 2023 feasibility study had C$419.4 million in 2022 dollars, which becomes C$500.5 million after inflation, so the real rise is 20% (p3). The new figure contains C$65 million of contingency and owner's reserves (p2). It leaves out spending before the decision, which Denison expects to total about C$100 million since the 2023 study (p3).\n\nThe base case after-tax net present value is C$1.57 billion at an 8% discount rate, with a 73% return and payback about 12 months after production starts (p3). It uses UxC's composite midpoint spot price forecast of US$68.89 to US$78.36/lb (p3) and 1.35 Canadian dollars per US dollar (p4). The value is almost the same as the C$1.56 billion in 2023, because higher price forecasts cancel out the extra capital (p3). The value is 2.6 times the initial capital (p3); that 2.6 is a ratio and not an amount in billions. At US$86/lb the value is C$1.94 billion and the return 82%; at US$100/lb they are C$2.35 billion and 94%; at US$150/lb, C$3.78 billion and 128% (p4).\n\nOnly the capital cost and the price were changed. Production, operating costs, sustaining capital and clean-up costs are carried over from the 2023 study and are not repeated (p3, p4). Resources and reserves are not given either.\n\nEngineering was about 87% complete (p2). Saskatchewan had approved the environmental assessment, and the federal nuclear regulator's hearing had ended on 11 December 2025, but its decision was still awaited (p1). Denison planned to decide on investment soon after approval. Starting construction by the end of March 2026 would allow about two years of building and first production by mid-2028 (p2, p3). The company had more than C$700 million in cash, physical uranium and investments at the end of September 2025 (p2).\n\nThe main risks are a late or refused federal licence, the uranium price, and contracts still to be signed: only about half of construction costs were supported by bids or final negotiations (p2). The after-tax values also depend on company tax benefits that are assumed to be usable (p3).",
+   "occ": 609444,
+   "prj": 3443,
+   "comp": 553,
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1570,
+     "unit": "C$M",
+     "text": "Base-case 'adjusted' after-tax NPV at 8%, stated as $1.57 billion (Canadian dollars, p4); UxC composite midpoint price US$68.89-78.36/lb; from the investment decision, excludes pre-decision spending; 2026 dollars; Phoenix deposit only, 100% project basis (not Denison's share) (p3) | Also stated: 1940 C$M: after-tax NPV at 8%, US$86/lb long-term price (stated $1.94 billion); Phoenix deposit only, 100% project basis (not Denison's share) (p4) | 2350 C$M: after-tax NPV at 8%, US$100/lb (stated $2.35 billion); Phoenix deposit only, 100% project basis (not Denison's share) (p4) | 3780 C$M: after-tax NPV at 8%, US$150/lb (stated $3.78 billion); Phoenix deposit only, 100% project basis (not Denison's share) (p4)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 73,
+     "unit": "%",
+     "text": "Base-case 'adjusted' after-tax IRR, UxC composite midpoint price US$68.89-78.36/lb; Phoenix deposit only, 100% project basis (not Denison's share) (p3) | Also stated: 82 %: after-tax IRR at US$86/lb; Phoenix deposit only, 100% project basis (not Denison's share) (p4) | 94 %: after-tax IRR at US$100/lb; Phoenix deposit only, 100% project basis (not Denison's share) (p4) | 128 %: after-tax IRR at US$150/lb; Phoenix deposit only, 100% project basis (not Denison's share) (p4)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 600.0,
+     "unit": "C$M",
+     "text": "Initial capital after the final investment decision, 2026 dollars, Class 2 estimate, includes C$65 million contingency and owner's reserves, excludes pre-decision spending; Phoenix deposit only, 100% project basis (not Denison's share) (p3)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.0,
+     "unit": "years",
+     "text": "Base-case after-tax payback, approximately, counted from start of production on post-decision capital; Phoenix deposit only, 100% project basis (not Denison's share) (stated as 12 months) (p3)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 68.89,
+     "unit": "US$/lb U3O8",
+     "text": "LOW end of the base-case price range: UxC composite midpoint, Q4 2025, constant dollars (range US$68.89-78.36/lb) (p3)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 78.36,
+     "unit": "US$/lb U3O8",
+     "text": "HIGH end of the base-case price range: UxC composite midpoint, Q4 2025, constant dollars (range US$68.89-78.36/lb) (p3)"
+    }
+   ],
+   "notes": [
+    [
+     "superseded",
+     "January 2026 update replaces the Phoenix economics of the 2023 feasibility study (library doc 428): capital C$600M instead of C$419.4M. Production, operating costs, resources and reserves are carried over from 2023."
+    ],
+    [
+     "basis",
+     "Phoenix deposit only, 100% basis, Canadian dollars. The '2.6' quoted in the press is the ratio of NPV to capital, not US$2.6 billion. Denison's effective interest is 95% (90% directly plus half of JCU's 10%). The two stored prices are the LOW and HIGH end of one base-case range (US$68.89 to US$78.36/lb), not two price cases."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "PLS_EngineeringReview_ASX_20250828.pdf",
+   "title": "Paladin Energy - Patterson Lake South Engineering Review (ASX presentation) (2025) - Interzona summary (own words)",
+   "dtype": "Company presentation (summary)",
+   "srctype": "Company presentation (engineering review updating a feasibility study)",
+   "pdate": "2025-08-28",
+   "text": "Paladin Energy's August 2025 presentation sets out new costs, economics and timing for the Patterson Lake South uranium project, which it gained by buying Fission Uranium. The project is in Saskatchewan's Athabasca Basin, 2 km from an all-season highway (p4), and Paladin owns 100% of it; Canada has granted an exemption from its foreign ownership limits for uranium mines (p9).\n\nThe Triple R deposit is hard-rock and shallow, starting about 50 m below surface (p4). It would be mined underground by ordinary methods, reached by a sloping tunnel, with ground freezing to keep water out (p15). A plant on site would treat 1,000 tonnes a day and recover 97% of the uranium (p16).\n\nProbable reserves are 3.0 million tonnes at 1.41% U3O8, holding 93.7 million pounds (p34). Indicated resources, which include those reserves, are 2.9 million tonnes at 1.88% for 118.8 million pounds, and inferred resources are 0.4 million tonnes at 1.19% for 10.9 million pounds (p34). These follow Canadian NI 43-101 rules and not the Australian JORC Code (p34).\n\nThe production plan is unchanged from Fission's 2023 feasibility study: a 10-year life, 90.9 million pounds in total and an average of 9.1 million pounds a year (p5). The costs are new. Construction is put at US$1,226 million, or C$1,635 million, over three years (p5), including US$109 million of contingency (p6). Cash operating cost averages US$11.7/lb and all-in sustaining cost US$15.2/lb (p5). Sustaining capital is US$325 million, and closure a further US$74 million (p6).\n\nAt a uranium price of US$90/lb the after-tax net present value is US$1,325 million (C$1,767 million) at an 8% discount rate, the after-tax return is 28.2% (p7), and payback takes 2.4 years from the start of operations (p5). Free cash flow would average US$430 million a year (p7). The price is based on the average of forecasts by TradeTech and UxC (p28). The spot price at the time was lower, US$74.48/lb (p32). At US$70/lb the value is US$759 million and the return 20.8%; at US$65/lb, the price used in the 2023 study, they are US$617 million and 18.7%; at US$110/lb they are US$1,891 million and 34.6% (p7). No sensitivity to cost overruns is shown.\n\nFirst production is now planned for 2031 (p5). The province had accepted the final environmental impact statement for public review, and a decision was expected by the end of 2025 (p9, p19). The federal construction licence takes about two years once the application is judged sufficient (p19). Front-end engineering should finish during 2026 (p10). Agreements have been signed with two Indigenous Nations (p9).\n\nPaladin hopes to lengthen the mine life by turning more resources into reserves and by drilling Saloon East, a discovery 3.5 km from Triple R (p8, p24). The main risks are the long wait for permits, the dependence on a price above the current market, cost growth before construction, short winter-dependent work periods (p32), and the fact that the operating and mine plans still rest on the 2023 study.",
+   "occ": 609446,
+   "prj": 3448,
+   "comp": 16,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2023-01-17",
+     "t": 3000,
+     "tu": "kt",
+     "grade": 1.41,
+     "gu": "% U3O8",
+     "cont": 93.7,
+     "cu": "Mlb U3O8",
+     "zone": "Triple R",
+     "note": "Triple R; cut-off 0.20% U3O8 (longhole stopes); US$65/lb; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2025-06-30",
+     "t": 2900,
+     "tu": "kt",
+     "grade": 1.88,
+     "gu": "% U3O8",
+     "cont": 118.8,
+     "cu": "Mlb U3O8",
+     "zone": "Triple R",
+     "note": "Triple R; cut-off 0.25% U3O8; US$50/lb; basis 100%; resources inclusive (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2025-06-30",
+     "t": 400,
+     "tu": "kt",
+     "grade": 1.19,
+     "gu": "% U3O8",
+     "cont": 10.9,
+     "cu": "Mlb U3O8",
+     "zone": "Triple R",
+     "note": "Triple R; cut-off 0.25% U3O8; US$50/lb; basis 100%; resources inclusive (p34)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 1325,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV at 8% (C$1,767 million), US$90/lb U3O8 real, 27% corporate tax, from start of construction; 100% basis (Paladin owns 100%); cash flows real, modelled in C$ and converted at C$1 = US$0.75 (p7) | Also stated: 1891 US$M: after-tax NPV at 8%, US$110/lb (p7) | 759 US$M: after-tax NPV at 8%, US$70/lb (p7) | 617 US$M: after-tax NPV at 8%, US$65/lb (price of the 2023 study, but with the NEW costs) (p7)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 28.2,
+     "unit": "%",
+     "text": "Base-case after-tax IRR at US$90/lb U3O8 real; 100% basis (Paladin owns 100%); cash flows real, modelled in C$ and converted at C$1 = US$0.75 (p7)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 1226,
+     "unit": "US$M",
+     "text": "Pre-production capital including US$109 million contingency (C$1,635 million); 100% basis (Paladin owns 100%); cash flows real, modelled in C$ and converted at C$1 = US$0.75 (p5)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 325,
+     "unit": "US$M",
+     "text": "Life-of-mine sustaining capital including US$31 million contingency, excluding US$74 million closure; 100% basis (Paladin owns 100%); cash flows real, modelled in C$ and converted at C$1 = US$0.75 (p6)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.4,
+     "unit": "years",
+     "text": "After-tax payback from the start of operations, including ramp-up; US$90/lb (p5)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 10,
+     "unit": "years",
+     "text": "Initial mine life, unchanged from the 2023 feasibility study (p5) | Total production 90.9 Mlb U3O8: Life-of-mine production, unchanged from the 2023 feasibility study; 100% basis | Recovery 97 %: Life-of-mine process recovery, unchanged from the 2023 feasibility study"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 9.1,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average annual production over the mine life, unchanged from the 2023 feasibility study; 100% basis (p5)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 11.7,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine operating cash cost (C$15.5/lb): mining, processing, site administration; excludes net smelter return payments (p5)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 15.2,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine all-in sustaining cost (C$20.3/lb): operating cash cost plus sustaining capital (p5)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 90,
+     "unit": "US$/lb U3O8",
+     "text": "Base-case U3O8 price, real, average of TradeTech and UxC spot and term forecasts (p28)"
+    }
+   ],
+   "notes": [
+    [
+     "superseded",
+     "August 2025 engineering review replaces the economics of the 2023 feasibility study (library doc 430). At the 2023 price of US$65/lb but with the new costs, the NPV is US$617M."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "Roughrider_IA_SK1300_20241105.pdf",
+   "title": "Tetra Tech for Uranium Energy Corp - Roughrider Uranium Project, S-K 1300 Initial Assessment (technical report summary) (2024) - Interzona summary (own words)",
+   "dtype": "S-K 1300 technical report summary (summary)",
+   "srctype": "S-K 1300 technical report summary (initial assessment)",
+   "pdate": "2024-11-05",
+   "text": "This is an early-stage economic study of the Roughrider project for Uranium Energy Corp (UEC), written by Tetra Tech and other consultants under the US S-K 1300 rules. Roughrider is a high-grade uranium project in the eastern Athabasca Basin of northern Saskatchewan, 7 km north of Points North Landing (p14). UEC owns 100%, having bought it from Rio Tinto in October 2022 (p15). It replaces a report of April 2023 (p20).\n\nThere are three deposits: West, East and Far East. Together they hold indicated resources of 699,000 tonnes at 1.81% U3O8 (27.86 million pounds) and inferred resources of 620,000 tonnes at 2.45% (33.38 million pounds) (p16). The East deposit is entirely inferred. There are no reserves (p16).\n\nThe plan is an underground mine reached by a sloping tunnel, using longhole stoping, with a 400 tonne a day mill on site (p16). Over nine years the mill would treat 1.205 million tonnes at 2.36% U3O8, recover 97.5% and produce 61.17 million pounds of yellowcake (p222), an average of 6.80 million pounds a year (p182). The mine plan uses a 0.40% cut-off, higher than the 0.30% used to report resources (p16).\n\nThe initial capital cost is US$545.5 million, which includes US$99.9 million of contingency. Another US$35.6 million is needed for pre-production work, making US$581.1 million to reach production (p18). The cash flow model uses the larger sum (p224). Sustaining capital is US$115.2 million before closure (p18). Operating costs average US$9.72/lb (p18) and the all-in sustaining cost is US$20.48/lb (p18).\n\nWith uranium at US$85/lb (p18) and an 8% discount rate, the after-tax net present value is US$946.2 million, the after-tax return 40.0% and payback 1.4 years. Before tax these are US$1,628.8 million, 52.7% and 1.2 years (p19). Value is counted from the start of a four-year construction period (p223). At a 10% discount rate the after-tax value is US$782.6 million (p225).\n\nMore than half the pounds are inferred, so the report also tests a plan without them. The mine then lasts four years and produces 20.28 million pounds (p222), and the after-tax value falls to US$161.7 million with a 19.8% return (p19). This second case is the best guide to how much depends on further drilling. In the sensitivity charts the exchange rate has the largest effect, followed by head grade and uranium price (p228).\n\nThe study is early stage: costs are accurate only to within plus or minus 50% (p17), and the authors say there is no certainty the results will be achieved (p236). Other risks are water entering the mine from the sandstone or lake system above, limited geotechnical and groundwater work, few density measurements, test samples that may not represent the whole deposit, and the need for proper consultation with Indigenous communities (p235, p236). Mains power and an all-weather road still have to be built (p17).\n\nThe authors recommend more drilling to upgrade inferred resources, continued permitting and a pre-feasibility study, with a budget of US$18.5 million (p19).",
+   "occ": 607482,
+   "prj": 3438,
+   "comp": 550,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2024-11-05",
+     "t": 431,
+     "tu": "kt",
+     "grade": 1.89,
+     "gu": "% U3O8",
+     "cont": 17.97,
+     "cu": "Mlb U3O8",
+     "zone": "Roughrider West (RRW)",
+     "note": "Roughrider West (RRW); cut-off 0.30% U3O8 (diluted, inside stope shapes); US$85/lb; basis 100% (p16)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2024-11-05",
+     "t": 152,
+     "tu": "kt",
+     "grade": 2.8,
+     "gu": "% U3O8",
+     "cont": 9.39,
+     "cu": "Mlb U3O8",
+     "zone": "Roughrider West (RRW)",
+     "note": "Roughrider West (RRW); cut-off 0.30% U3O8 (diluted, inside stope shapes); US$85/lb; basis 100% (p16)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2024-11-05",
+     "t": 390,
+     "tu": "kt",
+     "grade": 2.57,
+     "gu": "% U3O8",
+     "cont": 22.05,
+     "cu": "Mlb U3O8",
+     "zone": "Roughrider East (RRE)",
+     "note": "Roughrider East (RRE); cut-off 0.30% U3O8 (diluted, inside stope shapes); US$85/lb; basis 100% (p16)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2024-11-05",
+     "t": 268,
+     "tu": "kt",
+     "grade": 1.67,
+     "gu": "% U3O8",
+     "cont": 9.89,
+     "cu": "Mlb U3O8",
+     "zone": "Roughrider Far East (RRFE)",
+     "note": "Roughrider Far East (RRFE); cut-off 0.30% U3O8 (diluted, inside stope shapes); US$85/lb; basis 100% (p16)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2024-11-05",
+     "t": 78,
+     "tu": "kt",
+     "grade": 1.13,
+     "gu": "% U3O8",
+     "cont": 1.94,
+     "cu": "Mlb U3O8",
+     "zone": "Roughrider Far East (RRFE)",
+     "note": "Roughrider Far East (RRFE); cut-off 0.30% U3O8 (diluted, inside stope shapes); US$85/lb; basis 100% (p16)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 946.2,
+     "unit": "US$M",
+     "text": "Base-case after-tax NPV at 8%, US$85/lb U3O8, from start of the four-year construction; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p19) | Also stated: 161.7 US$M: ALTERNATIVE case WITHOUT inferred resources: after-tax NPV at 8%, US$85/lb (p19)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1628.8,
+     "unit": "US$M",
+     "text": "Base-case pre-tax NPV at 8% (after revenue royalties, before profit royalty and income tax), US$85/lb U3O8; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p19)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 40.0,
+     "unit": "%",
+     "text": "Base-case after-tax IRR, US$85/lb U3O8; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p19) | Also stated: 19.8 %: ALTERNATIVE case WITHOUT inferred resources: after-tax IRR, US$85/lb (p19)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 52.7,
+     "unit": "%",
+     "text": "Base-case pre-tax IRR, US$85/lb U3O8; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p19)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 545.5,
+     "unit": "US$M",
+     "text": "Total initial capital: direct, indirect, owner's costs and US$99.9 million contingency; EXCLUDES US$35.6 million pre-production cost; accuracy +/-50%; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p18) | Also stated: 581.1 US$M: The same initial capital INCLUDING US$35.6 million pre-production cost; this is the amount the cash flow model uses (shown there as 580.9); 100% basis (p18)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 115.2,
+     "unit": "US$M",
+     "text": "Life-of-mine sustaining capital, excluding closure; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p18)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 1.4,
+     "unit": "years",
+     "text": "Base-case after-tax payback, US$85/lb U3O8; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p19)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 9,
+     "unit": "years",
+     "text": "Mine life, excluding four years of construction; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p222) | Also stated: 4 years: ALTERNATIVE case WITHOUT inferred resources: mine life (p222) | Total production 61.17 Mlb U3O8: Life-of-mine yellowcake produced; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources | Recovery 97.5 %: Life-of-mine process recovery | Total production 20.28 Mlb U3O8: ALTERNATIVE case WITHOUT inferred resources: life-of-mine yellowcake"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 6.8,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average annual yellowcake production (source: lb of product at 95% U3O8 on p182); 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p182)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 9.72,
+     "unit": "US$/lb U3O8",
+     "text": "Average life-of-mine operating cost per lb recovered: mining, processing, site administration; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p18)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 20.48,
+     "unit": "US$/lb U3O8",
+     "text": "All-in sustaining cost per lb recovered; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p18)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 85,
+     "unit": "US$/lb U3O8",
+     "text": "Long-term U3O8 price, flat, real 2024 dollars (p222)"
+    },
+    {
+     "type": "fs_npv_posttax_6pct",
+     "value": 1144.3,
+     "unit": "US$M",
+     "text": "After-tax NPV at 6%, US$85/lb; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p225)"
+    },
+    {
+     "type": "fs_npv_posttax_10pct",
+     "value": 782.6,
+     "unit": "US$M",
+     "text": "After-tax NPV at 10%, US$85/lb; 100% basis (UEC owns 100%), real 2024 US dollars, mine plan WITH inferred resources (p225)"
+    }
+   ],
+   "notes": [
+    [
+     "caution",
+     "The US$946M after-tax NPV depends on inferred resources. The report's own case without them gives US$162M, a 19.8% IRR and a 4-year mine life. An initial assessment is the earliest study level (costs +/-50%)."
+    ],
+    [
+     "basis",
+     "Initial capital is US$545.5M, or US$581.1M with pre-production costs; the NPV uses the larger amount."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "Midwest_PEA_Release_20250806.htm",
+   "title": "Denison Mines - Midwest Main in-situ recovery preliminary economic assessment results (2025) - Interzona summary (own words)",
+   "dtype": "Company press release (summary)",
+   "srctype": "Company press release (preliminary economic assessment)",
+   "pdate": "2025-08-06",
+   "text": "Denison Mines announced an early-stage study of mining the Midwest Main uranium deposit by in-situ recovery, in which a solution pumped through wells dissolves the uranium underground. Midwest is a joint venture in the eastern Athabasca Basin, Saskatchewan, about 25 km by road from the McClean Lake mill. Orano Canada operates it with 74.83%, and Denison has 25.17% (p1). Almost all the figures are for the whole project, and Denison's share is stated separately where it is given.\n\nThe updated resource for Midwest Main is 510,000 tonnes at 3.5% U3O8 indicated (38.7 million pounds) and 905,000 tonnes at 0.64% inferred (12.6 million pounds) (p1). The neighbouring Midwest A deposit adds 10.8 million pounds indicated, and inferred resources of 0.4 and 6.4 million pounds in a low-grade and a high-grade zone, but is not in the mine plan (p2). There are no reserves.\n\nThe plan needs 676 wells, mined in three phases, and a wall of frozen ground around the site as extra protection for groundwater (p3). The deposit lies under a lake, so an earth berm would be built out from the shore to carry the wells (p3). The uranium solution would be trucked to McClean Lake, which is licensed for 24 million pounds a year and has spare room beside its Cigar Lake work (p3). Mining would recover 81% of the uranium (p3), and the mill 98.5% of what it receives (p4). Output is 37.4 million pounds over 6.14 years, or about 6.1 million a year (p2).\n\nUsing the existing mill keeps the initial cost down to C$254.2 million. Sustaining spending, which includes clean-up, is C$446.9 million (p4). Denison's share of the initial cost is about C$64 million (p1). Operating costs average C$15.78/lb (US$11.69), and the all-in cost, with all capital and decommissioning, is C$34.80/lb (US$25.78) before tax (p2).\n\nWith uranium at US$80/lb and an 8% discount rate, the after-tax net present value is C$964.7 million, the after-tax return is 82.7% and payback takes about nine months of production (p2). Before tax the value is C$1.62 billion and the return 111.1% (p2). Denison's share of the after-tax value is C$243 million (p1). These values start at construction and leave out C$16.8 million of earlier spending (p2).\n\nAt US$65/lb the after-tax value falls to C$675 million and the return to 66.5%; at US$95/lb they rise to C$1.26 billion and 97.1% (p5). A 30% rise in either capital or operating costs would cut the value by about 10% (p4).\n\nThe study is preliminary and includes inferred resources, so there is no certainty it will be achieved (p1). Its main technical question is whether solution will flow well enough through the ore; the authors call for more work on permeability (p5). It also relies on access to a mill that the partners use for other ore. The joint venture is studying another method, SABRE, in which ore is cut out through boreholes from surface, and has not committed to in-situ recovery or to development at all (p5). A pre-feasibility study is the suggested next step (p5).",
+   "occ": 606566,
+   "prj": 3439,
+   "comp": 554,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2024-12-02",
+     "t": 510,
+     "tu": "kt",
+     "grade": 3.5,
+     "gu": "% U3O8",
+     "cont": 38.7,
+     "cu": "Mlb U3O8",
+     "zone": "Midwest Main",
+     "note": "Midwest Main; cut-off 0.1% U3O8; US$80/lb; basis 100% (p1)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-12-02",
+     "t": 905,
+     "tu": "kt",
+     "grade": 0.64,
+     "gu": "% U3O8",
+     "cont": 12.6,
+     "cu": "Mlb U3O8",
+     "zone": "Midwest Main",
+     "note": "Midwest Main; cut-off 0.1% U3O8; US$80/lb; basis 100% (p1)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2024-12-02",
+     "t": 566,
+     "tu": "kt",
+     "grade": 0.74,
+     "gu": "% U",
+     "cont": 10.8,
+     "cu": "Mlb U3O8",
+     "zone": "Midwest A (low-grade zone)",
+     "note": "Midwest A (low-grade zone); cut-off 0.1% U3O8; US$80/lb; basis 100% (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-12-02",
+     "t": 43,
+     "tu": "kt",
+     "grade": 0.23,
+     "gu": "% U",
+     "cont": 0.4,
+     "cu": "Mlb U3O8",
+     "zone": "Midwest A (low-grade zone)",
+     "note": "Midwest A (low-grade zone); cut-off 0.1% U3O8; US$80/lb; basis 100% (p2)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2024-12-02",
+     "t": 10,
+     "tu": "kt",
+     "grade": 24.0,
+     "gu": "% U",
+     "cont": 6.4,
+     "cu": "Mlb U3O8",
+     "zone": "Midwest A (high-grade zone)",
+     "note": "Midwest A (high-grade zone); cut-off 0.1% U3O8; US$80/lb; basis 100% (p2)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 964.7,
+     "unit": "C$M",
+     "text": "Base-case after-tax NPV at 8%, US$80/lb U3O8, C$1.35 per US$, from start of construction, excludes C$16.8 million pre-decision spending; 100% project basis (p2) | Also stated: 243 C$M: DENISON'S 25.17% SHARE of the main case after-tax NPV at 8%, US$80/lb; not the project value (p1) | 675 C$M: after-tax NPV at 8%, US$65/lb; 100% project basis (p5) | 1260 C$M: after-tax NPV at 8%, US$95/lb (stated $1.26 billion); 100% project basis (p5)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1620,
+     "unit": "C$M",
+     "text": "Base-case pre-tax NPV at 8%, stated as $1.62 billion (C$1,618.4 million in Table 6), US$80/lb; 100% project basis (p2)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 82.7,
+     "unit": "%",
+     "text": "Base-case after-tax IRR, US$80/lb; 100% project basis (p2)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 111.1,
+     "unit": "%",
+     "text": "Base-case pre-tax IRR, US$80/lb; 100% project basis (p2)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 254.2,
+     "unit": "C$M",
+     "text": "Initial capital including C$58.7 million contingency, excludes C$16.8 million pre-decision spending; 100% project basis (p4) | Also stated: 64 C$M: DENISON'S 25.17% SHARE of initial capital, approximate; not the project value (p1)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 446.9,
+     "unit": "C$M",
+     "text": "Sustaining capital INCLUDING remediation, demolition and mill sustaining capital; 100% project basis (p4)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 0.7,
+     "unit": "years",
+     "text": "Base-case after-tax payback from start of production (text: about 9 months), US$80/lb; 100% project basis (p4)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 6.14,
+     "unit": "years",
+     "text": "Mine life (p2) | Total production 37.4 Mlb U3O8: Life-of-mine production; 100% project basis | Recovery 81 %: Average MINING (in-situ) recovery of uranium from the ore | Recovery 98.5 %: PROCESSING recovery at the McClean Lake mill, applied to the solution received"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 6.1,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average annual production; 100% project basis (p2)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 15.78,
+     "unit": "C$/lb U3O8",
+     "text": "Average life-of-mine cash operating cost per lb U3O8 (US$11.69/lb): mining, milling, transport, administration; before royalties (p2) | Also stated: 11.69 US$/lb U3O8: Same cost in US dollars as stated: average life-of-mine cash operating cost per lb U3O8 (p2)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 80,
+     "unit": "US$/lb U3O8",
+     "text": "Base-case U3O8 price, constant 2024 dollars, from the UxC long-term price (p4)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "2025 PEA by Denison for Midwest Main only, 100% basis, Canadian dollars. Orano Canada holds 74.83% and Denison 25.17%; Denison's share of the NPV is C$243M. Midwest A grades are stated as % U, not % U3O8."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "PinyonPlain_PFS_amended_20240306.htm",
+   "title": "SLR International for Energy Fuels - Pinyon Plain uranium project, Arizona (amended pre-feasibility study technical report) (2024) - Interzona summary (own words)",
+   "dtype": "Pre-feasibility study technical report (summary)",
+   "srctype": "Pre-feasibility study technical report (NI 43-101 / S-K 1300), amended",
+   "pdate": "2024-03-06",
+   "text": "Pinyon Plain is a small, high-grade uranium and copper breccia pipe in Coconino County, northern Arizona, about seven miles from Tusayan and inside the Kaibab National Forest (p7). Energy Fuels holds 100% of the nine claims through a subsidiary (p7). This is a pre-feasibility study by SLR, first dated February 2023 and reissued in March 2024 with more detail on the mill circuit and small typing corrections; the effective date stayed at 31 December 2022 (p1, p12).\n\nThe site already has a 1,470 ft shaft, headframe, hoist, line power and water treatment, and the authors say every permit needed to build, run and close the mine is held (p5, p12). Ore would be mined underground, mostly by longhole stoping, then trucked 320 miles to the company's White Mesa Mill in Utah under a toll milling arrangement (p10, p11). Expected uranium recovery is 96% (p5). Copper is left out of the reserves and of the cash flow, although a separate copper resource is reported (p9, p10).\n\nTonnages are in short tons. Proven and probable reserves in the Main Zone are 134,500 tons at 0.58% for 1.57 million lb of U3O8, nearly all of it probable (p10). Resources outside the reserves are 37,000 tons at 0.95% indicated in the Juniper I zone, holding 703,000 lb, and a further 48,000 lb inferred in three small zones (p9). Material in the upper part of the pipe was removed from the estimate because the state regulator asked for mining to stay within set elevations to protect a perched aquifer (p9).\n\nThe plan has four months of preparation and 24 months of mining, recovering 1.51 million lb (p5). Capital before reclamation is US$8.7 million and operating cost is US$372 per ton milled (p5, p6). That gives a cash operating cost of US$33.91/lb and an all-in sustaining cost of US$34.84/lb (p7). Much of the site infrastructure already existed, so the capital figure is not the full historical cost of the mine.\n\nAt US$60/lb and a 5% discount rate the net present value is US$26.7 million before tax and US$21.1 million after tax (p62). Tax is a notional stand-alone charge of 15.4%, because the company says it does not expect to pay corporate income tax (p6). The internal rate of return is given as 14% before tax and 12% after tax (p62), but this cannot be an annual rate, as the value is still strongly positive at a 12% discount rate (p63).\n\nValue depends most on head grade, price and recovery. A 20% lower price, US$48/lb, cuts the after-tax value to about US$7.0 million (p7). Risks named include water inflow when the ventilation raise is bored and possible extra dewatering (p5). The authors recommend 45 underground holes to upgrade the deeper inferred material (p5). When written, the mine was being prepared for production, and sales contracts covered part of the output (p11, p12).",
+   "occ": 578558,
+   "prj": 129,
+   "comp": 11,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "NI 43-101",
+     "eff": "2022-12-31",
+     "t": 7.8,
+     "tu": "k short tons",
+     "grade": 0.33,
+     "gu": "% U3O8",
+     "cont": 0.0508,
+     "cu": "Mlb U3O8",
+     "zone": "Main Zone",
+     "note": "Main Zone; cut-off 0.32% U3O8 breakeven (0.15% U3O8 grade envelope); basis 100% (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2022-12-31",
+     "t": 126.7,
+     "tu": "k short tons",
+     "grade": 0.6,
+     "gu": "% U3O8",
+     "cont": 1.517,
+     "cu": "Mlb U3O8",
+     "zone": "Main Zone",
+     "note": "Main Zone; cut-off 0.32% U3O8 breakeven (0.15% U3O8 grade envelope); basis 100% (p10)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2022-12-31",
+     "t": 37,
+     "tu": "k short tons",
+     "grade": 0.95,
+     "gu": "% U3O8",
+     "cont": 0.703,
+     "cu": "Mlb U3O8",
+     "zone": "Juniper I",
+     "note": "Juniper I; cut-off 0.30% eU3O8; basis 100%; resources exclusive of reserves (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2022-12-31",
+     "t": 2,
+     "tu": "k short tons",
+     "grade": 0.48,
+     "gu": "% U3O8",
+     "cont": 0.016,
+     "cu": "Mlb U3O8",
+     "zone": "Main-Lower",
+     "note": "Main-Lower; cut-off 0.30% eU3O8; basis 100%; resources exclusive of reserves (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2022-12-31",
+     "t": 2,
+     "tu": "k short tons",
+     "grade": 0.58,
+     "gu": "% U3O8",
+     "cont": 0.024,
+     "cu": "Mlb U3O8",
+     "zone": "Juniper I",
+     "note": "Juniper I; cut-off 0.30% eU3O8; basis 100%; resources exclusive of reserves (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2022-12-31",
+     "t": 1,
+     "tu": "k short tons",
+     "grade": 0.36,
+     "gu": "% U3O8",
+     "cont": 0.008,
+     "cu": "Mlb U3O8",
+     "zone": "Juniper II",
+     "note": "Juniper II; cut-off 0.30% eU3O8; basis 100%; resources exclusive of reserves (p9)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 21.1,
+     "unit": "US$M",
+     "text": "After-tax NPV at 5% discount, US$60/lb U3O8, 100% basis, notional 15.4% income tax (base case) (p62)"
+    },
+    {
+     "type": "fs_npv_pretax_5pct",
+     "value": 26.7,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 5% discount, US$60/lb U3O8, 100% basis (base case) (p62)"
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 19.954,
+     "unit": "US$M",
+     "text": "After-tax NPV at 8% discount, US$60/lb U3O8 (table in US$ thousands) (p63)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 25.318,
+     "unit": "US$M",
+     "text": "Pre-tax NPV at 8% discount, US$60/lb U3O8 (table in US$ thousands) (p63)"
+    },
+    {
+     "type": "fs_npv_posttax",
+     "value": 18.545,
+     "unit": "US$M",
+     "text": "12% discount rate; After-tax NPV at 12% discount, US$60/lb U3O8 (table in US$ thousands) (p63)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 8.7,
+     "unit": "US$M",
+     "text": "Life-of-mine capital excluding reclamation, Q4 2022 dollars; shaft and surface plant already built. Not split into initial and later spending (p5)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 2.0,
+     "unit": "years",
+     "text": "Mine life used in the economic analysis, after four months of pre-production (stated as 24 months) (p5) | Total production 1.51 Mlb U3O8: Recovered uranium over the mine life, 100% basis | Recovery 96 %: Average mill recovery of uranium at White Mesa"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 33.91,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine cash operating cost per lb U3O8, Q4 2022 dollars (p62)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 34.84,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine all-in sustaining cost per lb U3O8; all-in cost including development capital is given separately as US$40.66/lb (p62)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 60,
+     "unit": "US$/lb U3O8",
+     "text": "Flat U3O8 price in the cash flow and for reserves (resources use US$65/lb) (p5)"
+    }
+   ],
+   "notes": [
+    [
+     "caution",
+     "The report prints IRRs of 14% pre-tax and 12% after tax, but these cannot be yearly rates because the NPV at 12% is still clearly positive. They are not stored as facts; do not quote them as annual returns."
+    ],
+    [
+     "basis",
+     "The US$8.7M capital is what remained to be spent: the shaft and surface plant were already built. The study covers about two years of mining and uses reserves as at 31 December 2022."
+    ]
+   ],
+   "own": [],
+   "dropped": [
+    [
+     "fs_irr_posttax",
+     12,
+     "%"
+    ],
+    [
+     "fs_irr_pretax",
+     14,
+     "%"
+    ]
+   ]
+  },
+  {
+   "file": "RocaHonda_TR_2022.htm",
+   "title": "SLR International for Energy Fuels - Roca Honda uranium project, New Mexico (preliminary economic assessment technical report) (2022) - Interzona summary (own words)",
+   "dtype": "Preliminary economic assessment technical report (",
+   "srctype": "Preliminary economic assessment technical report (NI 43-101 / S-K 1300)",
+   "pdate": "2022-02-22",
+   "text": "Roca Honda is a proposed underground uranium mine in the Ambrosia Lake district of McKinley County, New Mexico, near the town of Grants (p9). Energy Fuels owns all of it, along with the White Mesa Mill in Utah, about 290 road miles away, where the ore would be treated (p9). SLR prepared this report at the level of a preliminary economic assessment. There are no reserves (p11).\n\nThe ore lies roughly 1,380 to 2,600 ft deep in flat-lying sandstone (p11). It would be reached by two shafts, one of them already partly sunk, and mined by room-and-pillar and drift-and-fill methods with cemented backfill (p5). The workings sit in an aquifer, so large-scale pumping is needed; average inflow is modelled at nearly 4,700 gallons a minute, and treated water would be piped to the Rio San Jose area under a settlement with the Pueblo of Acoma (p5).\n\nResources are in short tons at a 0.19% cut-off: 1.85 million tons at 0.477% measured and indicated, holding 17.6 million lb, and 1.51 million tons at 0.457% inferred, holding 13.8 million lb (p11).\n\nThe base case relies on inferred material for 45% of its tonnage (p7). It treats 4.02 million tons at a diluted 0.36% over 11 years, recovers 95% and sells 27.5 million lb, or 2.5 million lb a year (p7). Construction takes 54 months (p7). Total capital is US$482.3 million (p7), of which US$335.9 million falls before full production, including working capital, and US$61.4 million is sustaining (p13). All-in sustaining cost averages US$39.12/lb (p8).\n\nAt US$65/lb the project only just earns its keep. After tax, the net present value is US$55.9 million at a 5% discount rate, turning to minus US$7.3 million at 8%; the rate of return is 7.6% and simple payback takes 8.1 years from commercial production (p8). Before tax the value at 5% is US$81.2 million and the return 8.7% (p95).\n\nA second case leaves out all inferred material. It yields 14.0 million lb over the same 11 years with capital scaled down to US$289 million, and has an after-tax value of US$22.0 million at 5%, with a 6.8% return (p8, p9). Its capital was scaled by a rule of thumb, not designed.\n\nValue is most exposed to grade, price and recovery, and somewhat less to costs (p8). The estimates are broad: capital and operating costs are 2015 figures raised by index to early 2021 dollars (p13), with an error band that could reach plus 50% (p7). The chosen price was above the independent long-term forecasts of about US$55/lb cited by the authors (p13).\n\nThe project was in permitting when the report was written. A federal decision was hoped for in 2023, after a supplement to the 2013 draft impact statement (p6). The authors propose US$8.4 million of work, mainly 208 infill holes, before any decision to build (p6).",
+   "occ": 1274457,
+   "prj": 132,
+   "comp": 11,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2021-12-31",
+     "t": 208,
+     "tu": "k short tons",
+     "grade": 0.477,
+     "gu": "% U3O8",
+     "cont": 1.984,
+     "cu": "Mlb U3O8",
+     "zone": "Sections 9, 10 and 16",
+     "note": "Sections 9, 10 and 16; cut-off 0.19% U3O8; basis 100% (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2021-12-31",
+     "t": 1303,
+     "tu": "k short tons",
+     "grade": 0.483,
+     "gu": "% U3O8",
+     "cont": 12.58,
+     "cu": "Mlb U3O8",
+     "zone": "Sections 9, 10 and 16",
+     "note": "Sections 9, 10 and 16; cut-off 0.19% U3O8; basis 100% (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2021-12-31",
+     "t": 336,
+     "tu": "k short tons",
+     "grade": 0.454,
+     "gu": "% U3O8",
+     "cont": 3.058,
+     "cu": "Mlb U3O8",
+     "zone": "Section 17",
+     "note": "Section 17; cut-off 0.19% U3O8; basis 100% (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2021-12-31",
+     "t": 1198,
+     "tu": "k short tons",
+     "grade": 0.468,
+     "gu": "% U3O8",
+     "cont": 11.206,
+     "cu": "Mlb U3O8",
+     "zone": "Sections 9, 10 and 16",
+     "note": "Sections 9, 10 and 16; cut-off 0.19% U3O8; basis 100% (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2021-12-31",
+     "t": 315,
+     "tu": "k short tons",
+     "grade": 0.419,
+     "gu": "% U3O8",
+     "cont": 2.636,
+     "cu": "Mlb U3O8",
+     "zone": "Section 17",
+     "note": "Section 17; cut-off 0.19% U3O8; basis 100% (p11)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 55.9,
+     "unit": "US$M",
+     "text": "BASE CASE (with 45% inferred): after-tax NPV at 5%, US$65/lb, 100% basis (p95) | Also stated: 22 US$M: ALTERNATE CASE (measured and indicated only): after-tax NPV at 5%, US$65/lb (p8)"
+    },
+    {
+     "type": "fs_npv_pretax_5pct",
+     "value": 81.2,
+     "unit": "US$M",
+     "text": "BASE CASE (with inferred): pre-tax NPV at 5%, US$65/lb, 100% basis (p95) | Also stated: 46 US$M: ALTERNATE CASE (measured and indicated only): pre-tax NPV at 5%, US$65/lb (p8)"
+    },
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": -7.3,
+     "unit": "US$M",
+     "text": "BASE CASE (with inferred): after-tax NPV at 8%, US$65/lb; negative (p95) | Also stated: -12 US$M: ALTERNATE CASE (measured and indicated only): after-tax NPV at 8%, US$65/lb; negative (p9)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 11.8,
+     "unit": "US$M",
+     "text": "BASE CASE (with inferred): pre-tax NPV at 8%, US$65/lb (p95) | Also stated: 6.1 US$M: ALTERNATE CASE (measured and indicated only): pre-tax NPV at 8%, US$65/lb (p9)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 7.6,
+     "unit": "%",
+     "text": "BASE CASE (with inferred): after-tax IRR at US$65/lb (p95) | Also stated: 6.8 %: ALTERNATE CASE (measured and indicated only): after-tax IRR at US$65/lb (p9)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 8.7,
+     "unit": "%",
+     "text": "BASE CASE (with inferred): pre-tax IRR at US$65/lb (p95) | Also stated: 8.6 %: ALTERNATE CASE (measured and indicated only): pre-tax IRR at US$65/lb (p9)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 335.921,
+     "unit": "US$M",
+     "text": "BASE CASE: capital in the pre-production column (years -4 to 1), including US$16.6M working capital and exploration; Q1 2021 dollars (p13)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 61.403,
+     "unit": "US$M",
+     "text": "BASE CASE: sustaining capital over the mine life; a further US$97.7M of development capital is spent in years 2 to 11 (p13) | Also stated: 37 US$M: ALTERNATE CASE (measured and indicated only): sustaining capital, within US$289M total capital scaled from the main case (p9)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 8.1,
+     "unit": "years",
+     "text": "BASE CASE: after-tax simple payback from the start of commercial production (p95) | Also stated: 8.5 years: ALTERNATE CASE (measured and indicated only): after-tax simple payback from commercial production (p9)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11,
+     "unit": "years",
+     "text": "Operating mine life, after 54 months of pre-production (p7) | Total production 27.5 Mlb U3O8: BASE CASE: recovered uranium over the mine life, 45% of tonnage inferred | Recovery 95 %: Average mill recovery at White Mesa | Total production 14 Mlb U3O8: ALTERNATE CASE (measured and indicated only): uranium sales over the mine life"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2.5,
+     "unit": "Mlb U3O8/yr",
+     "text": "BASE CASE: average annual sales (p7) | Also stated: 1.3 Mlb U3O8/yr: ALTERNATE CASE (measured and indicated only): average annual sales over 11 years (p9)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 36.7,
+     "unit": "US$/lb U3O8",
+     "text": "BASE CASE: total cash cost per lb including royalties and severance tax (direct cash cost before these is US$34.7/lb) (p95)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 39.12,
+     "unit": "US$/lb U3O8",
+     "text": "BASE CASE: average all-in sustaining cost per lb over the mine life (p95) | Also stated: 35.07 US$/lb U3O8: ALTERNATE CASE (measured and indicated only): average all-in sustaining cost per lb (p9)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 65,
+     "unit": "US$/lb U3O8",
+     "text": "Flat U3O8 price used in both cases and for the resource cut-off (p95)"
+    }
+   ],
+   "notes": [
+    [
+     "caution",
+     "On the 2022 study's own assumptions (US$65/lb) the after-tax NPV at 8% is negative: -US$7.3M with inferred resources and -US$12.0M without. It is positive only at lower discount rates. 45% of the mined tonnage is inferred."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "LostCreek_TRS_20251231.htm",
+   "title": "WWC Engineering for Ur-Energy - Lost Creek in-situ recovery uranium property, Wyoming (technical report, preliminary economic assessment level) (2026) - Interzona summary (own words)",
+   "dtype": "Technical report summary (summary)",
+   "srctype": "Technical report summary / preliminary economic assessment (S-K 1300 and NI 43-101), operating mine",
+   "pdate": "2026-03-09",
+   "text": "Lost Creek is a working in-situ recovery uranium mine in Sweetwater County, south-central Wyoming, owned by Ur-Energy (p4, p8). Uranium is dissolved underground through wells and recovered in a plant on site. Production began in August 2013 and had reached 3.475 million lb by the end of 2025 (p4). This report by WWC Engineering updates the resources and the economics, and replaces the previous study (p51). It is classed as a preliminary economic assessment, and no reserves are stated even though the mine is running (p3, p8).\n\nThe property joins Lost Creek with several neighbouring blocks. After subtracting past production, measured and indicated resources are 12.4 million short tons holding 11.868 million lb, and inferred resources are 11.05 million short tons holding 10.357 million lb, at grades near 0.05% (p5). About 87% of this sits in the 12 areas considered for mining (p4).\n\nThe headline case includes inferred material, which makes up about 34.6% of the resources in the plan (p6). It assumes 80% wellfield recovery and 12.7 million lb produced (p6). Output is modelled at 0.812 million lb in 2026 and around one million lb a year from 2027, ending in 2039 (p39). Plant construction is already paid for, so no initial capital appears; US$31.7 million of sustaining capital remains, partly for a wastewater treatment facility (p5, p6). Operating cost is US$21.27/lb, while total cost before income tax, including wellfield development, local taxes and royalties, is US$44.30/lb (p5).\n\nPrices vary by year from US$57.50 to US$98.63/lb, based on existing contracts and then an average of analyst forecasts (p52). Average revenue works out at US$89.31/lb (p7). At an 8% discount rate the headline net present value is US$305.9 million before income tax and US$244.1 million after it, with rates of return of 67.6% and 65.7% (p55). Those returns rest only on US$17 million of undepreciated past capital and are not comparable with a new mine (p55).\n\nA second case removes all inferred material. Production drops to 6.8 million lb, total cost rises to US$51.74/lb before income tax, and net present value at 8% falls to US$148.7 million before tax and US$141.8 million after tax, with returns of 61.3% and 60.7% (p7).\n\nPrice is the main sensitivity: each 5% change moves the headline after-tax value by US$13.6 million, against US$5.7 million for operating costs and US$2.1 million for capital (p55, p56). Technical risks include lower injection rates than planned, limited capacity to dispose of wastewater, shallow unconfined ground in part of LC East and severe winter weather (p57, p58). Two mine units have produced, a further phase of the first was due to start in early 2026, and mining in LC East is authorised (p4, p56). The authors judge the property potentially viable and recommend continued wellfield development (p7).",
+   "occ": 575214,
+   "prj": "NEW",
+   "comp": "NEW:urenergy",
+   "pname": "Lost Creek ISR Uranium Mine (Ur-Energy, Wyoming)",
+   "pstat": "PRODUCER",
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 7088,
+     "tu": "k short tons",
+     "grade": 0.049,
+     "gu": "% U3O8",
+     "cont": 6.841,
+     "cu": "Mlb U3O8",
+     "zone": "Lost Creek",
+     "note": "Lost Creek; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 1417,
+     "tu": "k short tons",
+     "grade": 0.052,
+     "gu": "% U3O8",
+     "cont": 1.468,
+     "cu": "Mlb U3O8",
+     "zone": "LC East",
+     "note": "LC East; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 2107,
+     "tu": "k short tons",
+     "grade": 0.047,
+     "gu": "% U3O8",
+     "cont": 1.985,
+     "cu": "Mlb U3O8",
+     "zone": "Lost Creek",
+     "note": "Lost Creek; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 1567,
+     "tu": "k short tons",
+     "grade": 0.045,
+     "gu": "% U3O8",
+     "cont": 1.409,
+     "cu": "Mlb U3O8",
+     "zone": "LC East",
+     "note": "LC East; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 221,
+     "tu": "k short tons",
+     "grade": 0.037,
+     "gu": "% U3O8",
+     "cont": 0.165,
+     "cu": "Mlb U3O8",
+     "zone": "LC South",
+     "note": "LC South; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 6635,
+     "tu": "k short tons",
+     "grade": 0.049,
+     "gu": "% U3O8",
+     "cont": 6.46,
+     "cu": "Mlb U3O8",
+     "zone": "Lost Creek",
+     "note": "Lost Creek; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 3120,
+     "tu": "k short tons",
+     "grade": 0.045,
+     "gu": "% U3O8",
+     "cont": 2.786,
+     "cu": "Mlb U3O8",
+     "zone": "LC East",
+     "note": "LC East; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p34)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 644,
+     "tu": "k short tons",
+     "grade": 0.045,
+     "gu": "% U3O8",
+     "cont": 0.581,
+     "cu": "Mlb U3O8",
+     "zone": "LC North",
+     "note": "LC North; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 637,
+     "tu": "k short tons",
+     "grade": 0.039,
+     "gu": "% U3O8",
+     "cont": 0.496,
+     "cu": "Mlb U3O8",
+     "zone": "LC South",
+     "note": "LC South; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p5)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "S-K 1300",
+     "eff": "2025-12-31",
+     "t": 16,
+     "tu": "k short tons",
+     "grade": 0.109,
+     "gu": "% U3O8",
+     "cont": 0.034,
+     "cu": "Mlb U3O8",
+     "zone": "LC West",
+     "note": "LC West; cut-off 0.02% eU3O8 and 0.20 GT; basis 100% (p5)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 244.092,
+     "unit": "US$M",
+     "text": "WITH INFERRED (HEADLINE): NPV at 8% after federal and Illinois income tax, variable price US$57.50-98.63/lb, 2026-2045, 100% basis (p55) | Also stated: 141.8 US$M: WITHOUT INFERRED (second case): NPV at 8% after income tax (p7)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 305.885,
+     "unit": "US$M",
+     "text": "WITH INFERRED (HEADLINE): NPV at 8% before income tax, variable price US$57.50-98.63/lb, 2026-2045, 100% basis (p55) | Also stated: 148.7 US$M: WITHOUT INFERRED (second case): NPV at 8% before income tax (p7)"
+    },
+    {
+     "type": "fs_npv_posttax_5pct",
+     "value": 301.711,
+     "unit": "US$M",
+     "text": "WITH INFERRED (HEADLINE): NPV at 5% after income tax (p55)"
+    },
+    {
+     "type": "fs_npv_pretax_5pct",
+     "value": 384.027,
+     "unit": "US$M",
+     "text": "WITH INFERRED (HEADLINE): NPV at 5% before income tax (p55)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 65.7,
+     "unit": "%",
+     "text": "WITH INFERRED (HEADLINE): after-tax IRR, calculated only on US$17M of undepreciated past capital (p55) | Also stated: 60.7 %: WITHOUT INFERRED (second case): after-tax IRR (p7)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 67.6,
+     "unit": "%",
+     "text": "WITH INFERRED (HEADLINE): pre-tax IRR, calculated only on US$17M of undepreciated past capital (p55) | Also stated: 61.3 %: WITHOUT INFERRED (second case): pre-tax IRR (p7)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 31.719,
+     "unit": "US$M",
+     "text": "WITH INFERRED (HEADLINE): remaining sustaining capital; initial capital already spent and excluded (p5)"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1.0,
+     "unit": "Mlb U3O8/yr",
+     "text": "WITH INFERRED (HEADLINE): top of the plant's 0.9-1.0 Mlb design range; the schedule also models about one million lb a year from 2027 (0.812 Mlb in 2026) (p39) | Total production 12.7 Mlb U3O8: WITH INFERRED (HEADLINE): future production from 2026, about 34.6% of the plan's resources being inferred | Recovery 80 %: Wellfield recovery of the resources under planned or installed patterns | Total production 6.8 Mlb U3O8: WITHOUT INFERRED (second case): estimated recovery"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 21.27,
+     "unit": "US$/lb U3O8",
+     "text": "WITH INFERRED (HEADLINE): life-of-mine operating cost per lb; excludes wellfield development, local taxes, royalties and sustaining capital (p5)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 89.31,
+     "unit": "US$/lb U3O8",
+     "text": "WITH INFERRED (HEADLINE): average sales revenue per lb over the life; the yearly price varies from US$57.50 to US$98.63/lb (p7)"
+    }
+   ],
+   "notes": [
+    [
+     "caution",
+     "The headline after-tax NPV of US$244.1M includes inferred resources; without them it is US$141.8M. The IRRs count only US$17M of past capital, so they are not comparable with new-mine returns."
+    ],
+    [
+     "study_status",
+     "Producing in-situ recovery mine; technical report summary with data as at 31 December 2025, published March 2026."
+    ]
+   ],
+   "own": [
+    [
+     "NEW:urenergy",
+     "Ur-Energy Inc.",
+     100,
+     2025
+    ]
+   ],
+   "dropped": []
+  },
+  {
+   "file": "Westmoreland_PEA_ASX_20260723.pdf",
+   "title": "Laramide Resources - Westmoreland uranium project, Queensland (updated preliminary economic assessment announcement) (2026) - Interzona summary (own words)",
+   "dtype": "Company announcement of a preliminary economic ass",
+   "srctype": "Company announcement of a preliminary economic assessment / scoping study",
+   "pdate": "2026-07-22",
+   "text": "Westmoreland is an undeveloped uranium project in north-west Queensland, Australia, about 350 km from Mount Isa, wholly owned by Laramide Resources (p1, p10). This announcement gives the results of a new preliminary economic assessment, which replaces the company's 2016 study (p1). The full technical report was still to be filed, within 45 days (p3).\n\nFour deposits are included: Redtree, Huarabagoo, Junnagunna and Long Pocket. At a 200 ppm cut-off they hold 27.8 million tonnes at 770 ppm indicated, or 48.1 million lb of U3O8, and 11.8 million tonnes at 680 ppm inferred, or 17.7 million lb (p4). There are no ore reserves (p4).\n\nThe plan is a conventional open-pit mine with a strip ratio of 4.2 to 1 (p3). Ore would be milled and leached with sulphuric acid, and the uranium recovered by ion exchange, with overall recovery of 95% (p2, p3). The plant would treat 2.9 million tonnes a year for 11 years (p3). Total output is 47.9 million lb. The average of 4.9 million lb a year covers only years 2 to 10, and the peak is 6.2 million lb in year 2 (p1). Filtered tailings would be placed back into the Redtree pit as mining advances, leaving less disturbed land (p9).\n\nInitial capital is US$456 million, and a contingency of US$84 million comes on top of that (p3). Sustaining capital over the mine life is US$84 million, a separate item that happens to have the same value (p1). Average C1 operating cost is US$32.40/lb (p3).\n\nThe economics use US$90/lb, an exchange rate of 0.70 US dollars per Australian dollar, 30% company tax, a 5% state royalty and a 1% private royalty with a cap (p3). At a 7.5% discount rate, in real 2026 terms, net present value is US$741.1 million after tax and US$1,126.3 million before tax (p3, p13). The rate of return is 33% after tax and 43% before, with payback in about 2.5 years (p2, p3). A sensitivity analysis was carried out, but its results are charts that do not appear in this text (p13). The pits were optimised at a lower price, US$75/lb (p11).\n\nThe largest obstacle is political. Queensland still has a policy against uranium mining, despite the change of government in late 2024, and Laramide says it will apply for a mining lease only once the state allows it (p2, p14). About 21% of the planned output rests on inferred resources, mostly late in the mine life (p4). No geotechnical studies have been done, waste rock has not been characterised in detail, and the flora and fauna surveys date from 2008 (p8, p9). Estimates are described as accurate to between 35% and 50% (p15). Possible gold and rare-earth value and nearby satellite targets are not counted (p4). An agreement with the native title holders is in place (p14).",
+   "occ": 1094847,
+   "prj": 4207,
+   "comp": "NEW:laramide",
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 14000,
+     "tu": "kt",
+     "grade": 880,
+     "gu": "ppm U3O8",
+     "cont": 27,
+     "cu": "Mlb U3O8",
+     "zone": "Redtree",
+     "note": "Redtree; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 2500,
+     "tu": "kt",
+     "grade": 890,
+     "gu": "ppm U3O8",
+     "cont": 4.9,
+     "cu": "Mlb U3O8",
+     "zone": "Huarabagoo",
+     "note": "Huarabagoo; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 10000,
+     "tu": "kt",
+     "grade": 640,
+     "gu": "ppm U3O8",
+     "cont": 15,
+     "cu": "Mlb U3O8",
+     "zone": "Junnagunna",
+     "note": "Junnagunna; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 1300,
+     "tu": "kt",
+     "grade": 420,
+     "gu": "ppm U3O8",
+     "cont": 1.2,
+     "cu": "Mlb U3O8",
+     "zone": "Long Pocket",
+     "note": "Long Pocket; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 3000,
+     "tu": "kt",
+     "grade": 800,
+     "gu": "ppm U3O8",
+     "cont": 5.2,
+     "cu": "Mlb U3O8",
+     "zone": "Redtree",
+     "note": "Redtree; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 3100,
+     "tu": "kt",
+     "grade": 870,
+     "gu": "ppm U3O8",
+     "cont": 6.0,
+     "cu": "Mlb U3O8",
+     "zone": "Huarabagoo",
+     "note": "Huarabagoo; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 3000,
+     "tu": "kt",
+     "grade": 620,
+     "gu": "ppm U3O8",
+     "cont": 4.2,
+     "cu": "Mlb U3O8",
+     "zone": "Junnagunna",
+     "note": "Junnagunna; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2025-01-31",
+     "t": 2700,
+     "tu": "kt",
+     "grade": 380,
+     "gu": "ppm U3O8",
+     "cont": 2.3,
+     "cu": "Mlb U3O8",
+     "zone": "Long Pocket",
+     "note": "Long Pocket; cut-off 200 ppm U3O8; basis 100% (p4)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_7_5pct",
+     "value": 741.1,
+     "unit": "US$M",
+     "text": "Post-tax NPV at 7.5%, US$90/lb, real 2026 terms, 30% tax, 100% basis (p3) | Also stated: 1058.7 A$M: The same post-tax NPV as published in Australian dollars, at US$0.70 per A$ (p3)"
+    },
+    {
+     "type": "fs_npv_pretax",
+     "value": 1126.3,
+     "unit": "US$M",
+     "text": "7.5% discount rate; Pre-tax NPV at 7.5%, US$90/lb, real 2026 terms, 100% basis (p3) | Also stated: 1605.9 A$M: 7.5% discount rate; The same pre-tax NPV as published in Australian dollars, at US$0.70 per A$ (p3)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 33,
+     "unit": "%",
+     "text": "Post-tax IRR at US$90/lb (p1)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 43,
+     "unit": "%",
+     "text": "Pre-tax IRR at US$90/lb (p1)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 456,
+     "unit": "US$M",
+     "text": "Initial capital BEFORE contingency; US$84M (18%) contingency is additional (p3)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 84,
+     "unit": "US$M",
+     "text": "Life-of-mine sustaining capital, including contingency (p1)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.5,
+     "unit": "years",
+     "text": "Estimated post-tax payback at US$90/lb (p2)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 11,
+     "unit": "years",
+     "text": "Initial mine life (p3) | Total production 47.9 Mlb U3O8: Uranium recovered over the mine life, 21% of the production target inferred | Recovery 95 %: Overall process recovery"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 4.9,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average of years 2 to 10 only; excludes ramp-up and ramp-down years (p3)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 32.4,
+     "unit": "US$/lb U3O8",
+     "text": "Average C1 operating cost (p3)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 90,
+     "unit": "US$/lb U3O8",
+     "text": "Long-term U3O8 price in the financial model (pits optimised at US$75/lb) (p3)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "July 2026 preliminary economic assessment: NPV at 7.5% (not 8%), in US dollars, 100% basis. Initial capital of US$456M leaves out US$84M of contingency. 21% of the production target is inferred."
+    ],
+    [
+     "caution",
+     "Uranium mining policy is an unresolved obstacle: the company's July 2026 release says a moratorium policy on uranium mining remains in place in Queensland. Check the current state position before treating the project as buildable."
+    ]
+   ],
+   "own": [
+    [
+     "NEW:laramide",
+     "Laramide Resources Ltd.",
+     100,
+     2026
+    ]
+   ],
+   "dropped": []
+  },
+  {
+   "file": "Samphire_Scoping_ASX_20231214.pdf",
+   "title": "Alligator Energy - Samphire uranium project, South Australia (updated scoping study announcement) (2023) - Interzona summary (own words)",
+   "dtype": "Company announcement of an updated scoping study (",
+   "srctype": "Company announcement of an updated scoping study",
+   "pdate": "2023-12-14",
+   "text": "Samphire is a planned in-situ recovery uranium project 20 km south of Whyalla in South Australia (p7). Alligator Energy owns the ground fully through a subsidiary (p17). This December 2023 announcement updates a first scoping study from March 2023, after infill drilling raised confidence in the Blackbush deposit, the only deposit in the plan (p3, p7).\n\nAt a 250 ppm cut-off, Blackbush holds 7.8 million tonnes at 754 ppm indicated, or 12.9 million lb of U3O8, and 4.6 million tonnes at 447 ppm inferred, or 4.6 million lb (p27). No ore reserve has been declared (p2).\n\nAcidic solution would be pumped through wells to dissolve the uranium, which would be captured on ion-exchange resin and dried into concentrate for export through Port Adelaide (p7). The groundwater is very salty, which harms the resin, so reverse osmosis treatment is needed before mining (p18). Construction would take 18 months (p9). The plan then produces 12.3 million lb over 12 years, reaching 1.2 million lb a year in the third year (p8, p12). Assumed recovery is 70%, taken from other operations of this type rather than proved at the site (p17). Inferred material supplies 26% of the plan and is scheduled for about the last three years (p1).\n\nInitial capital is A$131.3 million, including a 30% contingency on direct costs and 5% for escalation (p13). Cash operating cost is A$22.94/lb, or US$16.06/lb. All-in sustaining cost is A$47.58/lb, or US$33.31/lb; it rose 10% from the first study because more wells are needed (p3, p11).\n\nThe economics use US$75/lb, US$0.70 per Australian dollar, 30% company tax, a 5% state royalty and a real 8% discount rate (p12). The midpoint after-tax net present value is A$257 million, within a published range of A$244 million to A$270 million; the after-tax rate of return is 42% and payback is 2.45 years from first production (p3, p13). No pre-tax value is given. The price was between the then spot price of about US$82.75/lb and the long-term price of US$66/lb (p12).\n\nSensitivity to price, exchange rate, operating cost and capital is shown only as a chart. The company says value would fall below zero in just one of the combinations tested (p15).\n\nThe real uncertainty is much wider than the narrow printed ranges suggest: the study has a stated accuracy of plus or minus 50%, though some costs may be nearer 30% (p7). Funding of A$170 million to A$200 million, including working capital, would be needed and is not secured; raising it could dilute shareholders (p2). Well flow rates and recovery speed have to be proved in a field recovery trial. That trial was waiting for a retention lease and was expected to start construction in mid-2024 (p16). A feasibility study was planned for the second half of 2024, with production targeted for later in the decade (p5, p15).",
+   "occ": 1095491,
+   "prj": 4209,
+   "comp": "NEW:alligator",
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2023-12-07",
+     "t": 7800,
+     "tu": "kt",
+     "grade": 754,
+     "gu": "ppm U3O8",
+     "cont": 12.9,
+     "cu": "Mlb U3O8",
+     "zone": "Blackbush",
+     "note": "Blackbush; cut-off 250 ppm U3O8; basis 100% (p27)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2023-12-07",
+     "t": 4600,
+     "tu": "kt",
+     "grade": 447,
+     "gu": "ppm U3O8",
+     "cont": 4.6,
+     "cu": "Mlb U3O8",
+     "zone": "Blackbush",
+     "note": "Blackbush; cut-off 250 ppm U3O8; basis 100% (p27)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 257,
+     "unit": "A$M",
+     "text": "Midpoint post-tax NPV at 8% real, ungeared, US$75/lb and US$0.70 per A$, 100% basis (range A$244M-A$270M) (p3)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 42,
+     "unit": "%",
+     "text": "Post-tax IRR, real and ungeared, at US$75/lb (range 40.0-44.1%) (p3)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 131.3,
+     "unit": "A$M",
+     "text": "Pre-production capital including 30% contingency and 5% escalation on direct costs (range A$124M-A$138M) (p13)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 205.8,
+     "unit": "A$M",
+     "text": "Life-of-mine sustaining capital including ongoing wellfields, net of residual value (p14)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.45,
+     "unit": "years",
+     "text": "Post-tax payback from first production (p3)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 12,
+     "unit": "years",
+     "text": "Initial production life, after 18 months of construction (p9) | Total production 12.3 Mlb U3O8: Life-of-mine production target, 26% from inferred resources | Recovery 70 %: Forecast overall uranium recovery over 30 pore volumes"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1.2,
+     "unit": "Mlb U3O8/yr",
+     "text": "Target rate, reached in year three (p8)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 22.94,
+     "unit": "A$/lb U3O8",
+     "text": "Average cash operating cost (C1), before royalties (range A$21.79-24.09/lb) (p3) | Also stated: 16.06 US$/lb U3O8: The same C1 cost as published in US dollars (p3)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 47.58,
+     "unit": "A$/lb U3O8",
+     "text": "All-in sustaining cost including transport, shipping, royalties and sustaining capital (range A$45.20-49.96/lb) (p3) | Also stated: 33.31 US$/lb U3O8: The same all-in sustaining cost as published in US dollars (p3)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 75,
+     "unit": "US$/lb U3O8",
+     "text": "Realised U3O8 sales price, exchange rate US$0.70 per A$ (p12)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "December 2023 scoping study: NPV and capital are in Australian dollars and are midpoints of ranges (NPV A$244M-A$270M). 26% of the production target is inferred."
+    ]
+   ],
+   "own": [
+    [
+     "NEW:alligator",
+     "Alligator Energy Ltd",
+     100,
+     2023
+    ]
+   ],
+   "dropped": []
+  },
+  {
+   "file": "Honeymoon_AnnualReport_ASX_20260827.pdf",
+   "title": "Boss Energy - Annual Report 2026 with Honeymoon New Feasibility Study highlights and mineral resource statement - Interzona summary (own words)",
+   "dtype": "Annual report (summary)",
+   "srctype": "Annual report (year to 30 June 2026) quoting feasibility study highlights",
+   "pdate": "2026-08-27",
+   "text": "Honeymoon is an operating in-situ recovery uranium mine in South Australia, wholly owned by Boss Energy (p15, p18). This document is the company's annual report for the year to 30 June 2026, not the technical study itself. It gives only highlights of a New Feasibility Study released on the same day, 27 August 2026, and sends readers to that announcement for the full results and assumptions (p10).\n\nNo net present value is published in this annual report. It also gives no rate of return, no capital cost and no uranium price for the new study. The earlier 2021 study was withdrawn in December 2025 because operating results no longer matched its assumptions, including weaker continuity of high-grade ore than expected (p16, p25). None of its figures should be used.\n\nThe new plan produces 13.8 million lb of U3O8 over nine years, at up to 1.9 million lb a year (p10). Life-of-mine C1 cost is A$50/lb and all-in sustaining cost is A$79/lb, to 2034 (p10). The main change is wider spacing between wells, meant to cut drilling and development cost while keeping recovery up (p26). The existing plant is reused, and a decision on adding a sixth ion-exchange column was held back until the study was finished (p10, p15).\n\nResources across the operation at 30 June 2026 total 65.9 million lb (p32). The Honeymoon deposit, after deducting production, has 12.1 million tonnes at 510 ppm indicated, holding 13.7 million lb, and 9.3 million tonnes at 350 ppm inferred, holding 7.1 million lb (p32). Two satellite deposits, Gould's Dam with 33.1 million lb and Jasons with 12.0 million lb, were re-estimated in March 2026 and are mostly inferred (p32). They sit outside the current mine plan (p16). The Honeymoon deposit estimate fell by about 15.1 million lb against the previous one, and confidence is reduced while the underlying data are reviewed (p32). No ore reserve appears in the statement.\n\nIn the year to June 2026 the mine produced 1.407 million lb at a C1 cost of A$39/lb (p15) and an all-in sustaining cost of A$61/lb (p10). Sales averaged US$74.4/lb (p15). These are actual results for one year and are lower than the life-of-mine costs in the new plan.\n\nThe main risk is that the wide-spaced wells have not been fully tested at Honeymoon; if they underperform, more wells and higher costs would follow, with less output (p26, p28). Inferred material supplies 35% of the production target over the nine years, though only 11% in the first four (p110). Heavy rain in early 2026 cut road access and disrupted reagent deliveries (p10). The company had no debt and A$207 million in cash and liquid assets, including uranium stock (p10). It also holds 30% of the Alta Mesa operation in Texas, whose resource is left out of the statement because it has not been reported under the JORC Code (p32).",
+   "occ": 1096051,
+   "prj": 4211,
+   "comp": 19,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 12100,
+     "tu": "kt",
+     "grade": 510,
+     "gu": "ppm U3O8",
+     "cont": 13.7,
+     "cu": "Mlb U3O8",
+     "zone": "Honeymoon",
+     "note": "Honeymoon; cut-off 100 ppm U3O8; basis 100% (p32)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 9300,
+     "tu": "kt",
+     "grade": 350,
+     "gu": "ppm U3O8",
+     "cont": 7.1,
+     "cu": "Mlb U3O8",
+     "zone": "Honeymoon",
+     "note": "Honeymoon; cut-off 100 ppm U3O8; basis 100% (p32)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 7500,
+     "tu": "kt",
+     "grade": 465,
+     "gu": "ppm U3O8",
+     "cont": 7.7,
+     "cu": "Mlb U3O8",
+     "zone": "Gould's Dam",
+     "note": "Gould's Dam; cut-off 250 ppm U3O8; basis 100% (p32)",
+     "occ": 1095974
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 31200,
+     "tu": "kt",
+     "grade": 369,
+     "gu": "ppm U3O8",
+     "cont": 25.4,
+     "cu": "Mlb U3O8",
+     "zone": "Gould's Dam",
+     "note": "Gould's Dam; cut-off 250 ppm U3O8; basis 100% (p32)",
+     "occ": 1095974
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 4800,
+     "tu": "kt",
+     "grade": 464,
+     "gu": "ppm U3O8",
+     "cont": 4.9,
+     "cu": "Mlb U3O8",
+     "zone": "Jasons",
+     "note": "Jasons; cut-off 250 ppm U3O8; basis 100% (p32)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2026-06-30",
+     "t": 8500,
+     "tu": "kt",
+     "grade": 380,
+     "gu": "ppm U3O8",
+     "cont": 7.1,
+     "cu": "Mlb U3O8",
+     "zone": "Jasons",
+     "note": "Jasons; cut-off 250 ppm U3O8; basis 100% (p32)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_mine_life",
+     "value": 9,
+     "unit": "years",
+     "text": "2026 New Feasibility Study: life of the production profile (p10) | Total production 13.8 Mlb U3O8: 2026 New Feasibility Study: life-of-mine production, 65% indicated and 35% inferred, 100% basis"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 1.9,
+     "unit": "Mlb U3O8/yr",
+     "text": "2026 New Feasibility Study: MAXIMUM planned yearly output (drummed), not an average (p10)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 50,
+     "unit": "A$/lb U3O8",
+     "text": "2026 New Feasibility Study: life-of-mine C1 cost to 2034 (p10)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 79,
+     "unit": "A$/lb U3O8",
+     "text": "2026 New Feasibility Study: life-of-mine all-in sustaining cost to 2034 (p10)"
+    }
+   ],
+   "notes": [
+    [
+     "study_status",
+     "Boss Energy published a new feasibility study on 27 August 2026. Library figures come from its 2026 annual report, which gives no NPV, IRR or uranium price. The earlier Enhanced Feasibility Study was withdrawn by the company in December 2025: never quote its figures."
+    ],
+    [
+     "basis",
+     "Costs are in Australian dollars. 35% of the planned production is inferred. The project covers Honeymoon plus the Gould's Dam and Jasons satellite deposits."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "Etango_DFS_ASX_20221206.pdf",
+   "title": "Bannerman Energy - Etango-8 Definitive Feasibility Study (2022) - Interzona summary (own words)",
+   "dtype": "Definitive feasibility study (summary)",
+   "srctype": "Definitive feasibility study (ASX announcement)",
+   "pdate": "2022-12-06",
+   "text": "Etango-8 is a plan for an open-pit uranium mine with acid heap leaching in the Erongo Region of Namibia, about 30 km east-south-east of Swakopmund (p5). When the study came out in December 2022, Bannerman owned 95% and the One Economy Foundation, a Namibian charity, held the other 5% (p5). A later announcement of October 2026 in this same set shows a different ownership, a higher capital cost and a decision to build, so this study should be read together with it.\n\nContractors would mine with trucks and shovels, moving 2.22 tonnes of waste for each tonne of ore (p7, p9). Ore is crushed, leached with sulphuric acid on heaps, and the uranium recovered by ion exchange and nanofiltration (p9). The plant would treat 8 Mt a year and recover 87.8% of the uranium (p7).\n\nThe Mineral Resource, at a 55 ppm cut-off, is 32.4 Mt at 201 ppm Measured, 345.7 Mt at 195 ppm Indicated and 140.6 Mt at 200 ppm Inferred (p7). A second table gives the same model at a 100 ppm cut-off (p8). Ore Reserves are 113.5 Mt at 240 ppm for 59.9 Mlb U3O8, most of it Probable (p8). The mine plan uses reserves only, with no Inferred material (p4).\n\nOver an initial 15 years the mine would make 52.6 Mlb, or about 3.5 Mlb a year (p7), with a peak of 4.3 Mlb in the second year (p10). Construction would take 34 months (p8). Initial capital is US$317.5M including US$27.3M of contingency, to an accuracy of plus or minus 15% (p13). Sustaining and closure capital is about US$51M (p13). Cash operating cost is US$35.0/lb before royalties and the all-in sustaining cost is US$38.1/lb (p7).\n\nAt US$65/lb and an 8% discount rate, in real terms and without debt, the project is worth US$209M after tax and US$369M before tax. The return is 17.0% after tax and 21.0% before tax, and the money is paid back 4.1 years after first production (p14). At US$80/lb the after-tax value rises to US$435M and the return to 24.6% (p14), so the result depends heavily on the uranium price. Royalties and levies are a 3.0% government royalty and a 0.25% export levy (p13). All figures are for 100% of the project (p14).\n\nThe main risks named are lower uranium prices, dearer acid, diesel, power or water, capital cost increases, late utilities, permitting, tax changes and the exchange rate (p18). More than US$320M of funding would be needed, and the company said it might sell part of the project or bring in a partner (p19). At the time, the mining licence had been applied for in August 2022 but not granted, and a construction decision was hoped for in the second half of 2023 (p18). Bannerman also kept open the option of a larger mine or a longer life later (p17, p18).",
+   "occ": 1199476,
+   "prj": "NEW",
+   "comp": "NEW:bannerman",
+   "pname": "Etango Uranium Project (Bannerman Energy, Namibia)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 32400.0,
+     "tu": "kt",
+     "grade": 201,
+     "gu": "ppm U3O8",
+     "cont": 14.3,
+     "cu": "Mlb U3O8",
+     "zone": "Etango",
+     "note": "Etango; cut-off 55 ppm U3O8, inside a US$75/lb pit shell; share basis not stated; resources inclusive [effective date given as month only] (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 345700.0,
+     "tu": "kt",
+     "grade": 195,
+     "gu": "ppm U3O8",
+     "cont": 148.5,
+     "cu": "Mlb U3O8",
+     "zone": "Etango",
+     "note": "Etango; cut-off 55 ppm U3O8, inside a US$75/lb pit shell; share basis not stated; resources inclusive [effective date given as month only] (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2021-11-01",
+     "t": 140600.0,
+     "tu": "kt",
+     "grade": 200,
+     "gu": "ppm U3O8",
+     "cont": 62.0,
+     "cu": "Mlb U3O8",
+     "zone": "Etango",
+     "note": "Etango; cut-off 55 ppm U3O8, inside a US$75/lb pit shell; share basis not stated; resources inclusive [effective date given as month only] (p7)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2022-06-01",
+     "t": 15600.0,
+     "tu": "kt",
+     "grade": 237,
+     "gu": "ppm U3O8",
+     "cont": 8.2,
+     "cu": "Mlb U3O8",
+     "zone": "Etango",
+     "note": "Etango; cut-off 100 ppm U3O8; basis 100% [effective date given as month only] (p8)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2022-06-01",
+     "t": 97900.0,
+     "tu": "kt",
+     "grade": 240,
+     "gu": "ppm U3O8",
+     "cont": 51.8,
+     "cu": "Mlb U3O8",
+     "zone": "Etango",
+     "note": "Etango; cut-off 100 ppm U3O8; basis 100% [effective date given as month only] (p8)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 209,
+     "unit": "US$M",
+     "text": "After tax, 8% real, no debt, base case US$65/lb, 100% basis (p14) | Also stated: 435 US$M: HIGHER-PRICE CASE, US$80/lb, after tax, 8% real (p14)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 369,
+     "unit": "US$M",
+     "text": "Before tax, 8% real, no debt, US$65/lb, 100% basis (p14)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 17.0,
+     "unit": "%",
+     "text": "After tax, real, no debt, US$65/lb (p14) | Also stated: 24.6 %: HIGHER-PRICE CASE, US$80/lb (p14)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 21.0,
+     "unit": "%",
+     "text": "Before tax, real, no debt, US$65/lb (p14)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 317.5,
+     "unit": "US$M",
+     "text": "Capital before production, including US$27.3M contingency, +/-15%, 100% basis; raised later (see October 2026 announcement) (p13)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 51,
+     "unit": "US$M",
+     "text": "Life-of-mine sustaining capital, including restoration and closure capital (p13)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 4.1,
+     "unit": "years",
+     "text": "After tax, from first production, US$65/lb (p14)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 15.0,
+     "unit": "years",
+     "text": "Initial life of mine (p7) | Total production 52.6 Mlb U3O8: Life-of-mine recovered production, 100% basis | Recovery 87.8 %: Overall uranium recovery from heap leaching"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3.5,
+     "unit": "Mlb U3O8/yr",
+     "text": "Life-of-mine average, 100% basis (p7)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 35.0,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine cash operating cost before royalties and levies (p7)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 38.1,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine all-in sustaining cost (p7)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 65,
+     "unit": "US$/lb U3O8",
+     "text": "Flat base-case uranium price, real (p14)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "December 2022 definitive feasibility study: after-tax NPV US$209M at US$65/lb, 100% basis. At US$80/lb the study gives US$435M."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "Etango_FID_ASX_20261023.pdf",
+   "title": "Bannerman Energy - Positive Final Investment Decision for Etango Mine (2026) - Interzona summary (own words)",
+   "dtype": "ASX announcement (summary)",
+   "srctype": "ASX announcement (final investment decision)",
+   "pdate": "2026-10-23",
+   "text": "This announcement of 23 October 2026 says that the owners of the Etango uranium project in Namibia's Erongo region have decided to build the mine (p1). It is a decision notice and not a new study: it gives no net present value, rate of return, unit cost, uranium price, resource or reserve figures. For those it points back to the December 2022 feasibility study and to an engineering and cost update of June 2024 (p1).\n\nOwnership needs care because it has two layers. The Etango Joint Venture owns 95% of the project. Bannerman holds 55% of that joint venture and CNNC Overseas Limited, part of China National Nuclear Corporation, holds 45% (p1, p4). Bannerman therefore does not own 55% of the whole project. The holder of the remaining 5% is not named here. The Chinese group also owns 68.6% of the Rossing mine and 25% of Langer Heinrich, both in Namibia (p4).\n\nThe decision covers the 8 Mt a year Etango-8 design: a conventional open pit followed by heap leaching (p4). Average output is forecast at about 3.5 Mlb U3O8 a year, and the first yellowcake is expected during 2028 (p1).\n\nCapital before production is now put at about US$353M, to within 10% either way. About US$64M of that had already been spent or set aside by 30 September 2026, including cash held in the Namibian subsidiary. The rest is to be covered by about US$295M of cash in the joint venture (p1). Bannerman's share of the working capital needed during construction and ramp-up is to come from its own cash of about A$175M (p1). The company describes construction as fully funded without debt, and mentions a main sales framework on market-based terms (p2).\n\nOn progress, all environmental approvals are in hand, the mining licence was awarded in December 2023 and early works began in January 2024 (p4). The main earthworks are largely complete and detailed design is well advanced, and the company says the early works kept to budget and schedule (p2). Full-scale construction follows over the coming months (p1).\n\nThere may be room to grow: a March 2024 scoping study looked at raising output to 6.7 Mlb a year (p4). That is an early-stage idea and not part of the approved plan. Danie van Aswegen, until now the chief operating officer in Namibia, becomes chief executive of the Namibian company (p1).\n\nThe document does not list project-specific risks beyond a general warning about forward-looking statements (p3). Anyone judging the economics should note that the last full set of results, in the 2022 study, was worked out with lower capital of US$317M and a uranium price of US$65/lb (from the separate 2022 document). This announcement does not restate those results with the new capital cost.",
+   "occ": 1199476,
+   "prj": "SAME:Etango_DFS_ASX_20221206.pdf",
+   "comp": "NEW:bannerman",
+   "pname": null,
+   "pstat": null,
+   "rows": [],
+   "facts": [],
+   "notes": [
+    [
+     "study_status",
+     "Final investment decision taken on 23 October 2026. Forecast capital is now US$353M (+/-10%), against US$317.5M in the 2022 study. The announcement gives no new NPV or IRR, so the 2022 values rest on the older, lower capital."
+    ],
+    [
+     "ownership",
+     "Since the FID, Bannerman holds 55% and CNNC Overseas 45% of the Etango Joint Venture, which owns 95% of the project. Bannerman's effective interest is therefore 52.25%."
+    ]
+   ],
+   "own": [
+    [
+     "NEW:bannerman",
+     "Bannerman Energy Ltd",
+     52.25,
+     2026
+    ],
+    [
+     null,
+     "CNNC Overseas Limited",
+     42.75,
+     2026
+    ],
+    [
+     null,
+     "One Economy Foundation",
+     5,
+     2022
+    ]
+   ],
+   "dropped": [
+    [
+     "fs_initial_capex",
+     353,
+     "US$M"
+    ],
+    [
+     "fs_annual_production",
+     3.5,
+     "Mlb U3O8/yr"
+    ]
+   ]
+  },
+  {
+   "file": "Dasa_FS_NI43101_amended_20260113.pdf",
+   "title": "Global Atomic Corporation / METC Engineering - Dasa Uranium Project Feasibility Study, amended (NI 43-101 technical report) (2026) - Interzona summary (own words)",
+   "dtype": "Feasibility study (summary)",
+   "srctype": "Feasibility study (NI 43-101 technical report)",
+   "pdate": "2026-01-13",
+   "text": "Dasa is an underground uranium mine project in the north-central part of Niger, about 105 km south of Arlit (p34). The mining permit belongs to a Niger company, SOMIDA, owned 80% by a subsidiary of Global Atomic and 20% by the Republic of Niger (p34). The report carries an amendment date of 13 January 2026 but its effective date is still 28 February 2024 (p1). It does not say what was changed. Costs and schedule are therefore those of early 2024, and it replaces the 2021 Phase 1 study (p33).\n\nThe deposit would be reached by a single decline and mined by long-hole open stoping, with the empty stopes filled with cemented tailings (p40, p41). Ore is milled, mixed with sulphuric and nitric acid, cured and leached (p42). The plant treats 1,000 tonnes a day (p51).\n\nResources at a 1,480 ppm cut-off are 10.09 Mt at 4,913 ppm Indicated and 4.45 Mt at 5,243 ppm Inferred (p38). The Indicated figure includes the reserves (p38). Reserves are all Probable: 8.05 Mt at 4,113 ppm, holding 73.0 Mlb U3O8 (p40).\n\nOver about 24 years the mine would produce 68.1 Mlb, with an average recovery of 93.4% (p33). Output is above 4 Mlb a year in the early years and falls to about 2 Mlb later as grades drop (p48). Initial capital is US$308.3M, leaving out US$67.2M already spent by the end of 2023; sustaining capital is US$338.6M (p46). Site cash cost is US$25.62/lb before royalties, total cash cost US$30.73/lb and all-in sustaining cost US$35.47/lb (p463).\n\nAt US$75/lb and an 8% discount rate the project is worth US$917M after tax and US$1,122M before tax (p53). Payback takes 2.2 years from the start of production (p53). The value is counted from 1 January 2026 and the remaining construction spending is taken off without discounting (p467), so it is not directly comparable with other studies. The after-tax return is contradictory: the summary and one results paragraph say 38.4% (p33, p466), while the tables and the conclusions say 57.0% (p463, p476). At US$60/lb the value falls to US$551M and at US$90/lb it rises to US$1,269M (p53). Price matters most (p53).\n\nThe fixed royalty is 7% and the tax rate 30%, with a three-year tax holiday (p51). The mining convention that protects the terms runs out in September 2027 (p464).\n\nNamed mine risks are radiation, groundwater inflow and ground conditions (p54). The July 2023 military coup hurt marketing and delayed first deliveries by 12 months (p400), and sanctions forced supplies onto a longer route through Togo and Burkina Faso (p324). The neighbouring exploration permits expired in December 2023, with no certainty of renewal (p34). The mining permit and the other approvals needed for development were in place (p35). The plan had milling start in January 2026 (p464); the amended report does not update that date.",
+   "occ": 1199436,
+   "prj": "NEW",
+   "comp": "NEW:globalatomic",
+   "pname": "Dasa Uranium Project (Global Atomic, Niger)",
+   "pstat": "DEVELOPMENT",
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "NI 43-101",
+     "eff": "2023-05-12",
+     "t": 10090.0,
+     "tu": "kt",
+     "grade": 4913,
+     "gu": "ppm U3O8",
+     "cont": 109.3,
+     "cu": "Mlb U3O8",
+     "zone": "Dasa",
+     "note": "Dasa; cut-off 1,480 ppm U3O8 (underground); share basis not stated; resources inclusive (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "NI 43-101",
+     "eff": "2023-05-12",
+     "t": 4450.0,
+     "tu": "kt",
+     "grade": 5243,
+     "gu": "ppm U3O8",
+     "cont": 51.4,
+     "cu": "Mlb U3O8",
+     "zone": "Dasa",
+     "note": "Dasa; cut-off 1,480 ppm U3O8 (underground); share basis not stated (p38)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "NI 43-101",
+     "eff": "2024-02-28",
+     "t": 8050.0,
+     "tu": "kt",
+     "grade": 4113,
+     "gu": "ppm U3O8",
+     "cont": 73.0,
+     "cu": "Mlb U3O8",
+     "zone": "Dasa",
+     "note": "Dasa; cut-off 1,500 ppm U3O8; share basis not stated (p40)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 917,
+     "unit": "US$M",
+     "text": "After tax, 8%, US$75/lb, constant 2024 money; discounted to 1 Jan 2026 less undiscounted remaining capital; share basis not stated (company owns 80%) (p53)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 1122,
+     "unit": "US$M",
+     "text": "Before tax, 8%, US$75/lb (p53)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 308.3,
+     "unit": "US$M",
+     "text": "Remaining initial capital including US$37.2M contingency; leaves out US$67.2M spent to 31 December 2023 (p46)"
+    },
+    {
+     "type": "fs_sustaining_capex",
+     "value": 338.6,
+     "unit": "US$M",
+     "text": "Life-of-mine sustaining capital including reclamation and contingency (p46)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 2.2,
+     "unit": "years",
+     "text": "From the start of production, US$75/lb (4.2 years from January 2024) (p463)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 24,
+     "unit": "years",
+     "text": "Length of the processing plan; 23.75 years at steady state (p33) | Total production 68.1 Mlb U3O8: Life-of-mine recovered production | Recovery 93.4 %: Life-of-mine average including ramp-up; 94.15% at steady state"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 30.73,
+     "unit": "US$/lb U3O8",
+     "text": "Total cash cost including royalties; US$25.62/lb before royalties (p463)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 35.47,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine all-in sustaining cost (p463)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 75,
+     "unit": "US$/lb U3O8",
+     "text": "Constant uranium price, 2024 money (p464)"
+    }
+   ],
+   "notes": [
+    [
+     "caution",
+     "The report contradicts itself on the after-tax IRR: 38.4% in some of the text, 57.0% in the tables and conclusions. Neither is stored as a fact; if asked, give both and say so."
+    ],
+    [
+     "basis",
+     "Costs, price and schedule date from February 2024, although the report was re-signed in January 2026. US$67.2M already spent by the end of 2023 is left out of the US$308.3M capital. The NPV subtracts remaining capital without discounting it, which raises the value."
+    ],
+    [
+     "ownership",
+     "The operating company SOMIDA is held 80% by Global Atomic and 20% by the Republic of Niger."
+    ]
+   ],
+   "own": [
+    [
+     "NEW:globalatomic",
+     "Global Atomic Corporation",
+     80,
+     2026
+    ],
+    [
+     null,
+     "Republic of Niger",
+     20,
+     2026
+    ]
+   ],
+   "dropped": [
+    [
+     "fs_irr_posttax",
+     38.4,
+     "%"
+    ],
+    [
+     "fs_irr_posttax",
+     57.0,
+     "%"
+    ]
+   ]
+  },
+  {
+   "file": "Letlhakane_Scoping_ASX_202503.pdf",
+   "title": "Lotus Resources - Updated Letlhakane Scoping Study (2025) - Interzona summary (own words)",
+   "dtype": "Scoping study (summary)",
+   "srctype": "Scoping study (ASX announcement)",
+   "pdate": "2025-03-12",
+   "text": "Letlhakane is a large, low-grade uranium deposit in Botswana, within 50 km of Francistown and next to a sealed road, a railway and a power line (p7). Lotus Resources owns 100% (p22). This announcement of March 2025 updates a scoping study from 2024.\n\nThe most important point for readers is what is missing: NO net present value, rate of return or payback is given. The company says plainly that it reports no financial analysis (p25) and made no revenue assumptions (p24). The study offers production and cost figures only, to an accuracy of plus or minus 30% (p4). A scoping study is an early look, and there is no Ore Reserve (p23).\n\nResources as of December 2024 total 142.2 Mt at 363 ppm for 113.7 Mlb U3O8, about half Indicated and half Inferred, above a 200 ppm cut-off and inside a pit drawn at US$100/lb (p9). Gorgon and Serule West hold most of it (p9).\n\nMining would be by open pit, with trucks and shovels for the waste and continuous surface miners for the ore (p10). The pit is heavy on waste, at 9.9 tonnes for each tonne of ore (p4). The plant would take 7 Mt a year (p10) and use a two-stage acid heap leach based on a 2015 design by the former owner (p4). Plant recovery is 64% (p4), which is low.\n\nThe chosen case runs for 10 years and makes 28.9 Mlb in all, averaging 2.9 Mlb a year with a maximum of 3.0 Mlb (p4). It feeds 62.4 Mt at 325 ppm, 75% of it from Indicated material (p4) and the rest from Inferred, which may not hold up with more drilling (p2).\n\nInitial capital is US$465M, including an on-site acid plant of US$71.5M and US$60.7M of contingency (p16). A further US$23.5M goes on pre-production costs and building stocks (p4). The cash cost is US$41.1/lb (p4). It leaves out marketing, company overheads and financing (p17). Lotus thinks less acid use and less blasting could bring it down to about US$35/lb (p1), but that is a target and not a result.\n\nCosts react most to waste mining and acid. Acid makes up more than half of plant operating costs (p18). In the sensitivity table the cash cost runs from US$35.2/lb with the lowest acid use and no blasting to US$42.3/lb with the highest acid use and full blasting (p18).\n\nThe pit was first drawn at US$80/lb and then cut back to the equivalent of about US$68/lb (p4). Those prices only shaped the pit and say nothing about profit.\n\nThe project has a mining licence from 2016 and water and provisional surface rights (p25). Next come test work, more drilling and a pre-feasibility study. At least two years of studies are expected, followed by about two years of construction after a decision to build (p25). Around US$465M of funding would be needed, which may dilute shareholders or mean selling part of the project (p2).",
+   "occ": 1199728,
+   "prj": "NEW",
+   "comp": 17,
+   "pname": "Letlhakane Uranium Project (Lotus Resources, Botswana)",
+   "pstat": "EXPLORATION",
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 2100.0,
+     "tu": "kt",
+     "grade": 344,
+     "gu": "ppm U3O8",
+     "cont": 1.6,
+     "cu": "Mlb U3O8",
+     "zone": "Mokobaesi (secondary)",
+     "note": "Mokobaesi (secondary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 8600.0,
+     "tu": "kt",
+     "grade": 353,
+     "gu": "ppm U3O8",
+     "cont": 6.7,
+     "cu": "Mlb U3O8",
+     "zone": "Gorgon (oxide)",
+     "note": "Gorgon (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 7000.0,
+     "tu": "kt",
+     "grade": 303,
+     "gu": "ppm U3O8",
+     "cont": 4.7,
+     "cu": "Mlb U3O8",
+     "zone": "Gorgon (oxide)",
+     "note": "Gorgon (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 3100.0,
+     "tu": "kt",
+     "grade": 323,
+     "gu": "ppm U3O8",
+     "cont": 2.2,
+     "cu": "Mlb U3O8",
+     "zone": "Mokobaesi (oxide)",
+     "note": "Mokobaesi (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 3100.0,
+     "tu": "kt",
+     "grade": 307,
+     "gu": "ppm U3O8",
+     "cont": 2.1,
+     "cu": "Mlb U3O8",
+     "zone": "Kraken (oxide)",
+     "note": "Kraken (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 500.0,
+     "tu": "kt",
+     "grade": 237,
+     "gu": "ppm U3O8",
+     "cont": 0.3,
+     "cu": "Mlb U3O8",
+     "zone": "Kraken (oxide)",
+     "note": "Kraken (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 800.0,
+     "tu": "kt",
+     "grade": 239,
+     "gu": "ppm U3O8",
+     "cont": 0.4,
+     "cu": "Mlb U3O8",
+     "zone": "Serule East (oxide)",
+     "note": "Serule East (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 900.0,
+     "tu": "kt",
+     "grade": 349,
+     "gu": "ppm U3O8",
+     "cont": 0.7,
+     "cu": "Mlb U3O8",
+     "zone": "Serule West (oxide)",
+     "note": "Serule West (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 2800.0,
+     "tu": "kt",
+     "grade": 371,
+     "gu": "ppm U3O8",
+     "cont": 2.3,
+     "cu": "Mlb U3O8",
+     "zone": "Serule West (oxide)",
+     "note": "Serule West (oxide); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 42800.0,
+     "tu": "kt",
+     "grade": 355,
+     "gu": "ppm U3O8",
+     "cont": 33.4,
+     "cu": "Mlb U3O8",
+     "zone": "Gorgon (primary)",
+     "note": "Gorgon (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 33200.0,
+     "tu": "kt",
+     "grade": 321,
+     "gu": "ppm U3O8",
+     "cont": 23.5,
+     "cu": "Mlb U3O8",
+     "zone": "Gorgon (primary)",
+     "note": "Gorgon (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 300.0,
+     "tu": "kt",
+     "grade": 316,
+     "gu": "ppm U3O8",
+     "cont": 0.2,
+     "cu": "Mlb U3O8",
+     "zone": "Mokobaesi (primary)",
+     "note": "Mokobaesi (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 5300.0,
+     "tu": "kt",
+     "grade": 384,
+     "gu": "ppm U3O8",
+     "cont": 4.5,
+     "cu": "Mlb U3O8",
+     "zone": "Kraken (primary)",
+     "note": "Kraken (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 500.0,
+     "tu": "kt",
+     "grade": 289,
+     "gu": "ppm U3O8",
+     "cont": 0.3,
+     "cu": "Mlb U3O8",
+     "zone": "Kraken (primary)",
+     "note": "Kraken (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 5400.0,
+     "tu": "kt",
+     "grade": 449,
+     "gu": "ppm U3O8",
+     "cont": 5.4,
+     "cu": "Mlb U3O8",
+     "zone": "Serule West (primary)",
+     "note": "Serule West (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 21800.0,
+     "tu": "kt",
+     "grade": 439,
+     "gu": "ppm U3O8",
+     "cont": 21.1,
+     "cu": "Mlb U3O8",
+     "zone": "Serule West (primary)",
+     "note": "Serule West (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": "2024-12-01",
+     "t": 4000.0,
+     "tu": "kt",
+     "grade": 495,
+     "gu": "ppm U3O8",
+     "cont": 4.4,
+     "cu": "Mlb U3O8",
+     "zone": "Marotobolo (primary)",
+     "note": "Marotobolo (primary); cut-off 200 ppm U3O8, inside a US$100/lb pit shell; share basis not stated [effective date given as month only] (p9)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_initial_capex",
+     "value": 465,
+     "unit": "US$M",
+     "text": "Initial capital for the 7 Mt a year plant, +/-30%, third quarter 2024 costs; excludes US$23.5M pre-production cost and stock build (p4)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 10,
+     "unit": "years",
+     "text": "Selected case (p4) | Total production 28.9 Mlb U3O8: Life-of-mine production, selected case | Recovery 64 %: Plant recovery, selected case"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2.9,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average over the mine life; maximum 3.0 (p4)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 41.1,
+     "unit": "US$/lb U3O8",
+     "text": "Life-of-mine cash cost before optimisation; excludes marketing, company overheads, financing and VAT (p4)"
+    }
+   ],
+   "notes": [
+    [
+     "study_status",
+     "March 2025 scoping study gives capital and operating costs but NO NPV, IRR, payback or revenue. Say that the value has not been published rather than estimating it."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  },
+  {
+   "file": "Kayelekera_Restart_ASX_202410.pdf",
+   "title": "Lotus Resources - Quarterly activities report, September 2024, with the Kayelekera accelerated restart plan - Interzona summary (own words)",
+   "dtype": "Quarterly activities report (summary)",
+   "srctype": "Quarterly activities report (ASX announcement)",
+   "pdate": "2024-10-22",
+   "text": "This is the Lotus Resources quarterly report for the three months to 30 September 2024. It is not a study in itself. It repeats the main results of the accelerated restart plan for the Kayelekera uranium mine that the company announced on 8 October 2024 (p2), and that plan builds on a feasibility study of August 2022 (p11).\n\nKayelekera is an existing mine in Malawi that made about 11 Mlb of uranium between 2009 and 2014 (p11) and was on care and maintenance at the time of the report (p3). Lotus owns 85% (p10).\n\nThe new plan brings uranium out sooner and for less money at the start. First production would come 8 to 10 months after the start of work, instead of 15 months. Initial capital falls to US$50M from US$88M, because work on grid power and the acid plant is put off until after first production (p2). Another US$40M comes later, for ore sorting, the grid connection, parts of the acid plant and nanofiltration (p2). The low starting figure is therefore not the whole cost of the restart. First uranium was planned for the third quarter of 2025 (p2).\n\nOver 10 years the mine would make 19.3 Mlb U3O8 (p2), at about 2.4 Mlb a year in the first seven years after ramp-up (p2). In those years the C1 cash cost is US$34.5/lb and the all-in sustaining cost US$44.8/lb (p2); life-of-mine average costs are not given here. About 4% of the plan comes from Inferred material in old stockpiles (p2).\n\nAt US$90/lb in real terms and an 8% discount rate, the restart is worth US$301M after tax and US$439M before tax. The return is 66% after tax and 80% before tax (p2), and initial capital is paid back within two years of restarting (p3). Free cash flow over the life is US$486M after tax (p3). No results at other uranium prices are given, and US$90/lb was above the market at the time: spot was US$81.75/lb and the long-term price US$81/lb at the end of the quarter (p7).\n\nResources include 29.3 Mt at 510 ppm Indicated and 8.3 Mt at 410 ppm Inferred, plus small Measured and stockpile amounts (p11). Ore Reserves of July 2022 are 15.9 Mt at 660 ppm for 23.0 Mlb on a 100% basis (p11).\n\nThe company had signed an agreement with the Malawi government that fixes terms for 10 years, with a 5% royalty and 30% tax (p3). It had two conditional sales deals, for 700,000 lb and 800,000 lb over 2026 to 2029, and a US$15M unsecured loan facility tied to the first of them (p1, p3). The second deal was not yet binding (p1).\n\nThe risks to watch are the high price assumption, funding, and the restart timetable. Lotus held A$25.0M in cash (p9), less than the initial capital, and a final investment decision had still to be made (p3). The report also covers the Letlhakane project in Botswana, whose figures were replaced by a new study in March 2025.",
+   "occ": 1199642,
+   "prj": "NEW",
+   "comp": 17,
+   "pname": "Kayelekera Uranium Mine (Lotus Resources, Malawi)",
+   "pstat": "PRODUCER",
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 900.0,
+     "tu": "kt",
+     "grade": 830,
+     "gu": "ppm U3O8",
+     "cont": 1.6,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera",
+     "note": "Kayelekera; share basis not stated (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Measured",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 1600.0,
+     "tu": "kt",
+     "grade": 760,
+     "gu": "ppm U3O8",
+     "cont": 2.6,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera - RoM stockpile",
+     "note": "Kayelekera - RoM stockpile; share basis not stated (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 29300.0,
+     "tu": "kt",
+     "grade": 510,
+     "gu": "ppm U3O8",
+     "cont": 33.2,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera",
+     "note": "Kayelekera; share basis not stated (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 8300.0,
+     "tu": "kt",
+     "grade": 410,
+     "gu": "ppm U3O8",
+     "cont": 7.4,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera",
+     "note": "Kayelekera; share basis not stated (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 2240.0,
+     "tu": "kt",
+     "grade": 290,
+     "gu": "ppm U3O8",
+     "cont": 1.5,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera - low-grade stockpiles",
+     "note": "Kayelekera - low-grade stockpiles; share basis not stated (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 6900.0,
+     "tu": "kt",
+     "grade": 320,
+     "gu": "ppm U3O8",
+     "cont": 4.8,
+     "cu": "Mlb U3O8",
+     "zone": "Livingstonia",
+     "note": "Livingstonia; share basis not stated (p11)",
+     "occ": 1199738
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2022-07-01",
+     "t": 600.0,
+     "tu": "kt",
+     "grade": 902,
+     "gu": "ppm U3O8",
+     "cont": 1.2,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera - open pit",
+     "note": "Kayelekera - open pit; cut-off 200 ppm U3O8 for arkose, 390 ppm for mudstone; basis 100% [effective date given as month only] (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": "2022-07-01",
+     "t": 13700.0,
+     "tu": "kt",
+     "grade": 637,
+     "gu": "ppm U3O8",
+     "cont": 19.2,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera - open pit",
+     "note": "Kayelekera - open pit; cut-off 200 ppm U3O8 for arkose, 390 ppm for mudstone; basis 100% [effective date given as month only] (p11)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Proven",
+     "standard": "JORC 2012",
+     "eff": "2022-07-01",
+     "t": 1600.0,
+     "tu": "kt",
+     "grade": 760,
+     "gu": "ppm U3O8",
+     "cont": 2.6,
+     "cu": "Mlb U3O8",
+     "zone": "Kayelekera - RoM stockpile",
+     "note": "Kayelekera - RoM stockpile; cut-off 200 ppm U3O8 for arkose, 390 ppm for mudstone; basis 100% [effective date given as month only] (p11)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_npv_posttax_8pct",
+     "value": 301,
+     "unit": "US$M",
+     "text": "After tax, 8% real, US$90/lb real; restart plan of 8 October 2024; share basis not stated (Lotus owns 85%) (p2)"
+    },
+    {
+     "type": "fs_npv_pretax_8pct",
+     "value": 439,
+     "unit": "US$M",
+     "text": "Before tax, 8% real, US$90/lb real (p2)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 66,
+     "unit": "%",
+     "text": "After tax, US$90/lb real (p2)"
+    },
+    {
+     "type": "fs_irr_pretax",
+     "value": 80,
+     "unit": "%",
+     "text": "Before tax, US$90/lb real (p2)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 50,
+     "unit": "US$M",
+     "text": "Capital to first uranium only; a further US$40M follows after first production (p2)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 2,
+     "unit": "years",
+     "text": "Upper limit: initial capital paid back WITHIN 2 years of restart (p3)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 10,
+     "unit": "years",
+     "text": "Restart plan (p2) | Total production 19.3 Mlb U3O8: Life-of-mine production target; about 4% from Inferred stockpiles"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 2.4,
+     "unit": "Mlb U3O8/yr",
+     "text": "Average of the first 7 years after ramp-up, not the life-of-mine average (p2)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 34.5,
+     "unit": "US$/lb U3O8",
+     "text": "C1 cash cost at steady state (first 7 years after ramp-up) (p2)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 44.8,
+     "unit": "US$/lb U3O8",
+     "text": "All-in sustaining cost at steady state (first 7 years after ramp-up) (p2)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 90,
+     "unit": "US$/lb U3O8",
+     "text": "Long-term uranium price, real (p2)"
+    }
+   ],
+   "notes": [
+    [
+     "basis",
+     "October 2024 restart plan, quoted from the company's quarterly report. US$50M is the capital to first uranium only; a further US$40M follows after first production. Costs are averages of the first seven years after ramp-up."
+    ]
+   ],
+   "own": [
+    [
+     17,
+     "Lotus Resources Limited",
+     85,
+     2024
+    ]
+   ],
+   "dropped": []
+  },
+  {
+   "file": "Tumas_CorporateUpdate_20250520.pdf",
+   "title": "Deep Yellow - Corporate Update, May 2025, with the 2025 Tumas feasibility study results - Interzona summary (own words)",
+   "dtype": "Corporate presentation (summary)",
+   "srctype": "Corporate presentation",
+   "pdate": "2025-05-20",
+   "text": "This is a conference presentation by Deep Yellow from May 2025. One slide (p19) gives the results of the 2025 definitive feasibility study for its Tumas uranium project in Namibia, which was released on 8 April 2025. Those results replace the December 2023 figures. The slides give only headlines, with no cost breakdown and no resource or reserve table for Tumas.\n\nDeep Yellow owns 100% of Tumas, and a Namibian partner, Oponona, has the right to take 5% (p24). The financial figures are for the whole project (p19). The site is about 80 km from the port of Walvis Bay (p18). Power would come from the national grid over a new 25 km line, helped by a 20 MW solar farm run by a third party, and water through a 65 km pipeline (p18). A mining contractor would supply the fleet services (p18). The mining method and the process are not described.\n\nThe mine would run for 30 years (p19), up from 22.5 years in an earlier plan, on the back of a new reserve and a better resource (p17). Output is 73 Mlb of U3O8 in total, at up to 3.6 Mlb a year, from ore averaging 298 ppm (p19). A small vanadium by-product is valued at US$5.00/lb and lowers the uranium cost (p19).\n\nInitial capital is US$474M, which includes US$22.7M of operating costs before production (p19). The C1 cost is US$38.6/lb, and the all-in sustaining cost is US$44.5/lb at the lowest price case (p19).\n\nThree price cases are shown, all in real terms and without debt. At US$82.50/lb the project is worth US$577M after tax, with a 19% return. At the TradeTech forecast, which averages US$104/lb over the life, it is worth US$972M with a 25% return. At US$110/lb it is worth US$1,153M with a 29% return (p19). The slide does not say which of these is the base case, and it does not give the discount rate. Payback is not given either. The value doubles between the lowest and highest price, so price is the main driver.\n\nSet beside the December 2023 study, in a separate document, capital and unit costs are clearly higher and a higher uranium price is needed to reach a similar value.\n\nThe company put off its final decision to build. Its view is that uranium prices do not yet justify new mines, even though it calls the project financially sound at current prices (p14). It will go on with detailed engineering and early works in stages (p17). The decision was expected late in 2025 if prices allowed (p25), and first production by about mid-2027 (p14, p24). A bank has been appointed for project finance (p17), and agreements for water and power were still being settled (p25). The company had A$227M in cash, or A$238M with cash equivalents (p26), and no debt (p15). Against capital of US$474M, more funding would be needed.\n\nThe presentation also covers the Mulga Rock project in Western Australia and exploration ground, which are not part of Tumas (p21-p23). It is promotional in tone, above all on the uranium market.",
+   "occ": 1274058,
+   "prj": "NEW",
+   "comp": 20,
+   "pname": "Tumas Uranium Project (Deep Yellow, Namibia)",
+   "pstat": "DEVELOPMENT",
+   "rows": [],
+   "facts": [
+    {
+     "type": "fs_npv_posttax",
+     "value": 577,
+     "unit": "US$M",
+     "text": "After tax, real, no debt, US$82.50/lb, 100% basis. DISCOUNT RATE NOT STATED on the slide. Lowest of three price cases; no case is labelled as base (p19) | Also stated: 972 US$M: TradeTech FAM2 price case, average US$104/lb realised; discount rate not stated (p19) | 1153 US$M: US$110/lb case; discount rate not stated (p19)"
+    },
+    {
+     "type": "fs_irr_posttax",
+     "value": 19,
+     "unit": "%",
+     "text": "After tax, real, no debt, US$82.50/lb (p19) | Also stated: 25 %: TradeTech FAM2 price case, average US$104/lb realised (p19) | 29 %: US$110/lb case (p19)"
+    },
+    {
+     "type": "fs_initial_capex",
+     "value": 474,
+     "unit": "US$M",
+     "text": "Initial capital, real, including US$22.7M of pre-production operating costs, 100% basis (p19)"
+    },
+    {
+     "type": "fs_mine_life",
+     "value": 30,
+     "unit": "years",
+     "text": "Project operating life (p19) | Total production 73 Mlb U3O8: Life-of-mine production, 100% basis"
+    },
+    {
+     "type": "fs_annual_production",
+     "value": 3.6,
+     "unit": "Mlb U3O8/yr",
+     "text": "MAXIMUM annual output, not the average (p19)"
+    },
+    {
+     "type": "fs_c1_cost",
+     "value": 38.6,
+     "unit": "US$/lb U3O8",
+     "text": "C1 cost after vanadium by-product credit (p19)"
+    },
+    {
+     "type": "fs_aisc",
+     "value": 44.5,
+     "unit": "US$/lb U3O8",
+     "text": "All-in sustaining cost after vanadium credit, US$82.50/lb case (p19)"
+    },
+    {
+     "type": "fs_price_assumption",
+     "value": 82.5,
+     "unit": "US$/lb U3O8",
+     "text": "Lowest of three price cases (also a TradeTech forecast averaging US$104/lb, and US$110/lb) (p19)"
+    }
+   ],
+   "notes": [
+    [
+     "price_case",
+     "The 2025 study results are given for three prices and no base case is named: US$577M at US$82.50/lb, US$972M at an average of US$104/lb, US$1,153M at US$110/lb. Always state the price."
+    ],
+    [
+     "study_status",
+     "The final investment decision is deferred until uranium prices rise (company presentation, May 2025). The presentation does not state the discount rate."
+    ],
+    [
+     "ownership",
+     "Figures are on a 100% basis; the Namibian partner Oponona has a right to a 5% interest."
+    ]
+   ],
+   "own": [
+    [
+     20,
+     "Deep Yellow Limited",
+     100,
+     2025
+    ]
+   ],
+   "dropped": []
+  },
+  {
+   "file": "Tumas_DFSReview_20231212.pdf",
+   "title": "Deep Yellow - Tumas DFS review and re-costing study (2023) - Interzona summary (own words)",
+   "dtype": "Feasibility study update (summary)",
+   "srctype": "Feasibility study update (ASX announcement)",
+   "pdate": "2023-12-12",
+   "text": "SUPERSEDED ECONOMICS: this announcement of 12 December 2023 updated the costs and uranium price in the Tumas feasibility study of early 2023. A new study in April 2025, quoted in the May 2025 company presentation, replaces its financial results. It is kept mainly for the resource and reserve tables and for items the newer presentation does not give.\n\nTumas is a uranium project in Namibia, about 80 km from both Swakopmund and Walvis Bay, held by Deep Yellow through its Namibian subsidiary Reptile Uranium (p11). The uranium sits in calcrete, and the plant would treat 4.15 Mt of ore a year to make up to about 3.6 Mlb of U3O8 a year, with some vanadium (p11). The release says the plant is built to last at least 30 years (p11). The mining method is not described in this document.\n\nThe resources listed for the three Tumas areas are 84.0 Mt at 325 ppm Indicated and 16.5 Mt at 170 ppm Inferred at Tumas 3, and 90.4 Mt at 220 ppm Indicated and 21.8 Mt at 205 ppm Inferred at Tumas 1, 1E and 2, all above 100 ppm (p18). Reserves, all Probable and above 150 ppm, are 88.4 Mt at 345 ppm for 67.3 Mlb (p18). A newer reserve and resource were announced later.\n\nThe review re-priced 71% of the capital and cut it from US$385.1M to US$360.5M (p3). Adding operating costs before production brings the initial sum to US$411.6M. Sustaining capital is US$95.4M and closure US$25.0M (p6). Dearer fuel oil, diesel and power pushed operating costs up slightly (p4). After the vanadium credit the C1 cost was US$34.35/lb and the all-in sustaining cost US$38.63/lb at the US$75 price (p6).\n\nThe company raised its base uranium price from US$65/lb to US$75/lb (p1). At that price and an 8% discount rate, in real terms and without debt, the project was worth US$570M after tax with a 27.0% return, and paid back in 3.16 years from the start of production (p6). Most of the gain came from the higher price: at the old US$65/lb the value moved only from US$341.1M to US$362.5M (p6). At US$90/lb it was US$878.4M, and the break-even price was US$48.16/lb (p6).\n\nThe 2025 results show how far things moved afterwards: higher capital, higher unit costs and a higher price needed for a similar value. Nobody should quote the 2023 value as current.\n\nAt the time, the company planned to choose an engineering contractor early in 2024, arrange finance and take a final decision in the third quarter of 2024 (p1, p7). That decision was later put off. Ideas for further savings included a smaller refining section and up to 2 MW less installed power (p4); these were not counted in the results. The main exposures shown are the uranium price, fuel and power costs, and exchange rates (p2, p4, p6). The capital estimate has a target accuracy of +15% to -10% (p8).",
+   "occ": 1274058,
+   "prj": "SAME:Tumas_CorporateUpdate_20250520.pdf",
+   "comp": 20,
+   "pname": null,
+   "pstat": null,
+   "rows": [
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 84000.0,
+     "tu": "kt",
+     "grade": 325,
+     "gu": "ppm U3O8",
+     "cont": 60.6,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 3",
+     "note": "Tumas 3; cut-off 100 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 16500.0,
+     "tu": "kt",
+     "grade": 170,
+     "gu": "ppm U3O8",
+     "cont": 6.2,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 3",
+     "note": "Tumas 3; cut-off 100 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Indicated",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 90400.0,
+     "tu": "kt",
+     "grade": 220,
+     "gu": "ppm U3O8",
+     "cont": 43.8,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 1, 1E and 2",
+     "note": "Tumas 1, 1E and 2; cut-off 100 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Inferred",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 21800.0,
+     "tu": "kt",
+     "grade": 205,
+     "gu": "ppm U3O8",
+     "cont": 10.3,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 1, 1E and 2",
+     "note": "Tumas 1, 1E and 2; cut-off 100 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 44900.0,
+     "tu": "kt",
+     "grade": 415,
+     "gu": "ppm U3O8",
+     "cont": 41.0,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 3",
+     "note": "Tumas 3; cut-off 150 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 29500.0,
+     "tu": "kt",
+     "grade": 265,
+     "gu": "ppm U3O8",
+     "cont": 17.3,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 1E",
+     "note": "Tumas 1E; cut-off 150 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    },
+    {
+     "commodity_id": 1102,
+     "class": "Probable",
+     "standard": "JORC 2012",
+     "eff": null,
+     "t": 13900.0,
+     "tu": "kt",
+     "grade": 290,
+     "gu": "ppm U3O8",
+     "cont": 9.0,
+     "cu": "Mlb U3O8",
+     "zone": "Tumas 1 and 2",
+     "note": "Tumas 1 and 2; cut-off 150 ppm U3O8; share basis not stated (p18)",
+     "occ": null
+    }
+   ],
+   "facts": [
+    {
+     "type": "fs_sustaining_capex",
+     "value": 95.4,
+     "unit": "US$M",
+     "text": "OLDER FIGURE, December 2023; the May 2025 file does not give this item. Life of mine, 100% of project (p6)"
+    },
+    {
+     "type": "fs_payback",
+     "value": 3.16,
+     "unit": "years",
+     "text": "OLDER FIGURE, December 2023; the May 2025 file does not give this item. From production start, nominal, at US$75/lb (p6)"
+    }
+   ],
+   "notes": [
+    [
+     "superseded",
+     "The December 2023 economics (NPV US$570M, capital US$360.5M) are replaced by the 2025 results. Resources and reserves in the library are still the 2023 ones; a newer reserve is mentioned but was not found."
+    ]
+   ],
+   "own": [],
+   "dropped": []
+  }
+ ]
+}
