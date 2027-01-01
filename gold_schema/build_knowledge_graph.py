@@ -183,7 +183,9 @@ def main():
         if old:
             byname[namekey(old[1])].add(cid)
     renamed = 0
-    cur.execute("""SELECT o.project_id, o.company_id, o.owner_name, o.share_pct::float, o.as_of_year, d.title FROM core.project_ownership o
+    cur.execute("""SELECT o.project_id, o.company_id, o.owner_name, o.share_pct::float, o.as_of_year, coalesce(d.title,
+                          CASE WHEN o.created_by = 'claude_project_gaps_20261231' AND o.share_pct IS NULL AND o.as_of_year = 2026 AND EXISTS (SELECT 1 FROM core.au_major_projects a
+                               WHERE a.project_id = o.project_id AND a.is_active) THEN 'Australian Government major projects list 2026 (company as listed)' END) FROM core.project_ownership o
                    LEFT JOIN docs.documents d ON d.document_id = o.source_document_id WHERE o.is_active""")
     owned = set()
     for pid, cid, oname, share, yr, doc in cur.fetchall():
