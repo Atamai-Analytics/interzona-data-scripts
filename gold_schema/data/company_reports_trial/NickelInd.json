@@ -1,0 +1,895 @@
+{
+ "company": "Nickel Industries",
+ "currency_note": "US dollars, whole dollars; year ends 31 December. Dividends and share issues are in Australian dollars.",
+ "statements": [
+  {
+   "period_end": "2020-12-31",
+   "currency": "USD",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "scale": 1,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "523,492,413",
+     "page": 26
+    },
+    "cost_of_revenue": {
+     "printed": "(321,565,521)",
+     "page": 26
+    },
+    "gross_profit": {
+     "printed": "165,139,947",
+     "page": 26
+    },
+    "operating_income": {
+     "printed": "157,668,343",
+     "page": 26
+    },
+    "profit_before_tax": {
+     "printed": "154,566,675",
+     "page": 26
+    },
+    "net_income": {
+     "printed": "153,698,840",
+     "page": 26
+    },
+    "net_income_to_owners": {
+     "printed": "110,610,841",
+     "page": 26
+    },
+    "eps_basic": {
+     "printed": "5.68",
+     "page": 26,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "5.68",
+     "page": 26,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "1,234,676,984",
+     "page": 27
+    },
+    "total_current_assets": {
+     "printed": "538,640,285",
+     "page": 27
+    },
+    "cash_and_equivalents": {
+     "printed": "351,445,322",
+     "page": 27
+    },
+    "total_liabilities": {
+     "printed": "148,448,076",
+     "page": 27
+    },
+    "total_current_liabilities": {
+     "printed": "57,709,491",
+     "page": 27
+    },
+    "total_debt": {
+     "printed": "45,000,000",
+     "page": 52
+    },
+    "total_equity": {
+     "printed": "1,086,228,908",
+     "page": 27
+    },
+    "operating_cash_flow": {
+     "printed": "149,954,737",
+     "page": 29
+    },
+    "investing_cash_flow": {
+     "printed": "(184,406,126)",
+     "page": 29
+    },
+    "financing_cash_flow": {
+     "printed": "333,633,453",
+     "page": 29
+    },
+    "capital_expenditures": {
+     "printed": "(7,387,864)",
+     "page": 29
+    }
+   }
+  },
+  {
+   "period_end": "2024-12-31",
+   "currency": "USD",
+   "file": "2025-Annual-Report.pdf",
+   "scale": 1,
+   "basis": "prior-year column of the 2025 report; some expenses reclassified between lines (note 2)",
+   "items": {
+    "revenue": {
+     "printed": "1,744,452,733",
+     "page": 69
+    },
+    "cost_of_revenue": {
+     "printed": "(1,429,798,345)",
+     "page": 69
+    },
+    "gross_profit": {
+     "printed": "186,676,207",
+     "page": 69
+    },
+    "operating_income": {
+     "printed": "(78,463,268)",
+     "page": 69
+    },
+    "profit_before_tax": {
+     "printed": "(173,459,765)",
+     "page": 69
+    },
+    "net_income": {
+     "printed": "(189,796,366)",
+     "page": 69
+    },
+    "net_income_to_owners": {
+     "printed": "(168,589,135)",
+     "page": 69
+    },
+    "eps_basic": {
+     "printed": "(3.93)",
+     "page": 69,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "(3.93)",
+     "page": 69,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "3,896,248,270",
+     "page": 70
+    },
+    "total_current_assets": {
+     "printed": "743,922,105",
+     "page": 70
+    },
+    "cash_and_equivalents": {
+     "printed": "210,953,629",
+     "page": 70
+    },
+    "total_liabilities": {
+     "printed": "1,348,018,564",
+     "page": 70
+    },
+    "total_current_liabilities": {
+     "printed": "354,977,552",
+     "page": 70
+    },
+    "total_debt": {
+     "printed": "1,054,562,420",
+     "page": 109
+    },
+    "total_equity": {
+     "printed": "2,548,229,706",
+     "page": 70
+    },
+    "operating_cash_flow": {
+     "printed": "281,393,337",
+     "page": 72
+    },
+    "investing_cash_flow": {
+     "printed": "(288,905,256)",
+     "page": 72
+    },
+    "financing_cash_flow": {
+     "printed": "(64,011,197)",
+     "page": 72
+    },
+    "capital_expenditures": {
+     "printed": "(54,188,935)",
+     "page": 72
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "USD",
+   "file": "2025-Annual-Report.pdf",
+   "scale": 1,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,649,099,517",
+     "page": 69
+    },
+    "cost_of_revenue": {
+     "printed": "(1,368,137,145)",
+     "page": 69
+    },
+    "gross_profit": {
+     "printed": "165,707,069",
+     "page": 69
+    },
+    "operating_income": {
+     "printed": "126,479,854",
+     "page": 69
+    },
+    "profit_before_tax": {
+     "printed": "(6,657,932)",
+     "page": 69
+    },
+    "net_income": {
+     "printed": "(41,166,969)",
+     "page": 69
+    },
+    "net_income_to_owners": {
+     "printed": "(57,061,395)",
+     "page": 69
+    },
+    "eps_basic": {
+     "printed": "(1.32)",
+     "page": 69,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "(1.32)",
+     "page": 69,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "4,264,418,346",
+     "page": 70
+    },
+    "total_current_assets": {
+     "printed": "1,155,556,040",
+     "page": 70
+    },
+    "cash_and_equivalents": {
+     "printed": "323,327,295",
+     "page": 70
+    },
+    "total_liabilities": {
+     "printed": "1,805,911,203",
+     "page": 70
+    },
+    "total_current_liabilities": {
+     "printed": "625,176,252",
+     "page": 70
+    },
+    "total_debt": {
+     "printed": "1,226,113,016",
+     "page": 109
+    },
+    "total_equity": {
+     "printed": "2,458,507,143",
+     "page": 70
+    },
+    "operating_cash_flow": {
+     "printed": "187,918,763",
+     "page": 72
+    },
+    "investing_cash_flow": {
+     "printed": "(40,162,174)",
+     "page": 72
+    },
+    "financing_cash_flow": {
+     "printed": "(30,717,166)",
+     "page": 72
+    },
+    "capital_expenditures": {
+     "printed": "(13,998,859)",
+     "page": 72
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2020-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "43,621.1",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "43,708.3",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Nickel",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "21,514.1",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owned 60% to June 2020, then 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Nickel",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "7,340",
+   "unit": "USD/t Ni",
+   "basis": "100%, 'cash costs'",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Nickel",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "21,880.0",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owned 60% to June 2020, then 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Ranger Nickel",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "22,107.0",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owned 60% to June 2020, then 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Ranger Nickel",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "7,327",
+   "unit": "USD/t Ni",
+   "basis": "100%, 'cash costs'",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Ranger Nickel",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "21,828.3",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owned 60% to June 2020, then 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "127,261",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "124,966",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "128,418",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "125,341",
+   "unit": "t Ni in NPI",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "10,223",
+   "unit": "USD/t Ni",
+   "basis": "100%, 'cash costs'",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "10,042",
+   "unit": "USD/t Ni",
+   "basis": "100%, 'cash costs'",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "average_realised_price",
+   "printed": "12,265",
+   "unit": "USD/t Ni",
+   "basis": "100%, weighted average contract price",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "RKEF plants (all)",
+   "commodity": "Nickel",
+   "metric": "average_realised_price",
+   "printed": "11,187",
+   "unit": "USD/t Ni",
+   "basis": "100%, weighted average contract price",
+   "file": "2025-Annual-Report.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "8,341",
+   "unit": "t Ni in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "8,503",
+   "unit": "t Ni in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "production",
+   "printed": "85,031",
+   "unit": "t Ni in MHP",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Cobalt",
+   "metric": "production",
+   "printed": "769",
+   "unit": "t Co in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Cobalt",
+   "metric": "production",
+   "printed": "802",
+   "unit": "t Co in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Cobalt",
+   "metric": "production",
+   "printed": "8,023",
+   "unit": "t Co in MHP",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "8,110",
+   "unit": "t Ni in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "sales_volume",
+   "printed": "8,626",
+   "unit": "t Ni in MHP",
+   "basis": "company's 10% share",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "7,115",
+   "unit": "USD/t Ni",
+   "basis": "'cash costs', before by-product credits",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "unit_cost_c1",
+   "printed": "7,765",
+   "unit": "USD/t Ni",
+   "basis": "'cash costs', before by-product credits",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "average_realised_price",
+   "printed": "13,883",
+   "unit": "USD/t Ni",
+   "basis": "MHP contract price",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Huayue Nickel Cobalt (HNC)",
+   "commodity": "Nickel",
+   "metric": "average_realised_price",
+   "printed": "14,990",
+   "unit": "USD/t Ni",
+   "basis": "MHP contract price",
+   "file": "2025-Annual-Report.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "production",
+   "printed": "870,503",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 9
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "795,650",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 9
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "average_realised_price",
+   "printed": "29.98",
+   "unit": "USD/t",
+   "basis": "100%, average price received",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 9
+  },
+  {
+   "period_end": "2020-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "unit_cost_total",
+   "printed": "30.30",
+   "unit": "USD/t",
+   "basis": "100%, CIF, including depreciation of $1.61/t",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 9
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "production",
+   "printed": "5,017,222",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "production",
+   "printed": "4,070,654",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "5,216,474",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "4,714,393",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "average_realised_price",
+   "printed": "36.9",
+   "unit": "USD/wmt",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "average_realised_price",
+   "printed": "26.0",
+   "unit": "USD/wmt",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "production",
+   "printed": "14,010,958",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "production",
+   "printed": "15,085,829",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "sales_volume",
+   "printed": "3,783,526",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "sales_volume",
+   "printed": "5,188,111",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "average_realised_price",
+   "printed": "18.1",
+   "unit": "USD/wmt",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "average_realised_price",
+   "printed": "23.6",
+   "unit": "USD/wmt",
+   "basis": "100%",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "production",
+   "printed": "19,028,180",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "production",
+   "printed": "19,156,483",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "sales_volume",
+   "printed": "9,000,000",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "sales_volume",
+   "printed": "9,902,504",
+   "unit": "wmt",
+   "basis": "100% (company owns 80%)",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "unit_cost_total",
+   "printed": "17.7",
+   "unit": "USD/wmt",
+   "basis": "100%, 'unit operating costs', saprolite and limonite together",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Hengjaya Mine",
+   "commodity": "Nickel ore (all)",
+   "metric": "unit_cost_total",
+   "printed": "15.6",
+   "unit": "USD/wmt",
+   "basis": "100%, 'unit operating costs', saprolite and limonite together",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "In 2020 all nickel pig iron was exported to one buyer, Shanghai Decent in China. All nickel ore went to the company's own Hengjaya and Ranger smelters.",
+   "file": "16-04-2021-2020-Annual-Report.pdf",
+   "page": 57
+  },
+  {
+   "topic": "buyers",
+   "text": "In 2025 nickel pig iron sales were US$1,005.2 million to buyers in Indonesia and US$397.0 million to buyers in China. MHP went to China, Hong Kong, Singapore, Sweden and Switzerland. No customers are named here.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 116
+  },
+  {
+   "topic": "debt",
+   "text": "Issued US$800 million of 9% senior unsecured notes due 30 September 2030, replacing US$400 million due October 2028, and repaid US$150 million of bank loans. Other bank loans fall due in October 2028 and May 2029.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 92
+  },
+  {
+   "topic": "risk",
+   "text": "Management's own forecasts show it may breach covenants on its bank loans during 2026. A breach makes the loans repayable on demand unless cured with equity; it is seeking other financing.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 93
+  },
+  {
+   "topic": "ownership",
+   "text": "The company's stake in the Excelsior (ENC) plant stops at 46%, not the planned 55%. It pays US$46 million by 31 March 2026 instead of US$253 million, and becomes the largest shareholder.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 74
+  },
+  {
+   "topic": "risk",
+   "text": "Sphere Corp, a supplier to SpaceX, bought 10% of ENC for US$240 million. Nickel Industries stands behind Sphere's US$210 million loan: on default it must repay the loan or take it over, and receives Sphere's ENC shares.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 14
+  },
+  {
+   "topic": "risk",
+   "text": "The extra 2025 ore sales quota for Hengjaya Mine was not granted until 12 December 2025, causing long stoppages and US$21.3 million of standby charges. The 2026 quota is 14.3 million wet tonnes.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 10
+  },
+  {
+   "topic": "reserves",
+   "text": "Hengjaya Mine resource: 285 million dry tonnes at 1.2% nickel and 0.1% cobalt, 3.3 million tonnes of nickel, October 2025, on a 100% basis. The statement gives resources only, no ore reserves.",
+   "file": "2025-Annual-Report.pdf",
+   "page": 15
+  }
+ ],
+ "problems": [
+  "No annual reports for 2021, 2022 or 2023 in the folder: those years are left as a gap. 2024 comes from the prior-year column of the 2025 report.",
+  "The 2020 report compares with a six-month period (July to December 2019), so 2019 was not used.",
+  "Name change: Nickel Mines Limited in the 2020 report, Nickel Industries Limited in the 2025 report.",
+  "cost_of_revenue excludes depreciation, which is printed on its own line, so revenue less cost does not equal gross profit. In 2025, depreciation includes amortisation of an intangible asset.",
+  "2025 report, page 74: the going-concern text gives the 2024 loss after tax as $189,815,859, which is the total comprehensive loss. The income statement says $189,796,366, used here.",
+  "2025 report, page 15: the Hengjaya resource table prints the same tonnage for measured and indicated (196 and 121), which does not add up to the total of 462 and 285. Indicated looks like a misprint.",
+  "2020 report: small mismatches. Ranger attributable production is 15,536.9 t on page 5 and 15,537.8 t on page 6; average ore grade sold is 1.81% in the text and 1.82% in the table on page 9.",
+  "No EBITDA for the whole group is printed, only adjusted EBITDA by business (2025) and EBITDA by smelter (2020), so ebitda_reported is left out. No net debt figure found.",
+  "total_debt is the carrying amount of borrowings in the liquidity table, which includes accrued interest in 2024 and 2025. It leaves out the US$240 million payable for the ENC stake, shown separately in 2025.",
+  "Hengjaya Mine costs are not comparable: 2020 is a CIF cost for saprolite including depreciation; 2024 and 2025 are 'unit operating costs' for all ore. 'Cash costs' at the smelters are filed under C1 but the report does not call them C1.",
+  "Smelter totals cover two plants in 2020 (Hengjaya, Ranger) and four in 2024 and 2025 (plus Angel, Oracle). The 2025 report has no output by plant in the pages read.",
+  "No numerical production or cost guidance was found. The five-year averages on page 104 are impairment-test assumptions, so they were not recorded as guidance."
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "company": "AMG Critical Materials",
+ "currency_note": "US dollars in thousands; earnings per share in US dollars. Year ends 31 December. EBITDA is the company's adjusted EBITDA. Net debt includes the municipal bond and is after restricted cash.",
+ "statements": [
+  {
+   "period_end": "2024-12-31",
+   "currency": "USD",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "scale": 1000,
+   "basis": "prior-year column of the 2025 report; not checked against the 2024 report",
+   "items": {
+    "revenue": {
+     "printed": "1,439,856",
+     "page": 136
+    },
+    "cost_of_revenue": {
+     "printed": "(1,211,831)",
+     "page": 136
+    },
+    "gross_profit": {
+     "printed": "228,025",
+     "page": 136
+    },
+    "operating_income": {
+     "printed": "44,227",
+     "page": 136
+    },
+    "profit_before_tax": {
+     "printed": "(2,377)",
+     "page": 136
+    },
+    "net_income": {
+     "printed": "(25,786)",
+     "page": 136
+    },
+    "net_income_to_owners": {
+     "printed": "(33,351)",
+     "page": 136
+    },
+    "eps_basic": {
+     "printed": "(1.03)",
+     "page": 136,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "(1.03)",
+     "page": 136,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "2,039,589",
+     "page": 138
+    },
+    "total_current_assets": {
+     "printed": "872,636",
+     "page": 138
+    },
+    "cash_and_equivalents": {
+     "printed": "294,254",
+     "page": 138
+    },
+    "total_liabilities": {
+     "printed": "1,489,438",
+     "page": 139
+    },
+    "total_current_liabilities": {
+     "printed": "516,084",
+     "page": 139
+    },
+    "total_equity": {
+     "printed": "550,151",
+     "page": 139
+    },
+    "operating_cash_flow": {
+     "printed": "37,515",
+     "page": 141
+    },
+    "investing_cash_flow": {
+     "printed": "(147,041)",
+     "page": 142
+    },
+    "financing_cash_flow": {
+     "printed": "71,594",
+     "page": 142
+    },
+    "capital_expenditures": {
+     "printed": "(107,663)",
+     "page": 142
+    },
+    "ebitda_reported": {
+     "printed": "168,076",
+     "page": 22
+    },
+    "net_debt_reported": {
+     "printed": "468,054",
+     "page": 24
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "USD",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,708,325",
+     "page": 136
+    },
+    "cost_of_revenue": {
+     "printed": "(1,400,102)",
+     "page": 136
+    },
+    "gross_profit": {
+     "printed": "308,223",
+     "page": 136
+    },
+    "operating_income": {
+     "printed": "99,532",
+     "page": 136
+    },
+    "profit_before_tax": {
+     "printed": "43,250",
+     "page": 136
+    },
+    "net_income": {
+     "printed": "(14,320)",
+     "page": 136
+    },
+    "net_income_to_owners": {
+     "printed": "(18,622)",
+     "page": 136
+    },
+    "eps_basic": {
+     "printed": "(0.58)",
+     "page": 136,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "(0.58)",
+     "page": 136,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "2,255,076",
+     "page": 138
+    },
+    "total_current_assets": {
+     "printed": "1,049,782",
+     "page": 138
+    },
+    "cash_and_equivalents": {
+     "printed": "278,718",
+     "page": 138
+    },
+    "total_liabilities": {
+     "printed": "1,699,821",
+     "page": 139
+    },
+    "total_current_liabilities": {
+     "printed": "690,949",
+     "page": 139
+    },
+    "total_equity": {
+     "printed": "555,255",
+     "page": 139
+    },
+    "operating_cash_flow": {
+     "printed": "76,125",
+     "page": 141
+    },
+    "investing_cash_flow": {
+     "printed": "(109,427)",
+     "page": 142
+    },
+    "financing_cash_flow": {
+     "printed": "5,481",
+     "page": 142
+    },
+    "capital_expenditures": {
+     "printed": "(81,608)",
+     "page": 142
+    },
+    "ebitda_reported": {
+     "printed": "235,086",
+     "page": 22
+    },
+    "net_debt_reported": {
+     "printed": "509,074",
+     "page": 24
+    }
+   }
+  }
+ ],
+ "metrics": [],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "No single customer brings in more than 5% of revenue.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 163
+  },
+  {
+   "topic": "buyers",
+   "text": "The Bitterfeld lithium hydroxide plant is still qualifying with battery makers. AMG signed a memorandum with Beijing Easpring in October 2025 on supply and offtake; a binding contract was still being negotiated.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 27
+  },
+  {
+   "topic": "debt",
+   "text": "The US$434 million term loan matures in November 2028, the US$200 million credit line in August 2028 and a US$307 million municipal bond in July 2049. AMG expects 2026 capital spending of US$70-90 million.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 25
+  },
+  {
+   "topic": "ownership",
+   "text": "AMG sells its graphite business to Asbury Carbons at an enterprise value of US$65 million, with closing expected in the second quarter of 2026. The silicon business closed at the end of 2025.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 27
+  },
+  {
+   "topic": "ownership",
+   "text": "AMG is the largest shareholder in Savannah Resources (Barroso lithium, Portugal) with 15.66%, and holds 29.32% of Zinnwald Lithium.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 174
+  },
+  {
+   "topic": "growth",
+   "text": "AMG forecasts adjusted EBITDA of US$210-240 million for 2026, against US$235 million in 2025. It expects higher prices to lift earnings from the second quarter.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 25
+  },
+  {
+   "topic": "risk",
+   "text": "Lithium volumes fell 22% in 2025 while the Brazilian plant was being expanded, and the average lithium concentrate price fell 16%. US refinery shutdowns cut the spent catalyst that feeds vanadium output.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 20
+  },
+  {
+   "topic": "growth",
+   "text": "AMG Technologies made US$164 million of the US$235 million adjusted EBITDA in 2025, up from US$68 million, driven by antimony prices. Lithium made US$12 million and vanadium US$59 million.",
+   "file": "AMG-2025-Annual-Report-1.pdf",
+   "page": 22
+  }
+ ],
+ "problems": [
+  "No production or sales tonnages are printed for lithium, vanadium, tantalum, antimony or chrome in the pages searched; volumes are described only as percentage changes, so metrics is empty.",
+  "No unit costs, realised prices in dollars, ore reserves or mine life for the Mibra mine were found.",
+  "2024 comes from the prior-year column of the 2025 report.",
+  "No total debt figure is printed; only its parts (pages 24 and 139), so it is left out.",
+  "Cash excludes US$10.6 million held in the graphite business for sale; the cash flow statement ends at 289,322.",
+  "Capital expenditure includes intangibles; capitalised borrowing costs of (13,361) in 2025 and (15,815) in 2024 are on a separate line.",
+  "Page 27 puts the lithium hydroxide wording under the lithium concentrate plant expansion; page 28 makes clear it means the Bitterfeld refinery."
+ ]
+}

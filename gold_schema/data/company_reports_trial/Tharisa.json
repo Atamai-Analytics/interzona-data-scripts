@@ -1,0 +1,1575 @@
+{
+ "company": "Tharisa plc",
+ "currency_note": "US dollars. Statements are in US$ thousand (scale 1000); the few items carrying their own unit and scale (EBITDA 2022-2025, net debt all years) are printed in US$ million. Earnings per share are in US cents. Year ends 30 September. Negative net debt means net cash.",
+ "statements": [
+  {
+   "period_end": "2022-09-30",
+   "currency": "USD",
+   "file": "annual-report-2022.pdf",
+   "scale": 1000,
+   "basis": "as first published; condensed consolidated statements",
+   "items": {
+    "revenue": {
+     "printed": "685 996",
+     "page": 143
+    },
+    "cost_of_revenue": {
+     "printed": "(440 336)",
+     "page": 143
+    },
+    "gross_profit": {
+     "printed": "245 660",
+     "page": 143
+    },
+    "operating_income": {
+     "printed": "184 549",
+     "page": 143
+    },
+    "profit_before_tax": {
+     "printed": "220 223",
+     "page": 143
+    },
+    "net_income": {
+     "printed": "167 156",
+     "page": 143
+    },
+    "net_income_to_owners": {
+     "printed": "153 881",
+     "page": 143
+    },
+    "eps_basic": {
+     "printed": "53.8",
+     "page": 143,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "53.8",
+     "page": 143,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "953 321",
+     "page": 144
+    },
+    "total_current_assets": {
+     "printed": "375 608",
+     "page": 144
+    },
+    "cash_and_equivalents": {
+     "printed": "143 300",
+     "page": 144
+    },
+    "total_liabilities": {
+     "printed": "332 940",
+     "page": 144
+    },
+    "total_current_liabilities": {
+     "printed": "168 396",
+     "page": 144
+    },
+    "total_equity": {
+     "printed": "620 381",
+     "page": 144
+    },
+    "operating_cash_flow": {
+     "printed": "173 676",
+     "page": 147
+    },
+    "investing_cash_flow": {
+     "printed": "(101 625)",
+     "page": 147
+    },
+    "financing_cash_flow": {
+     "printed": "(2 518)",
+     "page": 147
+    },
+    "capital_expenditures": {
+     "printed": "(105 014)",
+     "page": 147
+    },
+    "total_debt": {
+     "printed": "62 884",
+     "page": 169
+    },
+    "net_debt_reported": {
+     "printed": "(80.4)",
+     "page": 20,
+     "unit": "US$ million",
+     "scale": 1000000
+    },
+    "ebitda_reported": {
+     "printed": "237.3",
+     "page": 20,
+     "unit": "US$ million",
+     "scale": 1000000
+    }
+   }
+  },
+  {
+   "period_end": "2023-09-30",
+   "currency": "USD",
+   "file": "tharisa-ir-2023.pdf",
+   "scale": 1000,
+   "basis": "as first published; condensed consolidated statements. The 2024 report later moved a 14 268 restricted deposit from investing to financing cash flow",
+   "items": {
+    "revenue": {
+     "printed": "649 893",
+     "page": 151
+    },
+    "cost_of_revenue": {
+     "printed": "(496 562)",
+     "page": 151
+    },
+    "gross_profit": {
+     "printed": "153 331",
+     "page": 151
+    },
+    "operating_income": {
+     "printed": "94 691",
+     "page": 151
+    },
+    "profit_before_tax": {
+     "printed": "114 340",
+     "page": 151
+    },
+    "net_income": {
+     "printed": "86 776",
+     "page": 151
+    },
+    "net_income_to_owners": {
+     "printed": "82 235",
+     "page": 151
+    },
+    "eps_basic": {
+     "printed": "27.4",
+     "page": 151,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "27.2",
+     "page": 151,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "1 088 044",
+     "page": 152
+    },
+    "total_current_assets": {
+     "printed": "455 252",
+     "page": 152
+    },
+    "cash_and_equivalents": {
+     "printed": "255 300",
+     "page": 152
+    },
+    "total_liabilities": {
+     "printed": "412 868",
+     "page": 152
+    },
+    "total_current_liabilities": {
+     "printed": "207 092",
+     "page": 152
+    },
+    "total_equity": {
+     "printed": "675 176",
+     "page": 152
+    },
+    "operating_cash_flow": {
+     "printed": "148 269",
+     "page": 155
+    },
+    "investing_cash_flow": {
+     "printed": "(80 332)",
+     "page": 155
+    },
+    "financing_cash_flow": {
+     "printed": "49 014",
+     "page": 155
+    },
+    "capital_expenditures": {
+     "printed": "(69 884)",
+     "page": 155
+    },
+    "total_debt": {
+     "printed": "139 656",
+     "page": 174
+    },
+    "net_debt_reported": {
+     "printed": "(129.4)",
+     "page": 16,
+     "unit": "US$ million",
+     "scale": 1000000
+    },
+    "ebitda_reported": {
+     "printed": "136.8",
+     "page": 16,
+     "unit": "US$ million",
+     "scale": 1000000
+    }
+   }
+  },
+  {
+   "period_end": "2024-09-30",
+   "currency": "USD",
+   "file": "tharisa-ir-2024-web.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "721 394",
+     "page": 168
+    },
+    "cost_of_revenue": {
+     "printed": "(536 785)",
+     "page": 168
+    },
+    "gross_profit": {
+     "printed": "184 609",
+     "page": 168
+    },
+    "operating_income": {
+     "printed": "119 555",
+     "page": 168
+    },
+    "profit_before_tax": {
+     "printed": "117 679",
+     "page": 168
+    },
+    "net_income": {
+     "printed": "82 642",
+     "page": 168
+    },
+    "net_income_to_owners": {
+     "printed": "82 895",
+     "page": 168
+    },
+    "eps_basic": {
+     "printed": "27.7",
+     "page": 168,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "27.0",
+     "page": 168,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "1 207 802",
+     "page": 169
+    },
+    "total_current_assets": {
+     "printed": "403 973",
+     "page": 169
+    },
+    "cash_and_equivalents": {
+     "printed": "217 675",
+     "page": 169
+    },
+    "total_liabilities": {
+     "printed": "428 220",
+     "page": 169
+    },
+    "total_current_liabilities": {
+     "printed": "219 800",
+     "page": 169
+    },
+    "total_equity": {
+     "printed": "779 582",
+     "page": 169
+    },
+    "operating_cash_flow": {
+     "printed": "204 549",
+     "page": 174
+    },
+    "investing_cash_flow": {
+     "printed": "(190 885)",
+     "page": 174
+    },
+    "financing_cash_flow": {
+     "printed": "(55 256)",
+     "page": 174
+    },
+    "capital_expenditures": {
+     "printed": "(194 996)",
+     "page": 174
+    },
+    "total_debt": {
+     "printed": "106 183",
+     "page": 194
+    },
+    "net_debt_reported": {
+     "printed": "(117.5)",
+     "page": 18,
+     "unit": "US$ million",
+     "scale": 1000000
+    },
+    "ebitda_reported": {
+     "printed": "177.6",
+     "page": 18,
+     "unit": "US$ million",
+     "scale": 1000000
+    }
+   }
+  },
+  {
+   "period_end": "2025-09-30",
+   "currency": "USD",
+   "file": "tharisa-iar-2025.pdf",
+   "scale": 1000,
+   "basis": "as first published; gross profit, operating income and EBITDA include a one-off mining royalty reversal of 67 310 shown on its own line below cost of sales",
+   "items": {
+    "revenue": {
+     "printed": "602 911",
+     "page": 136
+    },
+    "cost_of_revenue": {
+     "printed": "(478 907)",
+     "page": 136
+    },
+    "gross_profit": {
+     "printed": "191 314",
+     "page": 136
+    },
+    "operating_income": {
+     "printed": "125 591",
+     "page": 136
+    },
+    "profit_before_tax": {
+     "printed": "117 569",
+     "page": 136
+    },
+    "net_income": {
+     "printed": "80 849",
+     "page": 136
+    },
+    "net_income_to_owners": {
+     "printed": "79 134",
+     "page": 136
+    },
+    "eps_basic": {
+     "printed": "26.7",
+     "page": 136,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "26.0",
+     "page": 136,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "1 238 075",
+     "page": 137
+    },
+    "total_current_assets": {
+     "printed": "374 331",
+     "page": 137
+    },
+    "cash_and_equivalents": {
+     "printed": "173 046",
+     "page": 137
+    },
+    "total_liabilities": {
+     "printed": "390 233",
+     "page": 137
+    },
+    "total_current_liabilities": {
+     "printed": "184 452",
+     "page": 137
+    },
+    "total_equity": {
+     "printed": "847 842",
+     "page": 137
+    },
+    "operating_cash_flow": {
+     "printed": "93 960",
+     "page": 142
+    },
+    "investing_cash_flow": {
+     "printed": "(114 086)",
+     "page": 142
+    },
+    "financing_cash_flow": {
+     "printed": "(26 104)",
+     "page": 142
+    },
+    "capital_expenditures": {
+     "printed": "(113 563)",
+     "page": 142
+    },
+    "total_debt": {
+     "printed": "105 346",
+     "page": 162
+    },
+    "net_debt_reported": {
+     "printed": "(69.8)",
+     "page": 22,
+     "unit": "US$ million",
+     "scale": 1000000
+    },
+    "ebitda_reported": {
+     "printed": "187.3",
+     "page": 22,
+     "unit": "US$ million",
+     "scale": 1000000
+    }
+   }
+  },
+  {
+   "period_end": "2026-09-30",
+   "currency": "USD",
+   "file": "tharisa-iar-2026.pdf",
+   "scale": 1000,
+   "basis": "as first published; current assets include 288 204 of bond proceeds in escrow (not in cash_and_equivalents) and the whole bond is in current liabilities",
+   "items": {
+    "revenue": {
+     "printed": "730 524",
+     "page": 172
+    },
+    "cost_of_revenue": {
+     "printed": "(520 160)",
+     "page": 172
+    },
+    "gross_profit": {
+     "printed": "210 364",
+     "page": 172
+    },
+    "operating_income": {
+     "printed": "123 350",
+     "page": 172
+    },
+    "profit_before_tax": {
+     "printed": "120 074",
+     "page": 172
+    },
+    "net_income": {
+     "printed": "81 673",
+     "page": 172
+    },
+    "net_income_to_owners": {
+     "printed": "78 547",
+     "page": 172
+    },
+    "eps_basic": {
+     "printed": "26.6",
+     "page": 172,
+     "unit": "US cents"
+    },
+    "eps_diluted": {
+     "printed": "26.3",
+     "page": 172,
+     "unit": "US cents"
+    },
+    "total_assets": {
+     "printed": "1 758 888",
+     "page": 173
+    },
+    "total_current_assets": {
+     "printed": "696 710",
+     "page": 173
+    },
+    "cash_and_equivalents": {
+     "printed": "123 643",
+     "page": 173
+    },
+    "total_liabilities": {
+     "printed": "820 894",
+     "page": 173
+    },
+    "total_current_liabilities": {
+     "printed": "508 418",
+     "page": 173
+    },
+    "total_equity": {
+     "printed": "937 994",
+     "page": 173
+    },
+    "operating_cash_flow": {
+     "printed": "165 247",
+     "page": 178
+    },
+    "investing_cash_flow": {
+     "printed": "(243 203)",
+     "page": 178
+    },
+    "financing_cash_flow": {
+     "printed": "30 949",
+     "page": 178
+    },
+    "capital_expenditures": {
+     "printed": "(250 776)",
+     "page": 178
+    },
+    "total_debt": {
+     "printed": "450 675",
+     "page": 213
+    },
+    "net_debt_reported": {
+     "printed": "38.8",
+     "page": 48,
+     "unit": "US$ million",
+     "scale": 1000000
+    },
+    "ebitda_reported": {
+     "printed": "198 752",
+     "page": 212
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "ore_milled",
+   "printed": "5 508.5",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); includes purchased ore",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "ore_milled",
+   "printed": "5 555.7",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); includes purchased ore",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "ore_milled",
+   "printed": "5 593.8",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); includes purchased ore",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "ore_milled",
+   "printed": "5 409.8",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); includes purchased ore",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "ore_milled",
+   "printed": "5 608.2",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); includes purchased ore",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "head_grade",
+   "printed": "1.39",
+   "unit": "g/t",
+   "basis": "100% (Tharisa Minerals, wholly owned); PGM rougher feed grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "head_grade",
+   "printed": "1.39",
+   "unit": "g/t",
+   "basis": "100% (Tharisa Minerals, wholly owned); PGM rougher feed grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "head_grade",
+   "printed": "1.60",
+   "unit": "g/t",
+   "basis": "100% (Tharisa Minerals, wholly owned); PGM rougher feed grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "head_grade",
+   "printed": "1.64",
+   "unit": "g/t",
+   "basis": "100% (Tharisa Minerals, wholly owned); PGM rougher feed grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "head_grade",
+   "printed": "1.70",
+   "unit": "g/t",
+   "basis": "100% (Tharisa Minerals, wholly owned); PGM rougher feed grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "recovery",
+   "printed": "80.7",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "recovery",
+   "printed": "71.3",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "recovery",
+   "printed": "67.0",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "recovery",
+   "printed": "66.5",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "recovery",
+   "printed": "76.6",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "production",
+   "printed": "153.7",
+   "unit": "koz",
+   "basis": "100% (Tharisa Minerals, wholly owned); 6E ounces in concentrate",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "production",
+   "printed": "138.3",
+   "unit": "koz",
+   "basis": "100% (Tharisa Minerals, wholly owned); 6E ounces in concentrate",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "production",
+   "printed": "145.1",
+   "unit": "koz",
+   "basis": "100% (Tharisa Minerals, wholly owned); 6E ounces in concentrate",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "production",
+   "printed": "144.7",
+   "unit": "koz",
+   "basis": "100% (Tharisa Minerals, wholly owned); 6E ounces in concentrate",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "production",
+   "printed": "179.2",
+   "unit": "koz",
+   "basis": "100% (Tharisa Minerals, wholly owned); 6E ounces in concentrate",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "head_grade",
+   "printed": "16.6",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned); run-of-mine Cr2O3 grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "head_grade",
+   "printed": "16.3",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned); run-of-mine Cr2O3 grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "head_grade",
+   "printed": "18.4",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned); run-of-mine Cr2O3 grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "head_grade",
+   "printed": "17.9",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned); run-of-mine Cr2O3 grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "head_grade",
+   "printed": "17.4",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned); run-of-mine Cr2O3 grade",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "recovery",
+   "printed": "69.6",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "recovery",
+   "printed": "70.3",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "recovery",
+   "printed": "68.3",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "recovery",
+   "printed": "67.6",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome (Cr2O3)",
+   "metric": "recovery",
+   "printed": "68.3",
+   "unit": "%",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "production",
+   "printed": "1 563.8",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); excludes third-party production",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "production",
+   "printed": "1 558.2",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); excludes third-party production",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "production",
+   "printed": "1 702.6",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); excludes third-party production",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "production",
+   "printed": "1 580.1",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); excludes third-party production",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "production",
+   "printed": "1 582.7",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned); excludes third-party production",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "production",
+   "printed": "1 400.0",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "production",
+   "printed": "1 381.8",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "production",
+   "printed": "1 421.2",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "production",
+   "printed": "1 356.9",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "production",
+   "printed": "1 233.2",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, specialty grades",
+   "metric": "production",
+   "printed": "163.8",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, specialty grades",
+   "metric": "production",
+   "printed": "176.4",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, specialty grades",
+   "metric": "production",
+   "printed": "281.4",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, specialty grades",
+   "metric": "production",
+   "printed": "223.2",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, specialty grades",
+   "metric": "production",
+   "printed": "349.5",
+   "unit": "kt",
+   "basis": "100% (Tharisa Minerals, wholly owned)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "average_realised_price",
+   "printed": "2 607",
+   "unit": "US$/oz",
+   "basis": "average PGM contained metal basket price, before smelter payability",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "average_realised_price",
+   "printed": "1 615",
+   "unit": "US$/oz",
+   "basis": "average PGM contained metal basket price, before smelter payability",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "average_realised_price",
+   "printed": "1 362",
+   "unit": "US$/oz",
+   "basis": "average PGM contained metal basket price, before smelter payability",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "average_realised_price",
+   "printed": "1 893",
+   "unit": "US$/oz",
+   "basis": "average PGM contained metal basket price, before smelter payability",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "average_realised_price",
+   "printed": "2 564",
+   "unit": "US$/oz",
+   "basis": "average PGM contained metal basket price, before smelter payability",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "average_realised_price",
+   "printed": "290",
+   "unit": "US$/t",
+   "basis": "average contract price, 42% basis, CIF China",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "average_realised_price",
+   "printed": "266",
+   "unit": "US$/t",
+   "basis": "average contract price, 42% basis, CIF China",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "average_realised_price",
+   "printed": "299",
+   "unit": "US$/t",
+   "basis": "average contract price, 42% basis, CIF China",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "average_realised_price",
+   "printed": "263",
+   "unit": "US$/t",
+   "basis": "average contract price, 42% basis, CIF China",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate, metallurgical grade",
+   "metric": "average_realised_price",
+   "printed": "209",
+   "unit": "US$/t",
+   "basis": "average contract price, 42% basis, CIF China",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "sales_volume",
+   "printed": "168.3",
+   "unit": "koz",
+   "basis": "100%, as printed in the finance review",
+   "file": "annual-report-2022.pdf",
+   "page": 35
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "sales_volume",
+   "printed": "144.0",
+   "unit": "koz",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "sales_volume",
+   "printed": "141.8",
+   "unit": "koz",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-iar-2025.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "sales_volume",
+   "printed": "137.6",
+   "unit": "koz",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "sales_volume",
+   "printed": "150.1",
+   "unit": "koz",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 526.0",
+   "unit": "kt",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 530.6",
+   "unit": "kt",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 33
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 747.5",
+   "unit": "kt",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 33
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 558.6",
+   "unit": "kt",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 484.0",
+   "unit": "kt",
+   "basis": "100%, as printed in the finance review",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2022-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "46.7",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including purchased ore, excluding capitalised stripping and selling costs (definition used to the 2025 report)",
+   "file": "annual-report-2022.pdf",
+   "page": 36
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "56.7",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including purchased ore, excluding capitalised stripping and selling costs (definition used to the 2025 report)",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "52.9",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including purchased ore, excluding capitalised stripping and selling costs (definition used to the 2025 report)",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "59.7",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including purchased ore, excluding capitalised stripping and selling costs (definition used to the 2025 report)",
+   "file": "tharisa-iar-2025.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "55.2",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including external ore and on-mine overhead (new definition in the 2026 report)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM and chrome ore",
+   "metric": "unit_cost_total",
+   "printed": "71.0",
+   "unit": "US$/t milled",
+   "basis": "100%; on-mine cash cost per tonne milled, including external ore and on-mine overhead (new definition in the 2026 report)",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 63
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "unit_cost_aisc",
+   "printed": "742.9",
+   "unit": "US$/oz sold",
+   "basis": "company's all-in cost per 6E ounce sold, net of by-product income, incl. deferred stripping and capital, excl. growth projects; not the World Gold Council definition",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "unit_cost_aisc",
+   "printed": "205.0",
+   "unit": "US$/oz sold",
+   "basis": "company's all-in cost per 6E ounce sold, net of by-product income, incl. deferred stripping and capital, excl. growth projects; not the World Gold Council definition",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "unit_cost_aisc",
+   "printed": "571",
+   "unit": "US$/oz sold",
+   "basis": "company's all-in cost per 6E ounce sold, net of by-product income, incl. deferred stripping and capital, excl. growth projects; not the World Gold Council definition",
+   "file": "tharisa-iar-2025.pdf",
+   "page": 34
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_low",
+   "printed": "175",
+   "unit": "koz",
+   "basis": "100%; set in the 2022 report",
+   "file": "annual-report-2022.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_high",
+   "printed": "185",
+   "unit": "koz",
+   "basis": "100%; set in the 2022 report",
+   "file": "annual-report-2022.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_low",
+   "printed": "1.75",
+   "unit": "Mt",
+   "basis": "100%; set in the 2022 report",
+   "file": "annual-report-2022.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2023-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_high",
+   "printed": "1.85",
+   "unit": "Mt",
+   "basis": "100%; set in the 2022 report",
+   "file": "annual-report-2022.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_low",
+   "printed": "145",
+   "unit": "koz",
+   "basis": "100%; set in the 2023 report",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 36
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_high",
+   "printed": "155",
+   "unit": "koz",
+   "basis": "100%; set in the 2023 report",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 36
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_low",
+   "printed": "1.7",
+   "unit": "Mt",
+   "basis": "100%; set in the 2023 report",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 36
+  },
+  {
+   "period_end": "2024-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_high",
+   "printed": "1.8",
+   "unit": "Mt",
+   "basis": "100%; set in the 2023 report",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 36
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_low",
+   "printed": "140",
+   "unit": "koz",
+   "basis": "100%; set in the 2024 report",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 37
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_high",
+   "printed": "160",
+   "unit": "koz",
+   "basis": "100%; set in the 2024 report",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 37
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_low",
+   "printed": "1.65",
+   "unit": "Mt",
+   "basis": "100%; set in the 2024 report",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 37
+  },
+  {
+   "period_end": "2025-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_high",
+   "printed": "1.8",
+   "unit": "Mt",
+   "basis": "100%; set in the 2024 report",
+   "file": "tharisa-ir-2024-web.pdf",
+   "page": 37
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_low",
+   "printed": "145",
+   "unit": "koz",
+   "basis": "100%; quoted in the 2026 report, looking back; not found in the 2025 report",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 66
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "PGM (6E)",
+   "metric": "guidance_high",
+   "printed": "165",
+   "unit": "koz",
+   "basis": "100%; quoted in the 2026 report, looking back; not found in the 2025 report",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 66
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_low",
+   "printed": "1.50",
+   "unit": "Mt",
+   "basis": "100%; quoted in the 2026 report, looking back; not found in the 2025 report",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 66
+  },
+  {
+   "period_end": "2026-09-30",
+   "asset": "Tharisa Mine",
+   "commodity": "Chrome concentrate",
+   "metric": "guidance_high",
+   "printed": "1.65",
+   "unit": "Mt",
+   "basis": "100%; quoted in the 2026 report, looking back; not found in the 2025 report",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 66
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "PGM concentrate goes to Northam and Sibanye-Stillwater. Valterra Platinum is to take 50% under a deal agreed after year end, with Northam taking the rest. Valterra also signed a binding five-year term sheet for Karo's concentrate.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 7
+  },
+  {
+   "topic": "buyers",
+   "text": "Three customers each passed 5% of 2026 revenue: one chrome buyer at US$183.8 million and two PGM buyers at US$170.7 million and US$157.5 million, together about 70% of sales. The accounts do not name them.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 182
+  },
+  {
+   "topic": "debt",
+   "text": "A US$300 million five-year secured bond at 11% was issued in September 2026 to finish Karo Platinum. The cash stayed in escrow until 27 November 2026, so the bond appears as current debt at year end.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 200
+  },
+  {
+   "topic": "debt",
+   "text": "Other maturities: the Karo Zimbabwe-listed bond was extended to 1 December 2028 at 11%; a Bank of China term loan falls due on 9 December 2027; an US$80 million Absa and Standard Bank loan is repaid over 48 months.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 200
+  },
+  {
+   "topic": "ownership",
+   "text": "Tharisa held 78.81% of Karo Mining Holdings at 30 September 2026; Medway Developments holds the rest. Zimbabwe has a 15% free-carried stake in Karo Platinum, leaving Tharisa an effective 66.98%.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 75
+  },
+  {
+   "topic": "reserves",
+   "text": "Tharisa Mine ore reserves rose to 139.9 Mt (100% basis) at September 2026 from 109.8 Mt a year earlier, at 1.11 g/t 3PGE+Au and 16.7% Cr2O3. Added mining right areas and a new geological model drove the rise.",
+   "file": "tharisa-mineral-resource-and-mineral-reserve-statement-2026.pdf",
+   "page": 13
+  },
+  {
+   "topic": "growth",
+   "text": "Open pit mining runs to 2034; underground mining began in March 2026 and adds over 60 years. Karo targets first ore late in 2027 and 220-230 koz 6E a year, more than doubling group output.",
+   "file": "tharisa-iar-2026.pdf",
+   "page": 7
+  },
+  {
+   "topic": "risk",
+   "text": "2023 PGM output was 144.7 koz against guidance of 175-185 koz. The company blamed limited pit access, bought-in ore and a poor ore mix that cut recovery. 2025 output of both products also fell below guidance.",
+   "file": "tharisa-ir-2023.pdf",
+   "page": 30
+  }
+ ],
+ "problems": [
+  "2022 and 2023 reports print condensed consolidated statements only; all the main totals are there. 2024-2026 print full statements.",
+  "2025: a US$67.3 million mining royalty reversal sits between cost of sales and gross profit, so revenue less cost does not equal gross profit. The 2026 review (page 62) quotes 2025 gross profit of US$124.0 million and EBITDA of US$120.0 million without it.",
+  "2023 cash flows were restated in the 2024 report: investing (66 064) and financing 34 746, against (80 332) and 49 014 first published. First-published figures are used.",
+  "Net debt: 2022 report prints net cash of both US$78.6 million (page 7) and US$80.4 million (page 20); the ten-year table figure is used. The 2026 report page 213 prints net debt as (38 828), the opposite sign; the ten-year table sign is used. 2026 net debt counts escrowed cash.",
+  "EBITDA is printed in US$ million for 2022-2025, and net debt in US$ million for all years; these items carry their own scale of 1000000. A loader that applies only the statement scale would get them wrong.",
+  "Capital expenditure is cash additions to property, plant and equipment. The ten-year table prints other totals (2024: US$198.9 million, 2025: US$118.5 million); 2024 and 2025 reviews also differ (US$195.0 and US$196.8 million for 2024).",
+  "On-mine cash cost per tonne was redefined in 2026: 2025 is US$59.7/t in the 2025 report and US$55.2/t in the 2026 report. 2022 is US$46.7/t in the 2022 report and US$46.4/t in the 2023 report.",
+  "All-in cost per PGM ounce is not printed for 2022 or 2026.",
+  "2025 PGM sales are 137.5 koz in the 2025 report and 137.6 koz in the 2026 report; the later figure is used.",
+  "No numeric 2027 production guidance was found in the 2026 report. 2026 guidance was not found in the 2025 report. 2022 guidance is outside the reports held.",
+  "The 2023 guidance may have been lowered during the year: the 2023 pay section (page 140) uses minimums of 157.5 koz and 1.57 Mt, but for share-award testing only.",
+  "Chrome sales may include third-party material up to 2024; the reports do not split it out beside the totals."
+ ]
+}

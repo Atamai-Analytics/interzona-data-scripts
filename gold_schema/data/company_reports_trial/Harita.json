@@ -1,0 +1,1066 @@
+{
+ "company": "PT Trimegah Bangun Persada Tbk (\"Harita Nickel\")",
+ "currency_note": "Indonesian rupiah. Dots are thousands and commas decimals in the accounts; English text uses the opposite. 2021-2022 in full rupiah, 2023-2025 in millions. EPS in full rupiah.",
+ "statements": [
+  {
+   "period_end": "2021-12-31",
+   "currency": "IDR",
+   "file": "Annual Report 2022.pdf",
+   "scale": 1,
+   "basis": "prior-year column of the 2022 annual report (no 2021 report held); rupiah in full; includes merging entities' adjustments, so may be restated against the original 2021 accounts",
+   "items": {
+    "revenue": {
+     "printed": "8.229.175.648.515",
+     "page": 190
+    },
+    "cost_of_revenue": {
+     "printed": "(3.715.248.423.118)",
+     "page": 190
+    },
+    "gross_profit": {
+     "printed": "4.513.927.225.397",
+     "page": 190
+    },
+    "operating_income": {
+     "printed": "3.566.908.462.712",
+     "page": 190
+    },
+    "profit_before_tax": {
+     "printed": "3.975.261.849.348",
+     "page": 190
+    },
+    "net_income": {
+     "printed": "2.076.818.109.651",
+     "page": 190
+    },
+    "net_income_to_owners": {
+     "printed": "1.968.567.591.255",
+     "page": 191
+    },
+    "eps_basic": {
+     "printed": "35,73",
+     "page": 191,
+     "unit": "IDR per share (full amount, not scaled)"
+    },
+    "total_assets": {
+     "printed": "21.001.859.521.415",
+     "page": 187
+    },
+    "total_current_assets": {
+     "printed": "4.772.064.850.097",
+     "page": 187
+    },
+    "cash_and_equivalents": {
+     "printed": "2.577.855.693.466",
+     "page": 187
+    },
+    "total_liabilities": {
+     "printed": "11.459.592.730.828",
+     "page": 188
+    },
+    "total_current_liabilities": {
+     "printed": "8.703.909.652.436",
+     "page": 188
+    },
+    "total_equity": {
+     "printed": "9.542.266.790.587",
+     "page": 189
+    },
+    "operating_cash_flow": {
+     "printed": "1.832.229.290.763",
+     "page": 193
+    },
+    "investing_cash_flow": {
+     "printed": "(7.552.325.106.952)",
+     "page": 193
+    },
+    "financing_cash_flow": {
+     "printed": "6.266.813.106.110",
+     "page": 194
+    },
+    "capital_expenditures": {
+     "printed": "7.925.416.258.905",
+     "page": 359
+    }
+   }
+  },
+  {
+   "period_end": "2022-12-31",
+   "currency": "IDR",
+   "file": "Annual Report 2022.pdf",
+   "scale": 1,
+   "basis": "as first published; rupiah in full",
+   "items": {
+    "revenue": {
+     "printed": "9.567.954.987.534",
+     "page": 190
+    },
+    "cost_of_revenue": {
+     "printed": "(4.892.615.401.948)",
+     "page": 190
+    },
+    "gross_profit": {
+     "printed": "4.675.339.585.586",
+     "page": 190
+    },
+    "operating_income": {
+     "printed": "3.983.615.884.986",
+     "page": 190
+    },
+    "profit_before_tax": {
+     "printed": "6.649.522.847.805",
+     "page": 190
+    },
+    "net_income": {
+     "printed": "4.588.804.269.278",
+     "page": 190
+    },
+    "net_income_to_owners": {
+     "printed": "4.666.934.528.103",
+     "page": 191
+    },
+    "eps_basic": {
+     "printed": "84,70",
+     "page": 191,
+     "unit": "IDR per share (full amount, not scaled)"
+    },
+    "total_assets": {
+     "printed": "34.604.697.319.711",
+     "page": 187
+    },
+    "total_current_assets": {
+     "printed": "6.333.948.069.311",
+     "page": 187
+    },
+    "cash_and_equivalents": {
+     "printed": "1.276.860.255.567",
+     "page": 187
+    },
+    "total_liabilities": {
+     "printed": "20.375.564.221.043",
+     "page": 188
+    },
+    "total_current_liabilities": {
+     "printed": "10.208.700.120.637",
+     "page": 188
+    },
+    "total_equity": {
+     "printed": "14.229.133.098.668",
+     "page": 189
+    },
+    "operating_cash_flow": {
+     "printed": "3.524.507.615.912",
+     "page": 193
+    },
+    "investing_cash_flow": {
+     "printed": "(6.587.852.083.832)",
+     "page": 193
+    },
+    "financing_cash_flow": {
+     "printed": "1.634.002.812.382",
+     "page": 194
+    },
+    "capital_expenditures": {
+     "printed": "8.720.636.321.043",
+     "page": 358
+    }
+   }
+  },
+  {
+   "period_end": "2023-12-31",
+   "currency": "IDR",
+   "file": "Harita Nickel Annual Report.pdf",
+   "scale": 1000000,
+   "basis": "as first published; millions of rupiah",
+   "items": {
+    "revenue": {
+     "printed": "23.857.861",
+     "page": 233
+    },
+    "cost_of_revenue": {
+     "printed": "(15.582.014)",
+     "page": 233
+    },
+    "gross_profit": {
+     "printed": "8.275.847",
+     "page": 233
+    },
+    "operating_income": {
+     "printed": "7.023.989",
+     "page": 233
+    },
+    "profit_before_tax": {
+     "printed": "8.175.373",
+     "page": 233
+    },
+    "net_income": {
+     "printed": "7.068.054",
+     "page": 233
+    },
+    "net_income_to_owners": {
+     "printed": "5.618.997",
+     "page": 234
+    },
+    "eps_basic": {
+     "printed": "92,39",
+     "page": 234,
+     "unit": "IDR per share (full amount, not scaled)"
+    },
+    "total_assets": {
+     "printed": "45.289.026",
+     "page": 10
+    },
+    "total_current_assets": {
+     "printed": "11.759.368",
+     "page": 10
+    },
+    "cash_and_equivalents": {
+     "printed": "3.934.723",
+     "page": 237
+    },
+    "total_liabilities": {
+     "printed": "16.897.063",
+     "page": 10
+    },
+    "total_current_liabilities": {
+     "printed": "9.306.404",
+     "page": 10
+    },
+    "total_equity": {
+     "printed": "28.391.963",
+     "page": 10
+    },
+    "operating_cash_flow": {
+     "printed": "6.785.478",
+     "page": 236
+    },
+    "investing_cash_flow": {
+     "printed": "(6.676.247)",
+     "page": 236
+    },
+    "financing_cash_flow": {
+     "printed": "2.594.311",
+     "page": 237
+    },
+    "capital_expenditures": {
+     "printed": "3.444.737",
+     "page": 408
+    }
+   }
+  },
+  {
+   "period_end": "2024-12-31",
+   "currency": "IDR",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "scale": 1000000,
+   "basis": "as first published; millions of rupiah",
+   "items": {
+    "revenue": {
+     "printed": "26.965.262",
+     "page": 275
+    },
+    "cost_of_revenue": {
+     "printed": "(18.517.976)",
+     "page": 275
+    },
+    "gross_profit": {
+     "printed": "8.447.286",
+     "page": 275
+    },
+    "operating_income": {
+     "printed": "7.166.381",
+     "page": 275
+    },
+    "profit_before_tax": {
+     "printed": "8.670.819",
+     "page": 275
+    },
+    "net_income": {
+     "printed": "7.712.368",
+     "page": 275
+    },
+    "net_income_to_owners": {
+     "printed": "6.379.504",
+     "page": 276
+    },
+    "eps_basic": {
+     "printed": "101,10",
+     "page": 276,
+     "unit": "IDR per share (full amount, not scaled)"
+    },
+    "total_assets": {
+     "printed": "52.253.838",
+     "page": 272
+    },
+    "total_current_assets": {
+     "printed": "13.464.563",
+     "page": 272
+    },
+    "cash_and_equivalents": {
+     "printed": "6.486.402",
+     "page": 12
+    },
+    "total_liabilities": {
+     "printed": "15.799.784",
+     "page": 12
+    },
+    "total_current_liabilities": {
+     "printed": "5.853.566",
+     "page": 12
+    },
+    "total_equity": {
+     "printed": "36.454.054",
+     "page": 12
+    },
+    "operating_cash_flow": {
+     "printed": "5.708.382",
+     "page": 278
+    },
+    "investing_cash_flow": {
+     "printed": "(2.271.537)",
+     "page": 278
+    },
+    "financing_cash_flow": {
+     "printed": "(1.086.900)",
+     "page": 279
+    },
+    "capital_expenditures": {
+     "printed": "1.249.255",
+     "page": 420
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "IDR",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "scale": 1000000,
+   "basis": "as first published, audited full-year accounts; millions of rupiah",
+   "items": {
+    "revenue": {
+     "printed": "29.632.799",
+     "page": 17
+    },
+    "cost_of_revenue": {
+     "printed": "(19.941.401)",
+     "page": 17
+    },
+    "gross_profit": {
+     "printed": "9.691.398",
+     "page": 17
+    },
+    "operating_income": {
+     "printed": "8.384.607",
+     "page": 17
+    },
+    "profit_before_tax": {
+     "printed": "12.154.913",
+     "page": 17
+    },
+    "net_income": {
+     "printed": "10.970.337",
+     "page": 17
+    },
+    "net_income_to_owners": {
+     "printed": "8.951.516",
+     "page": 18
+    },
+    "eps_basic": {
+     "printed": "142,02",
+     "page": 18,
+     "unit": "IDR per share (full amount, not scaled)"
+    },
+    "total_assets": {
+     "printed": "61.770.103",
+     "page": 14
+    },
+    "total_current_assets": {
+     "printed": "14.159.490",
+     "page": 14
+    },
+    "cash_and_equivalents": {
+     "printed": "6.016.371",
+     "page": 14
+    },
+    "total_liabilities": {
+     "printed": "15.014.238",
+     "page": 15
+    },
+    "total_current_liabilities": {
+     "printed": "6.657.018",
+     "page": 15
+    },
+    "total_equity": {
+     "printed": "46.755.865",
+     "page": 16
+    },
+    "operating_cash_flow": {
+     "printed": "8.601.085",
+     "page": 20
+    },
+    "investing_cash_flow": {
+     "printed": "(4.791.345)",
+     "page": 20
+    },
+    "financing_cash_flow": {
+     "printed": "(4.504.237)",
+     "page": 21
+    },
+    "capital_expenditures": {
+     "printed": "1.106.876",
+     "page": 129
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2021-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "3.22",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Annual Report 2022.pdf",
+   "page": 81
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "10.72",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Annual Report 2022.pdf",
+   "page": 81
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "20.75",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "sales_volume",
+   "printed": "3.59",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Annual Report 2022.pdf",
+   "page": 81
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "sales_volume",
+   "printed": "7.77",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Annual Report 2022.pdf",
+   "page": 81
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "sales_volume",
+   "printed": "15.38",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "sales_volume",
+   "printed": "23.75",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 43
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "production",
+   "printed": "4.43",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "production",
+   "printed": "6.29",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "production",
+   "printed": "6.09",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "production",
+   "printed": "14.66",
+   "unit": "million wmt",
+   "basis": "100%, company total from the management discussion",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "1.88",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "sales_volume",
+   "printed": "5.89",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "6.30",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "sales_volume",
+   "printed": "9.08",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (saprolite)",
+   "metric": "sales_volume",
+   "printed": "9.16",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 43
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore (limonite)",
+   "metric": "sales_volume",
+   "printed": "14.59",
+   "unit": "million wmt",
+   "basis": "100%, before elimination of sales to own smelters",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 43
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kawasi mine (PT TBP)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "7.10",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 239
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kawasi mine (PT TBP)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "10.89",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 239
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kawasi mine (PT TBP)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "14.42",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 23
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kawasi mine (PT TBP)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "21.13",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 23
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Loji mine (PT GPS)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "3.61",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note (company owns 99%)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 245
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Loji mine (PT GPS)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "9.73",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note (company owns 99%)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 245
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Loji mine (PT GPS)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "8.23",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note (company owns 99%)",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Loji mine (PT GPS)",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "8.34",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note (company owns 99%)",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "PT GTS mine",
+   "commodity": "Nickel ore",
+   "metric": "production",
+   "printed": "2.60",
+   "unit": "million wmt",
+   "basis": "100%, unaudited figure from the accounts' licence note (company owns 99%); first year of output",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 30
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "production",
+   "printed": "26,046.95",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Annual Report 2022.pdf",
+   "page": 82
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "production",
+   "printed": "25,372.45",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Annual Report 2022.pdf",
+   "page": 82
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "production",
+   "printed": "101,538",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "sales_volume",
+   "printed": "26.182,38",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Annual Report 2022.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "sales_volume",
+   "printed": "25.302,30",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Annual Report 2022.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "sales_volume",
+   "printed": "100,891",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "sales_volume",
+   "printed": "126,344",
+   "unit": "t Ni in ferronickel",
+   "basis": "100% (PT MSP and PT HJF are consolidated, part-owned subsidiaries)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Nickel in MHP",
+   "metric": "production",
+   "printed": "42,310",
+   "unit": "t Ni in MHP",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Nickel in MHP",
+   "metric": "production",
+   "printed": "63,655",
+   "unit": "t Ni in MHP",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Cobalt in MHP",
+   "metric": "production",
+   "printed": "5,303",
+   "unit": "t Co",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Cobalt in MHP",
+   "metric": "production",
+   "printed": "6,651",
+   "unit": "t Co",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated)",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Nickel sulphate",
+   "metric": "production",
+   "printed": "15,641",
+   "unit": "t (report does not say if contained metal)",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated); started April 2023",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "PT HPL HPAL plant",
+   "commodity": "Cobalt sulphate",
+   "metric": "production",
+   "printed": "1,533",
+   "unit": "t (report does not say if contained metal)",
+   "basis": "100% of the plant (company owns 45.10%, not consolidated); started July 2023",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 108
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in MHP and nickel sulphate",
+   "metric": "sales_volume",
+   "printed": "60,871",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in MHP and nickel sulphate",
+   "metric": "sales_volume",
+   "printed": "102,054",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in MHP",
+   "metric": "sales_volume",
+   "printed": "46,093",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in MHP",
+   "metric": "sales_volume",
+   "printed": "63,431",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in nickel sulphate",
+   "metric": "sales_volume",
+   "printed": "14,778",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "HPAL plants (PT HPL + PT ONC)",
+   "commodity": "Nickel in nickel sulphate",
+   "metric": "sales_volume",
+   "printed": "38,622",
+   "unit": "t Ni",
+   "basis": "100% of the plants as printed (company owns 45.10% of HPL and 20% of ONC at end-2024; neither consolidated)",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "guidance_low",
+   "printed": "11.580.486",
+   "unit": "wmt",
+   "basis": "single target for SALES volume, before elimination; low = high; dots are thousands marks",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 120
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "guidance_low",
+   "printed": "90.075",
+   "unit": "t Ni in ferronickel",
+   "basis": "single target for SALES volume, 100%; low = high; dot is a thousands mark",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 120
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "guidance_high",
+   "printed": "11.580.486",
+   "unit": "wmt",
+   "basis": "single target for SALES volume, before elimination; low = high; dots are thousands marks",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 120
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "guidance_high",
+   "printed": "90.075",
+   "unit": "t Ni in ferronickel",
+   "basis": "single target for SALES volume, 100%; low = high; dot is a thousands mark",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 120
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "guidance_low",
+   "printed": "20.000.000",
+   "unit": "wmt",
+   "basis": "single target for SALES volume, before elimination; low = high; dots are thousands marks",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 128
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "guidance_low",
+   "printed": "115.000",
+   "unit": "t Ni in ferronickel",
+   "basis": "single target for SALES volume, 100%; low = high; dot is a thousands mark",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 128
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Obi Island nickel mines (Kawasi + Loji)",
+   "commodity": "Nickel ore",
+   "metric": "guidance_high",
+   "printed": "20.000.000",
+   "unit": "wmt",
+   "basis": "single target for SALES volume, before elimination; low = high; dots are thousands marks",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 128
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "RKEF smelters (PT MSP + PT HJF from 2023)",
+   "commodity": "Ferronickel",
+   "metric": "guidance_high",
+   "printed": "115.000",
+   "unit": "t Ni in ferronickel",
+   "basis": "single target for SALES volume, 100%; low = high; dot is a thousands mark",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 128
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "2025 processing sales went mainly to Lygend Resources & Technology (44.84% of group revenue), Glencore International (19.02%) and Ningbo Lygend Wisdom (6.92%): nearly 71% from three buyers, two of them Lygend companies.",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 120
+  },
+  {
+   "topic": "buyers",
+   "text": "The HPL acid-leach plant must buy a minimum fixed tonnage of Harita's ore each year under supply agreements running to December 2030.",
+   "file": "Harita Nickel Annual Report.pdf",
+   "page": 107
+  },
+  {
+   "topic": "debt",
+   "text": "Long-term bank loans were Rp9.38 trillion at end-2025, of which Rp1.87 trillion falls due within a year; all facilities are repaid quarterly until August or September 2029.",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 97
+  },
+  {
+   "topic": "ownership",
+   "text": "In June 2025 Harita bought a further 20% of the ONC acid-leach plant from its parent, Harita Jayaraya, for US$262.9 million, taking its stake to 40%.",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 80
+  },
+  {
+   "topic": "reserves",
+   "text": "Kawasi, the largest mine, had 84.21 million wmt of ore reserves left at end-2025 after producing 21.13 million wmt in the year, about four years at that rate; its licence runs to February 2030.",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 23
+  },
+  {
+   "topic": "growth",
+   "text": "The KPS ferronickel smelter (35% owned) planned a first phase of 60,000 t/y of nickel; it was 94.3% built at end-2024, with production expected from early 2025.",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 43
+  },
+  {
+   "topic": "growth",
+   "text": "For 2025 management expected ore sales volume to rise about 23% and ferronickel sales to stay level. Both 2024 sales targets had been beaten, by 18.8% and 9.9%.",
+   "file": "Harita Nickel 2024 Annual Report.pdf",
+   "page": 128
+  },
+  {
+   "topic": "risk",
+   "text": "A 2025 ministry rule cut the validity of mine work plans (RKAB), which govern permitted output, from three years to one, giving the government tighter control over production.",
+   "file": "Laporan Keuangan 31 Desember 2025.pdf",
+   "page": 133
+  }
+ ],
+ "problems": [
+  "2025 file is the full audited year (accounts at 31 December 2025 with auditor's report), not an interim. It has no sales volumes and no smelter or HPAL output; only unaudited mine output by licence. Those 2025 gaps are left open.",
+  "2021 comes from the prior-year column of the 2022 report. 2021 and 2022 are printed in full rupiah (scale 1); 2023-2025 in millions.",
+  "2021 and 2022: operating income, pre-tax profit and tax are BEFORE 'merging entities' adjustments' (2022: -Rp1,248 billion; 2021: -Rp1,294 billion), which are deducted before net income. Pre-tax profit less tax therefore does not equal net income.",
+  "2021 ore output conflicts inside the 2022 report: 3.22 million wmt in the discussion (p81) against 1.19 (Kawasi, p196) plus 0.45 (Loji, p200) in the licence notes. Only 3.22 is recorded.",
+  "2023 ore output: discussion says 20.75 million wmt; licence notes give 10.89 + 9.73 = 20.62. Cause not stated.",
+  "2024: no group ore output total and no ferronickel or HPAL production is printed, only sales. Mine output by licence is given.",
+  "HPAL sales cover HPL plus ONC in 2024; ONC ramped up during 2024, so 2023-2024 growth is partly a new plant. The report does not state 100% or share; 100% is inferred because 2023 output exceeds HPL's full 55,000 t capacity.",
+  "2023: unclear whether the 63,655 t of MHP includes nickel later turned into sulphate. Nickel sulphate production of 15,641 t and sales of 14,778 t may be on different bases. Do not add sulphate to MHP.",
+  "Capital expenditures are the segment-note totals (additions, not cash paid). The 2025 accounts show 2024 as 1.255.063 against 1.249.255 first published.",
+  "EBITDA is printed only in rounded billions in the 2024 report p44 (2024 Rp11,171 billion; 2023 Rp10,037 billion); left out of the items because the scale differs.",
+  "No unit costs, selling prices in money, head grades, recoveries, diluted EPS, total debt or net debt figure found.",
+  "Targets are sales volumes, not production; 2023 and 2024 targets come from the following-year comparison tables. The 2025 outlook is only a percentage, so it is in the notes.",
+  "The standard checker stops on figures such as 8.229.175.648.515 (several dots, no comma), and would read 90.075 and 115.000 (tonnes, 2023 and 2024 ferronickel targets) as decimals. Any loader must treat dots as thousands for this company's Indonesian-style figures."
+ ]
+}

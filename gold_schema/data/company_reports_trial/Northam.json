@@ -1,0 +1,1627 @@
+{
+ "company": "Northam Platinum Holdings",
+ "currency_note": "South African rand; accounts printed in R000; earnings per share in South African cents; years end 30 June",
+ "statements": [
+  {
+   "period_end": "2026-06-30",
+   "currency": "ZAR",
+   "file": "northam_1625.pdf",
+   "scale": 1000,
+   "basis": "as first published, audited group statements of Northam Platinum Holdings",
+   "items": {
+    "revenue": {
+     "printed": "53 998 628",
+     "page": 38
+    },
+    "cost_of_revenue": {
+     "printed": "(39 845 615)",
+     "page": 38
+    },
+    "gross_profit": {
+     "printed": "14 153 013",
+     "page": 38
+    },
+    "profit_before_tax": {
+     "printed": "17 245 552",
+     "page": 38
+    },
+    "net_income": {
+     "printed": "13 883 070",
+     "page": 38
+    },
+    "eps_basic": {
+     "printed": "3 526.1",
+     "page": 38,
+     "unit": "SA cents"
+    },
+    "eps_diluted": {
+     "printed": "3 458.7",
+     "page": 38,
+     "unit": "SA cents"
+    },
+    "total_assets": {
+     "printed": "71 052 586",
+     "page": 39
+    },
+    "total_current_assets": {
+     "printed": "23 289 042",
+     "page": 39
+    },
+    "cash_and_equivalents": {
+     "printed": "13 669 427",
+     "page": 39
+    },
+    "total_current_liabilities": {
+     "printed": "8 436 062",
+     "page": 39
+    },
+    "total_equity": {
+     "printed": "42 483 049",
+     "page": 39
+    },
+    "operating_cash_flow": {
+     "printed": "18 489 488",
+     "page": 43
+    },
+    "investing_cash_flow": {
+     "printed": "(5 666 219)",
+     "page": 43
+    },
+    "financing_cash_flow": {
+     "printed": "(6 055 094)",
+     "page": 43
+    }
+   }
+  },
+  {
+   "period_end": "2025-06-30",
+   "currency": "ZAR",
+   "file": "northam_1609.pdf",
+   "scale": 1000,
+   "basis": "as first published, audited group statements of Northam Platinum Holdings",
+   "items": {
+    "revenue": {
+     "printed": "32 901 199",
+     "page": 35
+    },
+    "cost_of_revenue": {
+     "printed": "(29 307 682)",
+     "page": 35
+    },
+    "gross_profit": {
+     "printed": "3 593 517",
+     "page": 35
+    },
+    "profit_before_tax": {
+     "printed": "2 478 894",
+     "page": 35
+    },
+    "net_income": {
+     "printed": "1 488 772",
+     "page": 35
+    },
+    "eps_basic": {
+     "printed": "381.4",
+     "page": 35,
+     "unit": "SA cents"
+    },
+    "eps_diluted": {
+     "printed": "377.4",
+     "page": 35,
+     "unit": "SA cents"
+    },
+    "total_assets": {
+     "printed": "58 076 881",
+     "page": 36
+    },
+    "total_current_assets": {
+     "printed": "17 651 333",
+     "page": 36
+    },
+    "cash_and_equivalents": {
+     "printed": "6 918 642",
+     "page": 36
+    },
+    "total_current_liabilities": {
+     "printed": "7 325 650",
+     "page": 36
+    },
+    "total_equity": {
+     "printed": "32 145 935",
+     "page": 36
+    },
+    "operating_cash_flow": {
+     "printed": "4 736 488",
+     "page": 39
+    },
+    "investing_cash_flow": {
+     "printed": "(4 992 282)",
+     "page": 39
+    },
+    "financing_cash_flow": {
+     "printed": "(287 397)",
+     "page": 39
+    }
+   }
+  },
+  {
+   "period_end": "2024-06-30",
+   "currency": "ZAR",
+   "file": "northam_1552.pdf",
+   "scale": 1000,
+   "basis": "as first published, audited group statements of Northam Platinum Holdings",
+   "items": {
+    "revenue": {
+     "printed": "30 766 472",
+     "page": 33
+    },
+    "cost_of_revenue": {
+     "printed": "(25 942 339)",
+     "page": 33
+    },
+    "gross_profit": {
+     "printed": "4 824 133",
+     "page": 33
+    },
+    "profit_before_tax": {
+     "printed": "3 188 689",
+     "page": 33
+    },
+    "net_income": {
+     "printed": "1 797 763",
+     "page": 33
+    },
+    "eps_basic": {
+     "printed": "461.0",
+     "page": 33,
+     "unit": "SA cents"
+    },
+    "eps_diluted": {
+     "printed": "461.0",
+     "page": 33,
+     "unit": "SA cents"
+    },
+    "total_assets": {
+     "printed": "54 019 570",
+     "page": 34
+    },
+    "total_current_assets": {
+     "printed": "17 744 204",
+     "page": 34
+    },
+    "cash_and_equivalents": {
+     "printed": "7 461 961",
+     "page": 34
+    },
+    "total_current_liabilities": {
+     "printed": "9 736 095",
+     "page": 34
+    },
+    "total_equity": {
+     "printed": "30 479 854",
+     "page": 34
+    },
+    "operating_cash_flow": {
+     "printed": "3 542 811",
+     "page": 38
+    },
+    "investing_cash_flow": {
+     "printed": "7 521 959",
+     "page": 38
+    },
+    "financing_cash_flow": {
+     "printed": "(8 949 151)",
+     "page": 38
+    }
+   }
+  },
+  {
+   "period_end": "2023-06-30",
+   "currency": "ZAR",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "scale": 1000,
+   "basis": "as first published, audited group statements of Northam Platinum Holdings; equity later restated to 31 459 544 in the 2024 statements (deferred tax correction)",
+   "items": {
+    "revenue": {
+     "printed": "39 548 159",
+     "page": 45
+    },
+    "cost_of_revenue": {
+     "printed": "(24 101 373)",
+     "page": 45
+    },
+    "gross_profit": {
+     "printed": "15 446 786",
+     "page": 45
+    },
+    "profit_before_tax": {
+     "printed": "6 743 838",
+     "page": 45
+    },
+    "net_income": {
+     "printed": "2 554 043",
+     "page": 45
+    },
+    "eps_basic": {
+     "printed": "654.5",
+     "page": 45,
+     "unit": "SA cents"
+    },
+    "eps_diluted": {
+     "printed": "654.5",
+     "page": 45,
+     "unit": "SA cents"
+    },
+    "total_assets": {
+     "printed": "60 275 062",
+     "page": 46
+    },
+    "total_current_assets": {
+     "printed": "13 843 827",
+     "page": 46
+    },
+    "cash_and_equivalents": {
+     "printed": "5 352 987",
+     "page": 46
+    },
+    "total_current_liabilities": {
+     "printed": "10 540 838",
+     "page": 46
+    },
+    "total_equity": {
+     "printed": "32 300 367",
+     "page": 46
+    },
+    "operating_cash_flow": {
+     "printed": "13 992 012",
+     "page": 51
+    },
+    "investing_cash_flow": {
+     "printed": "(6 374 020)",
+     "page": 51
+    },
+    "financing_cash_flow": {
+     "printed": "(3 524 158)",
+     "page": 51
+    }
+   }
+  },
+  {
+   "period_end": "2022-06-30",
+   "currency": "ZAR",
+   "file": "1463-annual-financial-statements-2022.pdf",
+   "scale": 1000,
+   "basis": "as first published, audited group statements of Northam Platinum Holdings; equity later restated to 28 893 259 in the 2024 statements (deferred tax correction)",
+   "items": {
+    "revenue": {
+     "printed": "34 064 270",
+     "page": 34
+    },
+    "cost_of_revenue": {
+     "printed": "(19 179 169)",
+     "page": 34
+    },
+    "gross_profit": {
+     "printed": "14 885 101",
+     "page": 34
+    },
+    "profit_before_tax": {
+     "printed": "13 725 578",
+     "page": 34
+    },
+    "net_income": {
+     "printed": "9 845 804",
+     "page": 34
+    },
+    "eps_basic": {
+     "printed": "2 614.9",
+     "page": 34,
+     "unit": "SA cents"
+    },
+    "eps_diluted": {
+     "printed": "2 614.9",
+     "page": 34,
+     "unit": "SA cents"
+    },
+    "total_assets": {
+     "printed": "57 351 141",
+     "page": 35
+    },
+    "total_current_assets": {
+     "printed": "8 153 531",
+     "page": 35
+    },
+    "cash_and_equivalents": {
+     "printed": "1 175 225",
+     "page": 35
+    },
+    "total_current_liabilities": {
+     "printed": "11 678 404",
+     "page": 35
+    },
+    "total_equity": {
+     "printed": "29 734 082",
+     "page": 35
+    },
+    "operating_cash_flow": {
+     "printed": "11 391 804",
+     "page": 39
+    },
+    "investing_cash_flow": {
+     "printed": "(12 457 169)",
+     "page": 39
+    },
+    "financing_cash_flow": {
+     "printed": "(1 648 256)",
+     "page": 39
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "716 488",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (all three mines wholly owned); excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "809 775",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (all three mines wholly owned); excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "892 876",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (all three mines wholly owned); excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "899 244",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (all three mines wholly owned); excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "938 754",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (all three mines wholly owned); excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "333 050",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (mine wholly owned); excludes bought-in material; assumed the same equivalent refined basis as the group figure",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "unit_cost_total",
+   "printed": "28 365",
+   "unit": "R/oz 4E",
+   "basis": "unit cash cost, printed rand per 4E ounce; not an all-in cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "531 668",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (mine wholly owned); excludes bought-in material; assumed the same equivalent refined basis as the group figure",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "unit_cost_total",
+   "printed": "19 302",
+   "unit": "R/oz 4E",
+   "basis": "unit cash cost, printed rand per 4E ounce; not an all-in cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "91 205",
+   "unit": "oz",
+   "basis": "equivalent refined metal from own operations, 100% (mine wholly owned); excludes bought-in material; assumed the same equivalent refined basis as the group figure",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "unit_cost_total",
+   "printed": "42 899",
+   "unit": "R/oz 4E",
+   "basis": "unit cash cost, printed rand per 4E ounce; not an all-in cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "unit_cost_total",
+   "printed": "25 728",
+   "unit": "R/oz 4E",
+   "basis": "group unit cash cost per equivalent refined 4E ounce; not an all-in cost",
+   "file": "northam_1629.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "unit_cost_total",
+   "printed": "27 376",
+   "unit": "R/oz 4E",
+   "basis": "group unit cash cost per equivalent refined 4E ounce; not an all-in cost",
+   "file": "northam_1629.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "sales_volume",
+   "printed": "737 923",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1463-annual-financial-statements-2022.pdf",
+   "page": 62
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "sales_volume",
+   "printed": "885 347",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "sales_volume",
+   "printed": "950 251",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "northam_1609.pdf",
+   "page": 71
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "sales_volume",
+   "printed": "1 006 475",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "northam_1629.pdf",
+   "page": 69
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "sales_volume",
+   "printed": "1 087 327",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "northam_1629.pdf",
+   "page": 69
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "sales_volume",
+   "printed": "461 403",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "sales_volume",
+   "printed": "537 341",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "sales_volume",
+   "printed": "204 593",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "sales_volume",
+   "printed": "257 542",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "sales_volume",
+   "printed": "63 592",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "sales_volume",
+   "printed": "80 176",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "sales_volume",
+   "printed": "8 335",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "sales_volume",
+   "printed": "10 288",
+   "unit": "oz",
+   "basis": "group metal sold, 100%; includes metal from bought-in concentrate and recycling",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "960 335",
+   "unit": "tonnes",
+   "basis": "chrome concentrate, group, 100%; sold directly to one third-party customer",
+   "file": "1463-annual-financial-statements-2022.pdf",
+   "page": 62
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 065 757",
+   "unit": "tonnes",
+   "basis": "chrome concentrate, group, 100%; sold directly to one third-party customer",
+   "file": "1523-annual-financial-statements-2023.pdf",
+   "page": 74
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1 690 495",
+   "unit": "tonnes",
+   "basis": "chrome concentrate, group, 100%; sold directly to one third-party customer",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "sales_volume",
+   "printed": "1.3",
+   "unit": "million tonnes",
+   "basis": "chrome concentrate, group, 100%; sold directly to one third-party customer; rounded, no exact figure found",
+   "file": "northam_1555.pdf",
+   "page": 9
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "production",
+   "printed": "1 439 752",
+   "unit": "tonnes",
+   "basis": "chrome concentrate produced, group, 100%",
+   "file": "northam_1629.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "production",
+   "printed": "1 690 495",
+   "unit": "tonnes",
+   "basis": "chrome concentrate produced, group, 100%",
+   "file": "northam_1629.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "340 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "350 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "31 000",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "32 000",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "525 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "535 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "20 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "21 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "100 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "110 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "43 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "44 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "960 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "970 000",
+   "unit": "oz",
+   "basis": "F2027 target: own production, 100%, excludes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "29 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "30 500",
+   "unit": "R/oz 4E",
+   "basis": "F2027 target: unit cash cost",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "1.10",
+   "unit": "million oz",
+   "basis": "F2027 target: group sales, includes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "1.15",
+   "unit": "million oz",
+   "basis": "F2027 target: group sales, includes bought-in material",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "guidance_low",
+   "printed": "1.8",
+   "unit": "million tonnes",
+   "basis": "F2027 target: chrome sales",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2027-06-30",
+   "asset": "Group",
+   "commodity": "chrome concentrate",
+   "metric": "guidance_high",
+   "printed": "1.9",
+   "unit": "million tonnes",
+   "basis": "F2027 target: chrome sales",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_low",
+   "printed": "770 000",
+   "unit": "oz",
+   "basis": "F2023 plan in the 2022 report: equivalent refined metal from own operations, excludes bought-in material",
+   "file": "1462-annual-integrated-report-2022.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "guidance_high",
+   "printed": "810 000",
+   "unit": "oz",
+   "basis": "F2023 plan in the 2022 report: equivalent refined metal from own operations, excludes bought-in material",
+   "file": "1462-annual-integrated-report-2022.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Eland",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1 502 766",
+   "unit": "t",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Eland",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1 895 712",
+   "unit": "t",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Eland",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 296 356",
+   "unit": "t",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Eland",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 075 597",
+   "unit": "t",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Eland",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1 292 809",
+   "unit": "t",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Booysendal",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "7 147 783",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Booysendal",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "7 022 736",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Booysendal",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "6 834 989",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Booysendal",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "6 358 905",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Booysendal",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "5 294 274",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Zondereinde",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 268 732",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Zondereinde",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 247 881",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Zondereinde",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 138 146",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Zondereinde",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 220 059",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Zondereinde",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2 073 000",
+   "unit": "t",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.74",
+   "unit": "g/t 4E",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.43",
+   "unit": "g/t 4E",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "1.64",
+   "unit": "g/t 4E",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "1.45",
+   "unit": "g/t 4E",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Eland",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.00",
+   "unit": "g/t 4E",
+   "basis": "100%; includes reprocessed tailings",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.66",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.62",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.64",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.51",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Booysendal",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "2.56",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "4.71",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "4.72",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "4.81",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "5.04",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Zondereinde",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "head_grade",
+   "printed": "4.83",
+   "unit": "g/t 4E",
+   "basis": "100%",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "558 814",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "540 887",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "541 136",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "493 454",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "436 052",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "298 235",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "280 671",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "273 731",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "246 192",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "217 714",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "production",
+   "printed": "98 493",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "production",
+   "printed": "92 789",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "production",
+   "printed": "92 599",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "production",
+   "printed": "81 888",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "rhodium",
+   "metric": "production",
+   "printed": "73 336",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "9 732",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "10 387",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "10 719",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "11 194",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "9 697",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "965 364",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "924 734",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "918 185",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "832 730",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  },
+  {
+   "period_end": "2022-06-30",
+   "asset": "Group",
+   "commodity": "4E (platinum, palladium, rhodium, gold)",
+   "metric": "production",
+   "printed": "736 798",
+   "unit": "oz",
+   "basis": "own production, metal in concentrate, without bought-in material",
+   "file": "northam_1634.pdf",
+   "page": 10
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "All chrome goes to one customer under a guaranteed offtake. The largest metal buyers, unnamed, are in Japan (R12.4bn) and the United Kingdom (R10.3bn), about 42% of 2026 revenue together; 24 customers in total. (Chrome terms: page 69.)",
+   "file": "northam_1625.pdf",
+   "page": 73
+  },
+  {
+   "topic": "buyers",
+   "text": "Some Booysendal concentrate must go to an outside buyer under the old Everest and Maroelabult offtake: about 485,516 4E oz in total, of which 281,922 oz had been delivered by June 2026.",
+   "file": "northam_1625.pdf",
+   "page": 69
+  },
+  {
+   "topic": "growth",
+   "text": "Bought-in metal was 158,138 4E oz in 2026, with about 180,000 oz expected in 2027, depending on suppliers' output. It is separate from the mines' own production.",
+   "file": "northam_1629.pdf",
+   "page": 17
+  },
+  {
+   "topic": "debt",
+   "text": "Bonds of R11.1bn were outstanding at June 2026. R573m falls due in November 2026 and R7.35bn in the year to June 2028, including R3.5bn in September 2027.",
+   "file": "northam_1625.pdf",
+   "page": 167
+  },
+  {
+   "topic": "debt",
+   "text": "The R13.3bn revolving credit facility was undrawn at June 2026 and matures in August 2027. It was raised to R15.0bn after year-end; limits include net debt of no more than 2.5 times EBITDA.",
+   "file": "northam_1625.pdf",
+   "page": 141
+  },
+  {
+   "topic": "reserves",
+   "text": "Attributable reserves rose to 30.13 Moz 4E at June 2026 from 28.27 Moz. Zondereinde holds 14.80, Booysendal 11.89 (North plus South) and Eland 3.44 Moz.",
+   "file": "northam_1634.pdf",
+   "page": 8
+  },
+  {
+   "topic": "growth",
+   "text": "Vision 2031 aims for 1.5 Moz of yearly sales: about 1.2 Moz from own mines, and bought-in metal doubling over five years. It needs a larger smelter furnace and refinery upgrades.",
+   "file": "northam_1629.pdf",
+   "page": 124
+  },
+  {
+   "topic": "risk",
+   "text": "Eland, still ramping up and the highest-cost mine, was written down by R2.7bn in 2023. Higher long-term price assumptions let R2.5bn be added back in 2026, lifting that year's profit.",
+   "file": "northam_1625.pdf",
+   "page": 11
+  }
+ ],
+ "problems": [
+  "Own-mine tonnes milled, head grade and metal in concentrate for 2022-2026 are not in the integrated reports. They are in one clean five-year table on PDF page 10 of the 2026 reserve statement (northam_1634.pdf); not used for metrics because reserve statements were set as notes only.",
+  "Output by mine in ounces and unit cash cost by mine were found only for 2026 (the earlier integrated reports show mine output as unlabelled chart bars and refer readers to a results booklet that is not in the folder). Group unit cash cost found only for 2025 and 2026. No recovery, basket price or all-in cost figure recorded.",
+  "Guidance found only in the 2022 report (for 2023) and the 2026 report (for 2027). No guidance for 2022, 2024, 2025 or 2026 was found in these reports, so misses cannot be judged for those years. The 2023 output of 809 775 oz was at the top of its 770 000-810 000 oz range.",
+  "Total equity for June 2023 and June 2022 was restated in the 2024 statements (31 459 544 and 28 893 259, R000) for R840.8 million of deferred tax linked to the Zambezi preference shares; first-published figures are kept here. Profit and cash flow did not change.",
+  "Total liabilities and total debt are not printed on the balance sheet, so left out. No profit split between owners and minorities is printed on the face of the income statement.",
+  "Operating profit: the company uses this term for the same figure as gross profit, so operating_income is left out to avoid implying a second measure.",
+  "Capital spending is printed on the cash flow statement as two lines (expand and maintain) with no cash total, so capital_expenditures is left out. The R6.1 billion quoted for 2026 in the integrated report is total additions, not cash paid.",
+  "EBITDA (R16.7 billion in 2026, R4.9 billion in 2025) and net cash (R2.7 billion at June 2026) are printed only as rounded figures in the 2026 integrated report, page 10, not in the audited statements, so left out of the items.",
+  "2022 profit before tax is after Zambezi preference share charges (before them: 14 102 011, R000). These charges do not recur at group level from 2023.",
+  "The 2022 integrated report gives 719 580 oz refined metal produced (page 14) beside 716 488 oz equivalent refined metal from own operations (page 16); the second is used. The 2024 report prints 2023 output as 809 755 oz, against 809 775 oz in the 2023 and 2026 reports; taken as a misprint.",
+  "2026 chrome: 1 690 495 tonnes is printed both as production (page 10) and as sales (page 17). The 2024 chrome sales figure is rounded.",
+  "Unit cash cost is filed as unit_cost_total because no better category exists; it is a cash operating cost, not comparable with all-in costs.",
+  "Tonnes milled, grade and metal in concentrate for 2022-2026 were added from the 2026 reserve statement (PDF page 10)."
+ ]
+}

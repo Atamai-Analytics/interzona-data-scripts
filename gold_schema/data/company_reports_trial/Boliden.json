@@ -1,0 +1,4605 @@
+{
+ "company": "Boliden AB",
+ "currency_note": "All accounts in SEK millions. Cash costs are in US cents per pound or US dollars per ounce.",
+ "statements": [
+  {
+   "period_end": "2021-12-31",
+   "currency": "SEK",
+   "file": "202203086784-1.pdf",
+   "scale": 1000000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "68,636",
+     "page": 73
+    },
+    "cost_of_revenue": {
+     "printed": "–55,706",
+     "page": 73
+    },
+    "gross_profit": {
+     "printed": "12,929",
+     "page": 73
+    },
+    "operating_income": {
+     "printed": "11,082",
+     "page": 73
+    },
+    "profit_before_tax": {
+     "printed": "10,839",
+     "page": 73
+    },
+    "net_income": {
+     "printed": "8,704",
+     "page": 73
+    },
+    "net_income_to_owners": {
+     "printed": "8,701",
+     "page": 73
+    },
+    "eps_basic": {
+     "printed": "31.81",
+     "page": 73,
+     "unit": "SEK"
+    },
+    "total_assets": {
+     "printed": "80,549",
+     "page": 74
+    },
+    "total_current_assets": {
+     "printed": "30,358",
+     "page": 74
+    },
+    "cash_and_equivalents": {
+     "printed": "8,251",
+     "page": 74
+    },
+    "total_current_liabilities": {
+     "printed": "12,445",
+     "page": 74
+    },
+    "total_equity": {
+     "printed": "50,882",
+     "page": 74
+    },
+    "operating_cash_flow": {
+     "printed": "13,144",
+     "page": 76
+    },
+    "investing_cash_flow": {
+     "printed": "–5,996",
+     "page": 76
+    },
+    "financing_cash_flow": {
+     "printed": "–3,957",
+     "page": 76
+    },
+    "capital_expenditures": {
+     "printed": "–5,957",
+     "page": 76
+    },
+    "ebitda_reported": {
+     "printed": "16,703",
+     "page": 117
+    },
+    "net_debt_reported": {
+     "printed": "–918",
+     "page": 117
+    }
+   }
+  },
+  {
+   "period_end": "2022-12-31",
+   "currency": "SEK",
+   "file": "202303076693-1.pdf",
+   "scale": 1000000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "86,437",
+     "page": 73
+    },
+    "cost_of_revenue": {
+     "printed": "–68,290",
+     "page": 73
+    },
+    "gross_profit": {
+     "printed": "18,147",
+     "page": 73
+    },
+    "operating_income": {
+     "printed": "15,895",
+     "page": 73
+    },
+    "profit_before_tax": {
+     "printed": "15,601",
+     "page": 73
+    },
+    "net_income": {
+     "printed": "12,410",
+     "page": 73
+    },
+    "net_income_to_owners": {
+     "printed": "12,410",
+     "page": 73
+    },
+    "eps_basic": {
+     "printed": "45.37",
+     "page": 73,
+     "unit": "SEK"
+    },
+    "total_assets": {
+     "printed": "96,376",
+     "page": 74
+    },
+    "total_current_assets": {
+     "printed": "39,926",
+     "page": 74
+    },
+    "cash_and_equivalents": {
+     "printed": "12,159",
+     "page": 74
+    },
+    "total_current_liabilities": {
+     "printed": "15,832",
+     "page": 74
+    },
+    "total_equity": {
+     "printed": "58,325",
+     "page": 74
+    },
+    "operating_cash_flow": {
+     "printed": "16,398",
+     "page": 76
+    },
+    "investing_cash_flow": {
+     "printed": "–10,069",
+     "page": 76
+    },
+    "financing_cash_flow": {
+     "printed": "–2,423",
+     "page": 76
+    },
+    "capital_expenditures": {
+     "printed": "–9,970",
+     "page": 76
+    },
+    "ebitda_reported": {
+     "printed": "22,057",
+     "page": 125
+    },
+    "net_debt_reported": {
+     "printed": "–15",
+     "page": 125
+    }
+   }
+  },
+  {
+   "period_end": "2023-12-31",
+   "currency": "SEK",
+   "file": "202403050637-1.pdf",
+   "scale": 1000000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "78,554",
+     "page": 81
+    },
+    "cost_of_revenue": {
+     "printed": "-67,817",
+     "page": 81
+    },
+    "gross_profit": {
+     "printed": "10,737",
+     "page": 81
+    },
+    "operating_income": {
+     "printed": "8,287",
+     "page": 81
+    },
+    "profit_before_tax": {
+     "printed": "7,600",
+     "page": 81
+    },
+    "net_income": {
+     "printed": "6,074",
+     "page": 81
+    },
+    "net_income_to_owners": {
+     "printed": "6,073",
+     "page": 81
+    },
+    "eps_basic": {
+     "printed": "22.21",
+     "page": 130,
+     "unit": "SEK"
+    },
+    "total_assets": {
+     "printed": "101,957",
+     "page": 82
+    },
+    "total_current_assets": {
+     "printed": "33,091",
+     "page": 82
+    },
+    "cash_and_equivalents": {
+     "printed": "4,978",
+     "page": 82
+    },
+    "total_current_liabilities": {
+     "printed": "18,396",
+     "page": 82
+    },
+    "total_equity": {
+     "printed": "56,420",
+     "page": 82
+    },
+    "operating_cash_flow": {
+     "printed": "12,183",
+     "page": 84
+    },
+    "investing_cash_flow": {
+     "printed": "-15,537",
+     "page": 84
+    },
+    "financing_cash_flow": {
+     "printed": "-3,827",
+     "page": 84
+    },
+    "capital_expenditures": {
+     "printed": "-15,420",
+     "page": 84
+    },
+    "ebitda_reported": {
+     "printed": "14,532",
+     "page": 130
+    },
+    "net_debt_reported": {
+     "printed": "10,728",
+     "page": 130
+    }
+   }
+  },
+  {
+   "period_end": "2024-12-31",
+   "currency": "SEK",
+   "file": "202503192744-1.pdf",
+   "scale": 1000000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "89,207",
+     "page": 131
+    },
+    "cost_of_revenue": {
+     "printed": "-76,305",
+     "page": 131
+    },
+    "gross_profit": {
+     "printed": "12,903",
+     "page": 131
+    },
+    "operating_income": {
+     "printed": "13,692",
+     "page": 131
+    },
+    "profit_before_tax": {
+     "printed": "12,555",
+     "page": 131
+    },
+    "net_income": {
+     "printed": "10,026",
+     "page": 131
+    },
+    "net_income_to_owners": {
+     "printed": "10,022",
+     "page": 131
+    },
+    "eps_basic": {
+     "printed": "36.65",
+     "page": 131,
+     "unit": "SEK"
+    },
+    "total_assets": {
+     "printed": "116,192",
+     "page": 132
+    },
+    "total_current_assets": {
+     "printed": "38,453",
+     "page": 132
+    },
+    "cash_and_equivalents": {
+     "printed": "7,052",
+     "page": 132
+    },
+    "total_current_liabilities": {
+     "printed": "23,074",
+     "page": 132
+    },
+    "total_equity": {
+     "printed": "65,012",
+     "page": 132
+    },
+    "operating_cash_flow": {
+     "printed": "17,659",
+     "page": 134
+    },
+    "investing_cash_flow": {
+     "printed": "-14,996",
+     "page": 134
+    },
+    "financing_cash_flow": {
+     "printed": "-590",
+     "page": 134
+    },
+    "capital_expenditures": {
+     "printed": "-14,966",
+     "page": 134
+    },
+    "ebitda_reported": {
+     "printed": "20,475",
+     "page": 179
+    },
+    "net_debt_reported": {
+     "printed": "10,662",
+     "page": 179
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "SEK",
+   "file": "202603040118-1.pdf",
+   "scale": 1000000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "93,509",
+     "page": 128
+    },
+    "cost_of_revenue": {
+     "printed": "-77,722",
+     "page": 128
+    },
+    "gross_profit": {
+     "printed": "15,787",
+     "page": 128
+    },
+    "operating_income": {
+     "printed": "13,192",
+     "page": 128
+    },
+    "profit_before_tax": {
+     "printed": "11,901",
+     "page": 128
+    },
+    "net_income": {
+     "printed": "9,409",
+     "page": 128
+    },
+    "net_income_to_owners": {
+     "printed": "9,404",
+     "page": 128
+    },
+    "eps_basic": {
+     "printed": "33.39",
+     "page": 128,
+     "unit": "SEK"
+    },
+    "total_assets": {
+     "printed": "143,396",
+     "page": 129
+    },
+    "total_current_assets": {
+     "printed": "41,459",
+     "page": 129
+    },
+    "cash_and_equivalents": {
+     "printed": "9,237",
+     "page": 129
+    },
+    "total_current_liabilities": {
+     "printed": "24,399",
+     "page": 129
+    },
+    "total_equity": {
+     "printed": "76,537",
+     "page": 129
+    },
+    "operating_cash_flow": {
+     "printed": "20,686",
+     "page": 131
+    },
+    "investing_cash_flow": {
+     "printed": "-29,936",
+     "page": 131
+    },
+    "financing_cash_flow": {
+     "printed": "11,441",
+     "page": 131
+    },
+    "capital_expenditures": {
+     "printed": "-15,443",
+     "page": 131
+    },
+    "ebitda_reported": {
+     "printed": "21,972",
+     "page": 182
+    },
+    "net_debt_reported": {
+     "printed": "15,205",
+     "page": 182
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "351",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "164",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "195",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "261",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "268",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "104",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "91",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "89",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "109",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "114",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "10",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "13",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "77",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "45",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "46",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "54",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "55",
+   "unit": "kt",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "5,140",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "5,880",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "5,762",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "6,449",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "6,516",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "443,973",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "348,098",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "321,924",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "376,772",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "370,981",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "48,398",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "45,759",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "35,507",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "32,708",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden mines",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "41,367",
+   "unit": "kg",
+   "basis": "100% of all mines; Neves-Corvo and Zinkgruvan from 16 Apr 2025; metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "39,207",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "40,840",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "40,689",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "43,297",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "40,100",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.15",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.17",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.18",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.20",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.22",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "0.07",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "0.07",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "0.08",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "0.10",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "0.11",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "51",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "60",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "64",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "79",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "80",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "1,424",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "1,379",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "1,724",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,431",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,611",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "19,336",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "23,843",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "25,010",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "28,003",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "26,361",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "153",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "246",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "191",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "128",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Aitik",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "108",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,768",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); includes slag",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,781",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); includes slag",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,833",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); includes slag",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,878",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); includes slag",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,916",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); includes slag",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.10",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.57",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.16",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.83",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.19",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "1.9",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "2.5",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "2.1",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "2.1",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "head_grade",
+   "printed": "1.9",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "43",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "49",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "46",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "57",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "47",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "3",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "3",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "3",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "4",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "3",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,509",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "3,250",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,800",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,886",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "2,607",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "72,877",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "68,230",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "64,963",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "72,644",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "68,391",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "48,398",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "45,759",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "35,507",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "32,708",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "tellurium",
+   "metric": "production",
+   "printed": "41,367",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 183
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "60",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "61",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "77",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "83",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "77",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "unit_cost_c1",
+   "printed": "1,578",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "unit_cost_c1",
+   "printed": "981",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "unit_cost_c1",
+   "printed": "1,081",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "unit_cost_c1",
+   "printed": "809",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Boliden Area",
+   "commodity": "gold",
+   "metric": "unit_cost_c1",
+   "printed": "892",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "3,585",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "3,455",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "3,151",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2,989",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "3,056",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.0",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.4",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.3",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.6",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "3.8",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.3",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.5",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.4",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.4",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.5",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "head_grade",
+   "printed": "96",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "head_grade",
+   "printed": "97",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "head_grade",
+   "printed": "97",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "head_grade",
+   "printed": "117",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "head_grade",
+   "printed": "119",
+   "unit": "g/t",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "102",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "109",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "96",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "100",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "109",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "39",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "40",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "36",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "36",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "38",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "747",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "821",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "842",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "595",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "661",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "256",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "256",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "231",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "273",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "275",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "45",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "50",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "59",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "59",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Garpenberg",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "48",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Garpenberg",
+   "commodity": "silver",
+   "metric": "unit_cost_c1",
+   "printed": "15",
+   "unit": "USD/oz",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 184
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,441",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Tara",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "156",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "1,093",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2,090",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "2,149",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "5.6",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "4.3",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "5.2",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "5.2",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "5.5",
+   "unit": "% Zn",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.0",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "0.9",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.0",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.0",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.0",
+   "unit": "% Pb",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "76",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "6",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "53",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "103",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "112",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "7",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "1",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "7",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "14",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "13",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "97",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "143",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "106",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Tara",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "87",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "10,155",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "9,849",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "9,829",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "10,287",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "ore",
+   "metric": "ore_milled",
+   "printed": "9,469",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.25",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.30",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.24",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.27",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.33",
+   "unit": "% Cu",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "head_grade",
+   "printed": "0.18",
+   "unit": "% Ni",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "head_grade",
+   "printed": "0.19",
+   "unit": "% Ni",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "head_grade",
+   "printed": "0.16",
+   "unit": "% Ni",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "head_grade",
+   "printed": "0.18",
+   "unit": "% Ni",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "head_grade",
+   "printed": "0.21",
+   "unit": "% Ni",
+   "basis": "100% of the mine (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "23",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "26",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "20",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "25",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "29",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "10",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "production",
+   "printed": "13",
+   "unit": "kt",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "cobalt",
+   "metric": "production",
+   "printed": "506",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "cobalt",
+   "metric": "production",
+   "printed": "583",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "cobalt",
+   "metric": "production",
+   "printed": "513",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "cobalt",
+   "metric": "production",
+   "printed": "624",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "cobalt",
+   "metric": "production",
+   "printed": "592",
+   "unit": "t",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "459",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "431",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "396",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "537",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "637",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "820",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "723",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "762",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "960",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "palladium",
+   "metric": "production",
+   "printed": "1,036",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "1,132",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "958",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "933",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "1,243",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "platinum",
+   "metric": "production",
+   "printed": "1,447",
+   "unit": "kg",
+   "basis": "100% of the mine (wholly owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "unit_cost_c1",
+   "printed": "411",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "unit_cost_c1",
+   "printed": "278",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "unit_cost_c1",
+   "printed": "386",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "unit_cost_c1",
+   "printed": "341",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "nickel",
+   "metric": "unit_cost_c1",
+   "printed": "339",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "224",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "155",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "173",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "116",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kevitsa",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "168",
+   "unit": "US cents/lb",
+   "basis": "100% of the mine (wholly owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,670",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "zinc ore",
+   "metric": "ore_milled",
+   "printed": "1,446",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "6.75",
+   "unit": "% Zn",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "1.76",
+   "unit": "% Cu",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "1.40",
+   "unit": "% Pb",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "78",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "23",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "6",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,345",
+   "unit": "thousand oz",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Neves-Corvo (Somincor)",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "287",
+   "unit": "US cents/lb",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); C1, pro rata costing",
+   "file": "202603040118-1.pdf",
+   "page": 185
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "zinc ore",
+   "metric": "ore_milled",
+   "printed": "884",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "194",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "6.45",
+   "unit": "% Zn",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "2.02",
+   "unit": "% Cu",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "lead",
+   "metric": "head_grade",
+   "printed": "2.93",
+   "unit": "% Pb",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "52",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "3",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "21",
+   "unit": "kt",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,728",
+   "unit": "thousand oz",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); metal in concentrate",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Zinkgruvan",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "37",
+   "unit": "US cents/lb",
+   "basis": "Boliden's ownership period only, from 16 Apr 2025 (100% owned); C1, normal costing (after by-product credits)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "457",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "454",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "458",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "475",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "473",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "162",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "159",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "225",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "353",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "374",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "27",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "19",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "24",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "29",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "27",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "34",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "40",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "34",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "26",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "19",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "12,862",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "15,047",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "20,129",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "21,173",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "18,412",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "276,402",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "282,405",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "426,144",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "574,878",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "589,271",
+   "unit": "kg",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "sulphuric acid",
+   "metric": "production",
+   "printed": "1,753",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "sulphuric acid",
+   "metric": "production",
+   "printed": "1,775",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "sulphuric acid",
+   "metric": "production",
+   "printed": "1,644",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "sulphuric acid",
+   "metric": "production",
+   "printed": "1,715",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "All Boliden smelters",
+   "commodity": "sulphuric acid",
+   "metric": "production",
+   "printed": "1,685",
+   "unit": "kt",
+   "basis": "100% of all smelters; finished metal",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "96",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "218",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "223",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "27",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "19",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "24",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "29",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "lead",
+   "metric": "production",
+   "printed": "27",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "zinc clinker",
+   "metric": "production",
+   "printed": "28",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "zinc clinker",
+   "metric": "production",
+   "printed": "31",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "zinc clinker",
+   "metric": "production",
+   "printed": "29",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "zinc clinker",
+   "metric": "production",
+   "printed": "33",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "zinc clinker",
+   "metric": "production",
+   "printed": "34",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "5",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "7",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "11",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "12",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "11",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 186
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "191",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "239",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "382",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "467",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Rönnskär smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "483",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Bergsöe smelter",
+   "commodity": "lead alloys",
+   "metric": "production",
+   "printed": "50",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Bergsöe smelter",
+   "commodity": "lead alloys",
+   "metric": "production",
+   "printed": "47",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Bergsöe smelter",
+   "commodity": "lead alloys",
+   "metric": "production",
+   "printed": "53",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Bergsöe smelter",
+   "commodity": "lead alloys",
+   "metric": "production",
+   "printed": "42",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Bergsöe smelter",
+   "commodity": "lead alloys",
+   "metric": "production",
+   "printed": "46",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "162",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "159",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "129",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "135",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "151",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "34",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "40",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "34",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "26",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "nickel in matte",
+   "metric": "production",
+   "printed": "19",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "8",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "8",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "9",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "9",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "7",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "65",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "20",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "22",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "85",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Harjavalta smelter",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "83",
+   "unit": "t",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "290",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "302",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "294",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "294",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "293",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "silver in concentrate",
+   "metric": "production",
+   "printed": "20,345",
+   "unit": "kg",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "silver in concentrate",
+   "metric": "production",
+   "printed": "23,757",
+   "unit": "kg",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "silver in concentrate",
+   "metric": "production",
+   "printed": "21,904",
+   "unit": "kg",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "silver in concentrate",
+   "metric": "production",
+   "printed": "22,345",
+   "unit": "kg",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kokkola smelter",
+   "commodity": "silver in concentrate",
+   "metric": "production",
+   "printed": "22,980",
+   "unit": "kg",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Odda smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "167",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Odda smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "151",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Odda smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "164",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Odda smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "181",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Odda smelter",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "180",
+   "unit": "kt",
+   "basis": "100% of the smelter (wholly owned)",
+   "file": "202603040118-1.pdf",
+   "page": 187
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "Three unnamed smelter customers made up 15%, 14% and 13% of external revenue in 2025; no other customer reached 5%.",
+   "file": "202603040118-1.pdf",
+   "page": 137
+  },
+  {
+   "topic": "debt",
+   "text": "Committed facilities of EUR 400m and EUR 450m mature in 2027 and 2029 and were undrawn at year-end. Loans run to 2032, averaging 3.1 years at 3.8% interest.",
+   "file": "202603040118-1.pdf",
+   "page": 162
+  },
+  {
+   "topic": "ownership",
+   "text": "Bought Neves-Corvo (Somincor) and Zinkgruvan from Lundin Mining on 16 April 2025 for USD 1,402m cash, plus up to USD 150m more depending on zinc and copper prices.",
+   "file": "202603040118-1.pdf",
+   "page": 164
+  },
+  {
+   "topic": "reserves",
+   "text": "Years of mining left on reserves at planned output: Aitik 23, Garpenberg 23, Boliden Area 11, Neves-Corvo 11, Zinkgruvan 10, Kevitsa 9, Tara 7.",
+   "file": "202603040118-1.pdf",
+   "page": 20
+  },
+  {
+   "topic": "growth",
+   "text": "Garpenberg is being expanded in phases from 3.5 to 4.5 Mt of ore a year over 2025-2030, at an estimated SEK 1.6 billion.",
+   "file": "202603040118-1.pdf",
+   "page": 20
+  },
+  {
+   "topic": "growth",
+   "text": "Odda's EUR 1.05 billion expansion almost doubles zinc capacity, with ramp-up from early 2026. Rönnskär's SEK 4.8 billion replacement tankhouse restarts copper cathode in the second half of 2026, reaching full capacity from early 2027.",
+   "file": "202603040118-1.pdf",
+   "page": 23
+  },
+  {
+   "topic": "risk",
+   "text": "Aitik milled well below design capacity in 2025 because of hard ore containing diorite. Tara's restart was slowed by late ore development, a power outage and ground stability problems.",
+   "file": "202603040118-1.pdf",
+   "page": 31
+  },
+  {
+   "topic": "risk",
+   "text": "Silver from Neves-Corvo and Zinkgruvan falls under streaming agreements that predate the purchase, so Boliden receives only part of that revenue.",
+   "file": "202603040118-1.pdf",
+   "page": 31
+  }
+ ],
+ "problems": [
+  "Total liabilities and total debt are not printed for the group in any year, so both are left out. Diluted earnings per share is left out of the statements: the reports say there is no dilution.",
+  "ebitda_reported is the line 'operating profit before depreciations' in the ten-year overview; it is not labelled EBITDA.",
+  "capital_expenditures is only the cash-flow line for property, plant and equipment. Intangibles are separate, and the company's own 'investments' total is slightly higher (SEK 15,496m in 2025). The 2025 investing cash flow also includes SEK 14,391m for the two acquired mines.",
+  "2023 earnings per share is misprinted with a comma ('22,21') in the income statement, so 22.21 is cited from the ten-year overview (page 130). The 2025 report's review text gives 2024 as 36.66; the income statements print 36.65.",
+  "2024 operating profit includes SEK 3,335m of insurance income for the 2023 Rönnskär fire. Rönnskär has made no copper cathode since the fire, so 2024 and 2025 are dashes and are left out.",
+  "Mine and smelter figures for 2021-2025 all come from the tables in the 2025 report (PDF pages 183-187). Mine figures are metal contained in concentrate, not payable metal.",
+  "Neves-Corvo and Zinkgruvan cover only 16 April to 31 December 2025: do not read them as full-year output. The purchase accounting is still provisional.",
+  "The 2025 report labels silver at these two mines as 42 and 54 'kg', which does not fit the 1,345 and 1,728 thousand ounces beside them (the unit looks like tonnes). The ounce figures are used.",
+  "Cash cost methods differ: Aitik, Tara and Zinkgruvan use normal costing (after by-product credits); the others use pro rata. They are not comparable with each other.",
+  "Garpenberg's 2022 zinc cash cost was 23 US cents/lb in the 2022 report (page 128) but is 59 in the 2025 report: restated or corrected, with no reason seen. The later figure is used.",
+  "Tara was in care and maintenance from mid-2023 and for most of 2024, so output drops sharply and no 2024 cash cost is printed.",
+  "No numeric forecasts for the next year's output, grades or spending were found in the 2025 report, and none were picked up in searches of the earlier ones. Recovery rates and realised prices were not found in the tables used."
+ ]
+}

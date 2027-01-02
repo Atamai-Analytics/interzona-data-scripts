@@ -1,0 +1,3544 @@
+{
+ "company": "Capstone Copper Corp.",
+ "currency_note": "US dollars. Statements are in US$ thousand; Adjusted EBITDA and net debt are in US$ million (see the scale on those items). Years end 31 December.",
+ "statements": [
+  {
+   "period_end": "2021-12-31",
+   "currency": "USD",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "scale": 1000,
+   "basis": "prior-year column of the 2022 report; this is the old Capstone Mining Corp. (Pinto Valley, Cozamin, Santo Domingo), before the March 2022 merger; no Mantos figures. gross_profit = \"Earnings from mining operations\" (after depletion, amortization and royalties); ebitda_reported and net_debt_reported are in US$ million, not thousands",
+   "items": {
+    "revenue": {
+     "printed": "794,769",
+     "page": 56
+    },
+    "gross_profit": {
+     "printed": "360,444",
+     "page": 56
+    },
+    "operating_income": {
+     "printed": "356,233",
+     "page": 56
+    },
+    "profit_before_tax": {
+     "printed": "333,781",
+     "page": 56
+    },
+    "net_income": {
+     "printed": "252,865",
+     "page": 56
+    },
+    "net_income_to_owners": {
+     "printed": "226,829",
+     "page": 56
+    },
+    "eps_basic": {
+     "printed": "0.56",
+     "page": 56,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.55",
+     "page": 56,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "1,727,962",
+     "page": 55
+    },
+    "total_current_assets": {
+     "printed": "361,660",
+     "page": 55
+    },
+    "cash_and_equivalents": {
+     "printed": "262,094",
+     "page": 55
+    },
+    "total_liabilities": {
+     "printed": "711,535",
+     "page": 55
+    },
+    "total_current_liabilities": {
+     "printed": "230,227",
+     "page": 55
+    },
+    "total_equity": {
+     "printed": "1,016,427",
+     "page": 55
+    },
+    "operating_cash_flow": {
+     "printed": "553,345",
+     "page": 58
+    },
+    "investing_cash_flow": {
+     "printed": "(143,694)",
+     "page": 58
+    },
+    "financing_cash_flow": {
+     "printed": "(204,278)",
+     "page": 58
+    },
+    "capital_expenditures": {
+     "printed": "(133,425)",
+     "page": 58
+    },
+    "ebitda_reported": {
+     "printed": "432.2",
+     "page": 8,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "label": "Adjusted EBITDA"
+    }
+   }
+  },
+  {
+   "period_end": "2022-12-31",
+   "currency": "USD",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "scale": 1000,
+   "basis": "as first published in the 2022 report; gross_profit = \"Earnings from mining operations\" (after depletion, amortization and royalties); ebitda_reported and net_debt_reported are in US$ million, not thousands; includes the Mantos mines only from 23 March 2022",
+   "items": {
+    "revenue": {
+     "printed": "1,296,024",
+     "page": 56
+    },
+    "gross_profit": {
+     "printed": "207,796",
+     "page": 56
+    },
+    "operating_income": {
+     "printed": "140,218",
+     "page": 56
+    },
+    "profit_before_tax": {
+     "printed": "193,721",
+     "page": 56
+    },
+    "net_income": {
+     "printed": "136,139",
+     "page": 56
+    },
+    "net_income_to_owners": {
+     "printed": "122,199",
+     "page": 56
+    },
+    "eps_basic": {
+     "printed": "0.20",
+     "page": 56,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.19",
+     "page": 56,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "5,380,908",
+     "page": 55
+    },
+    "total_current_assets": {
+     "printed": "572,191",
+     "page": 55
+    },
+    "cash_and_equivalents": {
+     "printed": "170,307",
+     "page": 55
+    },
+    "total_liabilities": {
+     "printed": "2,201,052",
+     "page": 55
+    },
+    "total_current_liabilities": {
+     "printed": "408,532",
+     "page": 55
+    },
+    "total_equity": {
+     "printed": "3,179,856",
+     "page": 55
+    },
+    "operating_cash_flow": {
+     "printed": "87,422",
+     "page": 58
+    },
+    "investing_cash_flow": {
+     "printed": "(370,741)",
+     "page": 58
+    },
+    "financing_cash_flow": {
+     "printed": "192,138",
+     "page": 58
+    },
+    "capital_expenditures": {
+     "printed": "(559,752)",
+     "page": 58
+    },
+    "ebitda_reported": {
+     "printed": "352.8",
+     "page": 8,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "label": "Adjusted EBITDA"
+    },
+    "net_debt_reported": {
+     "printed": "483.1",
+     "page": 30,
+     "scale": 1000000,
+     "unit": "US$ million"
+    }
+   }
+  },
+  {
+   "period_end": "2023-12-31",
+   "currency": "USD",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "scale": 1000,
+   "basis": "as first published in the 2023 report; gross_profit = \"Earnings from mining operations\" (after depletion, amortization and royalties); ebitda_reported and net_debt_reported are in US$ million, not thousands",
+   "items": {
+    "revenue": {
+     "printed": "1,345,511",
+     "page": 62
+    },
+    "gross_profit": {
+     "printed": "83,015",
+     "page": 62
+    },
+    "operating_income": {
+     "printed": "32,930",
+     "page": 62
+    },
+    "profit_before_tax": {
+     "printed": "(91,003)",
+     "page": 62
+    },
+    "net_income": {
+     "printed": "(124,726)",
+     "page": 62
+    },
+    "net_income_to_owners": {
+     "printed": "(101,672)",
+     "page": 62
+    },
+    "eps_basic": {
+     "printed": "(0.15)",
+     "page": 62,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "(0.15)",
+     "page": 62,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "5,873,915",
+     "page": 61
+    },
+    "total_current_assets": {
+     "printed": "486,857",
+     "page": 61
+    },
+    "cash_and_equivalents": {
+     "printed": "126,016",
+     "page": 61
+    },
+    "total_liabilities": {
+     "printed": "2,807,793",
+     "page": 61
+    },
+    "total_current_liabilities": {
+     "printed": "431,820",
+     "page": 61
+    },
+    "total_equity": {
+     "printed": "3,066,122",
+     "page": 61
+    },
+    "operating_cash_flow": {
+     "printed": "116,817",
+     "page": 64
+    },
+    "investing_cash_flow": {
+     "printed": "(673,279)",
+     "page": 64
+    },
+    "financing_cash_flow": {
+     "printed": "508,470",
+     "page": 64
+    },
+    "capital_expenditures": {
+     "printed": "(616,729)",
+     "page": 64
+    },
+    "ebitda_reported": {
+     "printed": "260.3",
+     "page": 9,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "label": "Adjusted EBITDA"
+    },
+    "net_debt_reported": {
+     "printed": "(927.2)",
+     "page": 9,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "note": "brackets here mean debt, not cash: net debt was US$ 927.2 million"
+    }
+   }
+  },
+  {
+   "period_end": "2024-12-31",
+   "currency": "USD",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "scale": 1000,
+   "basis": "as first published in the 2024 report; gross_profit = \"Earnings from mining operations\" (after depletion, amortization and royalties); ebitda_reported and net_debt_reported are in US$ million, not thousands",
+   "items": {
+    "revenue": {
+     "printed": "1,599,222",
+     "page": 55
+    },
+    "gross_profit": {
+     "printed": "211,553",
+     "page": 55
+    },
+    "operating_income": {
+     "printed": "162,874",
+     "page": 55
+    },
+    "profit_before_tax": {
+     "printed": "133,414",
+     "page": 55
+    },
+    "net_income": {
+     "printed": "85,874",
+     "page": 55
+    },
+    "net_income_to_owners": {
+     "printed": "82,906",
+     "page": 55
+    },
+    "eps_basic": {
+     "printed": "0.11",
+     "page": 55,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.11",
+     "page": 55,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "6,365,032",
+     "page": 54
+    },
+    "total_current_assets": {
+     "printed": "546,247",
+     "page": 54
+    },
+    "cash_and_equivalents": {
+     "printed": "131,593",
+     "page": 54
+    },
+    "total_liabilities": {
+     "printed": "2,902,224",
+     "page": 54
+    },
+    "total_current_liabilities": {
+     "printed": "694,064",
+     "page": 54
+    },
+    "total_equity": {
+     "printed": "3,462,808",
+     "page": 54
+    },
+    "operating_cash_flow": {
+     "printed": "398,643",
+     "page": 57
+    },
+    "investing_cash_flow": {
+     "printed": "(506,773)",
+     "page": 57
+    },
+    "financing_cash_flow": {
+     "printed": "115,940",
+     "page": 57
+    },
+    "capital_expenditures": {
+     "printed": "(448,032)",
+     "page": 57
+    },
+    "ebitda_reported": {
+     "printed": "496.1",
+     "page": 9,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "label": "Adjusted EBITDA"
+    },
+    "net_debt_reported": {
+     "printed": "742.0",
+     "page": 7,
+     "scale": 1000000,
+     "unit": "US$ million"
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "USD",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "scale": 1000,
+   "basis": "as first published in the 2025 report; gross_profit = \"Earnings from mining operations\" (after depletion, amortization and royalties); ebitda_reported and net_debt_reported are in US$ million, not thousands",
+   "items": {
+    "revenue": {
+     "printed": "2,359,890",
+     "page": 63
+    },
+    "gross_profit": {
+     "printed": "556,040",
+     "page": 63
+    },
+    "operating_income": {
+     "printed": "705,670",
+     "page": 63
+    },
+    "profit_before_tax": {
+     "printed": "485,383",
+     "page": 63
+    },
+    "net_income": {
+     "printed": "349,728",
+     "page": 63
+    },
+    "net_income_to_owners": {
+     "printed": "315,874",
+     "page": 63
+    },
+    "eps_basic": {
+     "printed": "0.41",
+     "page": 63,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.41",
+     "page": 63,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "7,196,877",
+     "page": 62
+    },
+    "total_current_assets": {
+     "printed": "940,384",
+     "page": 62
+    },
+    "cash_and_equivalents": {
+     "printed": "304,192",
+     "page": 62
+    },
+    "total_liabilities": {
+     "printed": "3,365,272",
+     "page": 62
+    },
+    "total_current_liabilities": {
+     "printed": "785,563",
+     "page": 62
+    },
+    "total_equity": {
+     "printed": "3,831,605",
+     "page": 62
+    },
+    "operating_cash_flow": {
+     "printed": "685,208",
+     "page": 65
+    },
+    "investing_cash_flow": {
+     "printed": "(519,097)",
+     "page": 65
+    },
+    "financing_cash_flow": {
+     "printed": "5,793",
+     "page": 65
+    },
+    "capital_expenditures": {
+     "printed": "(519,097)",
+     "page": 65
+    },
+    "ebitda_reported": {
+     "printed": "952.7",
+     "page": 7,
+     "scale": 1000000,
+     "unit": "US$ million",
+     "label": "Adjusted EBITDA"
+    },
+    "net_debt_reported": {
+     "printed": "780.1",
+     "page": 7,
+     "scale": 1000000,
+     "unit": "US$ million"
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "60,459",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "19,600",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.35",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "85.7",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.16",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "56,844",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "19,027",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.33",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "86.5",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.63",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "55,090",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "17,985",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.33",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "87.2",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.79",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 14
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "57,272",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "18,103",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.34",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "87.4",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.77",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "42,382",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "15,033",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.31",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "86.2",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "3.72",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "24,418",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,531",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,359",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "1.86",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "96.4",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "0.96",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "24,451",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,376",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,353",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "1.87",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "96.7",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.24",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "24,340",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,349",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,328",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "1.89",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "96.8",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.74",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "24,907",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,462",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,311",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "1.96",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "96.8",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.75",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "25,348",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,374",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "1,323",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "2.00",
+   "unit": "% Cu",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "95.6",
+   "unit": "%",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.32",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "28,957",
+   "unit": "t",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "12,274",
+   "unit": "t",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "41,231",
+   "unit": "t",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "911",
+   "unit": "thousand oz",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "4,107",
+   "unit": "kt",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.92",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "72.5",
+   "unit": "% (mill)",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.54",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "2.16",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "3.41",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis, from 23 March 2022 only; mill figures from 1 April",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "38,002",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "11,520",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "49,522",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,106",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "5,342",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.91",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "78.4",
+   "unit": "% (mill)",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.83",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "2.74",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "3.11",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "37,744",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "6,830",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "44,574",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "830",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "5,866",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.81",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "79.2",
+   "unit": "% (mill)",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "3.02",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "2.95",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "3.41",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "54,793",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "7,126",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "61,919",
+   "unit": "t",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "silver",
+   "metric": "production",
+   "printed": "1,280",
+   "unit": "thousand oz",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "7,293",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.93",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "80.7",
+   "unit": "% (mill)",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.16",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "1.92",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "3.94",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "36,301",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%), from 23 March 2022 only",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "3.63",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%), from 23 March 2022 only, all cathode",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "35,401",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "3.83",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "21,777",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "35,930",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "57,707",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "9,237",
+   "unit": "oz",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "3,975",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.76",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "71.1",
+   "unit": "% (mill)",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "3.00",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "2.09",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "3.53",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "production",
+   "printed": "62,308",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "production",
+   "printed": "32,807",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "95,115",
+   "unit": "t",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "gold",
+   "metric": "production",
+   "printed": "30,528",
+   "unit": "oz",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper ore",
+   "metric": "ore_milled",
+   "printed": "10,432",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "0.73",
+   "unit": "% Cu (mill)",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "82.1",
+   "unit": "% (mill)",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.35",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "unit_cost_c1",
+   "printed": "1.40",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "unit_cost_c1",
+   "printed": "4.09",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 15
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "2.58",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "1.60",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "2.41",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.38",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.62",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis, from 23 March 2022 only",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "4.07",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%), from 23 March 2022 only",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "1.94",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.46",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.43",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "4.04",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "4.69",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "2.40",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.82",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.51",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "4.79",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.76",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "2.36",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.84",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "5.22",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "4.05",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.22",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "1.93",
+   "unit": "US$/lb payable copper",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_aisc",
+   "printed": "3.77",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "84.9",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "158.8",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "164,353",
+   "unit": "t",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "184,460",
+   "unit": "t",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "224,764",
+   "unit": "t",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "81,065",
+   "unit": "t payable",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "159,863",
+   "unit": "t payable",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "160,194",
+   "unit": "t payable",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "175,201",
+   "unit": "t payable",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "217,517",
+   "unit": "t payable",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "4.42",
+   "unit": "US$/lb",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "3.76",
+   "unit": "US$/lb",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "3.84",
+   "unit": "US$/lb",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "4.16",
+   "unit": "US$/lb",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "4.66",
+   "unit": "US$/lb",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.81",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.63",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.88",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.77",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.44",
+   "unit": "US$/lb payable copper",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.55",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%, for 1 April to 31 December 2022 only",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.70",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%, for 1 April to 31 December 2022 only",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "56.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "62.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.40",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.60",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "23.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "25.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.50",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.65",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "45.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "51.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "2.20",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "2.40",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "10.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "12.0",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "2.85",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "3.00",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "36.0",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "40.0",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "3.50",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "3.70",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "170.0",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "190.0",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.50",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.70",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2022-Year-end-Report-to-Shareholders.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "58",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "64",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.50",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.70",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "22",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "24",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.85",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.05",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "43",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "49",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "2.10",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "2.30",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "6",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "8",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "2.45",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "2.65",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "25",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "35",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "1.45",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "1.75",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "36",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "40",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "3.20",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "3.40",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "190",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "220",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.30",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.50",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2023-Capstone-Copper-Corp.-Year-end-Report-to-Shareholders-1.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "51",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "58",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.55",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.85",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "23",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "26",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.60",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.80",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "43",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "51",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "2.20",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "2.50",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "6",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "8",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "3.40",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "3.70",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "68",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "80",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "1.25",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "1.55",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "29",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "32",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "4.10",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "4.40",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "220",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "255",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.20",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.50",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "42",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "48",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "3.00",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Pinto Valley",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "3.30",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "21",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "24",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.55",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Cozamin",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.85",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "38",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "44",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "2.85",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "3.15",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "10",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "12",
+   "unit": "kt",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "2.80",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantos Blancos",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "3.10",
+   "unit": "US$/lb C1",
+   "basis": "100% basis",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "64",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "74",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_low",
+   "printed": "1.25",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper in concentrate",
+   "metric": "guidance_high",
+   "printed": "1.55",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "25",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "28",
+   "unit": "kt",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_low",
+   "printed": "4.60",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Mantoverde",
+   "commodity": "copper cathode",
+   "metric": "guidance_high",
+   "printed": "4.95",
+   "unit": "US$/lb C1",
+   "basis": "100% basis (Capstone owns 70%)",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "200",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "230",
+   "unit": "kt",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.45",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Group",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.75",
+   "unit": "US$/lb C1",
+   "basis": "consolidated, Mantoverde at 100%",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 13
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "Glencore buys 75% of Mantos Blancos copper concentrate a year under a seven-year contract signed in August 2019, extendable until at least 900,000 tonnes has been delivered.",
+   "file": "Annual-Information-Form-2025-Final.pdf",
+   "page": 109
+  },
+  {
+   "topic": "buyers",
+   "text": "Mantoverde concentrate is committed: Boliden takes 75,000 tonnes a year for ten years from commercial production; minority partner Mitsubishi Materials takes 30% of copper output for the mine life, plus 30,000 tonnes more.",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 119
+  },
+  {
+   "topic": "debt",
+   "text": "Long-term debt drawn at end-2025 was $1,034 million: $600 million of 6.75% notes due March 2033, $289 million on the $1 billion bank facility (to May 2029) and a $145 million Mantoverde loan (to June 2032).",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 30
+  },
+  {
+   "topic": "ownership",
+   "text": "Orion agreed in October 2025 to buy 25% of the Santo Domingo and Sierra Norte projects for up to $360 million, mostly payable only after a positive investment decision, now expected in the second half of 2026.",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 32
+  },
+  {
+   "topic": "risk",
+   "text": "2024 production of 184,460 tonnes missed the 190,000-220,000 tonne forecast, and cash cost of $2.77/lb exceeded $2.30-2.50. Mantoverde sulphides made 21,777 tonnes against 25,000-35,000, with ramp-up downtime cited.",
+   "file": "2024-Capstone-Copper-Corp-Year-end-Report-to-Shareholders.pdf",
+   "page": 20
+  },
+  {
+   "topic": "risk",
+   "text": "Pinto Valley made 42,382 tonnes in 2025 against a 51,000-58,000 tonne forecast. Drought-related water limits, unscheduled downtime and lower grades cut output and lifted cash cost to $3.72/lb.",
+   "file": "2025-Q4-Report-to-Shareholders.pdf",
+   "page": 19
+  },
+  {
+   "topic": "reserves",
+   "text": "Mantoverde sulphide reserves were 384.2 million tonnes at 0.48% copper and 0.10 g/t gold at end-2025. Oxide operations are planned to 2037 and sulphide processing to 2049.",
+   "file": "Annual-Information-Form-2025-Final.pdf",
+   "page": 43
+  },
+  {
+   "topic": "reserves",
+   "text": "Cozamin had probable reserves of 10.2 million tonnes at 1.65% copper on 1 January 2023, a short-life mine: the latest annual form plans production only into 2030.",
+   "file": "2023-NI-43-101-Technical-Report-on-the-Cozamin-Mine-Zacatecas-Mexico.pdf",
+   "page": 28
+  }
+ ],
+ "problems": [
+  "The files hold no 2021 report. 2021 comes from the prior-year column of the 2022 report and is the old Capstone Mining Corp. (Pinto Valley, Cozamin, Santo Domingo). Mantos Copper was the legal acquirer, but Capstone Mining is treated as the accounting acquirer, so earlier Mantos results are not included. 2021 and 2022 are not like for like.",
+  "2022 includes Mantos Blancos and Mantoverde only from 23 March 2022; their mining and milling figures start on 1 April (the nine March days show output only).",
+  "ebitda_reported and net_debt_reported are printed in US$ million, while the statements are in US$ thousand. Each of these items carries its own \"scale\": 1000000, which a loader must use.",
+  "ebitda_reported is the company's Adjusted EBITDA. Its definition changed: 2021 was 432.2 as first published here and 437.3 in the 2023 report; 2022 was 352.8, then 356.7. Unadjusted EBITDA was 397.7 (2022), 510.4 (2024) and 1,105.3 (2025); 2025 includes a 209.5 impairment reversal.",
+  "Net debt excludes lease liabilities and deferred financing costs. The end-2021 position was net cash of 264.4, so net_debt_reported is left out for 2021. SIGN WARNING: the 2023 report prints net debt only as (927.2), where brackets mean debt; 2022, 2024 and 2025 are cited from text that prints debt as a positive amount. Treat 2023 as debt of 927.2.",
+  "cost_of_revenue and total_debt are left out: no single total is printed. gross_profit is the line 'Earnings from mining operations', which is after royalties, depletion and amortization. Current asset and liability subtotals are printed without a label.",
+  "capital_expenditures is the cash line 'Mineral properties, plant and equipment additions'. Capitalised finance costs are extra: 23,401 (2022), 61,540 (2023) and 60,258 (2024), in US$ thousand.",
+  "Later reclassifications: 2024 current assets are 546,247 in the 2024 report and 541,084 in the 2025 report. 2022 cash flow lines before the operating total were reclassified in the 2023 report; the totals did not change.",
+  "2024 unit costs were reclassified in the 2025 report: group C1 2.77 to 2.76, Pinto Valley 2.77 to 2.80, Mantoverde 3.00 to 2.90, Cozamin 1.75 to 1.78, Mantos Blancos 3.02 to 3.01. First-published figures are used here.",
+  "The 2023 report says production guidance was achieved with 164,353 tonnes, although the first 2023 forecast was 170,000-190,000. It refers to guidance last disclosed in the September 2023 quarterly report, which is not in the files, so the revised range is missing.",
+  "Production guidance for 2022 is not printed in these files; only the C1 range for April to December 2022 is given.",
+  "Group production is printed in thousand tonnes for 2021 and 2022 (one decimal) and in tonnes from 2023, so the units differ.",
+  "The 2025 average realised price is 4.66 on page 8 and 4.65 on page 10 of the 2025 report; 4.66 is used. Operating cash flow before working capital for 2025 is given as 891.3 on page 7 but 897.0 on page 10.",
+  "Sales volume and realised price by mine are not in the yearly tables, so only group figures are given. Payable, not contained, tonnes are sold.",
+  "Some notes draw on a second page: loan maturities are on page 31 and the Santo Domingo decision date on page 12 of the 2025 report; Mantoverde plan dates are on page 46 and Cozamin's 2030 end on page 61 of the 2025 annual information form; the 2024 forecast is on page 13 of the 2023 report and the 2025 forecast on page 13 of the 2024 report.",
+  "The reports give no single reason for missing the 2024 group forecast; the ramp-up downtime in the note is their explanation for Mantoverde in the fourth quarter.",
+  "Santo Domingo is not built, so it has no metrics. Its 2024 study (100% basis) has a 19-year mine life."
+ ]
+}

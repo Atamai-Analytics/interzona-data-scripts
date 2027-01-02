@@ -1,0 +1,1273 @@
+{
+ "company": "Jupiter Mines Limited",
+ "currency_note": "Statements are in whole Australian dollars (AUD). Jupiter owns 49.9% of Tshipi é Ntle Manganese Mining (South Africa), which is equity-accounted: Tshipi's revenue, costs, assets and debt are not in Jupiter's statements; only its share of profit and the carrying value are. Jupiter's revenue is marketing fees. Mine volumes, prices and costs are 100% of Tshipi; Tshipi's own accounts are in ZAR or converted to AUD as marked.",
+ "statements": [
+  {
+   "period_end": "2022-02-28",
+   "currency": "AUD",
+   "file": "2388056.pdf",
+   "scale": 1,
+   "basis": "Year to 28 February 2022, as first published. Net income includes AUD 12,624,292 from discontinued operations (Juno demerger); earnings per share are continuing operations only",
+   "items": {
+    "revenue": {
+     "printed": "7,302,852",
+     "page": 51
+    },
+    "gross_profit": {
+     "printed": "7,302,852",
+     "page": 51
+    },
+    "operating_income": {
+     "printed": "1,951,563",
+     "page": 51
+    },
+    "profit_before_tax": {
+     "printed": "44,852,869",
+     "page": 51
+    },
+    "net_income": {
+     "printed": "53,977,755",
+     "page": 51
+    },
+    "net_income_to_owners": {
+     "printed": "53,977,755",
+     "page": 51
+    },
+    "eps_basic": {
+     "printed": "0.0211",
+     "page": 51,
+     "unit": "AUD per share (continuing operations)"
+    },
+    "eps_diluted": {
+     "printed": "0.0211",
+     "page": 51,
+     "unit": "AUD per share (continuing operations)"
+    },
+    "total_assets": {
+     "printed": "532,734,794",
+     "page": 52
+    },
+    "total_current_assets": {
+     "printed": "84,865,820",
+     "page": 52
+    },
+    "cash_and_equivalents": {
+     "printed": "39,158,487",
+     "page": 52
+    },
+    "total_liabilities": {
+     "printed": "97,414,192",
+     "page": 52
+    },
+    "total_current_liabilities": {
+     "printed": "42,082,608",
+     "page": 52
+    },
+    "total_equity": {
+     "printed": "435,320,602",
+     "page": 52
+    },
+    "operating_cash_flow": {
+     "printed": "884,058",
+     "page": 54
+    },
+    "investing_cash_flow": {
+     "printed": "26,605,783",
+     "page": 54
+    },
+    "financing_cash_flow": {
+     "printed": "(48,974,776)",
+     "page": 54
+    },
+    "capital_expenditures": {
+     "printed": "(4,244)",
+     "page": 54
+    },
+    "ebitda_reported": {
+     "printed": "57.5",
+     "page": 5,
+     "unit": "AUD million"
+    }
+   }
+  },
+  {
+   "period_end": "2023-02-28",
+   "currency": "AUD",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "scale": 1,
+   "basis": "Year to 28 February 2023, as first published (before the deferred tax restatement made in the 2024 report)",
+   "items": {
+    "revenue": {
+     "printed": "9,496,639",
+     "page": 53
+    },
+    "gross_profit": {
+     "printed": "9,496,639",
+     "page": 53
+    },
+    "operating_income": {
+     "printed": "2,374,246",
+     "page": 53
+    },
+    "profit_before_tax": {
+     "printed": "89,738,320",
+     "page": 53
+    },
+    "net_income": {
+     "printed": "76,470,852",
+     "page": 53
+    },
+    "net_income_to_owners": {
+     "printed": "76,470,852",
+     "page": 53
+    },
+    "eps_basic": {
+     "printed": "0.0390",
+     "page": 53,
+     "unit": "AUD per share"
+    },
+    "eps_diluted": {
+     "printed": "0.0390",
+     "page": 53,
+     "unit": "AUD per share"
+    },
+    "total_assets": {
+     "printed": "577,674,214",
+     "page": 54
+    },
+    "total_current_assets": {
+     "printed": "93,492,649",
+     "page": 54
+    },
+    "cash_and_equivalents": {
+     "printed": "49,486,940",
+     "page": 54
+    },
+    "total_liabilities": {
+     "printed": "105,769,331",
+     "page": 54
+    },
+    "total_current_liabilities": {
+     "printed": "39,266,516",
+     "page": 54
+    },
+    "total_equity": {
+     "printed": "471,904,883",
+     "page": 54
+    },
+    "operating_cash_flow": {
+     "printed": "(1,889,183)",
+     "page": 56
+    },
+    "investing_cash_flow": {
+     "printed": "51,136,439",
+     "page": 56
+    },
+    "financing_cash_flow": {
+     "printed": "(39,336,635)",
+     "page": 56
+    },
+    "capital_expenditures": {
+     "printed": "(77,709)",
+     "page": 56
+    },
+    "ebitda_reported": {
+     "printed": "89.2",
+     "page": 6,
+     "unit": "AUD million"
+    }
+   }
+  },
+  {
+   "period_end": "2023-06-30",
+   "currency": "AUD",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "scale": 1,
+   "basis": "four-month period (1 March to 30 June 2023), NOT a full year, as first published (before the deferred tax restatement made in the 2024 report)",
+   "items": {
+    "revenue": {
+     "printed": "2,840,827",
+     "page": 41
+    },
+    "gross_profit": {
+     "printed": "2,840,827",
+     "page": 41
+    },
+    "operating_income": {
+     "printed": "(536,728)",
+     "page": 41
+    },
+    "profit_before_tax": {
+     "printed": "22,980,239",
+     "page": 41
+    },
+    "net_income": {
+     "printed": "15,583,098",
+     "page": 41
+    },
+    "net_income_to_owners": {
+     "printed": "15,583,098",
+     "page": 41
+    },
+    "eps_basic": {
+     "printed": "0.0080",
+     "page": 41,
+     "unit": "AUD per share"
+    },
+    "eps_diluted": {
+     "printed": "0.0080",
+     "page": 41,
+     "unit": "AUD per share"
+    },
+    "total_assets": {
+     "printed": "547,938,672",
+     "page": 42
+    },
+    "total_current_assets": {
+     "printed": "40,916,503",
+     "page": 42
+    },
+    "cash_and_equivalents": {
+     "printed": "27,735,492",
+     "page": 42
+    },
+    "total_liabilities": {
+     "printed": "84,118,556",
+     "page": 42
+    },
+    "total_current_liabilities": {
+     "printed": "10,847,771",
+     "page": 42
+    },
+    "total_equity": {
+     "printed": "463,820,116",
+     "page": 42
+    },
+    "operating_cash_flow": {
+     "printed": "1,471,961",
+     "page": 44
+    },
+    "investing_cash_flow": {
+     "printed": "440,751",
+     "page": 44
+    },
+    "financing_cash_flow": {
+     "printed": "(23,507,892)",
+     "page": 44
+    },
+    "capital_expenditures": {
+     "printed": "(7,750)",
+     "page": 44
+    },
+    "ebitda_reported": {
+     "printed": "22.6",
+     "page": 4,
+     "unit": "AUD million"
+    }
+   }
+  },
+  {
+   "period_end": "2024-06-30",
+   "currency": "AUD",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "scale": 1,
+   "basis": "Year to 30 June 2024, as first published (after the deferred tax correction)",
+   "items": {
+    "revenue": {
+     "printed": "8,069,813",
+     "page": 84
+    },
+    "gross_profit": {
+     "printed": "8,069,813",
+     "page": 84
+    },
+    "operating_income": {
+     "printed": "1,180,450",
+     "page": 84
+    },
+    "profit_before_tax": {
+     "printed": "42,183,921",
+     "page": 84
+    },
+    "net_income": {
+     "printed": "38,873,617",
+     "page": 84
+    },
+    "net_income_to_owners": {
+     "printed": "38,873,617",
+     "page": 84
+    },
+    "eps_basic": {
+     "printed": "0.0198",
+     "page": 84,
+     "unit": "AUD per share"
+    },
+    "eps_diluted": {
+     "printed": "0.0198",
+     "page": 84,
+     "unit": "AUD per share"
+    },
+    "total_assets": {
+     "printed": "593,378,936",
+     "page": 85
+    },
+    "total_current_assets": {
+     "printed": "58,425,347",
+     "page": 85
+    },
+    "cash_and_equivalents": {
+     "printed": "19,058,357",
+     "page": 85
+    },
+    "total_liabilities": {
+     "printed": "50,032,526",
+     "page": 85
+    },
+    "total_current_liabilities": {
+     "printed": "35,807,562",
+     "page": 85
+    },
+    "total_equity": {
+     "printed": "543,346,410",
+     "page": 85
+    },
+    "operating_cash_flow": {
+     "printed": "(1,862,602)",
+     "page": 87
+    },
+    "investing_cash_flow": {
+     "printed": "12,632,141",
+     "page": 87
+    },
+    "financing_cash_flow": {
+     "printed": "(19,674,645)",
+     "page": 87
+    },
+    "capital_expenditures": {
+     "printed": "(8,815)",
+     "page": 87
+    },
+    "ebitda_reported": {
+     "printed": "41.2",
+     "page": 12,
+     "unit": "AUD million"
+    }
+   }
+  },
+  {
+   "period_end": "2025-06-30",
+   "currency": "AUD",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "scale": 1,
+   "basis": "Year to 30 June 2025, as first published",
+   "items": {
+    "revenue": {
+     "printed": "9,430,131",
+     "page": 68
+    },
+    "gross_profit": {
+     "printed": "9,430,131",
+     "page": 68
+    },
+    "operating_income": {
+     "printed": "686,684",
+     "page": 68
+    },
+    "profit_before_tax": {
+     "printed": "43,804,925",
+     "page": 68
+    },
+    "net_income": {
+     "printed": "39,949,703",
+     "page": 68
+    },
+    "net_income_to_owners": {
+     "printed": "39,949,703",
+     "page": 68
+    },
+    "eps_basic": {
+     "printed": "0.0204",
+     "page": 68,
+     "unit": "AUD per share"
+    },
+    "eps_diluted": {
+     "printed": "0.0203",
+     "page": 68,
+     "unit": "AUD per share"
+    },
+    "total_assets": {
+     "printed": "602,412,291",
+     "page": 69
+    },
+    "total_current_assets": {
+     "printed": "37,416,862",
+     "page": 69
+    },
+    "cash_and_equivalents": {
+     "printed": "13,157,448",
+     "page": 69
+    },
+    "total_liabilities": {
+     "printed": "37,163,460",
+     "page": 69
+    },
+    "total_current_liabilities": {
+     "printed": "21,574,210",
+     "page": 69
+    },
+    "total_equity": {
+     "printed": "565,248,831",
+     "page": 69
+    },
+    "operating_cash_flow": {
+     "printed": "759,120",
+     "page": 71
+    },
+    "investing_cash_flow": {
+     "printed": "13,026,707",
+     "page": 71
+    },
+    "financing_cash_flow": {
+     "printed": "(19,708,068)",
+     "page": 71
+    },
+    "capital_expenditures": {
+     "printed": "(6,168)",
+     "page": 71
+    },
+    "ebitda_reported": {
+     "printed": "43.3",
+     "page": 28,
+     "unit": "AUD million"
+    }
+   }
+  },
+  {
+   "period_end": "2026-06-30",
+   "currency": "AUD",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "scale": 1,
+   "basis": "Year to 30 June 2026, as first published",
+   "items": {
+    "revenue": {
+     "printed": "9,264,793",
+     "page": 116
+    },
+    "gross_profit": {
+     "printed": "9,264,793",
+     "page": 116
+    },
+    "operating_income": {
+     "printed": "3,149,582",
+     "page": 116
+    },
+    "profit_before_tax": {
+     "printed": "40,675,746",
+     "page": 116
+    },
+    "net_income": {
+     "printed": "37,689,992",
+     "page": 116
+    },
+    "net_income_to_owners": {
+     "printed": "37,689,992",
+     "page": 116
+    },
+    "eps_basic": {
+     "printed": "0.0192",
+     "page": 116,
+     "unit": "AUD per share"
+    },
+    "eps_diluted": {
+     "printed": "0.0192",
+     "page": 116,
+     "unit": "AUD per share"
+    },
+    "total_assets": {
+     "printed": "634,449,806",
+     "page": 117
+    },
+    "total_current_assets": {
+     "printed": "52,396,447",
+     "page": 117
+    },
+    "cash_and_equivalents": {
+     "printed": "9,274,119",
+     "page": 117
+    },
+    "total_liabilities": {
+     "printed": "56,148,167",
+     "page": 117
+    },
+    "total_current_liabilities": {
+     "printed": "39,865,028",
+     "page": 117
+    },
+    "total_equity": {
+     "printed": "578,301,639",
+     "page": 117
+    },
+    "operating_cash_flow": {
+     "printed": "1,087,985",
+     "page": 119
+    },
+    "investing_cash_flow": {
+     "printed": "20,749,016",
+     "page": 119
+    },
+    "financing_cash_flow": {
+     "printed": "(25,661,187)",
+     "page": 119
+    },
+    "capital_expenditures": {
+     "printed": "(6,532)",
+     "page": 119
+    },
+    "ebitda_reported": {
+     "printed": "40.3",
+     "page": 30,
+     "unit": "AUD million"
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "3,679,991",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (high grade)",
+   "metric": "production",
+   "printed": "3,172,131",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (low grade)",
+   "metric": "production",
+   "printed": "507,860",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "3,251,920",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "4.60",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "1.93",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production",
+   "file": "2388056.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "3,336,648",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (high grade)",
+   "metric": "production",
+   "printed": "3,146,514",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (low grade)",
+   "metric": "production",
+   "printed": "190,134",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "3,480,745",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "4.66",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "2.03",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "1,218,332",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (high grade)",
+   "metric": "production",
+   "printed": "1,093,984",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (low grade)",
+   "metric": "production",
+   "printed": "124,348",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "1,061,186",
+   "unit": "tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "4.16",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "1.84",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 5
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "3.46",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "page": 12
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "3.6",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "page": 13
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "3.6",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (high grade)",
+   "metric": "production",
+   "printed": "3.2",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (low grade)",
+   "metric": "production",
+   "printed": "0.4",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "production",
+   "printed": "3.5",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (high grade)",
+   "metric": "production",
+   "printed": "2.9",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore (low grade)",
+   "metric": "production",
+   "printed": "0.6",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "3.6",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "sales_volume",
+   "printed": "3.5",
+   "unit": "million tonnes",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%)",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "3.98",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "2.21",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "4.02",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "2.30",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "average_realised_price",
+   "printed": "4.38",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); CIF, high grade lumpy ore",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 30
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "unit_cost_total",
+   "printed": "2.40",
+   "unit": "US$/dmtu",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); average FOB cost of production",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 30
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "7,393,827",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts",
+   "file": "2388056.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "943,065",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts",
+   "file": "2388056.pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "9,162,295",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "1,982,361",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 8
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "2,773,520",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "563,727",
+   "unit": "ZAR thousand",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); Tshipi's own accounts; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 6
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "672,065,953",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "2388056.pdf",
+   "page": 67
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "85,720,409",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "2388056.pdf",
+   "page": 67
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "796,252,413",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 69
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "172,277,768",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 69
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "223,854,381",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 57
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "45,499,134",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 57
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "631,573,106",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "page": 100
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "80,196,028",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "page": 100
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "710,585,364",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 84
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "85,139,598",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 84
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "revenue",
+   "printed": "714,105,578",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 132
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "net_income",
+   "printed": "74,804,039",
+   "unit": "AUD",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); converted to AUD in Jupiter's joint venture note",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 132
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "ebitda",
+   "printed": "120.0",
+   "unit": "AUD million",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); underlying EBITDA",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "ebitda",
+   "printed": "133.1",
+   "unit": "AUD million",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); underlying EBITDA",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 28
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "ebitda",
+   "printed": "114.6",
+   "unit": "AUD million",
+   "basis": "100% of Tshipi (Jupiter owns 49.9%); underlying EBITDA",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 30
+  },
+  {
+   "period_end": "2022-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "42,774,470",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method",
+   "file": "2388056.pdf",
+   "page": 51
+  },
+  {
+   "period_end": "2023-02-28",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "85,966,530",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method",
+   "file": "20230531 Jupiter Mines Annual Report 2023 (Final).pdf",
+   "page": 53
+  },
+  {
+   "period_end": "2023-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "22,704,063",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method; four-month period to 30 June 2023, not a full year",
+   "file": "20230929 Jupiter Mines 4 mth Annual Report - 30 June 2023.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2024-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "40,017,828",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method",
+   "file": "20240930-Jupiter-Mines-2024-Annual-Report_WEB.pdf",
+   "page": 84
+  },
+  {
+   "period_end": "2025-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "42,484,660",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method",
+   "file": "20250926-Jupiter-Mines-2025-Annual-Report.pdf",
+   "page": 68
+  },
+  {
+   "period_end": "2026-06-30",
+   "asset": "Tshipi",
+   "commodity": "manganese ore",
+   "metric": "share_of_profit",
+   "printed": "37,327,239",
+   "unit": "AUD",
+   "basis": "Jupiter's 49.9% share; equity method",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 116
+  }
+ ],
+ "notes": [
+  {
+   "topic": "ownership",
+   "text": "In March 2026 Exxaro bought 50.1% of Tshipi (37.1% from Ntsimbintle, 13% from OM Holdings) and 19.99% of Jupiter, so Jupiter's 49.9% now sits beside a single majority owner.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 8
+  },
+  {
+   "topic": "buyers",
+   "text": "Two unnamed customers produced AUD 4.8 million of Jupiter's AUD 9.3 million marketing fees in the year to June 2026. China accounted for AUD 5.8 million of fees and India AUD 3.0 million.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 136
+  },
+  {
+   "topic": "reserves",
+   "text": "Tshipi ore reserves were 71.1 Mt at 36.13% manganese at 30 June 2026 (100% basis), against 73.5 Mt a year earlier.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 38
+  },
+  {
+   "topic": "reserves",
+   "text": "A review of contractor strategy, product grade and ore blending at Tshipi could materially change the stated reserves. Mining used up 3.4 Mt in the year; the updated mine plan added back 1.0 Mt.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 39
+  },
+  {
+   "topic": "risk",
+   "text": "Exports depend on state rail operator Transnet. In September 2025 Tshipi signed a 10-year export capacity agreement (MECA3), replacing yearly allocations of rail and port space.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 8
+  },
+  {
+   "topic": "growth",
+   "text": "Battery-grade manganese sulphate remains at study stage. Jupiter says a substantial market has yet to develop and it will not commit significant capital before demand, pricing and customer support are clearer.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 25
+  },
+  {
+   "topic": "debt",
+   "text": "Jupiter's June 2026 balance sheet shows no borrowings, only small lease liabilities, and AUD 9.3 million of cash. Its income depends mainly on Tshipi's profit and dividends.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 117
+  },
+  {
+   "topic": "growth",
+   "text": "The executive incentive target of 5 Mt a year of manganese production and sales by June 2026 was not achieved; planned logistics projects were delayed because of market conditions.",
+   "file": "20260930-Jupiter-Mines-Annual-Report-2026-Final.pdf",
+   "page": 105
+  }
+ ],
+ "problems": [
+  "Year end changed from 28 February to 30 June. 30 June 2023 covers four months only; do not compare or add it to full years. No report gives the 12 months to June 2023.",
+  "Deferred tax error corrected in the 2024 report (Note 26, pages 116-117). Statements here keep first-published figures. Restated four-month figures: tax (1,903,629), net income 21,076,610, EPS 0.0108, total assets 547,479,696, liabilities 23,764,557, equity 523,715,139. Restated 1 March 2023: total assets 577,397,742, liabilities 51,091,348, equity 526,306,394. Equity and liabilities therefore break between June 2023 and June 2024.",
+  "No restated income statement is printed for the year to February 2023; the 2024 report text gives restated profit as $130.1 million (page 8) and $131 million (page 12), against 76,470,852 first published. February 2022 was not restated.",
+  "Four-month operating cash flow was first published as 1,471,961 and appears as 1,498,404 in the 2024 report (financing (23,534,335) instead of (23,507,892)): lease payments reclassified.",
+  "Revenue is only Jupiter's marketing fee. No cost of sales is printed; gross profit equals revenue. No total debt or net debt is printed.",
+  "EBITDA is printed in AUD million while the statements are in whole dollars (see unit). Year to February 2022: 57.5 includes the Juno demerger gain; the same page gives underlying EBITDA of 44.8, but the 2023 report calls 57.5 underlying. It includes the share of Tshipi's profit.",
+  "Year to February 2022 EPS 0.0211 is continuing operations only; discontinued operations add 0.0064, printed separately.",
+  "Tshipi FOB cost for the year to February 2022 differs: US$1.93 in the 2022 report table and chair's letter (used) and the 2025 chart, US$1.55 in the 2022 review text (page 5), US$1.86 in the 2023 report table.",
+  "Tshipi sales for the year to June 2024 are 3.5 Mt on page 12 and 3.6 Mt on pages 8 and 13 of the 2024 report; 3.6 used. Exact tonnes are not printed after June 2023, only rounded million tonnes.",
+  "Year to June 2025 production is 3.6 Mt (page 27, used), but the history page (page 6) gives 3.72 Mt of materials processed.",
+  "Tshipi EBITDA for the year to June 2024 is 119.6 in the 2024 report and 120.0 in the 2025 report (used). Tshipi's rand accounts were found only up to June 2023; later years only in AUD.",
+  "No numeric production or cost guidance for the next year was found. Reports say targets were exceeded without giving them. Customers are not named. Head grade, recovery and ore milled are not reported.",
+  "Small text and table differences: 2026 profit is $37.6 million on page 11 but 37,689,992 in the accounts; Tshipi dividends for the year to June 2025 are $51.1 million (2025 report) and $51.5 million (2026 report).",
+  "revenue, net_income, ebitda and share_of_profit for Tshipi are extra metric names outside the SPEC list, kept so the mine's own accounts do not mix with Jupiter's statements."
+ ]
+}

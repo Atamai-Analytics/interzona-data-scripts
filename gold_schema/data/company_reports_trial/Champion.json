@@ -1,0 +1,1240 @@
+{
+ "company": "Champion Iron",
+ "currency_note": "Canadian dollars, thousands; year ends 31 March. Unit prices and costs are also given in US dollars as converted by the company.",
+ "statements": [
+  {
+   "period_end": "2022-03-31",
+   "currency": "CAD",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,460,806",
+     "page": 133
+    },
+    "cost_of_revenue": {
+     "printed": "(458,678)",
+     "page": 133
+    },
+    "gross_profit": {
+     "printed": "958,199",
+     "page": 133
+    },
+    "operating_income": {
+     "printed": "873,328",
+     "page": 133
+    },
+    "profit_before_tax": {
+     "printed": "870,843",
+     "page": 133
+    },
+    "net_income": {
+     "printed": "522,585",
+     "page": 133
+    },
+    "eps_basic": {
+     "printed": "1.03",
+     "page": 133,
+     "unit": "CAD"
+    },
+    "eps_diluted": {
+     "printed": "1.00",
+     "page": 133,
+     "unit": "CAD"
+    },
+    "ebitda_reported": {
+     "printed": "925,817",
+     "page": 29
+    },
+    "total_assets": {
+     "printed": "1,989,230",
+     "page": 132
+    },
+    "total_current_assets": {
+     "printed": "595,939",
+     "page": 132
+    },
+    "cash_and_equivalents": {
+     "printed": "321,892",
+     "page": 132
+    },
+    "total_liabilities": {
+     "printed": "827,532",
+     "page": 132
+    },
+    "total_current_liabilities": {
+     "printed": "286,890",
+     "page": 132
+    },
+    "total_debt": {
+     "printed": "323,360",
+     "page": 157
+    },
+    "total_equity": {
+     "printed": "1,161,698",
+     "page": 132
+    },
+    "operating_cash_flow": {
+     "printed": "470,435",
+     "page": 136
+    },
+    "investing_cash_flow": {
+     "printed": "(635,465)",
+     "page": 136
+    },
+    "financing_cash_flow": {
+     "printed": "(118,141)",
+     "page": 136
+    },
+    "capital_expenditures": {
+     "printed": "(519,322)",
+     "page": 136
+    }
+   }
+  },
+  {
+   "period_end": "2023-03-31",
+   "currency": "CAD",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,395,088",
+     "page": 128
+    },
+    "cost_of_revenue": {
+     "printed": "(822,762)",
+     "page": 128
+    },
+    "gross_profit": {
+     "printed": "451,282",
+     "page": 128
+    },
+    "operating_income": {
+     "printed": "371,310",
+     "page": 128
+    },
+    "profit_before_tax": {
+     "printed": "346,545",
+     "page": 128
+    },
+    "net_income": {
+     "printed": "200,707",
+     "page": 128
+    },
+    "eps_basic": {
+     "printed": "0.39",
+     "page": 128,
+     "unit": "CAD"
+    },
+    "eps_diluted": {
+     "printed": "0.38",
+     "page": 128,
+     "unit": "CAD"
+    },
+    "ebitda_reported": {
+     "printed": "493,176",
+     "page": 31
+    },
+    "total_assets": {
+     "printed": "2,315,269",
+     "page": 127
+    },
+    "total_current_assets": {
+     "printed": "738,019",
+     "page": 127
+    },
+    "cash_and_equivalents": {
+     "printed": "326,806",
+     "page": 127
+    },
+    "total_liabilities": {
+     "printed": "1,052,565",
+     "page": 127
+    },
+    "total_current_liabilities": {
+     "printed": "205,658",
+     "page": 127
+    },
+    "total_debt": {
+     "printed": "475,281",
+     "page": 151
+    },
+    "total_equity": {
+     "printed": "1,262,704",
+     "page": 127
+    },
+    "operating_cash_flow": {
+     "printed": "235,984",
+     "page": 131
+    },
+    "investing_cash_flow": {
+     "printed": "(249,859)",
+     "page": 131
+    },
+    "financing_cash_flow": {
+     "printed": "6,904",
+     "page": 131
+    },
+    "capital_expenditures": {
+     "printed": "(282,892)",
+     "page": 131
+    }
+   }
+  },
+  {
+   "period_end": "2024-03-31",
+   "currency": "CAD",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,524,294",
+     "page": 138
+    },
+    "cost_of_revenue": {
+     "printed": "(884,022)",
+     "page": 138
+    },
+    "gross_profit": {
+     "printed": "516,688",
+     "page": 138
+    },
+    "operating_income": {
+     "printed": "429,207",
+     "page": 138
+    },
+    "profit_before_tax": {
+     "printed": "392,827",
+     "page": 138
+    },
+    "net_income": {
+     "printed": "234,191",
+     "page": 138
+    },
+    "eps_basic": {
+     "printed": "0.45",
+     "page": 138,
+     "unit": "CAD"
+    },
+    "eps_diluted": {
+     "printed": "0.44",
+     "page": 138,
+     "unit": "CAD"
+    },
+    "ebitda_reported": {
+     "printed": "552,549",
+     "page": 39
+    },
+    "total_assets": {
+     "printed": "2,689,551",
+     "page": 137
+    },
+    "total_current_assets": {
+     "printed": "900,119",
+     "page": 137
+    },
+    "cash_and_equivalents": {
+     "printed": "400,061",
+     "page": 137
+    },
+    "total_liabilities": {
+     "printed": "1,293,041",
+     "page": 137
+    },
+    "total_current_liabilities": {
+     "printed": "323,071",
+     "page": 137
+    },
+    "total_debt": {
+     "printed": "539,428",
+     "page": 161
+    },
+    "total_equity": {
+     "printed": "1,396,510",
+     "page": 137
+    },
+    "operating_cash_flow": {
+     "printed": "474,585",
+     "page": 141
+    },
+    "investing_cash_flow": {
+     "printed": "(354,717)",
+     "page": 141
+    },
+    "financing_cash_flow": {
+     "printed": "(48,364)",
+     "page": 141
+    },
+    "capital_expenditures": {
+     "printed": "(328,144)",
+     "page": 141
+    }
+   }
+  },
+  {
+   "period_end": "2025-03-31",
+   "currency": "CAD",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,606,579",
+     "page": 138
+    },
+    "cost_of_revenue": {
+     "printed": "(1,056,243)",
+     "page": 138
+    },
+    "gross_profit": {
+     "printed": "401,732",
+     "page": 138
+    },
+    "operating_income": {
+     "printed": "320,511",
+     "page": 138
+    },
+    "profit_before_tax": {
+     "printed": "265,147",
+     "page": 138
+    },
+    "net_income": {
+     "printed": "142,045",
+     "page": 138
+    },
+    "eps_basic": {
+     "printed": "0.27",
+     "page": 138,
+     "unit": "CAD"
+    },
+    "eps_diluted": {
+     "printed": "0.27",
+     "page": 138,
+     "unit": "CAD"
+    },
+    "ebitda_reported": {
+     "printed": "471,290",
+     "page": 32
+    },
+    "total_assets": {
+     "printed": "3,030,201",
+     "page": 137
+    },
+    "total_current_assets": {
+     "printed": "732,305",
+     "page": 137
+    },
+    "cash_and_equivalents": {
+     "printed": "117,451",
+     "page": 137
+    },
+    "total_liabilities": {
+     "printed": "1,594,803",
+     "page": 137
+    },
+    "total_current_liabilities": {
+     "printed": "358,682",
+     "page": 137
+    },
+    "total_debt": {
+     "printed": "707,301",
+     "page": 161
+    },
+    "total_equity": {
+     "printed": "1,435,398",
+     "page": 137
+    },
+    "operating_cash_flow": {
+     "printed": "304,018",
+     "page": 141
+    },
+    "investing_cash_flow": {
+     "printed": "(615,749)",
+     "page": 141
+    },
+    "financing_cash_flow": {
+     "printed": "23,414",
+     "page": 141
+    },
+    "capital_expenditures": {
+     "printed": "(576,375)",
+     "page": 141
+    }
+   }
+  },
+  {
+   "period_end": "2026-03-31",
+   "currency": "CAD",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "scale": 1000,
+   "basis": "as first published",
+   "items": {
+    "revenue": {
+     "printed": "1,769,731",
+     "page": 140
+    },
+    "cost_of_revenue": {
+     "printed": "(1,180,823)",
+     "page": 140
+    },
+    "gross_profit": {
+     "printed": "408,624",
+     "page": 140
+    },
+    "operating_income": {
+     "printed": "311,624",
+     "page": 140
+    },
+    "profit_before_tax": {
+     "printed": "284,819",
+     "page": 140
+    },
+    "net_income": {
+     "printed": "168,736",
+     "page": 140
+    },
+    "eps_basic": {
+     "printed": "0.32",
+     "page": 140,
+     "unit": "CAD"
+    },
+    "eps_diluted": {
+     "printed": "0.32",
+     "page": 140,
+     "unit": "CAD"
+    },
+    "ebitda_reported": {
+     "printed": "499,324",
+     "page": 32
+    },
+    "total_assets": {
+     "printed": "3,497,261",
+     "page": 139
+    },
+    "total_current_assets": {
+     "printed": "827,650",
+     "page": 139
+    },
+    "cash_and_equivalents": {
+     "printed": "296,788",
+     "page": 139
+    },
+    "total_liabilities": {
+     "printed": "1,963,002",
+     "page": 139
+    },
+    "total_current_liabilities": {
+     "printed": "318,744",
+     "page": 139
+    },
+    "total_debt": {
+     "printed": "962,763",
+     "page": 163
+    },
+    "total_equity": {
+     "printed": "1,534,259",
+     "page": 139
+    },
+    "operating_cash_flow": {
+     "printed": "435,931",
+     "page": 143
+    },
+    "investing_cash_flow": {
+     "printed": "(424,429)",
+     "page": 143
+    },
+    "financing_cash_flow": {
+     "printed": "164,385",
+     "page": 143
+    },
+    "capital_expenditures": {
+     "printed": "(395,427)",
+     "page": 143
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "production",
+   "printed": "7,907,300",
+   "unit": "wmt",
+   "basis": "100%, wet tonnes of 66% Fe concentrate",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "sales_volume",
+   "printed": "7,650,600",
+   "unit": "dmt",
+   "basis": "100%, dry tonnes",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "225.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "190.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "58.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "73.1",
+   "unit": "CAD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "181.1",
+   "unit": "USD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "153.3",
+   "unit": "USD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "47.0",
+   "unit": "USD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "58.3",
+   "unit": "USD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 29
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "ore_milled",
+   "printed": "20,972,100",
+   "unit": "wmt",
+   "basis": "100%",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "head_grade",
+   "printed": "29.9",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2022-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "recovery",
+   "printed": "83.2",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2022-05-26-annual-report-fy2022-sedar.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "production",
+   "printed": "11,186,600",
+   "unit": "wmt",
+   "basis": "100%, wet tonnes of 66% Fe concentrate",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "sales_volume",
+   "printed": "10,594,400",
+   "unit": "dmt",
+   "basis": "100%, dry tonnes",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "174.7",
+   "unit": "CAD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "131.7",
+   "unit": "CAD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "73.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "86.5",
+   "unit": "CAD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "132.0",
+   "unit": "USD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "99.4",
+   "unit": "USD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "55.9",
+   "unit": "USD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "65.4",
+   "unit": "USD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 31
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "ore_milled",
+   "printed": "31,682,900",
+   "unit": "wmt",
+   "basis": "100%",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "head_grade",
+   "printed": "29.2",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2023-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "recovery",
+   "printed": "79.3",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2023-05-31-annual-report-fy2023-sedar.pdf",
+   "page": 38
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "production",
+   "printed": "14,162,400",
+   "unit": "wmt",
+   "basis": "100%, wet tonnes of 66% Fe concentrate",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "sales_volume",
+   "printed": "11,643,700",
+   "unit": "dmt",
+   "basis": "100%, dry tonnes",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "175.8",
+   "unit": "CAD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "130.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "75.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "90.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "130.3",
+   "unit": "USD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "97.0",
+   "unit": "USD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "56.3",
+   "unit": "USD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "67.4",
+   "unit": "USD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 39
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "ore_milled",
+   "printed": "40,721,400",
+   "unit": "wmt",
+   "basis": "100%",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "head_grade",
+   "printed": "28.8",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2024-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "recovery",
+   "printed": "79.5",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "2024-05-31-annual-report-fy2024-asx.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "production",
+   "printed": "13,834,200",
+   "unit": "wmt",
+   "basis": "100%, wet tonnes of 66% Fe concentrate",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "sales_volume",
+   "printed": "13,491,200",
+   "unit": "dmt",
+   "basis": "100%, dry tonnes",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "163.2",
+   "unit": "CAD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "119.1",
+   "unit": "CAD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "78.3",
+   "unit": "CAD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "94.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "117.3",
+   "unit": "USD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "85.5",
+   "unit": "USD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "56.3",
+   "unit": "USD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "68.2",
+   "unit": "USD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "ore_milled",
+   "printed": "39,674,900",
+   "unit": "wmt",
+   "basis": "100%",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "head_grade",
+   "printed": "29.2",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2025-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "recovery",
+   "printed": "78.9",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "fy2025-annual-report-asx-20250529.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "production",
+   "printed": "14,168,700",
+   "unit": "wmt",
+   "basis": "100%, wet tonnes of 66% Fe concentrate",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "sales_volume",
+   "printed": "15,033,400",
+   "unit": "dmt",
+   "basis": "100%, dry tonnes",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "157.7",
+   "unit": "CAD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "117.7",
+   "unit": "CAD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "78.5",
+   "unit": "CAD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "94.9",
+   "unit": "CAD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "114.1",
+   "unit": "USD/dmt",
+   "basis": "100%, gross, before freight and provisional price adjustments",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "average_realised_price",
+   "printed": "85.2",
+   "unit": "USD/dmt",
+   "basis": "100%, net of freight and provisional price adjustments",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_c1",
+   "printed": "56.8",
+   "unit": "USD/dmt",
+   "basis": "100%, C1 cash cost per dry tonne sold, non-IFRS",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "unit_cost_aisc",
+   "printed": "68.7",
+   "unit": "USD/dmt",
+   "basis": "100%, per dry tonne sold, non-IFRS",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 32
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "ore_milled",
+   "printed": "40,655,700",
+   "unit": "wmt",
+   "basis": "100%",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "head_grade",
+   "printed": "28.9",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 41
+  },
+  {
+   "period_end": "2026-03-31",
+   "asset": "Bloom Lake",
+   "commodity": "Iron ore",
+   "metric": "recovery",
+   "printed": "79.5",
+   "unit": "% Fe",
+   "basis": "100%",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 41
+  }
+ ],
+ "notes": [
+  {
+   "topic": "buyers",
+   "text": "Sales run mainly through two unnamed brokers, each above 10% of revenue in FY2025 and FY2026; they carry the end customers' credit risk. If a customer drops out, tonnes may go to traders on the spot market.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 180
+  },
+  {
+   "topic": "debt",
+   "text": "The largest borrowing is the 7.875% senior unsecured notes due 15 July 2032, carried at C$695.0 million of C$962.8 million long-term debt at 31 March 2026.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 163
+  },
+  {
+   "topic": "growth",
+   "text": "Bought Norwegian iron ore producer Rana Gruber in April 2026 for about US$300 million, using a four-year US$150 million loan, US$100 million of La Caisse equity and cash. The revolving credit maturity moved from November 2027 to April 2030.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 53
+  },
+  {
+   "topic": "ownership",
+   "text": "Nippon Steel and Sojitz hold 49% of the Kami project for C$245 million, of which C$68.6 million is paid. The rest awaits a feasibility study and further approvals; until then they can make Champion buy them out.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 36
+  },
+  {
+   "topic": "growth",
+   "text": "The 69% Fe direct reduction pellet feed project (up to 7.5 million wet tonnes yearly) had cost C$479.5 million by March 2026, against C$500 million expected. First saleable output was due by end June 2026; full premiums come later.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 35
+  },
+  {
+   "topic": "reserves",
+   "text": "Bloom Lake proven and probable reserves were 601 million tonnes at 28.3% Fe at 31 March 2026, down from 636 million tonnes at 28.6% a year earlier.",
+   "file": "annual-report-fy2026-asx-2026-05-28.pdf",
+   "page": 122
+  },
+  {
+   "topic": "reserves",
+   "text": "The September 2023 technical report gives 716 million tonnes at 28.6% Fe and an 18-year mine life. Permitted waste storage then covered only about two years; the remaining permits were still to be obtained.",
+   "file": "cia-technical-report-ni-43-101-2023-3813138-000000-40-era-0002-r00.pdf",
+   "page": 168
+  },
+  {
+   "topic": "reserves",
+   "text": "The 2023 technical report puts the life-of-mine cash operating cost at C$64.58 per dry tonne of concentrate. It gives no NPV, because the mine is already producing and no material expansion is included.",
+   "file": "cia-technical-report-ni-43-101-2023-3813138-000000-40-era-0002-r00.pdf",
+   "page": 46
+  }
+ ],
+ "problems": [
+  "Technical report: no NPV or IRR is printed (section 1.14, page 46). Capital spending appears only as bar charts (page 45) with no printed totals, so none was recorded.",
+  "Production is in wet tonnes (wmt) and sales in dry tonnes (dmt); the two are not directly comparable. FY2024 sales also lagged production because of forest fires and poor rail service, which built a 2.7 million wmt stockpile (FY2024 report, page 47).",
+  "C1 cash cost leaves out Phase II start-up and COVID-19 costs that are inside cost of sales in FY2023 (C$39.2 million and C$1.1 million; FY2024 report, page 52). FY2022 had separate start-up costs too.",
+  "cost_of_revenue excludes depreciation, which is printed on its own line, so revenue less cost does not equal gross profit.",
+  "total_debt is the 'long-term debt net of transaction costs' total in the debt note, including the current part and excluding leases. In FY2026 the printed total is also net of a prepayment-option derivative.",
+  "capital_expenditures is 'purchase of property, plant and equipment' only; advance payments, intangibles and exploration are separate lines.",
+  "No net debt figure found. No numerical production or cost guidance for the next year was found, so no guidance is recorded.",
+  "The two brokers are not named in the FY2026 credit-risk note.",
+  "The technical report's life-of-mine cost (C$64.58 per dry tonne) is well below the C1 costs reported since FY2023 (C$73.9 to C$78.5).",
+  "Rana Gruber was bought after the FY2026 year end, so none of its output or results are in these figures."
+ ]
+}

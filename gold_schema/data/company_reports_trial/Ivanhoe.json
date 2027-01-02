@@ -1,0 +1,1430 @@
+{
+ "company": "Ivanhoe Mines",
+ "currency_note": "US dollars, accounts in US$'000, IFRS, years to 31 December. Kamoa-Kakula is a joint venture (49.5% of Kamoa Holding, 39.6% of the mine) and is NOT in Ivanhoe's revenue; only the share of its profit appears, inside operating income. Ivanhoe's revenue is Kipushi zinc from 2024 plus small Platreef sales in 2025. All mine output and costs are on a 100% basis.",
+ "statements": [
+  {
+   "period_end": "2021-12-31",
+   "currency": "USD",
+   "file": "20211231_-_00000_-_ivanhoe_mines_ltd__afs_final.pdf",
+   "scale": 1000,
+   "basis": "as first published. Kamoa-Kakula equity-accounted, not in revenue; operating income includes Ivanhoe's 49.5% share of Kamoa Holding profit, US$'000 105,742 (page 11)",
+   "items": {
+    "operating_income": {
+     "printed": "(4,904)",
+     "page": 11
+    },
+    "profit_before_tax": {
+     "printed": "(29,622)",
+     "page": 11
+    },
+    "net_income": {
+     "printed": "45,312",
+     "page": 11
+    },
+    "net_income_to_owners": {
+     "printed": "55,242",
+     "page": 11
+    },
+    "eps_basic": {
+     "printed": "0.05",
+     "page": 11,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.05",
+     "page": 11,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "3,218,206",
+     "page": 10
+    },
+    "total_current_assets": {
+     "printed": "686,740",
+     "page": 10
+    },
+    "cash_and_equivalents": {
+     "printed": "608,176",
+     "page": 10
+    },
+    "total_liabilities": {
+     "printed": "841,209",
+     "page": 10
+    },
+    "total_current_liabilities": {
+     "printed": "31,956",
+     "page": 10
+    },
+    "total_equity": {
+     "printed": "2,376,997",
+     "page": 10
+    },
+    "operating_cash_flow": {
+     "printed": "(7,090)",
+     "page": 13
+    },
+    "investing_cash_flow": {
+     "printed": "(208,581)",
+     "page": 13
+    },
+    "financing_cash_flow": {
+     "printed": "561,968",
+     "page": 13
+    },
+    "capital_expenditures": {
+     "printed": "(52,044)",
+     "page": 13
+    }
+   }
+  },
+  {
+   "period_end": "2022-12-31",
+   "currency": "USD",
+   "file": "31_december_2022_-_ivanhoe_mines_ltd_-_annual_financial.pdf",
+   "scale": 1000,
+   "basis": "as first published. Kamoa-Kakula equity-accounted, not in revenue; operating income includes Ivanhoe's 49.5% share of Kamoa Holding profit, US$'000 254,180 (page 11)",
+   "items": {
+    "operating_income": {
+     "printed": "161,343",
+     "page": 11
+    },
+    "profit_before_tax": {
+     "printed": "320,737",
+     "page": 11
+    },
+    "net_income": {
+     "printed": "434,106",
+     "page": 11
+    },
+    "net_income_to_owners": {
+     "printed": "410,864",
+     "page": 11
+    },
+    "eps_basic": {
+     "printed": "0.34",
+     "page": 11,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.33",
+     "page": 11,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "3,969,285",
+     "page": 10
+    },
+    "total_current_assets": {
+     "printed": "662,663",
+     "page": 10
+    },
+    "cash_and_equivalents": {
+     "printed": "597,451",
+     "page": 10
+    },
+    "total_liabilities": {
+     "printed": "1,128,154",
+     "page": 10
+    },
+    "total_current_liabilities": {
+     "printed": "67,241",
+     "page": 10
+    },
+    "total_equity": {
+     "printed": "2,841,131",
+     "page": 10
+    },
+    "operating_cash_flow": {
+     "printed": "177,086",
+     "page": 13
+    },
+    "investing_cash_flow": {
+     "printed": "(173,634)",
+     "page": 13
+    },
+    "financing_cash_flow": {
+     "printed": "(9,690)",
+     "page": 13
+    },
+    "capital_expenditures": {
+     "printed": "(158,655)",
+     "page": 13
+    }
+   }
+  },
+  {
+   "period_end": "2023-12-31",
+   "currency": "USD",
+   "file": "20231231-Ivanhoe-Mines-Ltd-AFS_-Final.pdf",
+   "scale": 1000,
+   "basis": "as first published. Kamoa-Kakula equity-accounted, not in revenue; operating income includes Ivanhoe's 49.5% share of Kamoa Holding profit, US$'000 274,826 (page 10)",
+   "items": {
+    "operating_income": {
+     "printed": "179,067",
+     "page": 10
+    },
+    "profit_before_tax": {
+     "printed": "295,286",
+     "page": 10
+    },
+    "net_income": {
+     "printed": "302,944",
+     "page": 10
+    },
+    "net_income_to_owners": {
+     "printed": "318,928",
+     "page": 10
+    },
+    "eps_basic": {
+     "printed": "0.26",
+     "page": 10,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.26",
+     "page": 10,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "5,000,261",
+     "page": 9
+    },
+    "total_current_assets": {
+     "printed": "648,833",
+     "page": 9
+    },
+    "cash_and_equivalents": {
+     "printed": "574,294",
+     "page": 9
+    },
+    "total_liabilities": {
+     "printed": "1,419,315",
+     "page": 9
+    },
+    "total_current_liabilities": {
+     "printed": "197,783",
+     "page": 9
+    },
+    "total_equity": {
+     "printed": "3,580,946",
+     "page": 9
+    },
+    "operating_cash_flow": {
+     "printed": "(31,566)",
+     "page": 12
+    },
+    "investing_cash_flow": {
+     "printed": "(476,998)",
+     "page": 12
+    },
+    "financing_cash_flow": {
+     "printed": "500,270",
+     "page": 12
+    },
+    "capital_expenditures": {
+     "printed": "(472,549)",
+     "page": 12
+    }
+   }
+  },
+  {
+   "period_end": "2024-12-31",
+   "currency": "USD",
+   "file": "20241231-00000-Ivanhoe-Mines-Ltd.-AFS-vF.pdf",
+   "scale": 1000,
+   "basis": "as first published. Kamoa-Kakula equity-accounted, not in revenue; operating income includes Ivanhoe's 49.5% share of Kamoa Holding profit, US$'000 291,908 (page 10)",
+   "items": {
+    "revenue": {
+     "printed": "40,818",
+     "page": 10
+    },
+    "cost_of_revenue": {
+     "printed": "(51,563)",
+     "page": 10
+    },
+    "gross_profit": {
+     "printed": "(10,745)",
+     "page": 10
+    },
+    "operating_income": {
+     "printed": "148,514",
+     "page": 10
+    },
+    "profit_before_tax": {
+     "printed": "179,118",
+     "page": 10
+    },
+    "net_income": {
+     "printed": "193,294",
+     "page": 10
+    },
+    "net_income_to_owners": {
+     "printed": "228,135",
+     "page": 10
+    },
+    "eps_basic": {
+     "printed": "0.17",
+     "page": 10,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.17",
+     "page": 10,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "5,737,555",
+     "page": 9
+    },
+    "total_current_assets": {
+     "printed": "298,638",
+     "page": 9
+    },
+    "cash_and_equivalents": {
+     "printed": "117,343",
+     "page": 9
+    },
+    "total_liabilities": {
+     "printed": "901,914",
+     "page": 9
+    },
+    "total_current_liabilities": {
+     "printed": "238,557",
+     "page": 9
+    },
+    "total_equity": {
+     "printed": "4,835,641",
+     "page": 9
+    },
+    "operating_cash_flow": {
+     "printed": "(152,432)",
+     "page": 12
+    },
+    "investing_cash_flow": {
+     "printed": "(495,405)",
+     "page": 12
+    },
+    "financing_cash_flow": {
+     "printed": "206,946",
+     "page": 12
+    },
+    "capital_expenditures": {
+     "printed": "(457,662)",
+     "page": 12
+    }
+   }
+  },
+  {
+   "period_end": "2025-12-31",
+   "currency": "USD",
+   "file": "20251231-00000-Ivanhoe-Mines-Ltd.AFS-vF.pdf",
+   "scale": 1000,
+   "basis": "as first published. Kamoa-Kakula equity-accounted, not in revenue; operating income includes Ivanhoe's 49.5% share of Kamoa Holding profit, US$'000 180,604 (page 11)",
+   "items": {
+    "revenue": {
+     "printed": "441,615",
+     "page": 11
+    },
+    "cost_of_revenue": {
+     "printed": "(424,657)",
+     "page": 11
+    },
+    "gross_profit": {
+     "printed": "16,958",
+     "page": 11
+    },
+    "operating_income": {
+     "printed": "113,518",
+     "page": 11
+    },
+    "profit_before_tax": {
+     "printed": "250,121",
+     "page": 11
+    },
+    "net_income": {
+     "printed": "227,990",
+     "page": 11
+    },
+    "net_income_to_owners": {
+     "printed": "261,555",
+     "page": 11
+    },
+    "eps_basic": {
+     "printed": "0.19",
+     "page": 11,
+     "unit": "US$"
+    },
+    "eps_diluted": {
+     "printed": "0.19",
+     "page": 11,
+     "unit": "US$"
+    },
+    "total_assets": {
+     "printed": "7,625,844",
+     "page": 10
+    },
+    "total_current_assets": {
+     "printed": "1,135,129",
+     "page": 10
+    },
+    "cash_and_equivalents": {
+     "printed": "784,538",
+     "page": 10
+    },
+    "total_liabilities": {
+     "printed": "1,900,748",
+     "page": 10
+    },
+    "total_current_liabilities": {
+     "printed": "508,749",
+     "page": 10
+    },
+    "total_equity": {
+     "printed": "5,725,096",
+     "page": 10
+    },
+    "operating_cash_flow": {
+     "printed": "(127,453)",
+     "page": 13
+    },
+    "investing_cash_flow": {
+     "printed": "(665,721)",
+     "page": 13
+    },
+    "financing_cash_flow": {
+     "printed": "1,419,969",
+     "page": 13
+    },
+    "capital_expenditures": {
+     "printed": "(337,737)",
+     "page": 13
+    }
+   }
+  }
+ ],
+ "metrics": [
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "105,884",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 45
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "333,497",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 24
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "393,551",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 25
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "437,061",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "production",
+   "printed": "388,841",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "94,655",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); payable copper sold",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 24
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "323,733",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); payable copper sold",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 23
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "375,779",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); payable copper sold",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 25
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "396,972",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); payable copper sold",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "sales_volume",
+   "printed": "351,674",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); payable copper sold",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "ore_milled",
+   "printed": "2.18",
+   "unit": "million t",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "ore_milled",
+   "printed": "7.1",
+   "unit": "million t",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "ore_milled",
+   "printed": "8.5",
+   "unit": "million t",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "ore_milled",
+   "printed": "11.4",
+   "unit": "million t",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "ore_milled",
+   "printed": "14.3",
+   "unit": "million t",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 3
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "5.92",
+   "unit": "% Cu",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 40
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "5.54",
+   "unit": "% Cu",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "5.23",
+   "unit": "% Cu",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "4.46",
+   "unit": "% Cu",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "head_grade",
+   "printed": "3.15",
+   "unit": "% Cu",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "85.6",
+   "unit": "%",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "87.3",
+   "unit": "%",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "86.5",
+   "unit": "%",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "recovery",
+   "printed": "85.6",
+   "unit": "%",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 7
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.39",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); per lb payable copper produced, excludes royalties",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.45",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); per lb payable copper produced, excludes royalties",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 44
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "1.65",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); per lb payable copper produced, excludes royalties",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_c1",
+   "printed": "2.16",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); per lb payable copper produced, excludes royalties",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_total",
+   "printed": "1.09",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); cost of sales per lb payable copper sold (not all-in cost)",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_total",
+   "printed": "1.71",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); cost of sales per lb payable copper sold (not all-in cost)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "unit_cost_total",
+   "printed": "2.82",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); cost of sales per lb payable copper sold (not all-in cost)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 47
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "4.09",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 2
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "average_realised_price",
+   "printed": "4.40",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 2
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "80,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "95,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "290,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "340,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "390,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "430,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "440,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "490,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "520,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "580,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "380,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "420,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "92,500",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2021-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "100,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "425,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "450,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "370,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "420,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper in concentrate; revised during the year",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "290,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper anode or blister; revised March 2026, replaces the February 2026 range",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "330,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 39.6%); copper anode or blister; revised March 2026, replaces the February 2026 range",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.20",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2022-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.40",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "2021_annual_Information_form.pdf",
+   "page": 18
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.40",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 4
+  },
+  {
+   "period_end": "2023-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.50",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "2022_annual_Information_form.pdf",
+   "page": 4
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "1.50",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 4
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "1.70",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2023_v9a-CLEAN_formatted_Final_FILED.pdf",
+   "page": 4
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.20",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "2.50",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 16
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_low",
+   "printed": "2.60",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; revised March 2026, replaces the February 2026 range",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kamoa-Kakula",
+   "commodity": "copper",
+   "metric": "guidance_high",
+   "printed": "3.00",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 39.6%); C1 cash cost; revised March 2026, replaces the February 2026 range",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 21
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "50,307",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "production",
+   "printed": "203,168",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "sales_volume",
+   "printed": "16,999",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); payable zinc sold",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "sales_volume",
+   "printed": "171,275",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); payable zinc sold",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 27
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "ore_milled",
+   "printed": "228,293",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 80
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "ore_milled",
+   "printed": "667,747",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "29",
+   "unit": "% Zn",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 80
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "head_grade",
+   "printed": "35.20",
+   "unit": "% Zn",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "recovery",
+   "printed": "87.30",
+   "unit": "%",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "1.13",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); per lb payable zinc sold, excludes royalties",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "unit_cost_c1",
+   "printed": "0.92",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); per lb payable zinc sold, excludes royalties",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "unit_cost_total",
+   "printed": "1.38",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); cost of sales per lb payable zinc sold (not all-in cost)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "unit_cost_total",
+   "printed": "1.12",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); cost of sales per lb payable zinc sold (not all-in cost)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 48
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "average_realised_price",
+   "printed": "1.31",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before)",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 17
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_low",
+   "printed": "100,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_high",
+   "printed": "140,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_low",
+   "printed": "180,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2025-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_high",
+   "printed": "240,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_low",
+   "printed": "240,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_high",
+   "printed": "290,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_low",
+   "printed": "50,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; revised during the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2024-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_high",
+   "printed": "70,000",
+   "unit": "t",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); zinc in concentrate; revised during the year",
+   "file": "IVN_AIF_31-Dec-2024-vF.pdf",
+   "page": 19
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_low",
+   "printed": "0.85",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); C1 cash cost per lb payable zinc; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 20
+  },
+  {
+   "period_end": "2026-12-31",
+   "asset": "Kipushi",
+   "commodity": "zinc",
+   "metric": "guidance_high",
+   "printed": "0.95",
+   "unit": "US$/lb",
+   "basis": "100% basis (Ivanhoe holds 62% since Q1 2025, 68% before); C1 cash cost per lb payable zinc; first guidance for the year",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 20
+  }
+ ],
+ "notes": [
+  {
+   "topic": "risk",
+   "text": "A seismic event on 18 May 2025 flooded part of the Kakula mine. 2025 copper guidance fell from 520,000-580,000 t to 370,000-420,000 t, and the 600,000 t target for 2026 was withdrawn.",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 19
+  },
+  {
+   "topic": "growth",
+   "text": "The March 2026 plan cut Kamoa-Kakula guidance to 290,000-330,000 t for 2026 and 380,000-420,000 t for 2027, as anode or blister. Output above 500,000 t a year is now expected from 2028.",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 21
+  },
+  {
+   "topic": "reserves",
+   "text": "Kamoa-Kakula reserves at end 2025 are 466 Mt at 2.82% copper, all probable (100% basis). Kakula areas damaged in May 2025 are left out until repair and design studies are finished (page 15).",
+   "file": "1025010-Kamoa-Copper-Kamoa-Kakula-MRMR-Update-Technical-Report-31-March-2026_SEDAR-Compressed.pdf",
+   "page": 16
+  },
+  {
+   "topic": "reserves",
+   "text": "Kamoa-Kakula is planned to mill 17 Mt a year from 2028 to 2050, then tail off. Kipushi's end-2025 reserves last about nine years and four months (2025 annual information form, page 80).",
+   "file": "1025010-Kamoa-Copper-Kamoa-Kakula-MRMR-Update-Technical-Report-31-March-2026_SEDAR-Compressed.pdf",
+   "page": 19
+  },
+  {
+   "topic": "buyers",
+   "text": "CITIC Metal and Zijin's Gold Mountains take 80% of Kamoa-Kakula's smelter anodes and Trafigura the other 20%. CITIC Metal, Trafigura and Mercuria buy Kipushi zinc (page 83).",
+   "file": "20260331-IVN_AIF_31-Dec-2025-ABF2.pdf",
+   "page": 44
+  },
+  {
+   "topic": "debt",
+   "text": "Ivanhoe has US$750 million of 7.875% senior unsecured notes due 23 January 2030. It can redeem them early from January 2027.",
+   "file": "20251231-00000-Ivanhoe-Mines-Ltd.AFS-vF.pdf",
+   "page": 42
+  },
+  {
+   "topic": "ownership",
+   "text": "Ivanhoe holds 49.5% of Kamoa Holding, so 39.6% of Kamoa-Kakula; the DRC state has 20%. Its share of joint-venture profit fell to US$180.6 million in 2025 from US$291.9 million.",
+   "file": "20251231-00000-Ivanhoe-Mines-Ltd.AFS-vF.pdf",
+   "page": 30
+  },
+  {
+   "topic": "growth",
+   "text": "Platreef made first concentrate in November 2025. Phase 2, due in Q4 2027, should lift output to about 450,000 oz a year of platinum, palladium, rhodium and gold.",
+   "file": "20251231-00000-MDA-vF.pdf",
+   "page": 5
+  }
+ ],
+ "problems": [
+  "Ivanhoe reports no revenue, cost of sales or gross profit for 2021-2023: its only producing mine, Kamoa-Kakula, was equity-accounted. Revenue starts in 2024 with Kipushi.",
+  "Kamoa-Kakula revenue (100%, US$'000) for reference: 831,120 (2021), 2,147,671 (2022), 2,703,958 (2023), 3,106,611 (2024), 3,281,095 (2025). The 2023 annual information form prints 2,697,257 for 2023, which is before price remeasurement.",
+  "2021 Kamoa-Kakula output: 105,884 t for the full year is used. The 2022 annual information form prints 96,026 t, which equals Q3 plus Q4, i.e. only from commercial production on 1 July 2021. The 2021 ore milled and grade come from a reserve-depletion sentence.",
+  "2024 Kamoa-Kakula output is 437,061 t in the annual information forms but 437,147 t in the 2024 accounts (page 39). The former is used.",
+  "2025 head grade is 3.15% in the MD&A table (used) and 3.14% in its highlights (page 3).",
+  "2026 Kamoa-Kakula guidance has two versions: February 2026 (copper in concentrate) and the lower March 2026 one (anode or blister). The product measured changed, so they are not strictly comparable. Use the March one.",
+  "2023 current liabilities were restated from 197,783 to 997,281 (US$'000) in the 2024 report, because convertible notes moved to current under IAS 1. 2022 was restated from 67,241 to 750,831. First-published figures are kept.",
+  "2022 operating cash flow was changed from 177,086 to 176,971 (US$'000) in the 2023 report. First-published figure kept. It includes 223,901 of Platreef streaming proceeds.",
+  "The layout of the income statement changed in 2024 when Kipushi reached commercial production.",
+  "Adjusted EBITDA is left out of the accounts items because it is in the MD&A, not the accounts: US$'000 577,901 (2025) and 624,884 (2024), MD&A page 50. It includes Ivanhoe's share of Kamoa-Kakula EBITDA.",
+  "No total debt line in the accounts. The MD&A (page 43) gives pro-rata net debt including the share of Kamoa-Kakula debt: US$1,189.8 million (2025), US$852.8 million (2024). Left out of the accounts items because the basis differs.",
+  "Not found in the files supplied: Kamoa-Kakula C1 cost and recovery for 2021, realised prices for 2021-2023, cost of sales per lb for 2023, Kipushi 2024 recovery and realised price, 2025 cost guidance ranges. Full MD&As for 2021-2024 were not supplied.",
+  "Platreef has no output figures: first concentrate was in November 2025 and 2026 guidance is not yet issued (MD&A page 22). Its 2025 pre-production sales were US$397 thousand.",
+  "The reports supplied do not clearly state why Kipushi's 2024 guidance was halved."
+ ]
+}
